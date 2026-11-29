@@ -142,7 +142,7 @@ There is no `tests/` directory; `pytest` and `moto` appear only in the requireme
 
 ## Azure (live deployment)
 
-**Live:** https://nitisarathi.gentlecoast-272a5587.centralindia.azurecontainerapps.io
+The app's public URL is printed by `./deploy/azure/deploy.sh status` (not listed here).
 
 | Resource | Where | What it does | Cost control |
 |----------|-------|--------------|--------------|
