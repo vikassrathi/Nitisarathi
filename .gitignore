@@ -27,12 +27,10 @@ nitisarathi-benefits-advisor/**/__pycache__/
 nitisarathi-benefits-advisor/**/*.pyc
 
 # Build outputs
-.aws-sam/
 frontend-react/dist/
 *.egg-info/
 dist/
 build/
-nitisarathi-benefits-advisor/.aws-sam/
 nitisarathi-benefits-advisor/frontend-react/dist/
 nitisarathi-benefits-advisor/frontend-react/node_modules/
 
@@ -56,8 +54,7 @@ Thumbs.db
 *.log
 logs/
 
-# AWS
-samconfig.toml
+# Keys and certificates
 *.pem
 
 # Temporary

@@ -14,7 +14,7 @@ import re
 from typing import Any, Dict, List, Optional
 
 from agents.contracts import AgentResponse, AgentStatus
-from utils.bedrock_client import invoke_llm
+from utils.llm import invoke_llm
 
 logger = logging.getLogger(__name__)
 

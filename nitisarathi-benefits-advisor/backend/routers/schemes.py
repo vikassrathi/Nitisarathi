@@ -2,14 +2,12 @@
 Schemes API endpoints
 CRUD operations for government schemes
 """
-import os
-import json
 from typing import Optional, List
 from pydantic import BaseModel, Field
 
 from fastapi import APIRouter, HTTPException, Query
 from agents.reasons import exclusion_text, scheme_conditions
-from backend.dependencies import get_s3, DATA_BUCKET
+from utils.scheme_store import get_scheme_store
 
 router = APIRouter()
 
@@ -64,59 +62,9 @@ class SchemesListResponse(BaseModel):
     page: int
     page_size: int
 
-# Local data fallback
-def load_bundled_schemes():
-    """Load schemes from bundled data directory"""
-    schemes = []
-    schemes_dir = os.path.join(os.path.dirname(__file__), "../../data/schemes")
-
-    if not os.path.exists(schemes_dir):
-        return schemes
-
-    for filename in os.listdir(schemes_dir):
-        if filename.endswith(".json"):
-            filepath = os.path.join(schemes_dir, filename)
-            try:
-                with open(filepath, "r", encoding="utf-8") as f:
-                    scheme = json.load(f)
-                    schemes.append(scheme)
-            except Exception as e:
-                print(f"Error loading {filename}: {e}")
-
-    return schemes
-
-# Cache for schemes
-_schemes_cache = None
-
 def get_all_schemes():
-    """Get all schemes (cached)"""
-    global _schemes_cache
-
-    if _schemes_cache is not None:
-        return _schemes_cache
-
-    # Try loading from S3 first
-    try:
-        s3 = get_s3()
-        response = s3.list_objects_v2(Bucket=DATA_BUCKET, Prefix="schemes/")
-
-        schemes = []
-        for obj in response.get("Contents", []):
-            if obj["Key"].endswith(".json"):
-                file_response = s3.get_object(Bucket=DATA_BUCKET, Key=obj["Key"])
-                scheme_data = json.loads(file_response["Body"].read().decode("utf-8"))
-                schemes.append(scheme_data)
-
-        if schemes:
-            _schemes_cache = schemes
-            return schemes
-
-    except Exception as e:
-        print(f"S3 load failed, using bundled data: {e}")
-
-    # Fallback to bundled data
-    _schemes_cache = load_bundled_schemes()
-    return _schemes_cache
+    """All schemes, from the shared catalogue (data/schemes)."""
+    return get_scheme_store().get_all_schemes()
 
 @router.get("", response_model=SchemesListResponse)
 async def list_schemes(

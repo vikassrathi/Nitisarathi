@@ -1,6 +1,5 @@
 """
-NitiSarathi utility clients.
+NitiSarathi utilities: Azure AI and speech, WhatsApp client, in-memory stores, scheme catalogue.
 
-Modules are imported directly (e.g. `from utils.scheme_store import SchemeStore`);
-nothing is imported here, so AWS clients are only created when actually used.
+Modules are imported directly (e.g. `from utils.scheme_store import get_scheme_store`).
 """

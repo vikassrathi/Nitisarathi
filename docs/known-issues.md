@@ -57,40 +57,28 @@
 - **Hindi scheme text was machine-drafted and corrected by hand.** It still needs a review by a native speaker.
 - **News filtering is keyword-based:** some general news can slip in, and scheme tagging only matches catalogue names.
 
-### Code (found while reading)
+### Code
 
-Found while reading the code (not by running it). They are ordered roughly by impact.
+1. **Aadhaar OTP is mocked.** Any 6-digit OTP logs in as any Aadhaar number; accounts are demo-only and in memory.
+2. Session endpoints (`GET/DELETE /api/chat/session/{id}`) don't check auth or ownership: anyone who has a session id can read or delete it. Session ids are random, and sessions expire after 24 hours.
+3. `/api/speech/token` gives any visitor a 10-minute Azure Speech token (the key itself is never exposed), so heavy use could exhaust the free speech quota.
+4. Once intake completes, the five remaining stages (including the AI summary) run synchronously in one request: a few seconds.
+5. There are no automated tests; testing is scripted conversations against `/api/assistant/turn` (see [deployment.md](deployment.md#testing)).
+6. Large modules: `agents/intake.py` (~1.7k lines) and `agents/supervisor.py` (~1k).
+7. `get_relevant_categories()` is computed in retrieval but only logged; category intent affects only the near-miss thresholds.
+8. The scheme pre-filter matches substrings of names (for example "widow", "pension"), so a renamed scheme can silently skip the filter.
 
-## Broken or unreachable code paths
+### Removed: the original AWS code (2026-11-29)
 
-1. ~~**`/api/pipeline/*` is broken.**~~ **Removed.** `backend/routers/pipeline.py` calls `Supervisor().orchestrate_pipeline(...)`, but `Supervisor` only defines `orchestrate()` and `start_session()`. These endpoints will raise `AttributeError` (returned as a 500). The router also checks `session["family_graph"]`, a field the current pipeline never writes.
-2. **Schemes table isn't provisioned.** `SchemeStore` scans DynamoDB `nitisarathi-schemes`, but `template.yaml` doesn't create that table, and `scripts/deploy-data.sh` imports `utils.scheme_db.sync_local_to_dynamodb`, which doesn't exist (the error is hidden by `2>/dev/null || echo`). On a fresh deployment, chat retrieval returns "No schemes found in database".
-3. ~~**Two scheme formats.**~~ **Resolved:** the v2 file was removed; only the v1 `data/schemes/*.json` format remains. `eligibility_engine` reads `eligibility.hard_rules` (v1, `data/schemes/*.json`). `data/schemes.json` (v2) uses `eligibility_conditions` and different ids (`PM_KISAN` vs `AGRI-001`). If v2 records end up in the schemes table, they will have no hard rules and every family will look eligible. `stacking_map.json` uses only v1 ids.
-4. **Different scheme sources per feature.** Chat uses DynamoDB (`SchemeStore`), `/api/schemes` uses S3 `schemes/` or the bundled files, and `utils/s3_client.load_all_schemes` prefers v2 `scheme-config/schemes.json`. The browse page and the chat can show different catalogues.
+The app no longer has an AWS path. Removed:
+- Bedrock, DynamoDB, S3, Transcribe and Polly clients
+- the moto-based local mode and the AWS settings
+- the Lambda handler (Mangum), the SAM template and the AWS deploy scripts
+- the S3 document-upload and Transcribe/Polly voice routers (the website no longer used them)
 
-## Documentation vs. code drift
+In their place:
+- sessions and demo accounts are kept in memory (`utils/stores.py`)
+- the scheme catalogue is read from `data/schemes/` by one shared store, so the chat and the Browse page always match
+- AI calls go to Azure only (`utils/llm.py`)
 
-5. ~~**Resolved:** the root README was rewritten for the voice-first app.~~ The old README named a different AI model and "50+ schemes"; the catalogue has 31 schemes.
-6. The README endpoint table lists `POST /api/chat` and `POST /api/pipeline/orchestrate`. The real routes are `POST /api/chat/message` and `/api/pipeline/run`.
-7. The README project tree mentions `backend/app.py`; the entry point is `backend/main.py`.
-8. The Bhashini ASR/TTS described in the spec is configured in `config/settings.py` but never called. Voice uses only Transcribe and Polly.
-9. Marathi TTS uses the Hindi Polly voice (Aditi).
-10. `config/settings.py` lists per-agent Lambda function names, and `models/` holds pydantic models, both from the original 6-Lambda design. Neither is used, and `models/` is excluded from the Lambda build.
-11. SAM env vars `APP_REGION` and `BEDROCK_MODEL_ID` are set but never read.
-12. The README mentions a LICENSE file that doesn't exist.
-
-## Security and production readiness
-
-13. **Aadhaar OTP is mocked.** Any 6-digit OTP logs in as any Aadhaar number.
-14. CORS: API Gateway allows `*`. The FastAPI list includes `https://*.cloudfront.net`, but Starlette doesn't expand wildcards in `allow_origins`, so that entry never matches.
-15. Session endpoints (`GET/DELETE /api/chat/session/{id}`, document upload) don't check auth or ownership. Anyone who has a session id can read or delete it.
-16. ~~An AWS account ID was hard-coded in the default bucket names.~~ **Fixed:** the defaults are now neutral (`nitisarathi-data`, `nitisarathi-outputs`).
-17. A `Supervisor` (and its agents) is built for every chat request. The scheme cache in `SchemeStore` is per instance, so it doesn't survive between requests, and every message scans the whole table.
-18. Once intake completes, all five remaining stages (including up to three LLM calls) run synchronously in one request. Latency can be high, and the CloudFront / API Gateway 29-second integration timeout can cut the request off even though Lambda allows 300 s.
-
-## Code quality
-
-19. There are no automated tests in the repo.
-20. Large modules: `agents/intake.py` (~1.2k lines), `agents/supervisor.py` (~1k), `utils/dynamodb_client.py` (~1k, mixing legacy function helpers with the `DynamoDBSessionStore` and `UserStore` classes), and `ResultsDashboard.jsx` (~720).
-21. `get_relevant_categories()` is computed in retrieval but only logged; category intent affects only the near-miss thresholds.
-22. The scheme pre-filter matches substrings of names (for example "widow", "pension"), so a renamed scheme can silently skip the filter.
+This also resolved several older items: the unprovisioned schemes table, different scheme sources per feature, the per-request scheme scans, the CloudFront wildcard in CORS, the Polly voices, and the unused Lambda names and Bhashini settings.

@@ -16,7 +16,7 @@ from typing import Any, Dict, List, Optional
 from agents.prompts.intake import INTAKE_QUESTIONS
 from agents.supervisor import Supervisor
 from utils import azure_ai
-from utils.dynamodb_client import DynamoDBSessionStore
+from utils.stores import SessionStore
 from utils.scheme_store import get_scheme_store
 
 logger = logging.getLogger(__name__)
@@ -156,7 +156,7 @@ class WhatsAppBot:
     """One instance per incoming message (Supervisor is cheap to build)."""
 
     def __init__(self):
-        self.store = DynamoDBSessionStore()
+        self.store = SessionStore()
         self.supervisor = Supervisor(session_store=self.store, scheme_store=get_scheme_store())
         # Set by handle_message for callers that need them (the website)
         self.session_id: Optional[str] = None

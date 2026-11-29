@@ -16,7 +16,7 @@ Browser (React)                                   Azure Container App (one conta
  ├─ GET /api/chat/session/{id} (results)              │     → DOCUMENT → EXPLANATION (summary, AI chat model)
  ├─ forms + PDF built in the browser                  ├─ /api/schemes, /api/news (PIB + Google News RSS)
  └─ localStorage: language, recent checks,            ├─ /api/whatsapp/* (same supervisor as a WhatsApp bot)
-    last family profile                               └─ local mode: moto in-memory DynamoDB/S3 seeded from data/
+    last family profile                               └─ in-memory sessions; schemes from data/schemes
 ```
 
 | Piece | Service | Without keys (Docker demo) |
@@ -24,48 +24,23 @@ Browser (React)                                   Azure Container App (one conta
 | Understanding answers, summary | Azure AI Foundry chat model (South India) | Rule parser and templated summary |
 | Speech-to-text | Azure AI Speech in the browser (Central India) | Browser `SpeechRecognition`, or a local speech model for uploaded audio |
 | Voice replies | Azure neural TTS (`hi-IN-SwaraNeural`, `en-IN-NeerjaNeural`) | Browser `speechSynthesis` |
-| Data | In-memory (local mode), seeded from `data/schemes` | Same |
+| Data | In-memory sessions (`utils/stores.py`); scheme catalogue from `data/schemes` | Same |
 | News | PIB + Google News RSS | Same (needs internet; otherwise links to official sites) |
 
-Eligibility is never decided by an LLM. The AWS design below (Lambda, Bedrock, DynamoDB, Transcribe/Polly) is still in the code as an optional path, but the live deployment and the Docker demo don't use it.
+Eligibility is never decided by an LLM. There is no database: a check lives in memory for 24 hours, and nothing personal is written to disk.
 
-## Tech stack (original AWS design)
+## Tech stack
 
 | Layer | Technology |
 |-------|------------|
-| Frontend | React 18, Vite 5, TailwindCSS 3, react-router-dom 6, axios, lucide-react |
-| API | FastAPI, wrapped by Mangum for AWS Lambda (`backend.main.handler`) |
+| Frontend | React 18, Vite 5, TailwindCSS 3, react-router-dom 6, axios, lucide-react, Azure Speech SDK, html2pdf.js |
+| API | FastAPI on uvicorn (one container serves the API and the built React app on Azure) |
 | Orchestration | LangGraph `StateGraph` (`agents/supervisor.py`) |
-| LLM | Amazon Bedrock **Converse API**, model set by `BEDROCK_MODEL_ID` (`utils/bedrock_client.py`) |
-| Speech | Amazon Transcribe (ASR, via S3 batch jobs) and Amazon Polly (TTS) |
-| Storage | DynamoDB (sessions, users, schemes), S3 (scheme data, uploaded documents, outputs) |
-| Infra | AWS SAM / CloudFormation (`template.yaml`), CloudFront in front of S3 + API Gateway |
-
-> `config/settings.py` still has model settings and Bhashini from the original design. In the running code, every LLM call goes through `invoke_llm()` (Azure AI when configured, else the Bedrock model in `BEDROCK_MODEL_ID`), and Bhashini is configured but never called.
-
-## AWS topology
-
-```
-                 ┌──────────────────── CloudFront ────────────────────┐
-                 │  default  → S3 FrontendBucket (OAC, SPA fallback)   │
-                 │  /api/*   → API Gateway (stage = dev|staging|prod)  │
-                 └───────────────┬───────────────────────┬─────────────┘
-                                 │                       │
-                       React build (dist/)      API Gateway  /{proxy+}
-                                                         │
-                                         Lambda nitisarathi-api-<stage>
-                                         (FastAPI + Mangum, 1024 MB, 300 s)
-                                                         │
-     ┌──────────────┬──────────────┬─────────────┬───────┴──────┬───────────────┐
-     ▼              ▼              ▼             ▼              ▼               ▼
-  Bedrock      DynamoDB        DynamoDB      DynamoDB        S3 Data        S3 Output
- (AI model)   sessions-<stg>   users-<stg>  nitisarathi-   (schemes, docs,  (7-day expiry)
-             (TTL on `ttl`)  (email-index)   schemes      temp audio)
-                                           (not in SAM)
-     + Transcribe (ASR)  + Polly (TTS)
-```
-
-All API routes are served by a single Lambda function; API Gateway forwards everything with a proxy route.
+| AI | Azure AI Foundry chat model through `utils/llm.py` (`invoke_llm`, `invoke_with_json_output`) |
+| Speech | Azure AI Speech (browser streaming + neural voices); keyless: browser speech and a local speech model |
+| Storage | In memory (`utils/stores.py`), scheme catalogue in `data/schemes/*.json` |
+| Messaging | WhatsApp Cloud API (`utils/whatsapp_client.py`, keys not set yet) |
+| Infra | Docker Compose; Azure Container Apps (`deploy/azure/`) |
 
 ## Request lifecycle (voice turn)
 
@@ -74,26 +49,20 @@ All API routes are served by a single Lambda function; API Gateway forwards ever
 3. The reply is shaped for speech (`_speakable`: no symbols, rupees read out) and voiced with Azure TTS when available. Hints are the example answers for fixed-answer questions.
 4. On completion the browser fetches the full results and builds the report and forms.
 
-## Request lifecycle (legacy text chat)
+## Request lifecycle (text API)
 
-1. The SPA calls `POST /api/chat/session` once to create a DynamoDB session row (24 h TTL).
-2. Each user turn calls `POST /api/chat/message` with `{session_id, message, language}`. Voice input is first sent to `/api/voice/transcribe`, and the transcript is posted as the message.
-3. `backend/routers/chat.py` creates `Supervisor(session_store=DynamoDBSessionStore(), scheme_store=SchemeStore())`.
-4. `Supervisor.orchestrate()` loads the stored state, merges it over a fresh `create_initial_state()`, clears the previous response fields and invokes the LangGraph graph.
-5. The graph loops through agents (see [agent-pipeline.md](agent-pipeline.md)) and stops at `respond`.
-6. The result gets `status` (`PENDING` / `COMPLETE` / `ERROR`), a `progress` percentage and intake progress. The full state is saved back to DynamoDB.
-7. The router returns the reply text. Full results (schemes, documents, roadmap, etc.) are included only when `status == COMPLETE`.
+`POST /api/chat/session` creates a session and `POST /api/chat/message {session_id, message, language}` runs one text turn through the same `Supervisor` (useful for testing and other channels). `GET /api/chat/session/{id}` returns the stored state and, once complete, the full results; the website uses it to load the report and forms.
 
 ## Design principles visible in the code
 
 - **Deterministic where it matters.** Scheme retrieval, eligibility and stacking contain no LLM calls, so results are reproducible and explainable. The LLM is only used for natural-language parts (field extraction, reasoning text, guidance, summary).
-- **Graceful degradation.** Every LLM call is wrapped in `try/except` with templated fallbacks, so the pipeline still produces output if Bedrock fails.
-- **Single state object.** `SupervisorState` (a `TypedDict`) carries everything between turns and is persisted whole in DynamoDB.
+- **Graceful degradation.** Every LLM call is wrapped in `try/except` with templated fallbacks, so the pipeline still produces output without the AI key or if the AI call fails.
+- **Single state object.** `SupervisorState` (a `TypedDict`) carries everything between turns and is stored whole in the session store.
 - **Multilingual by table.** Questions live in `agents/prompts/intake.py` as `INTAKE_QUESTIONS[stage][lang]`, plus mapping tables for Hindi/Marathi words (states, occupations, ration cards, caste, housing, number words).
 
 ## Original design vs. current implementation
 
-The original design spec (not in this repository) described six agents: Intake, Logic, Strategist, Doc Optimizer, Output (PDF Benefit Card) and Supervisor, each as its own Lambda, plus a Bedrock Knowledge Base. The implementation folded everything into one Lambda and renamed and split the stages:
+The original design spec (not in this repository) described six agents: Intake, Logic, Strategist, Doc Optimizer, Output (PDF Benefit Card) and Supervisor, each as its own cloud function, plus a knowledge base. The implementation runs everything in one service and renamed and split the stages:
 
 | Spec agent | Current code |
 |-----------|--------------|
@@ -104,4 +73,3 @@ The original design spec (not in this repository) described six agents: Intake, 
 | Output_Agent | `agents/explanation.py` (text/roadmap; PDF generation not wired up) |
 | Supervisor_Agent | `agents/supervisor.py` (LangGraph) |
 
-The per-agent Lambda names in `config/settings.py` (`intake_function`, `logic_function`, …) are left over from that original design. (The unused `models/` package and `config/prompts.py` were removed on 2026-11-29.)

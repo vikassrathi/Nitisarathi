@@ -67,7 +67,7 @@ With Hindi selected, everything is in Hindi: questions, answers, the report, the
 | Backend | FastAPI, LangGraph |
 | AI | Azure AI Foundry chat model (understanding answers, summaries); eligibility is rule-based |
 | Voice | Azure AI Speech (speech-to-text, neural voices); browser speech and a local speech model without keys |
-| Data | Scheme catalogue in JSON; in-memory sessions (local mode) |
+| Data | Scheme catalogue in JSON; in-memory sessions (no database) |
 | Infrastructure | Docker Compose; Azure Container Apps |
 
 ## Quick Start (Docker Compose)
@@ -83,7 +83,7 @@ docker compose up --build
 - Web app: http://localhost:3000
 - API docs: http://localhost:8000/api/docs
 
-Without keys the app runs in **local mode**: in-memory data, rule-based understanding and summary, and the browser's speech recognition (use Chrome or Edge). The WhatsApp panel shows **"WhatsApp key not set"**.
+Without keys the app runs **keyless**: in-memory sessions, rule-based understanding and summary, and the browser's speech recognition (use Chrome or Edge). The WhatsApp panel shows **"WhatsApp key not set"**.
 
 To turn on AI understanding, Azure voices and WhatsApp, copy `.env.example` to `.env`, fill in the keys you have, and run `docker compose up --build` again.
 
@@ -145,7 +145,7 @@ nitisarathi-benefits-advisor/
 │   ├── stacking_map.json        bundles and conflicts
 │   └── document_registry.json
 ├── frontend-react/              React app (voice assistant, live form, forms, report, schemes, news)
-└── utils/                       speech, Azure AI, WhatsApp client, local-mode stores
+└── utils/                       speech, Azure AI, WhatsApp client, in-memory stores, scheme catalogue
 ```
 
 ## API Endpoints
@@ -177,7 +177,6 @@ All optional; the app starts without any of them.
 | `AZURE_SPEECH_KEY`, `AZURE_SPEECH_REGION` | Azure AI Speech (speech-to-text and neural voices) |
 | `WHATSAPP_ACCESS_TOKEN`, `WHATSAPP_PHONE_NUMBER_ID`, `WHATSAPP_VERIFY_TOKEN`, `WHATSAPP_APP_SECRET` | WhatsApp Cloud API (not set yet) |
 | `LOCAL_STT_MODEL` | Size of the keyless local speech model (`small` by default) |
-| `NITISARATHI_LOCAL_MODE` | `auto` (default), `true` or `false` |
 
 See [`.env.example`](.env.example). Never commit `.env`.
 

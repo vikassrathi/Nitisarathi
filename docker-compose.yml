@@ -2,7 +2,7 @@
 #   docker compose up --build
 # Then open http://localhost:3000
 #
-# No keys needed: without AWS credentials the backend runs in local mode
+# No keys needed: without a .env the backend runs keyless
 # (in-memory data, templated text, browser voice). See .env.example.
 
 services:
@@ -12,7 +12,6 @@ services:
       - path: .env
         required: false
     environment:
-      NITISARATHI_LOCAL_MODE: ${NITISARATHI_LOCAL_MODE:-auto}
       LOCAL_STT_MODEL: ${LOCAL_STT_MODEL:-small}
       LOCAL_STT_PRELOAD: ${LOCAL_STT_PRELOAD:-false}
     volumes:

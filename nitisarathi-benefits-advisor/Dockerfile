@@ -1,4 +1,4 @@
-# NitiSarathi backend (FastAPI). Runs keyless in local mode when no AWS credentials are set.
+# NitiSarathi backend (FastAPI). Starts with no keys: in-memory sessions, rule-based answers.
 FROM python:3.11-slim
 
 ENV PYTHONDONTWRITEBYTECODE=1 \
@@ -12,8 +12,8 @@ RUN apt-get update \
 
 WORKDIR /app
 
-COPY requirements-lambda.txt .
-RUN pip install -r requirements-lambda.txt "uvicorn[standard]>=0.27.0" "moto[dynamodb,s3]>=5.0.0"
+COPY requirements.txt .
+RUN pip install -r requirements.txt
 
 # Local speech-to-text for WhatsApp voice notes (keyless; model downloads on first use)
 RUN pip install "faster-whisper>=1.0.0"
@@ -21,7 +21,6 @@ ENV LOCAL_STT_CACHE_DIR=/models
 
 COPY agents ./agents
 COPY backend ./backend
-COPY config ./config
 COPY data ./data
 COPY utils ./utils
 

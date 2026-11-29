@@ -11,7 +11,7 @@ from typing import Optional
 from fastapi import APIRouter, Depends, Header, HTTPException, status
 from pydantic import BaseModel, EmailStr, Field
 
-from utils.dynamodb_client import UserStore
+from utils.stores import UserStore
 
 logger = logging.getLogger(__name__)
 

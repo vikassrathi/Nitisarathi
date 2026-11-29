@@ -82,5 +82,5 @@ Example conflicts in the data: an old-age pension (PENSION-001) and a widow pens
 1. Create `data/schemes/<category>_<nnn>_<slug>.json` in the v1 format above, with `scheme_id` such as `HEALTH-004`. Fill in `benefit{type, amount, frequency, description}`, `documents_required[{doc_type, mandatory, description}]`, `application{portal, offline_office, process}`, `stacks_with` and `conflicts_with`. Add the Hindi twins too: `name_hi`, `ministry_hi`, `benefit.description_hi`, `application.offline_office_hi` / `process_hi`, `documents_required[].description_hi` (see [data-model.md](data-model.md)). If the rules use a new field, teach `agents/reasons.py` to describe it.
 2. Use `doc_type` keys that exist in `data/document_registry.json`, or add new ones there.
 3. If the scheme belongs in a bundle or conflicts with an existing scheme, update `data/stacking_map.json`.
-4. Upload the data (see [deployment.md](deployment.md)) and make sure the scheme reaches the DynamoDB `nitisarathi-schemes` table, which is what the chat pipeline reads.
+4. Restart the backend (the catalogue is read once at start-up); the new file is picked up by both the pipeline and the Browse page.
 5. Add a scenario to `example.md` and test it through the chat.

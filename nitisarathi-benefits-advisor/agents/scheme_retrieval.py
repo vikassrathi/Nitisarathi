@@ -317,7 +317,7 @@ def basic_eligibility_prefilter(schemes: List[Dict], profile: Dict[str, Any]) ->
 
 class SchemeRetrievalAgent:
     """
-    Retrieves and filters schemes from DynamoDB.
+    Retrieves and filters schemes from the catalogue.
 
     This is a deterministic agent (NO LLM).
     Applies state, category, and basic eligibility filters.
@@ -328,8 +328,8 @@ class SchemeRetrievalAgent:
         Initialize agent.
 
         Args:
-            scheme_store: SchemeStore instance for DynamoDB access
-            schemes: Optional list of schemes for testing without DynamoDB
+            scheme_store: SchemeStore with the scheme catalogue
+            schemes: Optional list of schemes (for tests)
         """
         self.scheme_store = scheme_store
         self._schemes = schemes  # For testing/mocking

@@ -7,8 +7,9 @@ from datetime import datetime, timezone
 from typing import Optional, List, Any
 from pydantic import BaseModel, Field
 
-from fastapi import APIRouter, HTTPException, Depends, BackgroundTasks
-from backend.dependencies import get_dynamodb, get_settings, SESSIONS_TABLE
+from fastapi import APIRouter, HTTPException, BackgroundTasks
+
+from utils.stores import SessionStore
 
 router = APIRouter()
 
@@ -81,9 +82,6 @@ async def create_session(request: SessionCreateRequest):
         session_id = str(uuid.uuid4())
         created_at = datetime.now(timezone.utc).isoformat()
 
-        dynamodb = get_dynamodb()
-        table = dynamodb.Table(SESSIONS_TABLE)
-
         session_data = {
             "session_id": session_id,
             "language": request.language,
@@ -113,10 +111,9 @@ async def create_session(request: SessionCreateRequest):
             "eligibility_result": None,
             "roadmap": None,
             "is_complete": False,
-            "ttl": int(datetime.now(timezone.utc).timestamp()) + (24 * 60 * 60)  # 24 hour TTL
         }
 
-        table.put_item(Item=session_data)
+        SessionStore().update_session(session_id, session_data)
 
         return SessionResponse(
             session_id=session_id,
@@ -139,15 +136,9 @@ async def create_session(request: SessionCreateRequest):
 async def get_session(session_id: str):
     """Get session state by ID"""
     try:
-        dynamodb = get_dynamodb()
-        table = dynamodb.Table(SESSIONS_TABLE)
-
-        response = table.get_item(Key={"session_id": session_id})
-
-        if "Item" not in response:
+        item = SessionStore().get_session(session_id)
+        if not item:
             raise HTTPException(status_code=404, detail="Session not found")
-
-        item = response["Item"]
 
         # Build results if complete
         results = None
@@ -207,11 +198,9 @@ async def send_message(request: MessageRequest, background_tasks: BackgroundTask
     """
     try:
         from agents.supervisor import Supervisor
-        from utils.dynamodb_client import DynamoDBSessionStore
         from utils.scheme_store import get_scheme_store
 
-        # Create supervisor with DynamoDB session store and scheme store
-        session_store = DynamoDBSessionStore()
+        session_store = SessionStore()
         scheme_store = get_scheme_store()
         supervisor = Supervisor(session_store=session_store, scheme_store=scheme_store)
 
@@ -265,10 +254,7 @@ async def send_message(request: MessageRequest, background_tasks: BackgroundTask
 async def delete_session(session_id: str):
     """Delete a chat session"""
     try:
-        dynamodb = get_dynamodb()
-        table = dynamodb.Table(SESSIONS_TABLE)
-
-        table.delete_item(Key={"session_id": session_id})
+        SessionStore().delete_session(session_id)
 
         return {"message": "Session deleted", "session_id": session_id}
 
@@ -280,14 +266,7 @@ async def delete_session(session_id: str):
 async def list_sessions(limit: int = 20):
     """List recent chat sessions for Saved page."""
     try:
-        dynamodb = get_dynamodb()
-        table = dynamodb.Table(SESSIONS_TABLE)
-
-        response = table.scan(
-            ProjectionExpression="session_id, updated_at, created_at, stage, is_complete, final_schemes, profile",
-            Limit=max(1, min(limit, 100))
-        )
-        items = response.get("Items", [])
+        items = SessionStore().list_sessions(max(1, min(limit, 100)))
 
         def build_title(item: dict) -> str:
             profile = item.get("profile", {}) or {}

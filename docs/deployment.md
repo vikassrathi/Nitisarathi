@@ -3,34 +3,28 @@
 ## Prerequisites
 
 - Docker (for the one-command start), or Python 3.11 and Node.js 18+
-- Optional: an Azure subscription (live deployment; see [Azure](#azure-live-deployment) below)
-- Optional, legacy: AWS CLI + SAM CLI and Bedrock access, only for the original AWS design
-- `ffmpeg` on the PATH, needed by pydub for server-side audio
+- `ffmpeg` on the PATH (audio conversion for voice notes)
+- Optional: an Azure subscription for the cloud deployment (see [Azure](#azure-deployment) below)
 
-## Requirements files
+## Requirements
 
-| File | Use |
-|------|-----|
-| `requirements.txt` | Local dev: FastAPI, uvicorn, LangGraph, boto3, pytest, moto, … |
-| `requirements-lambda.txt` | Lambda build (referenced in `template.yaml`); adds `langchain-aws`, `numpy<2` and `pydantic[email]` |
-| `requirements-dev.txt` | Currently identical to the Lambda file |
+`nitisarathi-benefits-advisor/requirements.txt` lists everything the backend needs: FastAPI, uvicorn, pydantic, httpx, LangGraph and pydub. The backend Docker image also installs `faster-whisper`, the optional keyless speech-to-text model for uploaded voice notes; the Azure image leaves it out because Azure AI Speech does that job.
 
 ## Run with Docker (recommended, no keys needed)
 
 ```bash
-cd nitisarathi           # repo root
+cd Nitisarathi           # repo root
 docker compose up --build
 # app:  http://localhost:3000     API docs: http://localhost:8000/api/docs
 ```
 
-Without AWS credentials the backend starts in **local mode** (`config/local_mode.py`):
-- moto provides in-memory DynamoDB tables (sessions, users, schemes) and S3 buckets, and the schemes table is seeded from `data/schemes/*.json`
-- `invoke_llm()` raises straight away, so each agent uses its templated fallback
-- Voice: the website uses the browser's speech recognition and `speechSynthesis` (`src/services/voice.js`); server transcription uses a local speech model; `/api/speech/token` returns `{available: false}`
-- With a root `.env` holding the Azure keys, compose passes them in, so the local Docker app runs with AI understanding and Azure Speech, like the live site
-- `GET /api/health` reports `"mode": "local"`
+Without keys the backend runs keyless:
+- sessions and demo accounts live in memory (`utils/stores.py`) and disappear when the container restarts
+- the scheme catalogue is read from `data/schemes/*.json` (`utils/scheme_store.py`)
+- `invoke_llm()` raises straight away, so each agent uses its rule-based or templated path
+- voice: the website uses the browser's speech recognition and `speechSynthesis` (`src/services/voice.js`); uploaded audio uses the local speech model; `/api/speech/token` returns `{available: false}`
 
-Force a mode with `NITISARATHI_LOCAL_MODE=true|false` (the default is `auto`). Data is lost when the container restarts.
+With a root `.env` holding the Azure keys, compose passes them in, so the local Docker app runs with AI understanding and Azure Speech, like the cloud deployment.
 
 ## Run locally without Docker
 
@@ -55,13 +49,13 @@ Mount the code into the backend image and run uvicorn with `--reload` on another
 ```bash
 cd nitisarathi-benefits-advisor
 docker run -d --name nsdev -p 8001:8000 --env-file ../.env \
-  -v $PWD/agents:/app/agents -v $PWD/backend:/app/backend -v $PWD/config:/app/config \
+  -v $PWD/agents:/app/agents -v $PWD/backend:/app/backend \
   -v $PWD/data:/app/data -v $PWD/utils:/app/utils \
   nitisarathi-backend uvicorn backend.main:app --host 0.0.0.0 --port 8000 --reload
 cd frontend-react && API_PROXY_TARGET=http://localhost:8001 npx vite --port 5179
 ```
 
-Drop `--env-file` to test the keyless path. Scripted conversations can be posted straight to `POST /api/assistant/turn` (see [api-reference.md](api-reference.md)); test both `hi` and `en`. Sessions are in memory, so they disappear when the server reloads. Data files (`data/schemes`) are read at start-up, so restart the container after editing them.
+Drop `--env-file` to test the keyless path. Scripted conversations can be posted straight to `POST /api/assistant/turn` (see [api-reference.md](api-reference.md)); test both `hi` and `en`. Sessions are in memory, so they disappear when the server reloads. The scheme catalogue is read once, so restart the container after editing `data/schemes`.
 
 ### Local URLs
 
@@ -75,72 +69,29 @@ Drop `--env-file` to test the keyless path. Scripted conversations can be posted
 
 The Vite dev server proxies `http://localhost:3000/api/*` to port 8000, so the browser only needs port 3000.
 
-Running locally still calls real AWS services: Bedrock, the DynamoDB sessions/users/schemes tables, S3, Transcribe and Polly. Table and bucket names come from environment variables, with neutral defaults (`nitisarathi-*`).
-
 ## Environment variables
 
-| Variable | Read by | Default |
-|----------|---------|---------|
-| `AWS_REGION` | settings, dependencies | `us-east-1` |
-| `DYNAMODB_SESSIONS_TABLE` | settings, dependencies | `nitisarathi-sessions` |
-| `DYNAMODB_USERS_TABLE` | settings | `nitisarathi-users` |
-| `DYNAMODB_SCHEMES_TABLE` | settings → `SchemeStore` | `nitisarathi-schemes` |
-| `S3_DATA_BUCKET` | settings | `nitisarathi-data` |
-| `S3_OUTPUT_BUCKET` | settings | `nitisarathi-outputs` |
-| `WHATSAPP_ACCESS_TOKEN` / `TWILIO_AUTH_TOKEN` | `/api/health` → `whatsapp_enabled` | unset (the UI shows "WhatsApp key not set") |
-| `AWS_BEARER_TOKEN_BEDROCK` | boto3 (Bedrock API key auth) | SAM parameter `BedrockBearerToken` |
-| `LOG_LEVEL`, `DEBUG` | settings | `INFO`, `false` |
-| `BEDROCK_KB_ID`, `BHASHINI_USER_ID`, `BHASHINI_API_KEY` | settings | unused at runtime |
-| `VITE_API_URL` | frontend | `/api` |
+All optional (see `.env.example`):
 
-SAM also sets `APP_REGION` and `BEDROCK_MODEL_ID`, but the code doesn't read them; the model ID is hard-coded in `utils/bedrock_client.py`.
-
-## AWS deployment (SAM, legacy)
-
-The live app runs on Azure (below). The AWS path is kept for reference and hasn't been re-tested since the voice redesign.
-
-`template.yaml` takes the parameter `Stage` (dev/staging/prod) and creates:
-
-- `ApiGateway`: a REST API with permissive CORS
-- `ApiFunction` (`nitisarathi-api-<stage>`): Python 3.11, handler `backend.main.handler`, 1024 MB, 300 s timeout. Its IAM policy covers CRUD on the sessions, users and `nitisarathi-schemes` tables, both buckets, `bedrock:InvokeModel`, Transcribe and Polly
-- `SessionsTable` (TTL) and `UsersTable` (GSI `email-index`)
-- `DataBucket`, `OutputBucket` (7-day lifecycle) and `FrontendBucket`, all private and encrypted
-- CloudFront with an Origin Access Control: S3 is the default origin, `/api/*` goes to API Gateway without caching, and 403/404 return `/index.html`
-- Outputs: `ApiUrl`, `CloudFrontUrl`, `CloudFrontDistributionId`, bucket names and table names
-
-### Scripts (`scripts/`)
-
-| Script | Does |
-|--------|------|
-| `deploy-all.sh` | Backend + data + frontend |
-| `deploy-backend.sh` | `sam build && sam deploy` for stack `nitisarathi-<stage>` |
-| `deploy-data.sh` | Syncs `data/schemes/` to `s3://<DataBucket>/schemes/`, copies the stacking map and document registry, then tries a DynamoDB sync via `utils.scheme_db` |
-| `deploy-frontend.sh` | `npm run build`, S3 sync, CloudFront invalidation |
-| `deploy.sh` | Older all-in-one script |
-| `dev.sh` | Local backend and frontend |
-
-```bash
-cd nitisarathi-benefits-advisor
-./scripts/deploy-all.sh            # or: STAGE=prod ./scripts/deploy-all.sh
-```
-
-### Populating the schemes table
-
-The chat pipeline reads schemes **only** from the DynamoDB table `nitisarathi-schemes`. SAM does not create that table, and the sync module `deploy-data.sh` calls (`utils/scheme_db.py`) does not exist in the repo. Until that is fixed, create the table and load it yourself. Minimal sketch:
-
-```python
-import boto3, json, glob
-from decimal import Decimal
-t = boto3.resource("dynamodb").Table("nitisarathi-schemes")   # partition key: scheme_id (S)
-for f in glob.glob("data/schemes/*.json"):
-    t.put_item(Item=json.loads(open(f).read(), parse_float=Decimal))
-```
+| Variable | Used for |
+|----------|----------|
+| `AZURE_AI_ENDPOINT`, `AZURE_AI_KEY` | Azure AI Foundry resource |
+| `AZURE_AI_CHAT_DEPLOYMENT` | Chat model deployment: understanding answers, summaries |
+| `AZURE_AI_TRANSCRIBE_DEPLOYMENT` | Transcription model deployment: backup speech-to-text |
+| `AZURE_AI_API_VERSION` | API version for the deployments (default `2025-04-01-preview`) |
+| `AZURE_SPEECH_KEY`, `AZURE_SPEECH_REGION` | Azure AI Speech: speech-to-text and neural voices |
+| `WHATSAPP_ACCESS_TOKEN`, `WHATSAPP_PHONE_NUMBER_ID`, `WHATSAPP_VERIFY_TOKEN`, `WHATSAPP_APP_SECRET`, `WHATSAPP_API_VERSION`, `WHATSAPP_DISPLAY_NUMBER` | WhatsApp Cloud API (not set yet, so WhatsApp is off) |
+| `LOCAL_STT_MODEL`, `LOCAL_STT_PRELOAD`, `LOCAL_STT_CACHE_DIR`, `LOCAL_STT_THREADS` | Keyless local speech model |
+| `LLM_SCHEME_REASONING` | `true` to let the AI write per-scheme reasoning (off: rule-based reasons) |
+| `LOG_LEVEL` | Default `INFO` |
+| `STATIC_DIR` | Serve the built React app from the API container (set in the Azure image) |
+| `VITE_API_URL` | Frontend API base (default `/api`) |
 
 ## Testing
 
-There is no `tests/` directory; `pytest` and `moto` appear only in the requirements. `example.md` lists manual chat scenarios with expected outcomes, for example H1 (rural BPL family → PMAY-G Rs 1.2 lakh) and H2 (urban family earning Rs 15 lakh → not eligible).
+There is no automated test suite yet. `nitisarathi-benefits-advisor/example.md` lists manual scenarios with expected outcomes, and the voice flow is tested by posting scripted conversations to `/api/assistant/turn` in Hindi and English, with and without keys.
 
-## Azure (live deployment)
+## Azure deployment
 
 The app's public URL is printed by `./deploy/azure/deploy.sh status` (not listed here).
 
@@ -161,7 +112,7 @@ Why two regions: South India has the Foundry models, while neural text-to-speech
 ```
 
 - Secrets live only in the git-ignored `.env` locally and as **Container App secrets** in Azure. The root `.dockerignore` keeps `.env` out of the cloud build upload, which was verified by scanning the built image.
-- App data is in memory (local mode), so sessions reset when the container restarts or scales to zero.
+- App data is in memory, so sessions reset when the container restarts or scales to zero.
 - With the AI chat model enabled, it understands each spoken answer (about 1–2 s) and writes the final summary (about 5 s). The "why you qualify" reasons are rule-based (`agents/reasons.py`); the old per-scheme LLM reasoning is opt-in (`LLM_SCHEME_REASONING=true`).
 - `/api/news` makes outbound calls to pib.gov.in and news.google.com (RSS, no key), cached for 30 minutes per language.
 - Every `deploy.sh update` creates an image tagged `v<YYYYMMDDHHMM>` in the registry and a new Container App revision.

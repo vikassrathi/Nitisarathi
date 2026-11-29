@@ -139,7 +139,7 @@ class Supervisor:
         Args:
             session_store: Optional session store for state persistence
                           (must have get_session and update_session methods)
-            scheme_store: Optional SchemeStore for DynamoDB access
+            scheme_store: Optional SchemeStore (scheme catalogue)
         """
         self.session_store = session_store
         self.intake_agent = IntakeAgent()
@@ -375,7 +375,7 @@ class Supervisor:
         """
         Scheme Retrieval node - filters schemes by state and family characteristics.
 
-        Uses SchemeRetrievalAgent to load and filter schemes from DynamoDB.
+        Uses SchemeRetrievalAgent to load and filter schemes from the catalogue.
         This is a deterministic node (NO LLM).
         """
         logger.info("Executing scheme retrieval node")
@@ -977,7 +977,7 @@ def create_supervisor(session_store=None, scheme_store=None) -> Supervisor:
 
     Args:
         session_store: Optional session store for persistence
-        scheme_store: Optional SchemeStore for DynamoDB scheme access
+        scheme_store: Optional SchemeStore (scheme catalogue)
 
     Returns:
         Configured Supervisor instance

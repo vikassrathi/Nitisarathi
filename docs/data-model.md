@@ -73,7 +73,7 @@ The Hindi text was drafted with the AI chat model on 2026-11-29 and corrected by
 | Conversation | `user_message`, `language`, `response`, `next_question`, `last_asked_question`, `pending_fields`, `intake_progress`, `conversation_history` |
 | Errors | `retry_count{}`, `error_message` |
 
-The whole state is stored in DynamoDB through `DynamoDBSessionStore` (`utils/dynamodb_client.py`), which converts floats to `Decimal` on write and back on read. `_map_legacy_stage()` translates older stage names.
+The whole state is kept in memory by `SessionStore` (`utils/stores.py`) for 24 hours. Nothing personal is written to disk, and a restart clears all sessions (and the demo accounts in `UserStore`).
 
 ### Internal profile keys (voice intake)
 
@@ -90,7 +90,7 @@ Keys starting with `_` are bookkeeping for the conversation and are stripped bef
 
 Location may also hold `state_hi`, `district_hi`, `village_hi` (Devanagari spellings from the understanding model) for Hindi display.
 
-Profiles read back from the session store have numbers as strings (`"38"`); `assistant._numbers()` converts them back when a saved profile is reused.
+A profile reused from the browser ("Check my eligibility") may carry numbers as strings (`"38"`); `assistant._numbers()` converts them back.
 
 ### Family member (typical keys)
 
@@ -100,22 +100,12 @@ Profiles read back from the session store have numbers as strings (`"38"`); `ass
 
 `total_annual_income, land_acres, ration_card_type (BPL/APL/Antyodaya/None), housing_type (kutcha/semi_pucca/pucca/homeless), caste_category (SC/ST/OBC/GENERAL), has_bank_account, special_situations[], is_income_tax_payer, pension_amount`
 
-## DynamoDB tables
+## Storage
 
-| Table | Key | Notes |
-|-------|-----|-------|
-| `nitisarathi-sessions-<stage>` | `session_id` (S) | TTL attribute `ttl`, set to 24 h |
-| `nitisarathi-users-<stage>` | `user_id` (S), GSI `email-index` | Salted password hashes, session tokens, hashed Aadhaar for OTP login |
-| `nitisarathi-schemes` | (scanned) | Read by `utils/scheme_store.SchemeStore`. **Not created by `template.yaml`**; it must already exist |
-
-## S3 layout (data bucket)
-
-```
-schemes/*.json                       # v1 scheme files (scripts/deploy-data.sh)
-stacking/stacking_map.json
-documents/document_registry.json
-temp-audio/<job>.wav                 # Transcribe input
-<session>/<doc_type>/...             # user uploads (utils/s3_client.upload_document)
-```
-
-The output bucket stores generated outputs, which expire after 7 days.
+| What | Where | Lifetime |
+|------|-------|----------|
+| Sessions (conversation state + results) | `utils/stores.SessionStore`, in memory | 24 h, or until restart |
+| Demo accounts (Aadhaar OTP mock, email login) | `utils/stores.UserStore`, in memory | until restart |
+| Scheme catalogue | `data/schemes/*.json`, loaded once by `utils/scheme_store.py` | read-only |
+| Stacking map, document registry | `data/*.json` | read-only |
+| Recent checks, last family profile, language | the user's browser (`localStorage`) | until cleared |

@@ -45,14 +45,14 @@ Updated 2026-11-29. `docker compose up --build` was verified on 2026-11-28 with 
 | 1 | Public GitHub repo | ❓ To do | Push to a public GitHub repository (the `.gitignore` now keeps `docs/`) |
 | 2 | `docker-compose.yml` | ✅ | Root `docker-compose.yml` with a `backend` (FastAPI) service and a `frontend` (nginx serving the Vite build, proxying `/api`) service |
 | 3 | App on an exposed port | ✅ | `3000:3000` serves the NitiSarathi UI. The API is also on `8000` (`/api/docs`) |
-| 4 | Starts without secret keys | ✅ | `config/local_mode.py` turns on automatically when no AWS credentials are found. It runs in-memory DynamoDB/S3 (moto) seeded from `data/schemes/`, LLM calls fail fast so templated text is used, and server voice returns "Voice key not set". Voice runs in the browser through the Web Speech API |
+| 4 | Starts without secret keys | ✅ | The app needs no keys at all: sessions are in memory, schemes are read from `data/schemes/`, AI calls fail fast so rule-based answers and templated text are used, and voice runs in the browser through the Web Speech API (or the keyless local speech model for uploaded audio) |
 | 5 | `.env.example`, starts without `.env` | ✅ | Root `.env.example`. Compose marks `.env` as optional (`required: false`) |
 | 6 | ~300+ lines of original code | ✅ | About 19k lines |
 
 Also done for judges:
 - The root `README.md` has a one-command start and a 60-second voice demo script.
 - Demo families play a full check in seconds.
-- A gitleaks scan of the tree found no secrets, and no AWS account ID appears in the code.
+- A secret scan of the tree found no keys, tokens or account ids.
 
 ### Run it
 

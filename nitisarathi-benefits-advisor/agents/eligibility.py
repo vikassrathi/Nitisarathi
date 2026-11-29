@@ -20,7 +20,7 @@ from agents.prompts.eligibility import (
     ELIGIBILITY_SYSTEM_PROMPT,
     build_eligibility_reasoning_prompt,
 )
-from utils.bedrock_client import invoke_with_json_output
+from utils.llm import invoke_with_json_output
 
 logger = logging.getLogger(__name__)
 

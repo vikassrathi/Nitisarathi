@@ -41,7 +41,7 @@ each agent node → route        respond → END
 | EXPLANATION with explanation text | `respond` |
 | COMPLETE | `respond` |
 
-Each node advances `state["stage"]` when it finishes. As a result, once intake completes, the other five stages all run inside the same HTTP request (the Lambda timeout is 300 s for this reason).
+Each node advances `state["stage"]` when it finishes. As a result, once intake completes, the other five stages all run inside the same HTTP request (typically a few seconds; the summary is the slowest part).
 
 Other parts of the supervisor:
 
@@ -97,7 +97,7 @@ Devanagari answers (typed, or from Hindi/Marathi voice recognition) go through `
 
 ## 2. Scheme Retrieval — `agents/scheme_retrieval.py` (no LLM)
 
-1. Loads all schemes from the `SchemeStore`, a DynamoDB `nitisarathi-schemes` scan with a 5-minute in-memory cache.
+1. Loads all schemes from the `SchemeStore` (`data/schemes/*.json`, read once and shared).
 2. `filter_schemes_by_state`: keeps schemes whose state is ALL/CENTRAL, plus schemes for the user's state.
 3. `basic_eligibility_prefilter`: drops schemes by keywords in the id or name. Widow schemes are dropped if no member is a widow, disability schemes if no member is disabled, and old-age pension if no member is 60 or older.
 4. `get_relevant_categories`: computed only for logging. All schemes that pass the filters go to eligibility.

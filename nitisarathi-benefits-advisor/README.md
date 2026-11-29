@@ -14,4 +14,4 @@ uvicorn backend.main:app --reload --port 8000      # API docs: http://localhost:
 cd frontend-react && npm install && npm run dev     # app: http://localhost:3000
 ```
 
-`example.md` lists manual test scenarios with expected outcomes. `template.yaml` and `scripts/` are the original AWS deployment (legacy); the live app runs on Azure (`../deploy/azure/`).
+`example.md` lists manual test scenarios with expected outcomes. `scripts/dev.sh` starts the backend and frontend together. Cloud deployment: `../deploy/azure/`.

@@ -18,7 +18,7 @@ from agents.prompts.intake import INTAKE_QUESTIONS
 from agents.supervisor import Supervisor
 from backend.whatsapp_bot import OPTIONS, _rupees
 from utils import azure_ai, speech_to_text
-from utils.dynamodb_client import DynamoDBSessionStore
+from utils.stores import SessionStore
 from utils.scheme_store import get_scheme_store
 
 logger = logging.getLogger(__name__)
@@ -106,7 +106,7 @@ def _speakable(text: str, language: str) -> str:
 @router.post("/assistant/turn", response_model=TurnResponse)
 def turn(request: TurnRequest):
     language = request.language if request.language in LANGUAGES else "hi"
-    store = DynamoDBSessionStore()
+    store = SessionStore()
     supervisor = Supervisor(session_store=store, scheme_store=get_scheme_store())
     session_id = _session_id(request.session_key)
 

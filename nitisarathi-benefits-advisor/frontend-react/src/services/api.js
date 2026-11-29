@@ -95,35 +95,6 @@ export async function healthCheck() {
   return response.data
 }
 
-// Document Upload
-export async function uploadDocument(sessionId, documentType, files) {
-  const formData = new FormData()
-  formData.append('session_id', sessionId)
-  formData.append('document_type', documentType)
-
-  // Handle both single file and array of files
-  const fileArray = Array.isArray(files) ? files : [files]
-  fileArray.forEach(file => {
-    formData.append('files', file)
-  })
-
-  const response = await api.post('/documents/upload', formData, {
-    headers: {
-      'Content-Type': 'multipart/form-data'
-    }
-  })
-  return response.data
-}
-
-export async function getDocumentStatus(sessionId) {
-  const response = await api.get(`/documents/status/${sessionId}`)
-  return response.data
-}
-
-export async function deleteDocument(sessionId, documentType) {
-  const response = await api.delete(`/documents/${sessionId}/${documentType}`)
-  return response.data
-}
 
 // Voice assistant: one spoken turn (transcript or audio) -> reply, live form, voice
 export async function assistantTurn({ sessionKey, language, text, audioBase64, start = false, voiceReply = true, profile, focusScheme }) {

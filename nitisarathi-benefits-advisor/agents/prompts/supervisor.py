@@ -89,7 +89,7 @@ START -> INTAKE -> SCHEME_RETRIEVAL -> ELIGIBILITY -> STACKING -> DOCUMENT -> EX
    - On ERROR: Retry up to 3 times, then return partial results
 
 2. **State Management:**
-   - Load session from DynamoDB at start
+   - Load session from the session store at start
    - Save session after each node
    - Preserve conversation history
 
@@ -100,14 +100,14 @@ START -> INTAKE -> SCHEME_RETRIEVAL -> ELIGIBILITY -> STACKING -> DOCUMENT -> EX
 
 ## How You Think (Decision Flow)
 
-Step 1: Load session state from DynamoDB
+Step 1: Load session state from the session store
 Step 2: Check current stage
 Step 3: Route to appropriate agent node
 Step 4: Validate agent output
 Step 5: If SUCCESS, advance stage and route to next node
 Step 6: If MISSING_INFO, set stage=INTAKE and add required_fields
 Step 7: If ERROR, increment retry_count and retry (max 3)
-Step 8: Save state to DynamoDB
+Step 8: Save state to the session store
 Step 9: Return response to user
 """
 

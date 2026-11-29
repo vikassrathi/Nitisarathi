@@ -6,7 +6,7 @@ Base path: `/api`. The FastAPI app is in `backend/main.py`. Interactive docs are
 
 | Method | Path | Notes |
 |--------|------|-------|
-| GET | `/api/health` | `{status, service, version, mode: local|aws, llm_enabled, speech_provider, voice_replies, server_voice_enabled, whatsapp_enabled, whatsapp_number}`. The UI uses this for the "Offline demo" and "WhatsApp key not set" labels |
+| GET | `/api/health` | `{status, service, version, llm_enabled, speech_provider, voice_replies, server_voice_enabled, whatsapp_enabled, whatsapp_number}`. The UI uses this for the "Offline demo" and "WhatsApp key not set" labels |
 | GET | `/` | Banner + docs link |
 
 ## Voice assistant — `backend/routers/assistant.py` (the website's main flow)
@@ -101,26 +101,9 @@ The result fields are filled in only when `status == COMPLETE`.
 
 `GET /api/schemes/{id}` also returns `full_name`, `ministry_hi`, `benefit.description_hi`, and the conditions as plain sentences from `agents/reasons.py`: `conditions` / `conditions_hi` (e.g. "उम्र 18 से 40 साल") and `exclusions` / `exclusions_hi`.
 
-This router loads schemes from S3 `schemes/` and falls back to the bundled `data/schemes/`. That is a different source from the chat pipeline, which reads the DynamoDB `SchemeStore`.
+Schemes come from `data/schemes/*.json` through the shared `utils/scheme_store.py`, the same catalogue the pipeline uses.
 
-## Voice — `backend/routers/voice.py`
-
-| Method | Path | Purpose |
-|--------|------|---------|
-| POST | `/api/voice/transcribe` | Body `{audio (base64), language, format}` → `{text, ...}` |
-| POST | `/api/voice/transcribe-file` | Multipart audio upload |
-| POST | `/api/voice/synthesize` | `{text, language, voice}` → audio (MP3, base64) |
-| GET | `/api/voice/languages` | Supported languages |
-
-In local mode `/transcribe` uses a local speech model (`utils/speech_to_text.py`) and `/synthesize` returns 503. With AWS keys, the implementation is `utils/transcribe_client.py`: browser WebM is converted to WAV with pydub (requires ffmpeg), uploaded to `s3://<data>/temp-audio/`, then an Amazon Transcribe job is started and polled. TTS uses Polly with the voices `hi`→Aditi, `en`→Kajal and `mr`→Aditi (Marathi uses the Hindi voice), and text is truncated to 3,000 characters.
-
-## Documents — `backend/routers/documents.py`
-
-| Method | Path | Purpose |
-|--------|------|---------|
-| POST | `/api/documents/upload` | Multipart `session_id`, `document_type`, `files[]`. Validates type and size, stores the files in S3 and records them on the session |
-| GET | `/api/documents/status/{session_id}` | Uploaded docs for a session |
-| DELETE | `/api/documents/{session_id}/{document_type}` | Remove uploaded docs of a type |
+Voice for the website goes through `/api/assistant/turn` and `/api/speech/token`; WhatsApp voice notes go through the WhatsApp router. Both use `utils/speech_to_text.py` (Azure AI Speech, then the Azure AI transcription model, then the keyless local speech model) and Azure neural voices.
 
 ## WhatsApp — `backend/routers/whatsapp.py`
 
@@ -144,4 +127,4 @@ See [whatsapp.md](whatsapp.md).
 | GET | `/api/auth/me` | Current user (`Authorization: Bearer <token>`) |
 | POST | `/api/auth/logout` | Invalidate token |
 
-Tokens are random strings stored in the users table (`UserStore`), not JWTs.
+Tokens are random strings kept by the in-memory `UserStore` (`utils/stores.py`), not JWTs. Accounts are demo-only and disappear when the server restarts.

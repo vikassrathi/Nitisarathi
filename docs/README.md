@@ -21,12 +21,10 @@ nitisarathi/
     ├── agents/          # LangGraph supervisor, 6 pipeline agents, rule engine,
     │                    # understanding.py (speech → form fields), reasons.py (why / why not)
     ├── backend/         # FastAPI app and routers (assistant, schemes, news, whatsapp, …)
-    ├── config/          # settings (pydantic) and legacy prompt templates
     ├── data/            # scheme catalogue, stacking map, document registry
     ├── frontend-react/  # React 18 + Vite + Tailwind SPA
-    ├── utils/           # Azure AI / Speech, local speech model, local-mode stores, AWS clients (optional)
-    ├── scripts/         # dev + SAM/S3/CloudFront deploy scripts
-    ├── template.yaml    # AWS SAM template
+    ├── utils/           # Azure AI / Speech, local speech model, WhatsApp client, in-memory stores, scheme catalogue
+    ├── scripts/dev.sh   # backend + frontend for local development
     └── example.md       # manual test scenarios with expected outcomes
 ```
 
@@ -37,10 +35,10 @@ nitisarathi/
 | [architecture.md](architecture.md) | System overview, Azure topology, voice request lifecycle, tech stack |
 | [agent-pipeline.md](agent-pipeline.md) | The LangGraph supervisor and each of the six agents, stage by stage |
 | [eligibility-engine.md](eligibility-engine.md) | Deterministic rule format, evaluation algorithm, near-miss logic, conflict optimisation |
-| [data-model.md](data-model.md) | Scheme JSON formats, stacking map, document registry, session state, DynamoDB tables |
+| [data-model.md](data-model.md) | Scheme JSON formats, stacking map, document registry, session state, storage |
 | [api-reference.md](api-reference.md) | Every FastAPI endpoint, request/response shapes |
 | [frontend.md](frontend.md) | React app: voice assistant, live form, forms, report, browse, news, i18n |
-| [deployment.md](deployment.md) | Docker, local development, environment variables, Azure deployment (live), AWS SAM (legacy) |
+| [deployment.md](deployment.md) | Docker, local development, environment variables, Azure deployment |
 | [known-issues.md](known-issues.md) | Gaps, broken paths and inconsistencies found while reading the code |
 | [whatsapp.md](whatsapp.md) | WhatsApp bot: architecture, local speech model voice notes, simulator, Meta setup |
 | [hackathon_rules.md](hackathon_rules.md) | Submission rules and a compliance checklist for this repo |

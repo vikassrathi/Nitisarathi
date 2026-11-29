@@ -28,7 +28,7 @@ from agents.prompts.intake import (
     STATE_MAPPING,
 )
 from agents import understanding
-from utils.bedrock_client import invoke_with_json_output
+from utils.llm import invoke_with_json_output
 
 logger = logging.getLogger(__name__)
 
@@ -348,6 +348,13 @@ class IntakeAgent:
         # "Nobody else" only when the user said so (not because they described someone)
         if update.get("no_more_members") and update.get("members") and not _says_done(user_message):
             update["no_more_members"] = False
+        if (pending or "").startswith("details:") and len(update.get("members") or []) == 1:
+            # The question was about one person ("रमेश आपके क्या लगते हैं?"): the answer is about them
+            index = int(pending.split(":")[1])
+            members = profile.get("family_members", [])
+            person = update["members"][0]
+            if index < len(members) and (not person.get("name") or person.get("name") == members[index].get("name")):
+                person["ref"] = f"m{index}"
         profile.pop("_named_now", None)
         profile, changed = understanding.merge(profile, update)
         named_now = profile.pop("_named_now", [])
