@@ -1,0 +1,94 @@
+{
+  "scheme_id": "WOMEN-002",
+  "name": "Lakhpati Didi",
+  "full_name": "Lakhpati Didi Yojana",
+  "name_hi": "लखपति दीदी योजना",
+  "category": "women",
+  "ministry": "Ministry of Rural Development",
+  "level": "central",
+  "benefit": {
+    "type": "loan",
+    "amount_min": 100000,
+    "amount_max": 500000,
+    "frequency": "one_time",
+    "description": "Interest-free loan Rs 1-5 lakh + skill training for SHG women",
+    "description_hi": "स्व-सहायता समूह की महिलाओं को 1 से 5 लाख रुपये तक बिना ब्याज का ऋण और कौशल प्रशिक्षण"
+  },
+  "eligibility": {
+    "hard_rules": [
+      {
+        "field": "member.gender",
+        "operator": "==",
+        "value": "female"
+      },
+      {
+        "field": "member.age",
+        "operator": ">=",
+        "value": 18
+      },
+      {
+        "field": "member.age",
+        "operator": "<=",
+        "value": 50
+      },
+      {
+        "field": "household.total_annual_income",
+        "operator": "<",
+        "value": 300000
+      }
+    ],
+    "soft_rules": [
+      {
+        "field": "member.documents_held",
+        "contains": "shg_membership",
+        "weight": 1.0,
+        "required": true
+      }
+    ],
+    "exclusions": []
+  },
+  "eligibility_code": "def check(member, household):\n    is_woman = member['gender'] == 'female'\n    age_valid = 18 <= member['age'] <= 50\n    income_valid = household['total_annual_income'] < 300000\n    in_shg = 'shg_membership' in member.get('documents_held', [])\n    return is_woman and age_valid and income_valid and in_shg",
+  "documents_required": [
+    {
+      "doc_type": "aadhaar",
+      "mandatory": true,
+      "description": "Aadhaar Card",
+      "description_hi": "आधार कार्ड"
+    },
+    {
+      "doc_type": "shg_membership",
+      "mandatory": true,
+      "description": "SHG membership certificate",
+      "description_hi": "स्व-सहायता समूह सदस्यता प्रमाण पत्र"
+    },
+    {
+      "doc_type": "bank_account",
+      "mandatory": true,
+      "description": "Bank account (SHG or individual)",
+      "description_hi": "बैंक खाता (स्व-सहायता समूह या व्यक्तिगत)"
+    },
+    {
+      "doc_type": "passport_photo",
+      "mandatory": true,
+      "description": "Passport size photograph",
+      "description_hi": "पासपोर्ट साइज फोटो"
+    }
+  ],
+  "application": {
+    "portal": null,
+    "offline_office": "Block Development Office / NRLM Office",
+    "process": "Apply through SHG federation to Block office",
+    "deadline": null,
+    "offline_office_hi": "ब्लॉक विकास कार्यालय / राष्ट्रीय ग्रामीण आजीविका मिशन कार्यालय",
+    "process_hi": "स्व-सहायता समूह महासंघ के माध्यम से ब्लॉक कार्यालय में आवेदन करें"
+  },
+  "stacks_with": [
+    "WOMEN-001",
+    "HEALTH-001"
+  ],
+  "conflicts_with": [],
+  "prerequisites": [],
+  "source_url": "https://www.myscheme.gov.in/schemes/lakhpati-didi",
+  "last_updated": "2026-02-26",
+  "ministry_hi": "ग्रामीण विकास मंत्रालय"
+}

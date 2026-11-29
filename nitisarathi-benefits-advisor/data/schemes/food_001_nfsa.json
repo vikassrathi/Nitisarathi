@@ -1,0 +1,69 @@
+{
+  "scheme_id": "FOOD-001",
+  "name": "NFSA Free Ration",
+  "full_name": "National Food Security Act / PM Garib Kalyan Anna Yojana",
+  "name_hi": "राष्ट्रीय खाद्य सुरक्षा (मुफ्त राशन)",
+  "category": "food",
+  "ministry": "Department of Food and Public Distribution",
+  "level": "central",
+  "benefit": {
+    "type": "food",
+    "amount": 0,
+    "frequency": "monthly",
+    "description": "Free foodgrains through the ration shop: 35 kg per month for Antyodaya households, 5 kg per person per month for priority households",
+    "description_hi": "राशन दुकान से मुफ्त अनाज: अंत्योदय परिवारों के लिए प्रति माह 35 किलो, प्राथमिकता वाले परिवारों के लिए प्रति व्यक्ति प्रति माह 5 किलो"
+  },
+  "eligibility": {
+    "hard_rules": [
+      {
+        "field": "household.ration_card_type",
+        "operator": "in",
+        "value": [
+          "BPL",
+          "Antyodaya"
+        ]
+      }
+    ],
+    "soft_rules": [],
+    "exclusions": []
+  },
+  "eligibility_code": "def check(member, household):\n    return household['ration_card_type'] in ['BPL', 'Antyodaya']",
+  "documents_required": [
+    {
+      "doc_type": "ration_card",
+      "mandatory": true,
+      "description": "NFSA ration card (Antyodaya / priority household)",
+      "description_hi": "एनएफएसए राशन कार्ड (अंत्योदय / प्राथमिकता परिवार)"
+    },
+    {
+      "doc_type": "aadhaar",
+      "mandatory": true,
+      "description": "Aadhaar seeded with ration card",
+      "description_hi": "राशन कार्ड के साथ आधार लिंक्ड"
+    }
+  ],
+  "application": {
+    "portal": "https://nfsa.gov.in/",
+    "offline_office": "Fair Price Shop / Food & Civil Supplies office",
+    "process": "Collect monthly ration at your Fair Price Shop with Aadhaar authentication; One Nation One Ration Card works in any state",
+    "deadline": null,
+    "offline_office_hi": "सरकारी राशन दुकान (उचित मूल्य की दुकान) / खाद्य एवं नागरिक आपूर्ति कार्यालय",
+    "process_hi": "अपने सरकारी राशन दुकान (उचित मूल्य की दुकान) पर आधार प्रमाणीकरण के साथ मासिक राशन लें; वन नेशन वन राशन कार्ड किसी भी राज्य में काम करता है"
+  },
+  "stacks_with": [
+    "EMPLOY-002",
+    "HEALTH-001"
+  ],
+  "conflicts_with": [],
+  "prerequisites": [],
+  "source_url": "https://nfsa.gov.in/portal/PDS_page",
+  "last_updated": "2026-11-28",
+  "verification": {
+    "status": "partial",
+    "checked_on": "2026-11-28",
+    "source_url": "https://eshram.gov.in/Schemes",
+    "note": "Antyodaya 35 kg confirmed via eshram.gov.in; 5 kg/person is the NFSA entitlement"
+  },
+  "state": "ALL",
+  "ministry_hi": "खाद्य और सार्वजनिक वितरण विभाग"
+}

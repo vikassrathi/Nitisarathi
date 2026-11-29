@@ -1,0 +1,93 @@
+{
+  "scheme_id": "WOMEN-001",
+  "name": "Ujjwala 2.0",
+  "full_name": "Pradhan Mantri Ujjwala Yojana 2.0",
+  "name_hi": "प्रधानमंत्री उज्ज्वला योजना 2.0",
+  "category": "women",
+  "ministry": "Ministry of Petroleum and Natural Gas",
+  "level": "central",
+  "benefit": {
+    "type": "in_kind",
+    "amount": 1600,
+    "frequency": "one_time",
+    "description": "Free LPG connection + first refill + stove (worth Rs 1,600)",
+    "description_hi": "मुफ्त एलपीजी कनेक्शन + पहला रिफिल + चूल्हा (मूल्य रु 1,600)"
+  },
+  "eligibility": {
+    "hard_rules": [
+      {
+        "field": "member.gender",
+        "operator": "==",
+        "value": "female"
+      },
+      {
+        "field": "member.age",
+        "operator": ">=",
+        "value": 18
+      },
+      {
+        "field": "household.ration_card_type",
+        "operator": "in",
+        "value": [
+          "BPL",
+          "Antyodaya"
+        ]
+      },
+      {
+        "field": "household.lpg_connection",
+        "operator": "==",
+        "value": false
+      }
+    ],
+    "soft_rules": [],
+    "exclusions": [
+      "existing_lpg_connection"
+    ]
+  },
+  "eligibility_code": "def check(member, household):\n    is_woman = member['gender'] == 'female'\n    is_adult = member['age'] >= 18\n    is_bpl = household['ration_card_type'] in ['BPL', 'Antyodaya']\n    no_lpg = not household.get('lpg_connection', False)\n    has_aadhaar = 'aadhaar' in member.get('documents_held', [])\n    return is_woman and is_adult and is_bpl and no_lpg and has_aadhaar",
+  "documents_required": [
+    {
+      "doc_type": "aadhaar",
+      "mandatory": true,
+      "description": "Aadhaar Card",
+      "description_hi": "आधार कार्ड"
+    },
+    {
+      "doc_type": "ration_card",
+      "mandatory": true,
+      "description": "BPL/Antyodaya Ration Card",
+      "description_hi": "बीपीएल/अंत्योदय राशन कार्ड"
+    },
+    {
+      "doc_type": "bank_account",
+      "mandatory": true,
+      "description": "Bank account (for subsidy)",
+      "description_hi": "बैंक खाता (छूट (सब्सिडी) के लिए)"
+    },
+    {
+      "doc_type": "passport_photo",
+      "mandatory": true,
+      "description": "Passport size photograph",
+      "description_hi": "पासपोर्ट साइज फोटो"
+    }
+  ],
+  "application": {
+    "portal": "https://www.pmuy.gov.in",
+    "offline_office": "LPG Distributor / CSC Center",
+    "process": "Apply at nearest LPG distributor with documents",
+    "deadline": null,
+    "offline_office_hi": "एलपीजी वितरक / सीएससी केंद्र",
+    "process_hi": "सबसे नजदीकी एलपीजी वितरक के पास दस्तावेज लेकर आवेदन करें"
+  },
+  "stacks_with": [
+    "HEALTH-001",
+    "PENSION-001",
+    "PENSION-002",
+    "HOUSING-001"
+  ],
+  "conflicts_with": [],
+  "prerequisites": [],
+  "source_url": "https://www.myscheme.gov.in/schemes/pmuy",
+  "last_updated": "2026-02-26",
+  "ministry_hi": "पेट्रोलियम और प्राकृतिक गैस मंत्रालय"
+}

@@ -1,0 +1,94 @@
+{
+  "scheme_id": "AGRI-002",
+  "name": "KCC",
+  "full_name": "Kisan Credit Card",
+  "name_hi": "किसान क्रेडिट कार्ड",
+  "category": "agriculture",
+  "ministry": "Ministry of Agriculture and Farmers Welfare",
+  "level": "central",
+  "benefit": {
+    "type": "loan",
+    "amount": 300000,
+    "frequency": "as_needed",
+    "interest_rate": 4,
+    "description": "Loan up to Rs 3 lakh at 4% interest (with interest subvention)",
+    "description_hi": "4% ब्याज दर पर 3 लाख रुपये तक का ऋण (ब्याज में छूट के साथ)"
+  },
+  "eligibility": {
+    "hard_rules": [
+      {
+        "field": "member.occupation",
+        "operator": "in",
+        "value": [
+          "farmer",
+          "tenant_farmer",
+          "sharecropper",
+          "agricultural_laborer"
+        ]
+      },
+      {
+        "field": "member.age",
+        "operator": ">=",
+        "value": 18
+      },
+      {
+        "field": "member.age",
+        "operator": "<=",
+        "value": 75
+      }
+    ],
+    "soft_rules": [
+      {
+        "field": "member.documents_held",
+        "contains": "aadhaar",
+        "weight": 1.0
+      }
+    ],
+    "exclusions": []
+  },
+  "eligibility_code": "def check(member, household):\n    is_farmer = member['occupation'] in ['farmer', 'tenant_farmer', 'sharecropper', 'agricultural_laborer']\n    age_valid = 18 <= member['age'] <= 75\n    has_aadhaar = 'aadhaar' in member.get('documents_held', [])\n    return is_farmer and age_valid and has_aadhaar",
+  "documents_required": [
+    {
+      "doc_type": "aadhaar",
+      "mandatory": true,
+      "description": "Aadhaar Card",
+      "description_hi": "आधार कार्ड"
+    },
+    {
+      "doc_type": "land_records",
+      "mandatory": false,
+      "description": "Land records (for landowners)",
+      "description_hi": "जमीन के कागजात (जमीन मालिकों के लिए)"
+    },
+    {
+      "doc_type": "passport_photo",
+      "mandatory": true,
+      "description": "Passport size photograph",
+      "description_hi": "पासपोर्ट साइज फोटो"
+    },
+    {
+      "doc_type": "bank_account",
+      "mandatory": true,
+      "description": "Existing bank account",
+      "description_hi": "मौजूदा बैंक खाता"
+    }
+  ],
+  "application": {
+    "portal": null,
+    "offline_office": "Any Bank Branch (Nationalized/Cooperative/RRB)",
+    "process": "Apply at bank branch with documents",
+    "deadline": null,
+    "offline_office_hi": "कोई भी बैंक शाखा (राष्ट्रीयकृत/सहकारी/आरआरबी)",
+    "process_hi": "दस्तावेज़ों के साथ बैंक शाखा में आवेदन करें"
+  },
+  "stacks_with": [
+    "AGRI-001",
+    "AGRI-003",
+    "AGRI-004"
+  ],
+  "conflicts_with": [],
+  "prerequisites": [],
+  "source_url": "https://www.myscheme.gov.in/schemes/kcc",
+  "last_updated": "2026-02-26",
+  "ministry_hi": "कृषि और किसान कल्याण मंत्रालय"
+}

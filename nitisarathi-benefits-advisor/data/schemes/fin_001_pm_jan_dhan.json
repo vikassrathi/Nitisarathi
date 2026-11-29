@@ -1,0 +1,72 @@
+{
+  "scheme_id": "FIN-001",
+  "name": "PM Jan Dhan",
+  "full_name": "Pradhan Mantri Jan Dhan Yojana",
+  "name_hi": "प्रधानमंत्री जन धन योजना",
+  "category": "finance",
+  "ministry": "Department of Financial Services",
+  "level": "central",
+  "benefit": {
+    "type": "account",
+    "amount": 0,
+    "frequency": "one_time",
+    "description": "Zero-balance bank account with RuPay card, Rs 2 lakh accident cover, and overdraft up to Rs 10,000 for eligible account holders; needed to receive DBT payments",
+    "description_hi": "शून्य-बैलेंस बैंक खाता रु-पे कार्ड के साथ, 2 लाख रुपये दुर्घटना बीमा, और पात्र खाताधारकों के लिए 10,000 रुपये तक ओवरड्राफ्ट; डीबीटी भुगतान पाने के लिए जरूरी"
+  },
+  "eligibility": {
+    "hard_rules": [
+      {
+        "field": "household.has_bank_account",
+        "operator": "==",
+        "value": false
+      },
+      {
+        "field": "member.age",
+        "operator": ">=",
+        "value": 10
+      }
+    ],
+    "soft_rules": [],
+    "exclusions": []
+  },
+  "eligibility_code": "def check(member, household):\n    return not household['has_bank_account']",
+  "documents_required": [
+    {
+      "doc_type": "aadhaar",
+      "mandatory": true,
+      "description": "Aadhaar Card (or other officially valid document)",
+      "description_hi": "आधार कार्ड (या अन्य आधिकारिक मान्य दस्तावेज)"
+    },
+    {
+      "doc_type": "passport_photo",
+      "mandatory": false,
+      "description": "Passport size photo",
+      "description_hi": "पासपोर्ट साइज फोटो"
+    }
+  ],
+  "application": {
+    "portal": "https://pmjdy.gov.in/",
+    "offline_office": "Any bank branch or Bank Mitra",
+    "process": "Walk into any bank branch or Bank Mitra with Aadhaar; no minimum balance",
+    "deadline": null,
+    "offline_office_hi": "किसी भी बैंक शाखा या बैंक मित्र",
+    "process_hi": "आधार कार्ड लेकर किसी भी बैंक शाखा या बैंक मित्र के पास जाएं; न्यूनतम बैलेंस की जरूरत नहीं"
+  },
+  "stacks_with": [
+    "SOCIAL-001",
+    "SOCIAL-002",
+    "SOCIAL-003"
+  ],
+  "conflicts_with": [],
+  "prerequisites": [],
+  "source_url": "https://pmjdy.gov.in/scheme",
+  "last_updated": "2026-11-28",
+  "verification": {
+    "status": "verified",
+    "checked_on": "2026-11-28",
+    "source_url": "https://pmjdy.gov.in/scheme"
+  },
+  "state": "ALL",
+  "suggest_as_near_miss": false,
+  "ministry_hi": "वित्तीय सेवा विभाग"
+}

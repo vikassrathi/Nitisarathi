@@ -1,0 +1,86 @@
+{
+  "scheme_id": "EMPLOY-004",
+  "name": "PM SVANidhi",
+  "full_name": "PM Street Vendor's AtmaNirbhar Nidhi",
+  "name_hi": "पीएम स्वनिधि",
+  "category": "employment",
+  "ministry": "Ministry of Housing and Urban Affairs",
+  "level": "central",
+  "benefit": {
+    "type": "loan",
+    "amount": 15000,
+    "frequency": "one_time",
+    "description": "Working-capital loans for street vendors: Rs 15,000, then Rs 25,000, then Rs 50,000 on timely repayment, plus digital-payment cashback; credit card after the second loan",
+    "description_hi": "सड़क विक्रेताओं के लिए कार्यशील पूंजी ऋण: पहले ₹15,000, फिर ₹25,000, फिर ₹50,000 समय पर भुगतान करने पर, साथ ही डिजिटल भुगतान पर कैशबैक; दूसरा ऋण मिलने के बाद क्रेडिट कार्ड भी मिलेगा"
+  },
+  "eligibility": {
+    "hard_rules": [
+      {
+        "field": "member.occupation",
+        "operator": "==",
+        "value": "street_vendor"
+      },
+      {
+        "field": "member.age",
+        "operator": ">=",
+        "value": 18
+      }
+    ],
+    "soft_rules": [
+      {
+        "field": "location.rural_urban",
+        "operator": "==",
+        "value": "urban",
+        "weight": 0.5
+      }
+    ],
+    "exclusions": []
+  },
+  "eligibility_code": "def check(member, household):\n    return member['occupation'] == 'street_vendor' and member['age'] >= 18",
+  "documents_required": [
+    {
+      "doc_type": "aadhaar",
+      "mandatory": true,
+      "description": "Aadhaar with linked mobile number",
+      "description_hi": "आधार कार्ड जो मोबाइल नंबर से जुड़ा हो"
+    },
+    {
+      "doc_type": "vending_certificate",
+      "mandatory": true,
+      "description": "Vending certificate / ID or Letter of Recommendation from the ULB",
+      "description_hi": "वेंडिंग प्रमाणपत्र / पहचान पत्र या शहरी स्थानीय निकाय से सिफारिश पत्र"
+    },
+    {
+      "doc_type": "bank_account",
+      "mandatory": true,
+      "description": "Bank account",
+      "description_hi": "बैंक खाता"
+    }
+  ],
+  "application": {
+    "portal": "https://pmsvanidhi.mohua.gov.in/",
+    "offline_office": "Urban Local Body office / CSC / bank",
+    "process": "Apply online on the PM SVANidhi portal or through a CSC",
+    "deadline": null,
+    "offline_office_hi": "शहरी स्थानीय निकाय कार्यालय / CSC / बैंक",
+    "process_hi": "PM SVANidhi पोर्टल पर ऑनलाइन आवेदन करें या CSC के माध्यम से आवेदन करें"
+  },
+  "stacks_with": [
+    "SOCIAL-005",
+    "FIN-001"
+  ],
+  "conflicts_with": [
+    "EMPLOY-003"
+  ],
+  "prerequisites": [],
+  "source_url": "https://pmsvanidhi.mohua.gov.in/",
+  "last_updated": "2026-11-28",
+  "verification": {
+    "status": "partial",
+    "checked_on": "2026-11-28",
+    "source_url": "https://pmsvanidhi.mohua.gov.in/",
+    "note": "Loan tranches 15k/25k/50k confirmed; interest subsidy terms not captured"
+  },
+  "state": "ALL",
+  "ministry_hi": "आवास और शहरी कार्य मंत्रालय"
+}

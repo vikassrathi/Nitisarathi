@@ -1,0 +1,101 @@
+{
+  "scheme_id": "EMPLOY-005",
+  "name": "Stand-Up India",
+  "full_name": "Stand-Up India Scheme",
+  "name_hi": "स्टैंड-अप इंडिया",
+  "category": "employment",
+  "ministry": "Department of Financial Services",
+  "level": "central",
+  "benefit": {
+    "type": "loan",
+    "amount": 1000000,
+    "amount_max": 10000000,
+    "frequency": "one_time",
+    "description": "Bank loans from Rs 10 lakh to Rs 1 crore for SC/ST and women entrepreneurs starting a new (greenfield) business",
+    "description_hi": "एससी/एसटी और महिला उद्यमियों को नया (ग्रीनफील्ड) व्यवसाय शुरू करने के लिए 10 लाख रुपये से 1 करोड़ रुपये तक के बैंक ऋण"
+  },
+  "eligibility": {
+    "hard_rules": [
+      {
+        "field": "member.occupation",
+        "operator": "in",
+        "value": [
+          "self_employed"
+        ]
+      },
+      {
+        "field": "member.age",
+        "operator": ">=",
+        "value": 18
+      },
+      {
+        "condition": "OR",
+        "rules": [
+          {
+            "field": "household.caste_category",
+            "operator": "in",
+            "value": [
+              "SC",
+              "ST"
+            ]
+          },
+          {
+            "field": "member.gender",
+            "operator": "==",
+            "value": "female"
+          }
+        ]
+      }
+    ],
+    "soft_rules": [],
+    "exclusions": []
+  },
+  "eligibility_code": "def check(member, household):\n    return member['occupation'] == 'self_employed' and member['age'] >= 18 and (household['caste_category'] in ['SC','ST'] or member['gender'] == 'female')",
+  "documents_required": [
+    {
+      "doc_type": "aadhaar",
+      "mandatory": true,
+      "description": "Aadhaar Card",
+      "description_hi": "आधार कार्ड"
+    },
+    {
+      "doc_type": "caste_certificate",
+      "mandatory": false,
+      "description": "Caste certificate (for SC/ST applicants)",
+      "description_hi": "जाति प्रमाण पत्र (एससी/एसटी आवेदकों के लिए)"
+    },
+    {
+      "doc_type": "project_report",
+      "mandatory": true,
+      "description": "Business plan / project report",
+      "description_hi": "व्यवसाय योजना / परियोजना रिपोर्ट"
+    },
+    {
+      "doc_type": "bank_account",
+      "mandatory": true,
+      "description": "Bank account",
+      "description_hi": "बैंक खाता"
+    }
+  ],
+  "application": {
+    "portal": "https://standupmitra.in/",
+    "offline_office": "Any scheduled commercial bank branch",
+    "process": "Apply at a bank branch or register on Stand-Up Mitra; 15% promoter margin required",
+    "deadline": null,
+    "offline_office_hi": "कोई भी अनुसूचित वाणिज्यिक बैंक शाखा",
+    "process_hi": "बैंक शाखा में आवेदन करें या स्टैंड-अप मित्र पर पंजीकरण करें; 15% प्रमोटर मार्जिन आवश्यक है"
+  },
+  "stacks_with": [],
+  "conflicts_with": [],
+  "prerequisites": [],
+  "source_url": "https://standupmitra.in/",
+  "last_updated": "2026-11-28",
+  "verification": {
+    "status": "verified",
+    "checked_on": "2026-11-28",
+    "source_url": "https://standupmitra.in/",
+    "note": "Greenfield enterprises only"
+  },
+  "state": "ALL",
+  "ministry_hi": "वित्तीय सेवा विभाग"
+}

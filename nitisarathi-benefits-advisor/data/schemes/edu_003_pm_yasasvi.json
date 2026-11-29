@@ -1,0 +1,102 @@
+{
+  "scheme_id": "EDU-003",
+  "name": "PM-YASASVI",
+  "full_name": "PM Young Achievers Scholarship Award Scheme for Vibrant India",
+  "name_hi": "पीएम यशस्वी छात्रवृत्ति योजना",
+  "category": "education",
+  "ministry": "Ministry of Social Justice and Empowerment",
+  "level": "central",
+  "benefit": {
+    "type": "scholarship",
+    "amount_class9": 75000,
+    "amount_class11": 125000,
+    "frequency": "yearly",
+    "description": "Rs 75,000 for Class 9, Rs 1,25,000 for Class 11 students",
+    "description_hi": "कक्षा 9 के लिए 75,000 रुपये, कक्षा 11 के छात्रों के लिए 1,25,000 रुपये"
+  },
+  "eligibility": {
+    "hard_rules": [
+      {
+        "field": "household.caste_category",
+        "operator": "in",
+        "value": [
+          "OBC",
+          "EBC",
+          "DNT"
+        ]
+      },
+      {
+        "field": "member.occupation",
+        "operator": "==",
+        "value": "student"
+      },
+      {
+        "field": "member.education",
+        "operator": "in",
+        "value": [
+          "secondary",
+          "higher_secondary"
+        ]
+      },
+      {
+        "field": "household.total_annual_income",
+        "operator": "<",
+        "value": 250000
+      }
+    ],
+    "soft_rules": [],
+    "exclusions": []
+  },
+  "eligibility_code": "def check(member, household):\n    is_obc = household['caste_category'] in ['OBC', 'EBC', 'DNT']\n    is_student = member['occupation'] == 'student'\n    education_valid = member['education'] in ['secondary', 'higher_secondary']\n    income_valid = household['total_annual_income'] < 250000\n    return is_obc and is_student and education_valid and income_valid",
+  "documents_required": [
+    {
+      "doc_type": "aadhaar",
+      "mandatory": true,
+      "description": "Aadhaar Card",
+      "description_hi": "आधार कार्ड"
+    },
+    {
+      "doc_type": "obc_certificate",
+      "mandatory": true,
+      "description": "OBC/EBC/DNT Certificate",
+      "description_hi": "ओबीसी/ईबीसी/डीएनटी प्रमाण पत्र"
+    },
+    {
+      "doc_type": "income_certificate",
+      "mandatory": true,
+      "description": "Family Income Certificate",
+      "description_hi": "परिवार की आय प्रमाण पत्र"
+    },
+    {
+      "doc_type": "marksheet",
+      "mandatory": true,
+      "description": "Class 8/10 marksheet",
+      "description_hi": "कक्षा 8/10 का अंक पत्र"
+    },
+    {
+      "doc_type": "bank_account",
+      "mandatory": true,
+      "description": "Bank account",
+      "description_hi": "बैंक खाता"
+    }
+  ],
+  "application": {
+    "portal": "https://scholarships.gov.in/",
+    "offline_office": null,
+    "process": "Apply online, appear for YASASVI entrance test",
+    "deadline": "July-August (annual)",
+    "offline_office_hi": "स्कूल / राष्ट्रीय छात्रवृत्ति पोर्टल (ऑनलाइन)",
+    "process_hi": "ऑनलाइन आवेदन करें, यशस्वी प्रवेश परीक्षा में भाग लें"
+  },
+  "stacks_with": [
+    "HEALTH-001"
+  ],
+  "conflicts_with": [
+    "EDU-001",
+    "EDU-002"
+  ],
+  "prerequisites": [],
+  "source_url": "https://www.myscheme.gov.in/schemes/pm-yasasvi",
+  "last_updated": "2026-02-26",
+  "ministry_hi": "सामाजिक न्याय और अधिकारिता मंत्रालय"
+}

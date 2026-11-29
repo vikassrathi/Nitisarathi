@@ -1,0 +1,82 @@
+{
+  "scheme_id": "EMPLOY-001",
+  "name": "PMKVY",
+  "full_name": "Pradhan Mantri Kaushal Vikas Yojana",
+  "name_hi": "प्रधानमंत्री कौशल विकास योजना",
+  "category": "employment",
+  "ministry": "Ministry of Skill Development and Entrepreneurship",
+  "level": "central",
+  "benefit": {
+    "type": "in_kind",
+    "amount": 8000,
+    "frequency": "one-time",
+    "description": "Free skill training with assessment certification and placement support",
+    "description_hi": "मुफ्त कौशल प्रशिक्षण के साथ मूल्यांकन प्रमाणपत्र और नौकरी सहायता"
+  },
+  "eligibility": {
+    "hard_rules": [
+      {
+        "field": "member.age",
+        "operator": ">=",
+        "value": 18
+      },
+      {
+        "field": "member.age",
+        "operator": "<=",
+        "value": 45
+      },
+      {
+        "field": "household.total_annual_income",
+        "operator": "<=",
+        "value": 600000
+      }
+    ],
+    "soft_rules": [
+      {
+        "field": "member.documents_held",
+        "contains": "aadhaar",
+        "weight": 1.0
+      }
+    ],
+    "exclusions": []
+  },
+  "eligibility_code": "def check(member, household):\n    age_ok = 18 <= member['age'] <= 45\n    income_ok = household['total_annual_income'] <= 600000\n    has_aadhaar = 'aadhaar' in member.get('documents_held', [])\n    return age_ok and income_ok and has_aadhaar",
+  "documents_required": [
+    {
+      "doc_type": "aadhaar",
+      "mandatory": true,
+      "description": "Aadhaar Card",
+      "description_hi": "आधार कार्ड"
+    },
+    {
+      "doc_type": "bank_account",
+      "mandatory": true,
+      "description": "Bank Account Details",
+      "description_hi": "बैंक खाता विवरण"
+    },
+    {
+      "doc_type": "education_certificate",
+      "mandatory": false,
+      "description": "Education Qualification (if available)",
+      "description_hi": "शैक्षिक योग्यता (यदि उपलब्ध हो)"
+    }
+  ],
+  "application": {
+    "portal": "https://www.skillindiadigital.gov.in/",
+    "offline_office": "Nearest PMKVY training centre (find it on Skill India Digital) / District Skill Office",
+    "process": "Register for nearest training center, complete skill course, and certification assessment",
+    "deadline": null,
+    "offline_office_hi": "सबसे नज़दीकी PMKVY प्रशिक्षण केंद्र (स्किल इंडिया डिजिटल पर खोजें) / ज़िला कौशल कार्यालय",
+    "process_hi": "सबसे नजदीकी प्रशिक्षण केंद्र में पंजीकरण करें, कौशल कोर्स पूरा करें, और प्रमाणन मूल्यांकन कराएं"
+  },
+  "stacks_with": [
+    "HEALTH-001",
+    "SOCIAL-001",
+    "SOCIAL-002"
+  ],
+  "conflicts_with": [],
+  "prerequisites": [],
+  "source_url": "https://www.myscheme.gov.in/schemes/pmkvy",
+  "last_updated": "2026-04-02",
+  "ministry_hi": "कौशल विकास और उद्यमिता मंत्रालय"
+}

@@ -1,0 +1,87 @@
+{
+  "scheme_id": "HEALTH-001",
+  "name": "PM-JAY",
+  "full_name": "Ayushman Bharat Pradhan Mantri Jan Arogya Yojana",
+  "name_hi": "आयुष्मान भारत प्रधानमंत्री जन आरोग्य योजना",
+  "category": "health",
+  "ministry": "Ministry of Health and Family Welfare",
+  "level": "central",
+  "benefit": {
+    "type": "insurance",
+    "amount": 500000,
+    "frequency": "yearly",
+    "description": "Rs 5 lakh health insurance cover per family per year",
+    "description_hi": "प्रति परिवार प्रति वर्ष 5 लाख रुपये का स्वास्थ्य बीमा कवर"
+  },
+  "eligibility": {
+    "hard_rules": [
+      {
+        "condition": "OR",
+        "rules": [
+          {
+            "field": "household.ration_card_type",
+            "operator": "in",
+            "value": [
+              "BPL",
+              "Antyodaya"
+            ]
+          },
+          {
+            "field": "member.age",
+            "operator": ">=",
+            "value": 70
+          }
+        ]
+      }
+    ],
+    "soft_rules": [
+      {
+        "field": "member.documents_held",
+        "contains": "aadhaar",
+        "weight": 1.0
+      }
+    ],
+    "exclusions": []
+  },
+  "eligibility_code": "def check(member, household):\n    is_bpl = household['ration_card_type'] in ['BPL', 'Antyodaya']\n    is_senior_70 = member['age'] >= 70\n    has_aadhaar = 'aadhaar' in member.get('documents_held', [])\n    return (is_bpl or is_senior_70) and has_aadhaar",
+  "documents_required": [
+    {
+      "doc_type": "aadhaar",
+      "mandatory": true,
+      "description": "Aadhaar Card",
+      "description_hi": "आधार कार्ड"
+    },
+    {
+      "doc_type": "ration_card",
+      "mandatory": false,
+      "description": "BPL/Antyodaya Ration Card",
+      "description_hi": "बीपीएल/अंत्योदय राशन कार्ड"
+    },
+    {
+      "doc_type": "age_proof",
+      "mandatory": false,
+      "description": "Age proof for 70+ auto-eligibility",
+      "description_hi": "70 वर्ष से अधिक के लिए आयु प्रमाण"
+    }
+  ],
+  "application": {
+    "portal": "https://beneficiary.nha.gov.in/",
+    "offline_office": "Ayushman Bharat Kendra / CSC / Empaneled Hospital",
+    "process": "Check eligibility on portal, get e-card at CSC or hospital",
+    "deadline": null,
+    "offline_office_hi": "आयुष्मान भारत केंद्र / CSC / सूचीबद्ध अस्पताल",
+    "process_hi": "पोर्टल पर पात्रता जांचें, CSC या अस्पताल में ई-कार्ड प्राप्त करें"
+  },
+  "stacks_with": [
+    "PENSION-001",
+    "PENSION-002",
+    "PENSION-003",
+    "WOMEN-001",
+    "HOUSING-001"
+  ],
+  "conflicts_with": [],
+  "prerequisites": [],
+  "source_url": "https://www.myscheme.gov.in/schemes/ab-pmjay",
+  "last_updated": "2026-02-26",
+  "ministry_hi": "स्वास्थ्य और परिवार कल्याण मंत्रालय"
+}

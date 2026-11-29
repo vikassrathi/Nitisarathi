@@ -1,0 +1,69 @@
+{
+  "scheme_id": "AGRI-004",
+  "name": "Soil Health Card",
+  "full_name": "Soil Health Card Scheme",
+  "name_hi": "मृदा स्वास्थ्य कार्ड योजना",
+  "category": "agriculture",
+  "ministry": "Ministry of Agriculture and Farmers Welfare",
+  "level": "central",
+  "benefit": {
+    "type": "in_kind",
+    "amount": 0,
+    "frequency": "once_every_3_years",
+    "description": "Free soil testing and crop-wise fertilizer recommendations",
+    "description_hi": "मुफ्त मृदा परीक्षण और फसल के अनुसार उर्वरक की सलाह"
+  },
+  "eligibility": {
+    "hard_rules": [
+      {
+        "field": "member.occupation",
+        "operator": "in",
+        "value": [
+          "farmer",
+          "agricultural_laborer"
+        ]
+      },
+      {
+        "field": "household.assets.land_acres",
+        "operator": ">",
+        "value": 0
+      }
+    ],
+    "soft_rules": [],
+    "exclusions": []
+  },
+  "eligibility_code": "def check(member, household):\n    is_farmer = member['occupation'] in ['farmer', 'agricultural_laborer']\n    has_land = household['assets']['land_acres'] > 0\n    return is_farmer and has_land",
+  "documents_required": [
+    {
+      "doc_type": "aadhaar",
+      "mandatory": false,
+      "description": "Aadhaar Card (optional)",
+      "description_hi": "आधार कार्ड (वैकल्पिक)"
+    },
+    {
+      "doc_type": "land_records",
+      "mandatory": false,
+      "description": "Land location details",
+      "description_hi": "जमीन का स्थान विवरण"
+    }
+  ],
+  "application": {
+    "portal": "https://soilhealth.dac.gov.in",
+    "offline_office": "Agriculture Department / Krishi Vigyan Kendra",
+    "process": "Request through agriculture office or online portal",
+    "deadline": null,
+    "offline_office_hi": "कृषि विभाग / कृषि विज्ञान केंद्र",
+    "process_hi": "कृषि कार्यालय या ऑनलाइन पोर्टल के माध्यम से आवेदन करें"
+  },
+  "stacks_with": [
+    "AGRI-001",
+    "AGRI-002",
+    "AGRI-003",
+    "AGRI-005"
+  ],
+  "conflicts_with": [],
+  "prerequisites": [],
+  "source_url": "https://www.myscheme.gov.in/schemes/shc",
+  "last_updated": "2026-02-26",
+  "ministry_hi": "कृषि और किसान कल्याण मंत्रालय"
+}

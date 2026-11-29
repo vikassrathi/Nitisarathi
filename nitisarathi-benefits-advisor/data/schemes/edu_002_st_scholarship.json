@@ -1,0 +1,105 @@
+{
+  "scheme_id": "EDU-002",
+  "name": "ST Post-Matric Scholarship",
+  "full_name": "Post-Matric Scholarship for ST Students",
+  "name_hi": "अनुसूचित जनजाति छात्रों के लिए मैट्रिकोत्तर छात्रवृत्ति",
+  "category": "education",
+  "ministry": "Ministry of Tribal Affairs",
+  "level": "central",
+  "benefit": {
+    "type": "scholarship",
+    "amount_min": 5000,
+    "amount_max": 60000,
+    "frequency": "yearly",
+    "description": "Up to Rs 60,000 per year depending on course level",
+    "description_hi": "कोर्स स्तर के अनुसार प्रति वर्ष 60,000 रुपये तक"
+  },
+  "eligibility": {
+    "hard_rules": [
+      {
+        "field": "household.caste_category",
+        "operator": "==",
+        "value": "ST"
+      },
+      {
+        "field": "member.occupation",
+        "operator": "==",
+        "value": "student"
+      },
+      {
+        "field": "member.education",
+        "operator": "in",
+        "value": [
+          "higher_secondary",
+          "graduate",
+          "postgraduate"
+        ]
+      },
+      {
+        "field": "household.total_annual_income",
+        "operator": "<",
+        "value": 250000
+      }
+    ],
+    "soft_rules": [
+      {
+        "field": "member.documents_held",
+        "contains": "tribe_certificate",
+        "weight": 1.0
+      }
+    ],
+    "exclusions": []
+  },
+  "eligibility_code": "def check(member, household):\n    is_st = household['caste_category'] == 'ST'\n    is_student = member['occupation'] == 'student'\n    education_valid = member['education'] in ['higher_secondary', 'graduate', 'postgraduate']\n    income_valid = household['total_annual_income'] < 250000\n    return is_st and is_student and education_valid and income_valid",
+  "documents_required": [
+    {
+      "doc_type": "aadhaar",
+      "mandatory": true,
+      "description": "Aadhaar Card",
+      "description_hi": "आधार कार्ड"
+    },
+    {
+      "doc_type": "tribe_certificate",
+      "mandatory": true,
+      "description": "ST Tribe Certificate",
+      "description_hi": "अनुसूचित जनजाति प्रमाण पत्र"
+    },
+    {
+      "doc_type": "income_certificate",
+      "mandatory": true,
+      "description": "Family Income Certificate",
+      "description_hi": "परिवार की आय प्रमाण पत्र"
+    },
+    {
+      "doc_type": "marksheet",
+      "mandatory": true,
+      "description": "Previous year marksheet",
+      "description_hi": "पिछले वर्ष का अंक पत्र"
+    },
+    {
+      "doc_type": "bank_account",
+      "mandatory": true,
+      "description": "Bank account in student's name",
+      "description_hi": "छात्र के नाम पर बैंक खाता"
+    }
+  ],
+  "application": {
+    "portal": "https://scholarships.gov.in",
+    "offline_office": "District Tribal Welfare Office",
+    "process": "Apply online through National Scholarship Portal",
+    "deadline": "October-November (varies by state)",
+    "offline_office_hi": "जिला जनजातीय कल्याण कार्यालय",
+    "process_hi": "राष्ट्रीय छात्रवृत्ति पोर्टल के माध्यम से ऑनलाइन आवेदन करें"
+  },
+  "stacks_with": [
+    "HEALTH-001"
+  ],
+  "conflicts_with": [
+    "EDU-001",
+    "EDU-003"
+  ],
+  "prerequisites": [],
+  "source_url": "https://www.myscheme.gov.in/schemes/pms-st",
+  "last_updated": "2026-02-26",
+  "ministry_hi": "जनजातीय कार्य मंत्रालय"
+}

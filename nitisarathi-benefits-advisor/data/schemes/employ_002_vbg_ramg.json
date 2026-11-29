@@ -1,0 +1,85 @@
+{
+  "scheme_id": "EMPLOY-002",
+  "name": "VB-G RAM G",
+  "full_name": "Rural employment guarantee (VB-G RAM G, replaces MGNREGA)",
+  "name_hi": "ग्रामीण रोजगार गारंटी (पूर्व मनरेगा)",
+  "category": "employment",
+  "ministry": "Ministry of Rural Development",
+  "level": "central",
+  "benefit": {
+    "type": "employment",
+    "amount": 0,
+    "frequency": "yearly",
+    "description": "Guaranteed wage employment for every rural household: 125 days per financial year under the VB-G RAM G Act (earlier 100 days under MGNREGA), at the notified state wage rate",
+    "description_hi": "हर ग्रामीण परिवार के लिए निश्चित मजदूरी रोजगार: वित्तीय वर्ष में 125 दिन वीबी-जी राम जी अधिनियम के तहत (पहले एमजीएनआरईजीए के तहत 100 दिन), राज्य द्वारा तय मजदूरी दर पर"
+  },
+  "eligibility": {
+    "hard_rules": [
+      {
+        "field": "location.rural_urban",
+        "operator": "==",
+        "value": "rural"
+      },
+      {
+        "field": "member.age",
+        "operator": ">=",
+        "value": 18
+      }
+    ],
+    "soft_rules": [
+      {
+        "field": "household.has_bank_account",
+        "operator": "==",
+        "value": true,
+        "weight": 0.5
+      }
+    ],
+    "exclusions": []
+  },
+  "eligibility_code": "def check(member, household):\n    return household['location']['rural_urban'] == 'rural' and member['age'] >= 18",
+  "documents_required": [
+    {
+      "doc_type": "job_card",
+      "mandatory": true,
+      "description": "Job card from Gram Panchayat",
+      "description_hi": "ग्राम पंचायत से जॉब कार्ड"
+    },
+    {
+      "doc_type": "aadhaar",
+      "mandatory": true,
+      "description": "Aadhaar Card",
+      "description_hi": "आधार कार्ड"
+    },
+    {
+      "doc_type": "bank_account",
+      "mandatory": true,
+      "description": "Bank or post office account for wages",
+      "description_hi": "मजदूरी के लिए बैंक या डाकघर खाता"
+    }
+  ],
+  "application": {
+    "portal": "https://vbgramg.dord.gov.in/",
+    "offline_office": "Gram Panchayat",
+    "process": "Apply for a job card at the Gram Panchayat, then ask for work in writing; work must be given within 15 days",
+    "deadline": null,
+    "offline_office_hi": "ग्राम पंचायत",
+    "process_hi": "ग्राम पंचायत में जॉब कार्ड के लिए आवेदन करें, फिर लिखित में काम मांगें; काम 15 दिनों के अंदर दिया जाना चाहिए"
+  },
+  "stacks_with": [
+    "FOOD-001",
+    "FIN-001"
+  ],
+  "conflicts_with": [],
+  "prerequisites": [],
+  "source_url": "https://vbgramg.dord.gov.in/",
+  "last_updated": "2026-11-28",
+  "verification": {
+    "status": "partial",
+    "checked_on": "2026-11-28",
+    "source_url": "https://vbgramg.dord.gov.in/",
+    "note": "125 days confirmed on the official site; state wage rates not captured"
+  },
+  "state": "ALL",
+  "suggest_as_near_miss": false,
+  "ministry_hi": "ग्रामीण विकास मंत्रालय"
+}

@@ -1,0 +1,79 @@
+# NitiSarathi .gitignore
+
+# Local project files (not for GitHub)
+AGENTS.md
+change_log.md
+plan.md
+task.md
+cost_analysis.md
+schemes.md
+examples.md
+nitisarathi-benefits-advisor/task.md
+Timeline.png
+data_analytics_router.ipynb
+notes
+Docs
+!/docs/
+notebooks
+tests
+
+# Dependencies
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.pyc
+nitisarathi-benefits-advisor/**/__pycache__/
+nitisarathi-benefits-advisor/**/*.pyc
+
+# Build outputs
+.aws-sam/
+frontend-react/dist/
+*.egg-info/
+dist/
+build/
+nitisarathi-benefits-advisor/.aws-sam/
+nitisarathi-benefits-advisor/frontend-react/dist/
+nitisarathi-benefits-advisor/frontend-react/node_modules/
+
+# Environment
+.env
+.env.local
+.env.production
+.env*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# AWS
+samconfig.toml
+*.pem
+
+# Temporary
+*.tmp
+*.temp
+.cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Not for the public repo: original planning specs, screenshots, pitch deck
+.kiro/
+Screenshot*.png
+NitiSarathi.pdf

@@ -1,0 +1,82 @@
+{
+  "scheme_id": "SOCIAL-003",
+  "name": "APY",
+  "full_name": "Atal Pension Yojana",
+  "name_hi": "अटल पेंशन योजना",
+  "category": "social_security",
+  "ministry": "Ministry of Finance (PFRDA)",
+  "level": "central",
+  "benefit": {
+    "type": "future_pension",
+    "amount": 1000,
+    "amount_max": 5000,
+    "frequency": "monthly",
+    "description": "Guaranteed pension of Rs 1,000 to Rs 5,000 per month from age 60 (you choose the amount); spouse continues to receive it",
+    "description_hi": "60 साल की उम्र से हर महीने 1,000 से 5,000 रुपये तक पेंशन की गारंटी (राशि आप चुनें); पति या पत्नी को भी पेंशन मिलती रहती है"
+  },
+  "eligibility": {
+    "hard_rules": [
+      {
+        "field": "member.age",
+        "operator": ">=",
+        "value": 18
+      },
+      {
+        "field": "member.age",
+        "operator": "<=",
+        "value": 40
+      }
+    ],
+    "soft_rules": [
+      {
+        "field": "household.has_bank_account",
+        "operator": "==",
+        "value": true,
+        "weight": 1.0
+      }
+    ],
+    "exclusions": [
+      "income_tax_payer"
+    ]
+  },
+  "eligibility_code": "def check(member, household):\n    return 18 <= member['age'] <= 40 and not household.get('is_income_tax_payer')",
+  "documents_required": [
+    {
+      "doc_type": "aadhaar",
+      "mandatory": true,
+      "description": "Aadhaar Card",
+      "description_hi": "आधार कार्ड"
+    },
+    {
+      "doc_type": "bank_account",
+      "mandatory": true,
+      "description": "Savings bank account (contribution is auto-debited)",
+      "description_hi": "बचत बैंक खाता (राशि अपने आप कटती है)"
+    }
+  ],
+  "application": {
+    "portal": "https://enps.nps-proteantech.in/eNPS/ApySubRegistration.html",
+    "offline_office": "Any bank branch or post office",
+    "process": "Fill the APY form at your bank or join online through eAPY. Helpline 1800 110 069",
+    "deadline": null,
+    "offline_office_hi": "कोई भी बैंक शाखा या डाकघर",
+    "process_hi": "अपने बैंक में अटल पेंशन योजना का फॉर्म भरें या ऑनलाइन eAPY के जरिए जुड़ें। हेल्पलाइन 1800 110 069"
+  },
+  "stacks_with": [
+    "SOCIAL-001",
+    "SOCIAL-002"
+  ],
+  "conflicts_with": [],
+  "prerequisites": [
+    "FIN-001"
+  ],
+  "source_url": "https://www.pfrda.org.in/schemes/atal-pension-yojana-apy",
+  "last_updated": "2026-11-28",
+  "verification": {
+    "status": "verified",
+    "checked_on": "2026-11-28",
+    "source_url": "https://www.pfrda.org.in/schemes/atal-pension-yojana-apy"
+  },
+  "state": "ALL",
+  "ministry_hi": "वित्त मंत्रालय (PFRDA)"
+}

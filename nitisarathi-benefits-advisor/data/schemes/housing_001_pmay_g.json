@@ -1,0 +1,102 @@
+{
+  "scheme_id": "HOUSING-001",
+  "name": "PMAY-G",
+  "full_name": "Pradhan Mantri Awas Yojana - Gramin",
+  "name_hi": "प्रधानमंत्री आवास योजना - ग्रामीण",
+  "category": "housing",
+  "ministry": "Ministry of Rural Development",
+  "level": "central",
+  "benefit": {
+    "type": "grant",
+    "amount_plain": 120000,
+    "amount_hilly": 130000,
+    "frequency": "one_time",
+    "description": "Rs 1.2 lakh (plain areas) / Rs 1.3 lakh (hilly/difficult areas) for house construction",
+    "description_hi": "घर बनाने के लिए 1.2 लाख रुपये (साधारण इलाके) / 1.3 लाख रुपये (पहाड़ी/कठिन इलाके)"
+  },
+  "eligibility": {
+    "hard_rules": [
+      {
+        "field": "household.ration_card_type",
+        "operator": "in",
+        "value": [
+          "BPL",
+          "Antyodaya"
+        ]
+      },
+      {
+        "field": "household.assets.housing_type",
+        "operator": "in",
+        "value": [
+          "kutcha",
+          "homeless"
+        ]
+      },
+      {
+        "field": "location.rural_urban",
+        "operator": "==",
+        "value": "rural"
+      }
+    ],
+    "soft_rules": [
+      {
+        "field": "household.assets.owns_house",
+        "operator": "==",
+        "value": false,
+        "weight": 0.8
+      }
+    ],
+    "exclusions": [
+      "owns_pucca_house",
+      "government_employee",
+      "income_tax_payer"
+    ]
+  },
+  "eligibility_code": "def check(member, household):\n    is_bpl = household['ration_card_type'] in ['BPL', 'Antyodaya']\n    no_pucca = household['assets']['housing_type'] in ['kutcha', 'homeless', 'semi_pucca']\n    has_aadhaar = 'aadhaar' in member.get('documents_held', [])\n    return is_bpl and no_pucca and has_aadhaar",
+  "documents_required": [
+    {
+      "doc_type": "aadhaar",
+      "mandatory": true,
+      "description": "Aadhaar Card of all family members",
+      "description_hi": "परिवार के सभी सदस्यों का आधार कार्ड"
+    },
+    {
+      "doc_type": "ration_card",
+      "mandatory": true,
+      "description": "BPL Ration Card",
+      "description_hi": "बीपीएल राशन कार्ड"
+    },
+    {
+      "doc_type": "bank_account",
+      "mandatory": true,
+      "description": "Bank account for DBT",
+      "description_hi": "DBT के लिए बैंक खाता"
+    },
+    {
+      "doc_type": "land_documents",
+      "mandatory": false,
+      "description": "Land ownership proof (if available)",
+      "description_hi": "जमीन का मालिकाना प्रमाण (यदि उपलब्ध हो)"
+    }
+  ],
+  "application": {
+    "portal": "https://pmayg.dord.gov.in/",
+    "offline_office": "Gram Panchayat / Block Development Office",
+    "process": "Apply through Gram Panchayat, verified against SECC data",
+    "deadline": null,
+    "offline_office_hi": "ग्राम पंचायत / ब्लॉक विकास कार्यालय",
+    "process_hi": "ग्राम पंचायत के माध्यम से आवेदन करें, SECC डेटा के अनुसार जांच की जाती है"
+  },
+  "stacks_with": [
+    "HEALTH-001",
+    "WOMEN-001",
+    "PENSION-001"
+  ],
+  "conflicts_with": [
+    "HOUSING-002"
+  ],
+  "prerequisites": [],
+  "source_url": "https://www.myscheme.gov.in/schemes/pmay-g",
+  "last_updated": "2026-02-26",
+  "ministry_hi": "ग्रामीण विकास मंत्रालय"
+}

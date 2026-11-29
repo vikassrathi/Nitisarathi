@@ -1,0 +1,116 @@
+{
+  "scheme_id": "EDU-001",
+  "name": "SC Post-Matric Scholarship",
+  "full_name": "Post-Matric Scholarship for SC Students",
+  "name_hi": "अनुसूचित जाति छात्रों के लिए मैट्रिकोत्तर छात्रवृत्ति",
+  "category": "education",
+  "ministry": "Ministry of Social Justice and Empowerment",
+  "level": "central",
+  "benefit": {
+    "type": "scholarship",
+    "amount_min": 5000,
+    "amount_max": 60000,
+    "frequency": "yearly",
+    "description": "Up to Rs 60,000 per year depending on course level",
+    "description_hi": "कोर्स स्तर के अनुसार प्रति वर्ष 60,000 रुपये तक"
+  },
+  "eligibility": {
+    "hard_rules": [
+      {
+        "field": "household.caste_category",
+        "operator": "==",
+        "value": "SC"
+      },
+      {
+        "field": "member.occupation",
+        "operator": "==",
+        "value": "student"
+      },
+      {
+        "field": "member.education",
+        "operator": "in",
+        "value": [
+          "higher_secondary",
+          "graduate",
+          "postgraduate"
+        ]
+      },
+      {
+        "field": "household.total_annual_income",
+        "operator": "<",
+        "value": 250000
+      }
+    ],
+    "soft_rules": [
+      {
+        "field": "member.documents_held",
+        "contains": "caste_certificate",
+        "weight": 1.0
+      },
+      {
+        "field": "member.documents_held",
+        "contains": "income_certificate",
+        "weight": 1.0
+      }
+    ],
+    "exclusions": []
+  },
+  "eligibility_code": "def check(member, household):\n    is_sc = household['caste_category'] == 'SC'\n    is_student = member['occupation'] == 'student'\n    education_valid = member['education'] in ['higher_secondary', 'graduate', 'postgraduate']\n    income_valid = household['total_annual_income'] < 250000\n    has_caste_cert = 'caste_certificate' in member.get('documents_held', [])\n    return is_sc and is_student and education_valid and income_valid",
+  "documents_required": [
+    {
+      "doc_type": "aadhaar",
+      "mandatory": true,
+      "description": "Aadhaar Card",
+      "description_hi": "आधार कार्ड"
+    },
+    {
+      "doc_type": "caste_certificate",
+      "mandatory": true,
+      "description": "SC Caste Certificate",
+      "description_hi": "अनुसूचित जाति प्रमाण पत्र"
+    },
+    {
+      "doc_type": "income_certificate",
+      "mandatory": true,
+      "description": "Family Income Certificate",
+      "description_hi": "परिवार आय प्रमाण पत्र"
+    },
+    {
+      "doc_type": "marksheet",
+      "mandatory": true,
+      "description": "Previous year marksheet",
+      "description_hi": "पिछले वर्ष का अंकपत्र"
+    },
+    {
+      "doc_type": "bank_account",
+      "mandatory": true,
+      "description": "Bank account in student's name",
+      "description_hi": "छात्र के नाम पर बैंक खाता"
+    },
+    {
+      "doc_type": "admission_letter",
+      "mandatory": true,
+      "description": "Current year admission letter",
+      "description_hi": "वर्तमान वर्ष का प्रवेश पत्र"
+    }
+  ],
+  "application": {
+    "portal": "https://scholarships.gov.in",
+    "offline_office": "District Social Welfare Office",
+    "process": "Apply online through National Scholarship Portal",
+    "deadline": "October-November (varies by state)",
+    "offline_office_hi": "जिला सामाजिक कल्याण कार्यालय",
+    "process_hi": "राष्ट्रीय छात्रवृत्ति पोर्टल के माध्यम से ऑनलाइन आवेदन करें"
+  },
+  "stacks_with": [
+    "HEALTH-001"
+  ],
+  "conflicts_with": [
+    "EDU-002",
+    "EDU-003"
+  ],
+  "prerequisites": [],
+  "source_url": "https://www.myscheme.gov.in/schemes/pms-sc",
+  "last_updated": "2026-02-26",
+  "ministry_hi": "सामाजिक न्याय और अधिकारिता मंत्रालय"
+}

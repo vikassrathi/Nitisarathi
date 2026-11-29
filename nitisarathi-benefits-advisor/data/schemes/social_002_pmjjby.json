@@ -1,0 +1,72 @@
+{
+  "scheme_id": "SOCIAL-002",
+  "name": "PMJJBY",
+  "full_name": "Pradhan Mantri Jeevan Jyoti Bima Yojana",
+  "name_hi": "प्रधानमंत्री जीवन ज्योति बीमा योजना",
+  "category": "social_security",
+  "ministry": "Ministry of Finance",
+  "level": "central",
+  "benefit": {
+    "type": "insurance",
+    "amount": 200000,
+    "frequency": "yearly",
+    "description": "Life insurance cover up to Rs 2 lakh for enrolled account holders",
+    "description_hi": "रजिस्टर किए गए बैंक खाते धारकों के लिए 2 लाख रुपये तक जीवन बीमा कवर"
+  },
+  "eligibility": {
+    "hard_rules": [
+      {
+        "field": "member.age",
+        "operator": ">=",
+        "value": 18
+      },
+      {
+        "field": "member.age",
+        "operator": "<=",
+        "value": 50
+      }
+    ],
+    "soft_rules": [
+      {
+        "field": "member.documents_held",
+        "contains": "aadhaar",
+        "weight": 1.0
+      }
+    ],
+    "exclusions": []
+  },
+  "eligibility_code": "def check(member, household):\n    age_ok = 18 <= member['age'] <= 50\n    has_aadhaar = 'aadhaar' in member.get('documents_held', [])\n    return age_ok and has_aadhaar",
+  "documents_required": [
+    {
+      "doc_type": "aadhaar",
+      "mandatory": true,
+      "description": "Aadhaar Card",
+      "description_hi": "आधार कार्ड"
+    },
+    {
+      "doc_type": "bank_account",
+      "mandatory": true,
+      "description": "Bank Account Details",
+      "description_hi": "बैंक खाता विवरण"
+    }
+  ],
+  "application": {
+    "portal": "https://jansuraksha.gov.in",
+    "offline_office": "Any Bank Branch / BC Agent / CSC",
+    "process": "Submit PMJJBY enrollment with bank account and annual auto-debit consent",
+    "deadline": "Annual renewal window",
+    "premium_note": "Premium around Rs 436 per year (as per latest bank notification)",
+    "offline_office_hi": "कोई भी बैंक शाखा / बीसी एजेंट / सीएससी",
+    "process_hi": "बैंक खाता और वार्षिक ऑटो-डेबिट सहमति के साथ पीएमजेजेबीवाई नामांकन जमा करें"
+  },
+  "stacks_with": [
+    "HEALTH-001",
+    "SOCIAL-001",
+    "EMPLOY-001"
+  ],
+  "conflicts_with": [],
+  "prerequisites": [],
+  "source_url": "https://www.myscheme.gov.in/schemes/pmjjby",
+  "last_updated": "2026-04-02",
+  "ministry_hi": "वित्त मंत्रालय"
+}

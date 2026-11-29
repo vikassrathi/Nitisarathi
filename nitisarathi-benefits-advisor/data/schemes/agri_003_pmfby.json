@@ -1,0 +1,92 @@
+{
+  "scheme_id": "AGRI-003",
+  "name": "PMFBY",
+  "full_name": "Pradhan Mantri Fasal Bima Yojana",
+  "name_hi": "प्रधानमंत्री फसल बीमा योजना",
+  "category": "agriculture",
+  "ministry": "Ministry of Agriculture and Farmers Welfare",
+  "level": "central",
+  "benefit": {
+    "type": "insurance",
+    "amount": null,
+    "frequency": "seasonal",
+    "premium_kharif": 2.0,
+    "premium_rabi": 1.5,
+    "description": "Crop insurance with premium 2% for Kharif, 1.5% for Rabi crops",
+    "description_hi": "खरीफ फसलों के लिए प्रीमियम 2% और रबी फसलों के लिए 1.5% के साथ फसल बीमा"
+  },
+  "eligibility": {
+    "hard_rules": [
+      {
+        "field": "member.occupation",
+        "operator": "in",
+        "value": [
+          "farmer"
+        ]
+      },
+      {
+        "field": "household.assets.land_acres",
+        "operator": ">",
+        "value": 0
+      }
+    ],
+    "soft_rules": [
+      {
+        "field": "member.documents_held",
+        "contains": "aadhaar",
+        "weight": 1.0
+      },
+      {
+        "field": "member.documents_held",
+        "contains": "land_records",
+        "weight": 1.0
+      }
+    ],
+    "exclusions": []
+  },
+  "eligibility_code": "def check(member, household):\n    is_farmer = member['occupation'] == 'farmer'\n    has_land = household['assets']['land_acres'] > 0\n    has_aadhaar = 'aadhaar' in member.get('documents_held', [])\n    return is_farmer and has_land and has_aadhaar",
+  "documents_required": [
+    {
+      "doc_type": "aadhaar",
+      "mandatory": true,
+      "description": "Aadhaar Card",
+      "description_hi": "आधार कार्ड"
+    },
+    {
+      "doc_type": "land_records",
+      "mandatory": true,
+      "description": "Land ownership/tenancy records",
+      "description_hi": "जमीन के मालिकाना हक या किरायेदारी के दस्तावेज"
+    },
+    {
+      "doc_type": "bank_account",
+      "mandatory": true,
+      "description": "Bank account details",
+      "description_hi": "बैंक खाता विवरण"
+    },
+    {
+      "doc_type": "sowing_certificate",
+      "mandatory": true,
+      "description": "Sowing certificate from Patwari/Agriculture Officer",
+      "description_hi": "पटवारी/कृषि अधिकारी से बुआई प्रमाण पत्र"
+    }
+  ],
+  "application": {
+    "portal": "https://pmfby.gov.in",
+    "offline_office": "Bank / CSC Center / Agriculture Office",
+    "process": "Apply before sowing deadline through bank or CSC",
+    "deadline": "Seasonal (before sowing)",
+    "offline_office_hi": "बैंक / CSC केंद्र / कृषि कार्यालय",
+    "process_hi": "बुआई की अंतिम तिथि से पहले बैंक या CSC के माध्यम से आवेदन करें"
+  },
+  "stacks_with": [
+    "AGRI-001",
+    "AGRI-002",
+    "AGRI-004"
+  ],
+  "conflicts_with": [],
+  "prerequisites": [],
+  "source_url": "https://www.myscheme.gov.in/schemes/pmfby",
+  "last_updated": "2026-02-26",
+  "ministry_hi": "कृषि और किसान कल्याण मंत्रालय"
+}

@@ -1,0 +1,69 @@
+{
+  "scheme_id": "WOMEN-003",
+  "name": "Sukanya Samriddhi",
+  "full_name": "Sukanya Samriddhi Yojana",
+  "name_hi": "सुकन्या समृद्धि योजना",
+  "category": "women",
+  "ministry": "Ministry of Finance",
+  "level": "central",
+  "benefit": {
+    "type": "savings",
+    "interest_rate": 8.2,
+    "frequency": "yearly",
+    "description": "8.2% interest (2024), tax-free maturity, for girl child education/marriage",
+    "description_hi": "8.2% ब्याज (2024), कर मुक्त परिपक्वता, बालिका की शिक्षा/शादी के लिए"
+  },
+  "eligibility": {
+    "hard_rules": [
+      {
+        "field": "member.gender",
+        "operator": "==",
+        "value": "female"
+      },
+      {
+        "field": "member.age",
+        "operator": "<",
+        "value": 10
+      }
+    ],
+    "soft_rules": [],
+    "exclusions": [
+      "more_than_2_accounts_per_family"
+    ]
+  },
+  "eligibility_code": "def check(member, household):\n    is_girl = member['gender'] == 'female'\n    age_valid = member['age'] < 10\n    return is_girl and age_valid",
+  "documents_required": [
+    {
+      "doc_type": "birth_certificate",
+      "mandatory": true,
+      "description": "Girl child's birth certificate",
+      "description_hi": "बालिका का जन्म प्रमाण पत्र"
+    },
+    {
+      "doc_type": "aadhaar",
+      "mandatory": true,
+      "description": "Parent's Aadhaar Card",
+      "description_hi": "अभिभावक का आधार कार्ड"
+    },
+    {
+      "doc_type": "address_proof",
+      "mandatory": true,
+      "description": "Address proof of parent/guardian",
+      "description_hi": "अभिभावक/संरक्षक का पता प्रमाण"
+    }
+  ],
+  "application": {
+    "portal": null,
+    "offline_office": "Post Office / Authorized Bank",
+    "process": "Open account at post office or bank with min Rs 250 deposit",
+    "deadline": null,
+    "offline_office_hi": "डाकघर / अधिकृत बैंक",
+    "process_hi": "डाकघर या बैंक में न्यूनतम 250 रुपये जमा करके खाता खोलें"
+  },
+  "stacks_with": [],
+  "conflicts_with": [],
+  "prerequisites": [],
+  "source_url": "https://www.myscheme.gov.in/schemes/ssy",
+  "last_updated": "2026-02-26",
+  "ministry_hi": "वित्त मंत्रालय"
+}

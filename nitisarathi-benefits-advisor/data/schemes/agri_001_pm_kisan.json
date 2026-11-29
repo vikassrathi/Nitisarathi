@@ -1,0 +1,98 @@
+{
+  "scheme_id": "AGRI-001",
+  "name": "PM-KISAN",
+  "full_name": "Pradhan Mantri Kisan Samman Nidhi",
+  "name_hi": "प्रधानमंत्री किसान सम्मान निधि",
+  "category": "agriculture",
+  "ministry": "Ministry of Agriculture and Farmers Welfare",
+  "level": "central",
+  "benefit": {
+    "type": "recurring_cash",
+    "amount": 6000,
+    "frequency": "yearly",
+    "installments": 3,
+    "description": "Rs 6,000 per year in 3 installments of Rs 2,000 each",
+    "description_hi": "प्रति वर्ष 6,000 रुपये, 3 किस्तों में 2,000 रुपये प्रत्येक"
+  },
+  "eligibility": {
+    "hard_rules": [
+      {
+        "field": "member.occupation",
+        "operator": "in",
+        "value": [
+          "farmer",
+          "agricultural_laborer"
+        ]
+      },
+      {
+        "field": "household.assets.land_acres",
+        "operator": ">",
+        "value": 0
+      },
+      {
+        "field": "household.total_annual_income",
+        "operator": "<",
+        "value": 250000
+      }
+    ],
+    "soft_rules": [
+      {
+        "field": "member.documents_held",
+        "contains": "aadhaar",
+        "weight": 1.0
+      },
+      {
+        "field": "member.documents_held",
+        "contains": "bank_account",
+        "weight": 1.0
+      }
+    ],
+    "exclusions": [
+      "income_tax_payer",
+      "government_employee",
+      "institutional_land_holder",
+      "former_minister",
+      "pension_above_10000"
+    ]
+  },
+  "eligibility_code": "def check(member, household):\n    has_land = household['assets']['land_acres'] > 0\n    is_farmer = member['occupation'] in ['farmer', 'agricultural_laborer']\n    income_valid = household['total_annual_income'] < 250000\n    has_aadhaar = 'aadhaar' in member.get('documents_held', [])\n    return has_land and is_farmer and income_valid and has_aadhaar",
+  "documents_required": [
+    {
+      "doc_type": "aadhaar",
+      "mandatory": true,
+      "description": "Aadhaar Card",
+      "description_hi": "आधार कार्ड"
+    },
+    {
+      "doc_type": "land_records",
+      "mandatory": true,
+      "description": "Land ownership records (Khasra/Khatauni)",
+      "description_hi": "जमीन के कागजात (खसरा/खतौनी)"
+    },
+    {
+      "doc_type": "bank_account",
+      "mandatory": true,
+      "description": "Bank account linked to Aadhaar",
+      "description_hi": "आधार से जुड़ा बैंक खाता"
+    }
+  ],
+  "application": {
+    "portal": "https://pmkisan.gov.in",
+    "offline_office": "CSC Center / Gram Panchayat / Agriculture Office",
+    "process": "Online registration or through CSC",
+    "deadline": null,
+    "offline_office_hi": "सीएससी केंद्र / ग्राम पंचायत / कृषि कार्यालय",
+    "process_hi": "ऑनलाइन पंजीकरण या सीएससी के माध्यम से"
+  },
+  "stacks_with": [
+    "AGRI-002",
+    "AGRI-003",
+    "AGRI-004",
+    "AGRI-005"
+  ],
+  "conflicts_with": [],
+  "prerequisites": [],
+  "source_url": "https://www.myscheme.gov.in/schemes/pm-kisan",
+  "last_updated": "2026-02-26",
+  "ministry_hi": "कृषि और किसान कल्याण मंत्रालय"
+}

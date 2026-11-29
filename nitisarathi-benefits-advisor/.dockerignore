@@ -1,0 +1,10 @@
+frontend-react
+models
+scripts
+.aws-sam
+.venv
+**/__pycache__
+**/*.pyc
+*.md
+*.pdf
+.env

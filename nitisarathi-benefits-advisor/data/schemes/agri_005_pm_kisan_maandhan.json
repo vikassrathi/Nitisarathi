@@ -1,0 +1,94 @@
+{
+  "scheme_id": "AGRI-005",
+  "name": "PM Kisan Maandhan",
+  "full_name": "Pradhan Mantri Kisan Maandhan Yojana",
+  "name_hi": "प्रधानमंत्री किसान मानधन योजना",
+  "category": "agriculture",
+  "ministry": "Ministry of Agriculture and Farmers Welfare",
+  "level": "central",
+  "benefit": {
+    "type": "pension",
+    "amount": 36000,
+    "frequency": "yearly",
+    "description": "Rs 3,000 per month pension after age 60",
+    "description_hi": "60 वर्ष की आयु के बाद प्रति माह 3,000 रुपये पेंशन"
+  },
+  "eligibility": {
+    "hard_rules": [
+      {
+        "field": "member.occupation",
+        "operator": "in",
+        "value": [
+          "farmer"
+        ]
+      },
+      {
+        "field": "member.age",
+        "operator": ">=",
+        "value": 18
+      },
+      {
+        "field": "member.age",
+        "operator": "<=",
+        "value": 40
+      },
+      {
+        "field": "household.assets.land_acres",
+        "operator": "<=",
+        "value": 5
+      }
+    ],
+    "soft_rules": [
+      {
+        "field": "member.documents_held",
+        "contains": "aadhaar",
+        "weight": 1.0
+      }
+    ],
+    "exclusions": [
+      "income_tax_payer",
+      "government_employee",
+      "existing_pension_scheme"
+    ]
+  },
+  "eligibility_code": "def check(member, household):\n    is_farmer = member['occupation'] == 'farmer'\n    age_valid = 18 <= member['age'] <= 40\n    small_farmer = household['assets']['land_acres'] <= 5\n    has_aadhaar = 'aadhaar' in member.get('documents_held', [])\n    return is_farmer and age_valid and small_farmer and has_aadhaar",
+  "documents_required": [
+    {
+      "doc_type": "aadhaar",
+      "mandatory": true,
+      "description": "Aadhaar Card",
+      "description_hi": "आधार कार्ड"
+    },
+    {
+      "doc_type": "land_records",
+      "mandatory": true,
+      "description": "Land records showing < 2 hectares",
+      "description_hi": "2 हेक्टेयर से कम जमीन के कागजात"
+    },
+    {
+      "doc_type": "bank_account",
+      "mandatory": true,
+      "description": "Savings bank account",
+      "description_hi": "बचत बैंक खाता"
+    }
+  ],
+  "application": {
+    "portal": "https://maandhan.in",
+    "offline_office": "CSC Center",
+    "process": "Enroll through CSC with monthly contribution (Rs 55-200 based on age)",
+    "deadline": null,
+    "offline_office_hi": "सीएससी केंद्र",
+    "process_hi": "सीएससी के माध्यम से नामांकन करें और मासिक योगदान (आयु के अनुसार 55 से 200 रुपये) दें"
+  },
+  "stacks_with": [
+    "AGRI-001",
+    "AGRI-004"
+  ],
+  "conflicts_with": [
+    "PENSION-001"
+  ],
+  "prerequisites": [],
+  "source_url": "https://www.myscheme.gov.in/schemes/pm-kmy",
+  "last_updated": "2026-02-26",
+  "ministry_hi": "कृषि और किसान कल्याण मंत्रालय"
+}

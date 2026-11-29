@@ -1,0 +1,107 @@
+{
+  "scheme_id": "HEALTH-002",
+  "name": "JSY",
+  "full_name": "Janani Suraksha Yojana",
+  "name_hi": "जननी सुरक्षा योजना",
+  "category": "health",
+  "ministry": "Ministry of Health and Family Welfare",
+  "level": "central",
+  "benefit": {
+    "type": "one_time_cash",
+    "amount_rural": 1400,
+    "amount_urban": 1000,
+    "frequency": "one_time",
+    "description": "Rs 1,400 (rural) / Rs 1,000 (urban) for institutional delivery",
+    "description_hi": "संस्थागत प्रसव के लिए ग्रामीण क्षेत्र में 1,400 रुपये / शहरी क्षेत्र में 1,000 रुपये"
+  },
+  "eligibility": {
+    "hard_rules": [
+      {
+        "field": "member.gender",
+        "operator": "==",
+        "value": "female"
+      },
+      {
+        "field": "member.is_pregnant",
+        "operator": "==",
+        "value": true
+      },
+      {
+        "field": "member.age",
+        "operator": ">=",
+        "value": 19
+      }
+    ],
+    "soft_rules": [
+      {
+        "field": "household.ration_card_type",
+        "operator": "in",
+        "value": [
+          "BPL",
+          "Antyodaya"
+        ],
+        "weight": 0.8
+      },
+      {
+        "field": "household.caste_category",
+        "operator": "in",
+        "value": [
+          "SC",
+          "ST"
+        ],
+        "weight": 0.8
+      }
+    ],
+    "exclusions": []
+  },
+  "eligibility_code": "def check(member, household):\n    is_woman = member['gender'] == 'female'\n    is_pregnant = member.get('is_pregnant', False)\n    is_bpl = household['ration_card_type'] in ['BPL', 'Antyodaya']\n    is_sc_st = household['caste_category'] in ['SC', 'ST']\n    return is_woman and is_pregnant and (is_bpl or is_sc_st)",
+  "documents_required": [
+    {
+      "doc_type": "aadhaar",
+      "mandatory": true,
+      "description": "Aadhaar Card",
+      "description_hi": "आधार कार्ड"
+    },
+    {
+      "doc_type": "ration_card",
+      "mandatory": false,
+      "description": "BPL Card (for BPL beneficiaries)",
+      "description_hi": "बीपीएल कार्ड (बीपीएल लाभार्थियों के लिए)"
+    },
+    {
+      "doc_type": "caste_certificate",
+      "mandatory": false,
+      "description": "SC/ST Certificate (for SC/ST women)",
+      "description_hi": "एससी/एसटी प्रमाण पत्र (एससी/एसटी महिलाओं के लिए)"
+    },
+    {
+      "doc_type": "anc_card",
+      "mandatory": true,
+      "description": "ANC (Antenatal Care) Registration Card",
+      "description_hi": "प्रसव-पूर्व जाँच (ANC) पंजीकरण कार्ड"
+    },
+    {
+      "doc_type": "bank_account",
+      "mandatory": true,
+      "description": "Bank account for DBT",
+      "description_hi": "सीधे लाभ (DBT) के लिए बैंक खाता"
+    }
+  ],
+  "application": {
+    "portal": null,
+    "offline_office": "PHC / CHC / District Hospital / ASHA Worker",
+    "process": "Register with ASHA worker or at health facility during pregnancy",
+    "deadline": null,
+    "offline_office_hi": "प्राथमिक स्वास्थ्य केंद्र / सामुदायिक स्वास्थ्य केंद्र / जिला अस्पताल / आशा कार्यकर्ता",
+    "process_hi": "गर्भावस्था के दौरान आशा कार्यकर्ता या स्वास्थ्य केंद्र पर पंजीकरण कराएं"
+  },
+  "stacks_with": [
+    "HEALTH-001",
+    "HEALTH-003"
+  ],
+  "conflicts_with": [],
+  "prerequisites": [],
+  "source_url": "https://www.myscheme.gov.in/schemes/jsy",
+  "last_updated": "2026-02-26",
+  "ministry_hi": "स्वास्थ्य और परिवार कल्याण मंत्रालय"
+}

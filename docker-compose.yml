@@ -1,0 +1,34 @@
+# NitiSarathi: one-command start
+#   docker compose up --build
+# Then open http://localhost:3000
+#
+# No keys needed: without AWS credentials the backend runs in local mode
+# (in-memory data, templated text, browser voice). See .env.example.
+
+services:
+  backend:
+    build: ./nitisarathi-benefits-advisor
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      NITISARATHI_LOCAL_MODE: ${NITISARATHI_LOCAL_MODE:-auto}
+      LOCAL_STT_MODEL: ${LOCAL_STT_MODEL:-small}
+      LOCAL_STT_PRELOAD: ${LOCAL_STT_PRELOAD:-false}
+    volumes:
+      - stt-models:/models
+    ports:
+      - "8000:8000"
+    restart: unless-stopped
+
+  frontend:
+    build: ./nitisarathi-benefits-advisor/frontend-react
+    depends_on:
+      backend:
+        condition: service_healthy
+    ports:
+      - "3000:3000"
+    restart: unless-stopped
+
+volumes:
+  stt-models:

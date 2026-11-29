@@ -1,0 +1,100 @@
+{
+  "scheme_id": "SOCIAL-004",
+  "name": "PM-SYM",
+  "full_name": "Pradhan Mantri Shram Yogi Maan-dhan",
+  "name_hi": "प्रधानमंत्री श्रम योगी मान-धन",
+  "category": "social_security",
+  "ministry": "Ministry of Labour and Employment",
+  "level": "central",
+  "benefit": {
+    "type": "future_pension",
+    "amount": 3000,
+    "frequency": "monthly",
+    "description": "Assured pension of Rs 3,000 per month after age 60; the government matches your monthly contribution",
+    "description_hi": "60 वर्ष की आयु के बाद हर महीने 3,000 रुपये की पेंशन की गारंटी; सरकार आपके मासिक योगदान को भी बराबर देती है"
+  },
+  "eligibility": {
+    "hard_rules": [
+      {
+        "field": "member.age",
+        "operator": ">=",
+        "value": 18
+      },
+      {
+        "field": "member.age",
+        "operator": "<=",
+        "value": 40
+      },
+      {
+        "field": "member.occupation",
+        "operator": "in",
+        "value": [
+          "laborer",
+          "agricultural_laborer",
+          "street_vendor",
+          "artisan",
+          "domestic_worker"
+        ]
+      },
+      {
+        "field": "household.total_annual_income",
+        "operator": "<",
+        "value": 180000
+      }
+    ],
+    "soft_rules": [
+      {
+        "field": "household.has_bank_account",
+        "operator": "==",
+        "value": true,
+        "weight": 1.0
+      }
+    ],
+    "exclusions": [
+      "government_employee",
+      "income_tax_payer"
+    ]
+  },
+  "eligibility_code": "def check(member, household):\n    # Rule is monthly income < Rs 15,000; household income is used as a conservative proxy\n    return 18 <= member['age'] <= 40 and member['occupation'] in UNORGANISED and household['total_annual_income'] < 180000",
+  "documents_required": [
+    {
+      "doc_type": "aadhaar",
+      "mandatory": true,
+      "description": "Aadhaar Card",
+      "description_hi": "आधार कार्ड"
+    },
+    {
+      "doc_type": "bank_account",
+      "mandatory": true,
+      "description": "Savings bank account with IFSC",
+      "description_hi": "IFSC के साथ बचत बैंक खाता"
+    }
+  ],
+  "application": {
+    "portal": "https://maandhan.in",
+    "offline_office": "Common Service Centre (CSC)",
+    "process": "Enrol at a CSC or on maandhan.in. Helpline 14434",
+    "deadline": null,
+    "offline_office_hi": "कॉमन सर्विस सेंटर (CSC)",
+    "process_hi": "किसी CSC पर या maandhan.in पर नामांकन करें। हेल्पलाइन 14434"
+  },
+  "stacks_with": [
+    "SOCIAL-005",
+    "SOCIAL-001",
+    "SOCIAL-002"
+  ],
+  "conflicts_with": [],
+  "prerequisites": [
+    "FIN-001"
+  ],
+  "source_url": "https://maandhan.in/",
+  "last_updated": "2026-11-28",
+  "verification": {
+    "status": "verified",
+    "checked_on": "2026-11-28",
+    "source_url": "https://maandhan.in/",
+    "note": "Not for EPFO/ESIC/NPS members. Income limit is Rs 15,000/month per worker; app uses household income as a proxy"
+  },
+  "state": "ALL",
+  "ministry_hi": "श्रम और रोजगार मंत्रालय"
+}

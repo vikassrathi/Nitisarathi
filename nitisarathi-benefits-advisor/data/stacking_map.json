@@ -1,0 +1,321 @@
+{
+  "version": "1.0",
+  "last_updated": "2026-11-28",
+  "stacks": [
+    {
+      "stack_id": "STACK-AGRI",
+      "name": "Agriculture Suite",
+      "name_hi": "कृषि सूट",
+      "description": "Complete farming support: income, credit, insurance, soil health",
+      "schemes": [
+        "AGRI-001",
+        "AGRI-002",
+        "AGRI-003",
+        "AGRI-004"
+      ],
+      "prerequisite_docs": [
+        "land_records",
+        "aadhaar"
+      ],
+      "combined_benefit": "Rs 6,000/year + subsidized loan + crop insurance + free soil testing",
+      "target_profile": "Small/marginal farmer with land records"
+    },
+    {
+      "stack_id": "STACK-BPL-FAMILY",
+      "name": "BPL Family Bundle",
+      "name_hi": "बीपीएल परिवार बंडल",
+      "description": "Health, pension, and LPG for BPL families",
+      "schemes": [
+        "HEALTH-001",
+        "PENSION-001",
+        "WOMEN-001"
+      ],
+      "prerequisite_docs": [
+        "ration_card",
+        "aadhaar"
+      ],
+      "combined_benefit": "Rs 5L health cover + Rs 2,400-6,000/year pension + free LPG",
+      "target_profile": "BPL family with senior citizen and adult woman"
+    },
+    {
+      "stack_id": "STACK-SC-STUDENT",
+      "name": "SC Student Support",
+      "name_hi": "अनुसूचित जाति छात्र सहायता",
+      "description": "Education scholarship with health coverage",
+      "schemes": [
+        "EDU-001",
+        "HEALTH-001"
+      ],
+      "prerequisite_docs": [
+        "caste_certificate",
+        "income_certificate",
+        "aadhaar"
+      ],
+      "combined_benefit": "Up to Rs 60,000/year scholarship + Rs 5L health cover",
+      "target_profile": "SC student from BPL family in Class 11+"
+    },
+    {
+      "stack_id": "STACK-ST-STUDENT",
+      "name": "ST Student Support",
+      "name_hi": "अनुसूचित जनजाति छात्र सहायता",
+      "description": "Education scholarship with health coverage",
+      "schemes": [
+        "EDU-002",
+        "HEALTH-001"
+      ],
+      "prerequisite_docs": [
+        "tribe_certificate",
+        "income_certificate",
+        "aadhaar"
+      ],
+      "combined_benefit": "Up to Rs 60,000/year scholarship + Rs 5L health cover",
+      "target_profile": "ST student from BPL family in Class 11+"
+    },
+    {
+      "stack_id": "STACK-SENIOR-70",
+      "name": "Senior Citizen 70+ Bundle",
+      "name_hi": "वरिष्ठ नागरिक 70+ बंडल",
+      "description": "Auto-eligible health coverage + pension for 70+ seniors",
+      "schemes": [
+        "HEALTH-001",
+        "PENSION-001"
+      ],
+      "prerequisite_docs": [
+        "age_proof",
+        "aadhaar"
+      ],
+      "combined_benefit": "Rs 5L health (auto-eligible 70+) + Rs 6,000/year pension",
+      "target_profile": "Senior citizen 70+ from any income group"
+    },
+    {
+      "stack_id": "STACK-MATERNAL",
+      "name": "Maternal Benefits Stack",
+      "name_hi": "मातृत्व लाभ स्टैक",
+      "description": "Complete maternal support for pregnant women",
+      "schemes": [
+        "HEALTH-002",
+        "HEALTH-003",
+        "HEALTH-001"
+      ],
+      "prerequisite_docs": [
+        "anc_card",
+        "aadhaar",
+        "bank_account"
+      ],
+      "combined_benefit": "Rs 5,000-6,000 maternity + Rs 1,400 delivery + Rs 5L health",
+      "target_profile": "Pregnant woman from BPL/SC/ST family"
+    },
+    {
+      "stack_id": "STACK-WOMEN-ENTREPRENEUR",
+      "name": "Women Entrepreneur Bundle",
+      "name_hi": "महिला उद्यमी बंडल",
+      "description": "Loan, training, LPG, and health for SHG women",
+      "schemes": [
+        "WOMEN-002",
+        "WOMEN-001",
+        "HEALTH-001"
+      ],
+      "prerequisite_docs": [
+        "shg_membership",
+        "aadhaar",
+        "bank_account"
+      ],
+      "combined_benefit": "Rs 1-5L interest-free loan + free LPG + Rs 5L health",
+      "target_profile": "BPL woman in Self Help Group"
+    },
+    {
+      "stack_id": "STACK-HOUSING-RURAL",
+      "name": "Rural Housing + Essentials",
+      "name_hi": "ग्रामीण आवास + अनिवार्यताएं",
+      "description": "Housing grant with LPG and health coverage",
+      "schemes": [
+        "HOUSING-001",
+        "WOMEN-001",
+        "HEALTH-001"
+      ],
+      "prerequisite_docs": [
+        "ration_card",
+        "aadhaar"
+      ],
+      "combined_benefit": "Rs 1.2-1.3L housing + free LPG + Rs 5L health",
+      "target_profile": "BPL rural family without pucca house"
+    },
+    {
+      "stack_id": "STACK-GENERAL-SOCIAL",
+      "name": "General Social Security Bundle",
+      "name_hi": "सामान्य सामाजिक सुरक्षा बंडल",
+      "description": "Health and insurance safety net for general households",
+      "schemes": [
+        "HEALTH-001",
+        "SOCIAL-001",
+        "SOCIAL-002"
+      ],
+      "prerequisite_docs": [
+        "aadhaar",
+        "bank_account"
+      ],
+      "combined_benefit": "Rs 5L health cover + accident/life insurance coverage",
+      "target_profile": "Any eligible family with Aadhaar and bank linkage"
+    },
+    {
+      "stack_id": "STACK-UNORGANISED-WORKER",
+      "name": "Unorganised Worker Safety Net",
+      "name_hi": "असंगठित श्रमिक सुरक्षा",
+      "description": "Worker ID, pension and insurance for daily-wage, domestic and gig workers",
+      "schemes": [
+        "SOCIAL-005",
+        "SOCIAL-004",
+        "SOCIAL-001",
+        "SOCIAL-002"
+      ],
+      "prerequisite_docs": [
+        "aadhaar",
+        "bank_account"
+      ],
+      "combined_benefit": "e-Shram card + Rs 3,000/month pension at 60 + Rs 2 lakh accident and life cover",
+      "target_profile": "Unorganised worker aged 18-40"
+    },
+    {
+      "stack_id": "STACK-ARTISAN",
+      "name": "Artisan Growth Kit",
+      "name_hi": "कारीगर विकास किट",
+      "description": "Credit, tools and registration for traditional artisans",
+      "schemes": [
+        "EMPLOY-003",
+        "SOCIAL-005",
+        "SOCIAL-001"
+      ],
+      "prerequisite_docs": [
+        "aadhaar",
+        "bank_account"
+      ],
+      "combined_benefit": "Rs 3 lakh collateral-free loans + Rs 15,000 toolkit + accident cover",
+      "target_profile": "Carpenter, tailor, potter, cobbler, barber and other Vishwakarma trades"
+    },
+    {
+      "stack_id": "STACK-RURAL-POOR",
+      "name": "Rural Livelihood Floor",
+      "name_hi": "ग्रामीण आजीविका आधार",
+      "description": "Food, work and health security for poor rural families",
+      "schemes": [
+        "FOOD-001",
+        "EMPLOY-002",
+        "HEALTH-001"
+      ],
+      "prerequisite_docs": [
+        "ration_card",
+        "job_card",
+        "aadhaar"
+      ],
+      "combined_benefit": "Free ration + 125 days guaranteed work + Rs 5 lakh health cover",
+      "target_profile": "Rural BPL / Antyodaya household"
+    }
+  ],
+  "policies": [
+    {
+      "type": "category_max_count",
+      "category": "pension",
+      "max_count": 1,
+      "reason": "Avoid duplicate pension overlaps for the same household"
+    },
+    {
+      "type": "category_max_count",
+      "category": "housing",
+      "max_count": 1,
+      "reason": "Only one housing subsidy should be active at a time"
+    }
+  ],
+  "conflicts": [
+    {
+      "scheme_a": "PENSION-001",
+      "scheme_b": "PENSION-002",
+      "reason": "Same person cannot receive old age pension and widow pension simultaneously"
+    },
+    {
+      "scheme_a": "PENSION-001",
+      "scheme_b": "AGRI-005",
+      "reason": "Cannot receive both IGNOAPS and PM Kisan Maandhan pension"
+    },
+    {
+      "scheme_a": "HOUSING-001",
+      "scheme_b": "HOUSING-002",
+      "reason": "PMAY-G is for rural, PMAY-U is for urban - mutually exclusive"
+    },
+    {
+      "scheme_a": "EDU-001",
+      "scheme_b": "EDU-002",
+      "reason": "SC and ST scholarships are mutually exclusive based on caste"
+    },
+    {
+      "scheme_a": "EDU-001",
+      "scheme_b": "EDU-003",
+      "reason": "Cannot receive both SC scholarship and OBC scholarship"
+    },
+    {
+      "scheme_a": "EDU-002",
+      "scheme_b": "EDU-003",
+      "reason": "Cannot receive both ST scholarship and OBC scholarship"
+    },
+    {
+      "scheme_a": "EMPLOY-003",
+      "scheme_b": "EMPLOY-004",
+      "reason": "PM Vishwakarma excludes anyone with a PM SVANidhi loan in the past 5 years"
+    }
+  ],
+  "document_unlocks": [
+    {
+      "document": "income_certificate",
+      "unlocks_schemes": [
+        "EDU-001",
+        "EDU-002",
+        "EDU-003",
+        "HOUSING-001",
+        "HOUSING-002"
+      ],
+      "unlock_count": 5,
+      "priority": "high"
+    },
+    {
+      "document": "caste_certificate",
+      "unlocks_schemes": [
+        "EDU-001",
+        "HEALTH-002"
+      ],
+      "unlock_count": 2,
+      "priority": "high",
+      "note": "Required for SC category"
+    },
+    {
+      "document": "tribe_certificate",
+      "unlocks_schemes": [
+        "EDU-002",
+        "HEALTH-002"
+      ],
+      "unlock_count": 2,
+      "priority": "high",
+      "note": "Required for ST category"
+    },
+    {
+      "document": "land_records",
+      "unlocks_schemes": [
+        "AGRI-001",
+        "AGRI-002",
+        "AGRI-003",
+        "AGRI-004",
+        "AGRI-005"
+      ],
+      "unlock_count": 5,
+      "priority": "high",
+      "note": "Required for all agriculture schemes"
+    },
+    {
+      "document": "shg_membership",
+      "unlocks_schemes": [
+        "WOMEN-002"
+      ],
+      "unlock_count": 1,
+      "priority": "medium",
+      "note": "Required for Lakhpati Didi"
+    }
+  ]
+}

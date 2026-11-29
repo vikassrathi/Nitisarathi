@@ -1,0 +1,99 @@
+{
+  "scheme_id": "PENSION-002",
+  "name": "IGNWPS",
+  "full_name": "Indira Gandhi National Widow Pension Scheme",
+  "name_hi": "इंदिरा गांधी राष्ट्रीय विधवा पेंशन योजना",
+  "category": "pension",
+  "ministry": "Ministry of Rural Development",
+  "level": "central",
+  "benefit": {
+    "type": "pension",
+    "amount": 300,
+    "frequency": "monthly",
+    "description": "Rs 300 per month for BPL widows",
+    "description_hi": "बीपीएल विधवाओं के लिए प्रति माह 300 रुपये"
+  },
+  "eligibility": {
+    "hard_rules": [
+      {
+        "field": "household.ration_card_type",
+        "operator": "in",
+        "value": [
+          "BPL",
+          "Antyodaya"
+        ]
+      },
+      {
+        "field": "member.gender",
+        "operator": "==",
+        "value": "female"
+      },
+      {
+        "field": "member.is_widow",
+        "operator": "==",
+        "value": true
+      },
+      {
+        "field": "member.age",
+        "operator": ">=",
+        "value": 40
+      },
+      {
+        "field": "member.age",
+        "operator": "<",
+        "value": 80
+      }
+    ],
+    "soft_rules": [],
+    "exclusions": [
+      "receiving_other_pension",
+      "remarried"
+    ]
+  },
+  "eligibility_code": "def check(member, household):\n    is_bpl = household['ration_card_type'] in ['BPL', 'Antyodaya']\n    is_woman = member['gender'] == 'female'\n    is_widow = member.get('is_widow', False)\n    age_valid = 40 <= member['age'] < 80\n    has_aadhaar = 'aadhaar' in member.get('documents_held', [])\n    return is_bpl and is_woman and is_widow and age_valid and has_aadhaar",
+  "documents_required": [
+    {
+      "doc_type": "aadhaar",
+      "mandatory": true,
+      "description": "Aadhaar Card",
+      "description_hi": "आधार कार्ड"
+    },
+    {
+      "doc_type": "death_certificate",
+      "mandatory": true,
+      "description": "Death certificate of husband",
+      "description_hi": "पति का मृत्यु प्रमाण पत्र"
+    },
+    {
+      "doc_type": "ration_card",
+      "mandatory": true,
+      "description": "BPL Ration Card",
+      "description_hi": "बीपीएल राशन कार्ड"
+    },
+    {
+      "doc_type": "bank_account",
+      "mandatory": true,
+      "description": "Bank account for DBT",
+      "description_hi": "डीबीटी के लिए बैंक खाता"
+    }
+  ],
+  "application": {
+    "portal": "https://nsap.dord.gov.in/",
+    "offline_office": "Gram Panchayat / Block Office",
+    "process": "Apply through Gram Panchayat or online portal",
+    "deadline": null,
+    "offline_office_hi": "ग्राम पंचायत / ब्लॉक कार्यालय",
+    "process_hi": "ग्राम पंचायत के माध्यम से या ऑनलाइन पोर्टल पर आवेदन करें"
+  },
+  "stacks_with": [
+    "HEALTH-001",
+    "WOMEN-001"
+  ],
+  "conflicts_with": [
+    "PENSION-001"
+  ],
+  "prerequisites": [],
+  "source_url": "https://www.myscheme.gov.in/schemes/ignwps",
+  "last_updated": "2026-02-26",
+  "ministry_hi": "ग्रामीण विकास मंत्रालय"
+}

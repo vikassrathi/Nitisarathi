@@ -1,0 +1,22 @@
+# Build context for deploy/azure/Dockerfile (az acr build uploads this folder to Azure).
+# Secrets must never be uploaded:
+.env
+.env.*
+!.env.example
+**/*.env
+deploy/azure/azure.env
+**/*.pem
+# Not needed in the image
+.git
+**/node_modules
+**/dist
+**/__pycache__
+**/.venv
+*.pdf
+*.png
+docs
+.kiro
+README.md
+nitisarathi-benefits-advisor/models
+nitisarathi-benefits-advisor/scripts
+nitisarathi-benefits-advisor/template.yaml
