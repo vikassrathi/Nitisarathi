@@ -80,8 +80,9 @@ cd Nitisarathi
 docker compose up --build
 ```
 
-- Web app: http://localhost:3000
-- API docs: http://localhost:8000/api/docs
+Open **port 3000** of the machine running Docker in your browser: that is the app. The API runs on **port 8000** (interactive API docs at `/api/docs`). To use other ports, change the `ports:` lines in `docker-compose.yml`.
+
+> **Microphone:** browsers allow the mic only on a secure page, so open the app on the same machine (localhost) or behind HTTPS. Use Chrome or Edge when no keys are set.
 
 Without keys the app runs **keyless**: in-memory sessions, rule-based understanding and summary, and the browser's speech recognition (use Chrome or Edge). The WhatsApp panel shows **"WhatsApp key not set"**.
 
@@ -104,7 +105,7 @@ uvicorn backend.main:app --reload --port 8000
 
 cd frontend-react
 npm install
-npm run dev          # http://localhost:3000
+npm run dev          # app on port 3000, API calls go to port 8000
 ```
 
 ## WhatsApp Setup
@@ -139,7 +140,7 @@ nitisarathi-benefits-advisor/
 ├── backend/
 │   ├── main.py                  FastAPI application
 │   ├── whatsapp_bot.py          WhatsApp conversation logic
-│   └── routers/                 assistant, whatsapp, schemes, news, chat, voice, documents, auth
+│   └── routers/                 assistant, whatsapp, schemes, news, chat, auth
 ├── data/
 │   ├── schemes/                 31 scheme files (English + Hindi)
 │   ├── stacking_map.json        bundles and conflicts

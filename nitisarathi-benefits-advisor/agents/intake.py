@@ -32,6 +32,10 @@ from utils.llm import invoke_with_json_output
 
 logger = logging.getLogger(__name__)
 
+# Words of known Hindi keywords (states, jobs...) that must never be read as a misheard number
+KEYWORD_TOKENS = {word for devanagari, _ in DEVANAGARI_KEYWORDS for word in devanagari.split()
+                  if word not in HINDI_NUMBER_WORDS}
+
 # Category keywords for intent detection (housing, education, health, agriculture, pension)
 CATEGORY_KEYWORDS = {
     "housing": [
@@ -1580,7 +1584,7 @@ class IntakeAgent:
         def number_for(token: str) -> Optional[str]:
             if token in HINDI_NUMBER_WORDS:
                 value = HINDI_NUMBER_WORDS[token]
-            elif len(token) >= 5:
+            elif len(token) >= 5 and token not in KEYWORD_TOKENS:  # "उत्तर" is a state, not "उनहत्तर"
                 close = get_close_matches(token, [w for w in HINDI_NUMBER_WORDS if len(w) >= 4], n=1, cutoff=0.7)
                 if not close:
                     return None
