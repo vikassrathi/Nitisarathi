@@ -1,0 +1,109 @@
+{
+  "scheme_id": "TECH-001",
+  "name": "DST NIDHI-PRAYAS",
+  "full_name": "DST NIDHI-PRAYAS Prototype Grant",
+  "name_hi": "DST निधि-प्रयास प्रोटोटाइप अनुदान (₹10 लाख तक)",
+  "category": "ai_deeptech",
+  "ministry": "Department of Science & Technology (DST)",
+  "ministry_hi": "विज्ञान एवं प्रौद्योगिकी विभाग (DST)",
+  "level": "central",
+  "state": "ALL",
+  "track": "startup",
+  "provider_type": "government",
+  "sectors": [
+    "ai_deeptech",
+    "renewable_energy",
+    "electricity",
+    "ev_mobility",
+    "biotech_health",
+    "manufacturing",
+    "general"
+  ],
+  "income_tier_tags": [
+    "5L",
+    "12L",
+    "35L"
+  ],
+  "official_pdf": null,
+  "benefit": {
+    "type": "grant",
+    "amount": 1000000,
+    "frequency": "one_time",
+    "description": "Up to Rs 10 lakh non-dilutive grant for hardware, energy, IoT or deep-tech innovators to build a working physical prototype",
+    "description_hi": "हार्डवेयर, ऊर्जा, IoT या डीप-टेक इनोवेटर्स को वर्किंग प्रोटोटाइप बनाने के लिए ₹10 लाख तक ग्रांट"
+  },
+  "eligibility": {
+    "hard_rules": [
+      {
+        "condition": "OR",
+        "rules": [
+          {
+            "field": "startup.sector",
+            "operator": "in",
+            "value": [
+              "ai_deeptech",
+              "renewable_energy",
+              "electricity",
+              "ev_mobility",
+              "biotech_health",
+              "manufacturing",
+              "general"
+            ]
+          },
+          {
+            "field": "startup.sector",
+            "operator": "==",
+            "value": "all"
+          }
+        ]
+      },
+      {
+        "field": "startup.years_in_operation",
+        "operator": "<=",
+        "value": 3
+      },
+      {
+        "field": "startup.annual_turnover",
+        "operator": "<=",
+        "value": 50000000
+      }
+    ],
+    "soft_rules": [],
+    "exclusions": []
+  },
+  "documents_required": [
+    {
+      "doc_type": "aadhaar",
+      "mandatory": true,
+      "description": "Founder Aadhaar & PAN",
+      "description_hi": "आधार व पैन"
+    },
+    {
+      "doc_type": "pitch_deck",
+      "mandatory": true,
+      "description": "Hardware Prototype & Bill of Materials",
+      "description_hi": "प्रोटोटाइप व सामग्री विवरण"
+    }
+  ],
+  "application": {
+    "portal": "https://www.nidhi-prayas.in",
+    "offline_office": "DST PRAYAS TBI / IIT / NIT Incubators",
+    "offline_office_hi": "DST PRAYAS इनक्यूबेटर (IIT/NIT)",
+    "process": "Apply to nearest PRAYAS Centre (IIT/NIT/TBI) via nidhi-prayas.in",
+    "process_hi": "nidhi-prayas.in पर नज़दीकी PRAYAS केंद्र (IIT/NIT) में आवेदन करें",
+    "deadline": null
+  },
+  "stacks_with": [],
+  "conflicts_with": [],
+  "prerequisites": [],
+  "source_url": "https://www.nidhi-prayas.in",
+  "last_updated": "2026-12-05",
+  "conditions": [
+    "Hardware / physical working prototype PoC only (pure software apps excluded); requires selection by a DST NIDHI-PRAYAS Centre (TBI)",
+    "Cannot be combined simultaneously with another central government prototype/EiR grant for the same idea"
+  ],
+  "conditions_hi": [
+    "केवल हार्डवेयर / भौतिक वर्किंग प्रोटोटाइप (PoC) के लिए (शुद्ध सॉफ्टवेयर नहीं); DST PRAYAS केंद्र द्वारा चयन ज़रूरी",
+    "एक ही आइडिया के लिए साथ में दूसरा सरकारी प्रोटोटाइप/EiR अनुदान नहीं लिया जा सकता"
+  ]
+}

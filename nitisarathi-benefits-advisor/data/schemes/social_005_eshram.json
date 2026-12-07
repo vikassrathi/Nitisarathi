@@ -33,7 +33,10 @@
           "agricultural_laborer",
           "street_vendor",
           "artisan",
-          "domestic_worker"
+          "domestic_worker",
+          "safai_karamchari",
+          "fisherman",
+          "tea_garden_worker"
         ]
       }
     ],
@@ -81,5 +84,8 @@
     "note": "Registration only; no direct cash benefit. Not for EPFO/ESIC members"
   },
   "state": "ALL",
-  "ministry_hi": "श्रम और रोजगार मंत्रालय"
+  "ministry_hi": "श्रम और रोजगार मंत्रालय",
+  "track": "family",
+  "provider_type": "government",
+  "sectors": []
 }

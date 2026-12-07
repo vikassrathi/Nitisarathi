@@ -1,0 +1,93 @@
+{
+  "scheme_id": "EXPORT-001",
+  "name": "DGFT RoDTEP Export Remission",
+  "full_name": "Remission of Duties and Taxes on Exported Products",
+  "name_hi": "DGFT RoDTEP निर्यात कर वापसी योजना",
+  "category": "exports",
+  "ministry": "Directorate General of Foreign Trade (DGFT)",
+  "ministry_hi": "विदेश व्यापार महानिदेशालय (DGFT)",
+  "level": "central",
+  "state": "ALL",
+  "track": "startup",
+  "provider_type": "government",
+  "sectors": [
+    "exports",
+    "manufacturing",
+    "textiles",
+    "food_processing",
+    "renewable_energy"
+  ],
+  "income_tier_tags": [
+    "12L",
+    "35L",
+    "1Cr"
+  ],
+  "official_pdf": null,
+  "benefit": {
+    "type": "subsidy",
+    "amount": 500000,
+    "amount_max": 10000000,
+    "frequency": "yearly",
+    "description": "Automatic duty-credit scrips (0.5%–4.3% of FOB value) refunding embedded taxes for Indian exporters",
+    "description_hi": "भारतीय निर्यातकों को FOB मूल्य पर 0.5%–4.3% तक ड्यूटी-क्रेडिट स्क्रिप रिफंड"
+  },
+  "eligibility": {
+    "hard_rules": [
+      {
+        "condition": "OR",
+        "rules": [
+          {
+            "field": "startup.sector",
+            "operator": "in",
+            "value": [
+              "exports",
+              "manufacturing",
+              "textiles",
+              "food_processing",
+              "renewable_energy"
+            ]
+          },
+          {
+            "field": "startup.sector",
+            "operator": "==",
+            "value": "all"
+          }
+        ]
+      },
+      {
+        "field": "startup.is_exporter",
+        "operator": "==",
+        "value": true
+      }
+    ],
+    "soft_rules": [],
+    "exclusions": []
+  },
+  "documents_required": [
+    {
+      "doc_type": "iec_code",
+      "mandatory": true,
+      "description": "Import-Export Code (IEC)",
+      "description_hi": "आयात-निर्यात कोड (IEC)"
+    },
+    {
+      "doc_type": "pan_card",
+      "mandatory": true,
+      "description": "PAN & GSTIN",
+      "description_hi": "पैन व GSTIN"
+    }
+  ],
+  "application": {
+    "portal": "https://www.dgft.gov.in",
+    "offline_office": "Regional DGFT Office / ICEGATE",
+    "offline_office_hi": "क्षेत्रीय DGFT कार्यालय / ICEGATE",
+    "process": "Claim RoDTEP on shipping bills via ICEGATE & generate e-scrips on dgft.gov.in",
+    "process_hi": "ICEGATE पर शिपिंग बिल में RoDTEP चुनें व dgft.gov.in पर ई-स्क्रिप प्राप्त करें",
+    "deadline": null
+  },
+  "stacks_with": [],
+  "conflicts_with": [],
+  "prerequisites": [],
+  "source_url": "https://www.dgft.gov.in",
+  "last_updated": "2026-12-05"
+}

@@ -1,0 +1,105 @@
+{
+  "scheme_id": "STARTUP-002",
+  "name": "Startup India Seed Fund (SISFS)",
+  "full_name": "Startup India Seed Fund Scheme",
+  "name_hi": "स्टार्टअप इंडिया सीड फंड योजना (SISFS)",
+  "category": "startup",
+  "ministry": "DPIIT, Ministry of Commerce & Industry",
+  "ministry_hi": "DPIIT, वाणिज्य एवं उद्योग मंत्रालय",
+  "level": "central",
+  "state": "ALL",
+  "track": "startup",
+  "provider_type": "government",
+  "sectors": [
+    "general",
+    "renewable_energy",
+    "electricity",
+    "ev_mobility",
+    "ai_deeptech",
+    "biotech_health",
+    "manufacturing",
+    "agritech",
+    "food_processing"
+  ],
+  "income_tier_tags": [
+    "5L",
+    "12L",
+    "35L"
+  ],
+  "official_pdf": null,
+  "benefit": {
+    "type": "grant",
+    "amount": 2000000,
+    "amount_max": 5000000,
+    "frequency": "one_time",
+    "description": "Up to Rs 20 lakh grant for proof of concept/prototype + up to Rs 50 lakh via convertible debentures/debt for commercialization",
+    "description_hi": "प्रोटोटाइप/PoC के लिए ₹20 लाख तक अनुदान + व्यावसायीकरण के लिए ₹50 लाख तक ऋण/डिबेंचर"
+  },
+  "eligibility": {
+    "hard_rules": [
+      {
+        "field": "startup.entity_type",
+        "operator": "in",
+        "value": [
+          "pvt_ltd",
+          "llp",
+          "partnership"
+        ]
+      },
+      {
+        "field": "startup.years_in_operation",
+        "operator": "<=",
+        "value": 2
+      },
+      {
+        "field": "startup.dpiit_registered",
+        "operator": "==",
+        "value": true
+      },
+      {
+        "field": "startup.annual_turnover",
+        "operator": "<=",
+        "value": 1000000000
+      }
+    ],
+    "soft_rules": [],
+    "exclusions": []
+  },
+  "documents_required": [
+    {
+      "doc_type": "dpiit_certificate",
+      "mandatory": true,
+      "description": "DPIIT Recognition Certificate",
+      "description_hi": "DPIIT मान्यता प्रमाणपत्र"
+    },
+    {
+      "doc_type": "incorporation_certificate",
+      "mandatory": true,
+      "description": "Certificate of Incorporation (<2 years old)",
+      "description_hi": "निगमन प्रमाणपत्र (2 वर्ष से कम)"
+    },
+    {
+      "doc_type": "pitch_deck",
+      "mandatory": true,
+      "description": "Pitch Deck & Prototype Plan",
+      "description_hi": "पिच डेक व प्रोटोटाइप योजना"
+    }
+  ],
+  "application": {
+    "portal": "https://seedfund.startupindia.gov.in",
+    "offline_office": "Selected DPIIT Incubators",
+    "offline_office_hi": "चयनित DPIIT इनक्यूबेटर",
+    "process": "Apply via seedfund.startupindia.gov.in and select up to 3 incubators",
+    "process_hi": "seedfund.startupindia.gov.in पर आवेदन करें और अधिकतम 3 इनक्यूबेटर चुनें",
+    "deadline": null
+  },
+  "stacks_with": [
+    "STARTUP-001",
+    "STARTUP-005",
+    "ENERGY-001"
+  ],
+  "conflicts_with": [],
+  "prerequisites": [],
+  "source_url": "https://seedfund.startupindia.gov.in",
+  "last_updated": "2026-12-05"
+}

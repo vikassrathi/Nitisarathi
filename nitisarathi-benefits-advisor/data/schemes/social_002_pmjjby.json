@@ -68,5 +68,10 @@
   "prerequisites": [],
   "source_url": "https://www.myscheme.gov.in/schemes/pmjjby",
   "last_updated": "2026-04-02",
-  "ministry_hi": "वित्त मंत्रालय"
+  "ministry_hi": "वित्त मंत्रालय",
+  "track": "family",
+  "provider_type": "government",
+  "sectors": [],
+  "state": "ALL",
+  "official_pdf": "pmjjby_form.pdf"
 }

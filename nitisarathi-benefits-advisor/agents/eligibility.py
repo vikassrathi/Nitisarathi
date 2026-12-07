@@ -10,12 +10,12 @@ import os
 from collections import Counter
 from typing import Any, Dict, List, Optional
 
-from agents.contracts import AgentResponse, AgentStatus
+from agents.contracts import AgentResponse
 from agents.eligibility_engine import (
     SchemeEvaluationResult,
     evaluate_scheme_eligibility,
 )
-from agents.reasons import scheme_reasons
+from agents.reasons import approval_conditions, scheme_reasons
 from agents.prompts.eligibility import (
     ELIGIBILITY_SYSTEM_PROMPT,
     build_eligibility_reasoning_prompt,
@@ -29,6 +29,9 @@ STEPS_HI = {
     "income": "परिवार की सालाना आय {amount} तक पहुँचने पर आप पात्र हो सकते हैं",
     "land": "तहसील कार्यालय में ज़मीन का रिकॉर्ड (नामांतरण / खतौनी) अपने नाम पर करवाएँ",
     "bank": "बैंक खाता खुलवाएँ (प्रधानमंत्री जन धन: शून्य बैलेंस, किसी भी बैंक या बैंक मित्र पर)",
+    "dpiit": "startupindia.gov.in पर निःशुल्क DPIIT स्टार्टअप मान्यता प्राप्त करें",
+    "udyam": "udyamregistration.gov.in पर निःशुल्क उद्यम (Udyam) MSME पंजीकरण कराएँ",
+    "entity": "इस योजना के लिए कंपनी को Pvt Ltd / LLP के रूप में पंजीकृत करें",
 }
 
 
@@ -43,6 +46,12 @@ def _practical_step_hi(rule: Any) -> Optional[str]:
         return STEPS_HI["land"]
     if field == "household.has_bank_account" and value is True:
         return STEPS_HI["bank"]
+    if field == "startup.dpiit_registered" and value is True:
+        return STEPS_HI["dpiit"]
+    if field == "startup.udyam_registered" and value is True:
+        return STEPS_HI["udyam"]
+    if field == "startup.entity_type":
+        return STEPS_HI["entity"]
     return None
 
 
@@ -60,6 +69,12 @@ def _practical_step(rule: Any) -> Optional[str]:
         return "Get your land record (mutation / khatauni) in your own name at the Tehsil office"
     if field == "household.has_bank_account" and value is True:
         return "Open a bank account (PM Jan Dhan: zero balance, at any bank or Bank Mitra)"
+    if field == "startup.dpiit_registered" and value is True:
+        return "Register for free DPIIT Startup recognition on startupindia.gov.in"
+    if field == "startup.udyam_registered" and value is True:
+        return "Register for free Udyam MSME certificate on udyamregistration.gov.in"
+    if field == "startup.entity_type":
+        return "Incorporate your venture as a Private Limited / LLP entity"
     return None  # income limits, age, caste, family situation, location: nothing honest to suggest
 
 
@@ -167,6 +182,10 @@ class EligibilityAgent:
                     "ministry": scheme.get("ministry", "") if scheme else "",
                     "ministry_hi": scheme.get("ministry_hi", "") if scheme else "",
                     "category": scheme.get("category", "") if scheme else "",
+                    "track": scheme.get("track", "family") if scheme else "family",
+                    "provider_type": scheme.get("provider_type", "government") if scheme else "government",
+                    "sectors": scheme.get("sectors", []) if scheme else [],
+                    "official_pdf": scheme.get("official_pdf") if scheme else None,
                     "priority_rank": scheme.get("priority_rank", 50) if scheme else 50,
                     "exclusive_category": scheme.get("exclusive_category") if scheme else None,
                     "eligibility_score": round(result.eligibility_score, 2),
@@ -176,6 +195,9 @@ class EligibilityAgent:
                     "benefit_amount": benefit_amount,
                     "benefit_frequency": benefit.get("frequency", ""),
                     "benefit_type": benefit.get("type", ""),
+                    "benefit_description": benefit.get("description", ""),
+                    "benefit_description_hi": benefit.get("description_hi", ""),
+                    "source_url": scheme.get("source_url", "") if scheme else "",
                     "documents_required": docs,
                     "benefit": benefit,  # Full benefit info for LLM prompt
                     "application": application,  # Application details for next steps
@@ -202,9 +224,13 @@ class EligibilityAgent:
                     for s in eligible_schemes:
                         original = self._find_scheme(candidate_schemes, s["scheme_id"]) or {}
                         s["reasons"] = scheme_reasons(original, profile, s.get("qualifying_members"), language)
+                        s["approval_conditions"] = approval_conditions(original, language)
                         reasoning_map[s["scheme_id"]] = "; ".join(s["reasons"])
-                # Update eligible schemes with reasoning
+                # Update eligible schemes with reasoning & approval conditions
                 for scheme in eligible_schemes:
+                    if "approval_conditions" not in scheme:
+                        original = self._find_scheme(candidate_schemes, scheme["scheme_id"]) or {}
+                        scheme["approval_conditions"] = approval_conditions(original, language)
                     scheme["reasoning"] = reasoning_map.get(
                         scheme["scheme_id"], ""
                     )
@@ -495,7 +521,7 @@ class EligibilityAgent:
             "scheme_name": scheme_name,
             "full_name": scheme.get("full_name"),
             "near_miss_score": round(near_miss_score, 2),
-            "failed_rules": failed_rules,
+            "failed_rules": evaluation.failed_hard_rules,
             "how_to_qualify": meaningful_steps,
             "required_documents": required_documents,
             "visit_office": (application.get("offline_office_hi") if getattr(self, "_language", "en") == "hi" else None)

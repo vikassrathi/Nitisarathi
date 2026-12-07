@@ -1,0 +1,104 @@
+{
+  "scheme_id": "ENERGY-006",
+  "name": "PLI ACC Battery Storage",
+  "full_name": "National Programme on Advanced Chemistry Cell (ACC) Battery Storage",
+  "name_hi": "उन्नत बैटरी स्टोरेज (ACC) PLI योजना",
+  "category": "renewable_energy",
+  "ministry": "Ministry of Heavy Industries",
+  "ministry_hi": "भारी उद्योग मंत्रालय",
+  "level": "central",
+  "state": "ALL",
+  "track": "startup",
+  "provider_type": "government",
+  "sectors": [
+    "renewable_energy",
+    "electricity",
+    "ev_mobility",
+    "manufacturing"
+  ],
+  "income_tier_tags": [
+    "35L",
+    "1Cr"
+  ],
+  "official_pdf": null,
+  "benefit": {
+    "type": "subsidy",
+    "amount": 10000000,
+    "amount_max": 100000000,
+    "frequency": "yearly",
+    "description": "PLI incentives for grid-scale energy storage & EV battery cell manufacturing in India",
+    "description_hi": "ग्रिड बैटरी स्टोरेज और EV बैटरी सेल निर्माण पर उत्पादन-आधारित प्रोत्साहन"
+  },
+  "eligibility": {
+    "hard_rules": [
+      {
+        "condition": "OR",
+        "rules": [
+          {
+            "field": "startup.sector",
+            "operator": "in",
+            "value": [
+              "renewable_energy",
+              "electricity",
+              "ev_mobility",
+              "manufacturing"
+            ]
+          },
+          {
+            "field": "startup.sector",
+            "operator": "==",
+            "value": "all"
+          }
+        ]
+      },
+      {
+        "field": "startup.entity_type",
+        "operator": "in",
+        "value": [
+          "pvt_ltd",
+          "llp"
+        ]
+      },
+      {
+        "field": "startup.annual_turnover",
+        "operator": ">=",
+        "value": 50000000
+      }
+    ],
+    "soft_rules": [],
+    "exclusions": []
+  },
+  "documents_required": [
+    {
+      "doc_type": "incorporation_certificate",
+      "mandatory": true,
+      "description": "Company Incorporation",
+      "description_hi": "कंपनी निगमन"
+    },
+    {
+      "doc_type": "project_report",
+      "mandatory": true,
+      "description": "GWh Capacity & Localization Plan",
+      "description_hi": "बैटरी निर्माण योजना"
+    }
+  ],
+  "application": {
+    "portal": "https://heavyindustries.gov.in",
+    "offline_office": "Ministry of Heavy Industries",
+    "offline_office_hi": "भारी उद्योग मंत्रालय",
+    "process": "Apply under MHI ACC Battery Storage RFP windows",
+    "process_hi": "भारी उद्योग मंत्रालय के ACC पोर्टल पर आवेदन करें",
+    "deadline": null
+  },
+  "stacks_with": [],
+  "conflicts_with": [],
+  "prerequisites": [],
+  "source_url": "https://heavyindustries.gov.in",
+  "last_updated": "2026-12-05",
+  "conditions": [
+    "Large-scale manufacturing PLI tender (>= GWh / MW capacity & net-worth commitments required; small startups ineligible)"
+  ],
+  "conditions_hi": [
+    "बड़े पैमाने की PLI विनिर्माण निविदा (उच्च पूंजी निवेश और MW/GWh उत्पादन क्षमता शर्तें लागू)"
+  ]
+}

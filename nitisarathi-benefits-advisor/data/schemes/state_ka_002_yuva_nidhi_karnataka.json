@@ -1,0 +1,76 @@
+{
+  "scheme_id": "STATE-KA-002",
+  "name": "Yuva Nidhi (Karnataka)",
+  "full_name": "Yuva Nidhi Unemployment Assistance (Karnataka)",
+  "name_hi": "युवा निधि बेरोज़गारी सहायता (कर्नाटक - ₹3,000/माह)",
+  "category": "employment",
+  "ministry": "Skill Development Dept, Karnataka",
+  "ministry_hi": "कौशल विकास विभाग, कर्नाटक",
+  "level": "state",
+  "state": "Karnataka",
+  "track": "family",
+  "provider_type": "government",
+  "sectors": [],
+  "income_tier_tags": [],
+  "official_pdf": null,
+  "benefit": {
+    "type": "recurring_cash",
+    "amount": 36000,
+    "frequency": "yearly",
+    "description": "Rs 3,000/mo for unemployed graduates (Rs 1,500/mo for diploma holders) up to 2 years in Karnataka",
+    "description_hi": "कर्नाटक के बेरोज़गार स्नातकों को ₹3,000/माह (डिप्लोमा ₹1,500/माह) 2 वर्ष तक"
+  },
+  "eligibility": {
+    "hard_rules": [
+      {
+        "field": "location.state",
+        "operator": "==",
+        "value": "Karnataka"
+      },
+      {
+        "field": "member.occupation",
+        "operator": "==",
+        "value": "unemployed"
+      },
+      {
+        "field": "member.age",
+        "operator": ">=",
+        "value": 18
+      },
+      {
+        "field": "member.age",
+        "operator": "<=",
+        "value": 30
+      }
+    ],
+    "soft_rules": [],
+    "exclusions": []
+  },
+  "documents_required": [
+    {
+      "doc_type": "aadhaar",
+      "mandatory": true,
+      "description": "Aadhaar & Domicile",
+      "description_hi": "आधार व निवास प्रमाण"
+    },
+    {
+      "doc_type": "education_certificate",
+      "mandatory": true,
+      "description": "Degree / Diploma Marksheet",
+      "description_hi": "डिग्री / डिप्लोमा प्रमाणपत्र"
+    }
+  ],
+  "application": {
+    "portal": "https://sevasindhugs.karnataka.gov.in",
+    "offline_office": "Seva Sindhu / Karnataka One",
+    "offline_office_hi": "सेवा सिंधु केंद्र",
+    "process": "Apply on sevasindhugs.karnataka.gov.in with degree/diploma proof",
+    "process_hi": "sevasindhugs.karnataka.gov.in पर डिग्री/डिप्लोमा प्रमाण के साथ आवेदन करें",
+    "deadline": null
+  },
+  "stacks_with": [],
+  "conflicts_with": [],
+  "prerequisites": [],
+  "source_url": "https://sevasindhugs.karnataka.gov.in",
+  "last_updated": "2026-12-05"
+}

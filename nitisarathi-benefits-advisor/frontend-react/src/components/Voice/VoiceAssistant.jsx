@@ -1,7 +1,8 @@
 import { useState, useEffect, useRef, forwardRef, useImperativeHandle } from 'react'
-import { Mic, Square, Loader2, Volume2, VolumeX } from 'lucide-react'
-import { assistantTurn } from '../../services/api'
+import { Mic, Square, Loader2, Volume2, VolumeX, Upload } from 'lucide-react'
+import { assistantTurn, uploadDocument } from '../../services/api'
 import { detectEngine, listenOnce, speak, stopSpeaking } from '../../services/voice'
+import { formatRupeesShort } from '../../utils/format'
 
 const T = {
   en: {
@@ -9,14 +10,16 @@ const T = {
     speaking: 'Speaking… tap the mic to interrupt', idle: 'Tap the mic to answer', youCanSay: 'You can say',
     heard: 'You said', notHeard: "I didn't hear anything. Tap the mic and try again.", micDenied: 'Microphone access is blocked. Allow it in the browser and try again.',
     tapToStop: 'Tap ■ when you finish speaking', done: 'All done! See your application forms.',
-    voiceOn: 'Voice replies on', voiceOff: 'Voice replies off', error: 'Something went wrong. Tap the mic to try again.'
+    voiceOn: 'Voice replies on', voiceOff: 'Voice replies off', error: 'Something went wrong. Tap the mic to try again.',
+    uploadDoc: 'Upload certificate / ID', uploading: 'Reading document…', uploadedOk: (doc) => `Read ${doc} & pre-filled form`
   },
   hi: {
     tapToStart: 'माइक दबाइए और बोलना शुरू कीजिए', listening: 'सुन रहे हैं… अब बोलिए', thinking: 'समझ रहे हैं…',
     speaking: 'बोल रहे हैं… बीच में बोलने के लिए माइक दबाएँ', idle: 'जवाब देने के लिए माइक दबाइए', youCanSay: 'आप ऐसे बोल सकते हैं',
     heard: 'आपने कहा', notHeard: 'कुछ सुनाई नहीं दिया। माइक दबाकर फिर से बोलिए।', micDenied: 'माइक की अनुमति बंद है। ब्राउज़र में अनुमति देकर फिर कोशिश करें।',
     tapToStop: 'बोलना ख़त्म हो जाए तो ■ दबाइए', done: 'हो गया! अपने आवेदन फ़ॉर्म देखिए।',
-    voiceOn: 'आवाज़ में जवाब चालू', voiceOff: 'आवाज़ में जवाब बंद', error: 'कुछ गड़बड़ हुई। माइक दबाकर फिर कोशिश करें।'
+    voiceOn: 'आवाज़ में जवाब चालू', voiceOff: 'आवाज़ में जवाब बंद', error: 'कुछ गड़बड़ हुई। माइक दबाकर फिर कोशिश करें।',
+    uploadDoc: 'प्रमाणपत्र / दस्तावेज़ अपलोड करें', uploading: 'दस्तावेज़ पढ़ा जा रहा है…', uploadedOk: (doc) => `${doc} पढ़कर फ़ॉर्म भर दिया गया`
   }
 }
 
@@ -35,9 +38,14 @@ const VoiceAssistant = forwardRef(function VoiceAssistant(
   const [history, setHistory] = useState([])
   const [notice, setNotice] = useState('')
   const [complete, setComplete] = useState(false)
+  const [summary, setSummary] = useState(null)
   const [voiceOn, setVoiceOn] = useState(true)
   const [manualStop, setManualStop] = useState(false)
+  const [uploadingDoc, setUploadingDoc] = useState(false)
+  const [docBanner, setDocBanner] = useState('')
   const pendingRef = useRef(null)
+  const fileInputRef = useRef(null)
+  const trackRef = useRef('family')
 
   const sessionKey = useRef(`web-${Date.now()}-${Math.random().toString(36).slice(2, 8)}`)
   const engineRef = useRef(null)
@@ -46,13 +54,17 @@ const VoiceAssistant = forwardRef(function VoiceAssistant(
   const activeRef = useRef(true) // false after unmount / demo
   const voiceOnRef = useRef(true)
   const completeRef = useRef(false)
+  const demoRunIdRef = useRef(0)
 
   useEffect(() => { voiceOnRef.current = voiceOn }, [voiceOn])
   useEffect(() => { onBusyChange?.(phase === 'thinking' || phase === 'listening') }, [phase])
-  useEffect(() => () => {
-    activeRef.current = false
-    listenerRef.current?.cancel()
-    stopSpeaking()
+  useEffect(() => {
+    activeRef.current = true
+    return () => {
+      activeRef.current = false
+      listenerRef.current?.cancel()
+      stopSpeaking()
+    }
   }, [])
 
   const engine = async () => {
@@ -66,10 +78,14 @@ const VoiceAssistant = forwardRef(function VoiceAssistant(
     setReply(data.reply)
     setHints(data.hints || [])
     pendingRef.current = data.pending_field
-    if (data.profile) onProfile?.(data.profile)
+    if (data.profile) {
+      if (data.profile.track) trackRef.current = data.profile.track
+      onProfile?.(data.profile)
+    }
     if (data.complete) {
       completeRef.current = true
       setComplete(true)
+      setSummary(data.result || null)
       onComplete?.(data.session_id, data.result)
     }
   }
@@ -112,8 +128,8 @@ const VoiceAssistant = forwardRef(function VoiceAssistant(
       listenerRef.current = await listenOnce({
         engine: kind,
         language,
-        // Describing people takes longer: allow longer pauses before the answer ends
-        pauseMs: ['other_members', 'name', 'special_situations'].includes(pendingRef.current) || /^(names|details):/.test(pendingRef.current || '') ? 2500 : 1600,
+        // Give comfortable time to speak multi-word answers (city + state, startup info, family)
+        pauseMs: ['state', 'district', 'sector', 'entity_type', 'registrations', 'founder_profile', 'other_members', 'name', 'special_situations'].includes(pendingRef.current) || /^(names|details):/.test(pendingRef.current || '') ? 3800 : 2800,
         onPartial: setPartial,
         onFinal: (text, audioBase64) => {
           listenerRef.current = null
@@ -126,6 +142,11 @@ const VoiceAssistant = forwardRef(function VoiceAssistant(
           }
         },
         onError: (err) => {
+          if (err?.message?.startsWith('browser-stt-')) {
+            engineRef.current = null
+            listen()
+            return
+          }
           setNotice(err.message === 'mic-denied' ? t.micDenied : t.error)
           setPhase('idle')
         }
@@ -159,29 +180,77 @@ const VoiceAssistant = forwardRef(function VoiceAssistant(
       listenerRef.current?.stop() // finish this answer now
       return
     }
-    if (phase === 'speaking') stopSpeaking() // barge in
+    if (phase === 'speaking') {
+      stopSpeaking() // barge in: speakThenListen() resumes directly into listen()
+      return
+    }
     if (!startedRef.current) begin()
     else listen()
   }
 
   useImperativeHandle(ref, () => ({
-    // Play a demo family through the real pipeline (text in, no listening)
+    // Play a demo family/startup cleanly to completion and speak the final summary when Voice is on
     async runDemo(family) {
+      const runId = ++demoRunIdRef.current
       listenerRef.current?.cancel()
       stopSpeaking()
-      const lines = (llmEnabled && family.spoken?.[language]) || family.answers
-      startedRef.current = true
-      setPhase('thinking')
-      let data = await assistantTurn({ sessionKey: sessionKey.current, language, start: true, voiceReply: false })
-      applyTurn(data)
-      for (const line of lines) {
-        if (!activeRef.current || completeRef.current) break
-        setPhase('thinking')
-        data = await assistantTurn({ sessionKey: sessionKey.current, language, text: line, voiceReply: false })
-        applyTurn(data, line)
-        await new Promise((r) => setTimeout(r, 350))
+      // Always start demos on a fresh session key so prior chats/uploads never interfere,
+      // and use deterministic turn answers that succeed both with and without cloud LLM access.
+      sessionKey.current = `web-${Date.now()}-${Math.random().toString(36).slice(2, 8)}`
+      const lines = family.answers || family.spoken?.[language] || []
+      const safetyReplies = {
+        review: 'no, check now',
+        other_members: 'no more',
+        special_situations: 'none',
+        has_bank_account: 'yes',
+        ration_card_type: 'APL',
+        land_acres: '0',
+        education: 'graduate',
       }
-      setPhase('idle')
+      startedRef.current = true
+      completeRef.current = false
+      setComplete(false)
+      setSummary(null)
+      setHistory([])
+      setNotice('')
+      setDocBanner('')
+      setPartial('')
+      setPhase('thinking')
+      let data = await assistantTurn({
+        sessionKey: sessionKey.current, language, start: true, voiceReply: false,
+        track: family.track || 'family'
+      })
+      if (!activeRef.current || demoRunIdRef.current !== runId) return
+      applyTurn(data)
+      await new Promise((r) => setTimeout(r, 150))
+      for (const line of lines) {
+        if (!activeRef.current || demoRunIdRef.current !== runId || completeRef.current) break
+        setPhase('thinking')
+        data = await assistantTurn({
+          sessionKey: sessionKey.current, language, text: line, voiceReply: voiceOnRef.current
+        })
+        if (!activeRef.current || demoRunIdRef.current !== runId) return
+        applyTurn(data, line)
+        if (data.complete) break
+        await new Promise((r) => setTimeout(r, 220))
+      }
+      // Safety net in case a live LLM understanding turn asks a follow-up confirmation
+      for (let extra = 0; !completeRef.current && extra < 3 && data?.pending_field; extra++) {
+        if (!activeRef.current || demoRunIdRef.current !== runId) return
+        const fallback = safetyReplies[data.pending_field] || 'no more'
+        setPhase('thinking')
+        data = await assistantTurn({
+          sessionKey: sessionKey.current, language, text: fallback, voiceReply: voiceOnRef.current
+        })
+        if (!activeRef.current || demoRunIdRef.current !== runId) return
+        applyTurn(data, fallback)
+        if (!data.complete) await new Promise((r) => setTimeout(r, 180))
+      }
+      if (data?.complete && voiceOnRef.current && activeRef.current && demoRunIdRef.current === runId) {
+        setPhase('speaking')
+        await speak({ audioBase64: data.audio_base64, text: data.reply, language })
+      }
+      if (demoRunIdRef.current === runId) setPhase('idle')
     }
   }))
 
@@ -202,16 +271,38 @@ const VoiceAssistant = forwardRef(function VoiceAssistant(
 
   return (
     <div className="flex flex-col items-center text-center">
-      {/* Current question */}
-      <div className="w-full max-w-2xl min-h-[120px] flex flex-col justify-end mb-6">
-        {rest.length > 0 && (
-          history.some((m) => m.role === 'user')
-            ? <p className="text-sm text-success mb-2">✓ {ack}</p>
-            : <p className="text-sm text-text-muted mb-2">{ack}</p>
+      {/* Current question or clean completion confirmation */}
+      <div className="w-full max-w-2xl min-h-[96px] flex flex-col justify-end mb-5">
+        {complete ? (
+          <div className="text-center py-2">
+            <p className="text-xl sm:text-2xl font-bold text-text-dark">
+              {summary?.schemes != null
+                ? (language === 'hi' ? `आप ${summary.schemes} योजनाओं के लिए पात्र हैं` : `You are eligible for ${summary.schemes} schemes`)
+                : (ack || '').replace(/[:：]\s*$/, '')}
+            </p>
+            {summary && (summary.total_package > 0 || summary.direct_total > 0 || summary.estimated_lifetime_benefit > 0) && (
+              <p className="text-sm sm:text-base font-semibold text-primary-orange mt-1">
+                {[
+                  summary.total_package > 0 ? `${language === 'hi' ? 'कुल पात्र पैकेज' : 'Total eligible package'}: ₹${formatRupeesShort(summary.total_package)}` : null,
+                  summary.direct_total > 0 ? `${language === 'hi' ? 'सीधा लाभ' : 'Direct benefit'}: ₹${formatRupeesShort(summary.direct_total)}` : null,
+                  summary.estimated_lifetime_benefit > 0 ? `${language === 'hi' ? 'आजीवन लाभ' : 'Est. lifetime'}: ₹${formatRupeesShort(summary.estimated_lifetime_benefit)}` : null,
+                ].filter(Boolean).join(' · ')}
+              </p>
+            )}
+            <p className="text-sm text-success mt-1">{t.done}</p>
+          </div>
+        ) : (
+          <>
+            {rest.length > 0 && (
+              history.some((m) => m.role === 'user')
+                ? <p className="text-sm text-success mb-2">✓ {ack}</p>
+                : <p className="text-sm text-text-muted mb-2">{ack}</p>
+            )}
+            <p className="text-xl sm:text-2xl font-semibold text-text-dark leading-snug whitespace-pre-line">
+              {question.replace(/[*_]/g, '') || t.tapToStart}
+            </p>
+          </>
         )}
-        <p className="text-xl sm:text-2xl font-semibold text-text-dark leading-snug whitespace-pre-line">
-          {question.replace(/[*_]/g, '') || t.tapToStart}
-        </p>
       </div>
 
       {/* Mic orb */}
@@ -253,12 +344,49 @@ const VoiceAssistant = forwardRef(function VoiceAssistant(
         </div>
       )}
 
-      <button
-        onClick={() => { setVoiceOn(!voiceOn); if (voiceOn) stopSpeaking() }}
-        className="mt-6 inline-flex items-center gap-1.5 text-xs text-text-muted hover:text-text-dark"
-      >
-        {voiceOn ? <Volume2 size={14} /> : <VolumeX size={14} />} {voiceOn ? t.voiceOn : t.voiceOff}
-      </button>
+      <div className="mt-6 flex flex-wrap items-center justify-center gap-4">
+        <button
+          onClick={() => { setVoiceOn(!voiceOn); if (voiceOn) stopSpeaking() }}
+          className="inline-flex items-center gap-1.5 text-xs text-text-muted hover:text-text-dark"
+        >
+          {voiceOn ? <Volume2 size={14} /> : <VolumeX size={14} />} {voiceOn ? t.voiceOn : t.voiceOff}
+        </button>
+        <input
+          ref={fileInputRef}
+          type="file"
+          accept=".pdf,image/*"
+          className="hidden"
+          onChange={async (e) => {
+            const file = e.target.files?.[0]
+            e.target.value = ''
+            if (!file) return
+            setUploadingDoc(true)
+            setDocBanner('')
+            setNotice('')
+            try {
+              const res = await uploadDocument({ file, sessionKey: sessionKey.current, track: trackRef.current })
+              if (res.profile) onProfile?.(res.profile)
+              const niceDoc = (res.doc_type || 'document').replace(/_/g, ' ')
+              const prefilledCount = (res.prefilled_fields || []).length
+              setDocBanner(`${t.uploadedOk(niceDoc)}${prefilledCount ? ` (${prefilledCount})` : ''}`)
+            } catch {
+              setNotice(t.error)
+            } finally {
+              setUploadingDoc(false)
+            }
+          }}
+        />
+        <button
+          type="button"
+          disabled={uploadingDoc || complete}
+          onClick={() => fileInputRef.current?.click()}
+          className="inline-flex items-center gap-1.5 rounded-full border border-border-light bg-white px-3 py-1 text-xs font-medium text-text-dark hover:border-primary-orange disabled:opacity-50"
+        >
+          {uploadingDoc ? <Loader2 size={13} className="animate-spin" /> : <Upload size={13} />}
+          {uploadingDoc ? t.uploading : t.uploadDoc}
+        </button>
+      </div>
+      {docBanner && <p className="mt-2 text-xs font-medium text-success">✓ {docBanner}</p>}
 
       {/* Conversation so far */}
       {history.length > 1 && (

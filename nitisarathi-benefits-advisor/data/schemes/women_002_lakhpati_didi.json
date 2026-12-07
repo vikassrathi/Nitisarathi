@@ -12,7 +12,8 @@
     "amount_max": 500000,
     "frequency": "one_time",
     "description": "Interest-free loan Rs 1-5 lakh + skill training for SHG women",
-    "description_hi": "स्व-सहायता समूह की महिलाओं को 1 से 5 लाख रुपये तक बिना ब्याज का ऋण और कौशल प्रशिक्षण"
+    "description_hi": "स्व-सहायता समूह की महिलाओं को 1 से 5 लाख रुपये तक बिना ब्याज का ऋण और कौशल प्रशिक्षण",
+    "amount": 100000
   },
   "eligibility": {
     "hard_rules": [
@@ -90,5 +91,9 @@
   "prerequisites": [],
   "source_url": "https://www.myscheme.gov.in/schemes/lakhpati-didi",
   "last_updated": "2026-02-26",
-  "ministry_hi": "ग्रामीण विकास मंत्रालय"
+  "ministry_hi": "ग्रामीण विकास मंत्रालय",
+  "track": "family",
+  "provider_type": "government",
+  "sectors": [],
+  "state": "ALL"
 }

@@ -6,4 +6,6 @@ scripts
 **/*.pyc
 *.md
 *.pdf
+!data/forms/**/*.pdf
+!data/forms/official/*.pdf
 .env

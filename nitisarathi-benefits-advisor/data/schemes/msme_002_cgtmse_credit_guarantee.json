@@ -1,0 +1,87 @@
+{
+  "scheme_id": "MSME-002",
+  "name": "CGTMSE Credit Guarantee",
+  "full_name": "Credit Guarantee Fund Trust for Micro and Small Enterprises",
+  "name_hi": "CGTMSE बिना गारंटी MSME ऋण गारंटी (₹10 करोड़ तक)",
+  "category": "msme",
+  "ministry": "Ministry of MSME & SIDBI",
+  "ministry_hi": "MSME मंत्रालय और SIDBI",
+  "level": "central",
+  "state": "ALL",
+  "track": "startup",
+  "provider_type": "government",
+  "sectors": [
+    "general",
+    "renewable_energy",
+    "electricity",
+    "ev_mobility",
+    "manufacturing",
+    "agritech",
+    "food_processing",
+    "textiles",
+    "exports"
+  ],
+  "income_tier_tags": [
+    "12L",
+    "35L",
+    "1Cr"
+  ],
+  "official_pdf": null,
+  "benefit": {
+    "type": "loan",
+    "amount": 5000000,
+    "amount_max": 100000000,
+    "frequency": "one_time",
+    "description": "Collateral-free term loans & working capital up to Rs 10 crore for Micro & Small Enterprises (up to 85% guarantee cover)",
+    "description_hi": "सूक्ष्म व लघु उद्यमों को बिना गारंटी ₹10 करोड़ तक का व्यवसाय ऋण (85% तक गारंटी कवर)"
+  },
+  "eligibility": {
+    "hard_rules": [
+      {
+        "field": "startup.udyam_registered",
+        "operator": "==",
+        "value": true
+      },
+      {
+        "field": "startup.annual_turnover",
+        "operator": "<=",
+        "value": 1000000000
+      }
+    ],
+    "soft_rules": [],
+    "exclusions": []
+  },
+  "documents_required": [
+    {
+      "doc_type": "udyam_certificate",
+      "mandatory": true,
+      "description": "Udyam Registration Certificate",
+      "description_hi": "उद्यम पंजीकरण प्रमाणपत्र"
+    },
+    {
+      "doc_type": "project_report",
+      "mandatory": true,
+      "description": "Project Report / Working Capital Assessment",
+      "description_hi": "परियोजना रिपोर्ट"
+    },
+    {
+      "doc_type": "pan_card",
+      "mandatory": true,
+      "description": "PAN & KYC Documents",
+      "description_hi": "पैन व केवाईसी"
+    }
+  ],
+  "application": {
+    "portal": "https://www.jansamarth.in",
+    "offline_office": "Any Scheduled Commercial Bank / SIDBI",
+    "offline_office_hi": "कोई भी वाणिज्यिक बैंक / SIDBI",
+    "process": "Apply online on jansamarth.in (Business Activity Loan) or bank branch with Udyam certificate",
+    "process_hi": "jansamarth.in या बैंक शाखा में उद्यम प्रमाणपत्र के साथ आवेदन करें",
+    "deadline": null
+  },
+  "stacks_with": [],
+  "conflicts_with": [],
+  "prerequisites": [],
+  "source_url": "https://www.jansamarth.in",
+  "last_updated": "2026-12-05"
+}

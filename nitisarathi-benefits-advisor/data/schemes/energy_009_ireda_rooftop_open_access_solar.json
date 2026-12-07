@@ -1,0 +1,90 @@
+{
+  "scheme_id": "ENERGY-009",
+  "name": "IREDA Rooftop & Open Access Solar",
+  "full_name": "IREDA C&I Rooftop Solar & Open Access Financing",
+  "name_hi": "IREDA कमर्शियल/इंडस्ट्रियल सोलर प्रोजेक्ट फाइनेंसिंग",
+  "category": "renewable_energy",
+  "ministry": "IREDA / MNRE",
+  "ministry_hi": "IREDA / MNRE",
+  "level": "central",
+  "state": "ALL",
+  "track": "startup",
+  "provider_type": "government",
+  "sectors": [
+    "renewable_energy",
+    "electricity"
+  ],
+  "income_tier_tags": [
+    "35L",
+    "1Cr"
+  ],
+  "official_pdf": null,
+  "benefit": {
+    "type": "loan",
+    "amount": 2500000,
+    "amount_max": 100000000,
+    "frequency": "one_time",
+    "description": "Dedicated debt financing for Commercial & Industrial (C&I) rooftop solar & captive/open-access renewable electricity projects",
+    "description_hi": "कमर्शियल व इंडस्ट्रियल सोलर रूफटॉप तथा ओपन-एक्सेस बिजली परियोजनाओं के लिए ऋण"
+  },
+  "eligibility": {
+    "hard_rules": [
+      {
+        "condition": "OR",
+        "rules": [
+          {
+            "field": "startup.sector",
+            "operator": "in",
+            "value": [
+              "renewable_energy",
+              "electricity"
+            ]
+          },
+          {
+            "field": "startup.sector",
+            "operator": "==",
+            "value": "all"
+          }
+        ]
+      },
+      {
+        "field": "startup.entity_type",
+        "operator": "in",
+        "value": [
+          "pvt_ltd",
+          "llp",
+          "partnership"
+        ]
+      }
+    ],
+    "soft_rules": [],
+    "exclusions": []
+  },
+  "documents_required": [
+    {
+      "doc_type": "project_report",
+      "mandatory": true,
+      "description": "Solar PPA / Captive Consumption DPR",
+      "description_hi": "सोलर PPA व DPR"
+    },
+    {
+      "doc_type": "itr",
+      "mandatory": true,
+      "description": "Financial Statements",
+      "description_hi": "वित्तीय विवरण"
+    }
+  ],
+  "application": {
+    "portal": "https://www.ireda.in",
+    "offline_office": "IREDA",
+    "offline_office_hi": "IREDA",
+    "process": "Apply through IREDA online financing portal",
+    "process_hi": "IREDA ऑनलाइन फाइनेंसिंग पोर्टल पर आवेदन करें",
+    "deadline": null
+  },
+  "stacks_with": [],
+  "conflicts_with": [],
+  "prerequisites": [],
+  "source_url": "https://www.ireda.in",
+  "last_updated": "2026-12-05"
+}

@@ -1,0 +1,72 @@
+{
+  "scheme_id": "SPEC-005",
+  "name": "Fishermen KCC & PMMSY Welfare",
+  "full_name": "Kisan Credit Card for Fisheries & PMMSY Group Accident Welfare",
+  "name_hi": "मछुआरा किसान क्रेडिट कार्ड (KCC) एवं पीएम मत्स्य संपदा कल्याण",
+  "category": "social_security",
+  "ministry": "Department of Fisheries (Ministry of Fisheries, Animal Husbandry & Dairying)",
+  "ministry_hi": "मत्स्य पालन विभाग",
+  "level": "central",
+  "state": "ALL",
+  "track": "family",
+  "provider_type": "government",
+  "benefit": {
+    "type": "loan",
+    "amount": 200000,
+    "frequency": "as_needed",
+    "description": "Collateral-free KCC working-capital credit up to Rs 2 lakh (with interest subvention) plus PMMSY Rs 5 lakh accidental insurance and ban-period livelihood relief",
+    "description_hi": "पंजीकृत मछुआरों को बिना गारंटी रु 2 लाख तक कार्यशील पूंजी KCC ऋण (ब्याज छूट सहित) + रु 5 लाख दुर्घटना बीमा और मत्स्य प्रतिबंध अवधि सहायता"
+  },
+  "eligibility": {
+    "hard_rules": [
+      {
+        "field": "member.age",
+        "operator": ">=",
+        "value": 18
+      },
+      {
+        "field": "member.occupation",
+        "operator": "in",
+        "value": ["fisherman"]
+      }
+    ],
+    "soft_rules": [],
+    "exclusions": ["bank_defaulter"]
+  },
+  "conditions": [
+    "Rs 2 lakh is a working-capital bank loan (not a free cash grant) with 2% interest subvention + 3% prompt repayment incentive",
+    "Applicant must hold active Fishermen Identity Card / Marine or Inland Fishery Society registration",
+    "PMMSY Group Accident Insurance (Rs 5 lakh) and lean/ban-period relief apply separately through State Fisheries Dept"
+  ],
+  "conditions_hi": [
+    "रु 2 लाख एक कार्यशील पूंजी बैंक ऋण है (मुफ्त नकद अनुदान नहीं) जिस पर समय पर भुगतान करने पर ब्याज में छूट मिलती है",
+    "आवेदक के पास राज्य मत्स्य विभाग का सक्रिय मछुआरा पहचान पत्र या समिति पंजीकरण होना आवश्यक है",
+    "रु 5 लाख का दुर्घटना बीमा और मछली पकड़ने के प्रतिबंध अवधि की सहायता राज्य मत्स्य विभाग से अलग मिलती है"
+  ],
+  "documents_required": [
+    {
+      "doc_type": "aadhaar",
+      "mandatory": true,
+      "description": "Aadhaar Card & Registered Fisherman / Cooperative ID",
+      "description_hi": "आधार कार्ड और पंजीकृत मछुआरा / मत्स्य सहकारी पहचान पत्र"
+    },
+    {
+      "doc_type": "bank_account",
+      "mandatory": true,
+      "description": "Bank passbook & boat/pond lease or fishing licence",
+      "description_hi": "बैंक पासबुक और नाव/तालाब पट्टा या मत्स्य लाइसेंस"
+    }
+  ],
+  "application": {
+    "portal": "https://pmmsy.dof.gov.in",
+    "offline_office": "District Fisheries Office / Nearest Commercial or Cooperative Bank",
+    "offline_office_hi": "जिला मत्स्य पालन कार्यालय / नजदीकी बैंक शाखा",
+    "process": "Apply for Fisheries KCC at nearest bank via District Fisheries Officer verification; register on NFDB/PMMSY portal for insurance",
+    "process_hi": "जिला मत्स्य अधिकारी सत्यापन के साथ नजदीकी बैंक में मत्स्य KCC के लिए आवेदन करें"
+  },
+  "stacks_with": ["SOCIAL-004", "SOCIAL-005", "HEALTH-001"],
+  "conflicts_with": [],
+  "prerequisites": [],
+  "source_url": "https://dof.gov.in/pmmsy",
+  "last_updated": "2026-12-06"
+}

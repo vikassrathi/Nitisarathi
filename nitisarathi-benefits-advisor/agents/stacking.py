@@ -12,7 +12,7 @@ from collections import defaultdict
 from itertools import combinations
 from typing import Any, Dict, List, Optional, Set, Tuple
 
-from agents.contracts import AgentResponse, AgentStatus
+from agents.contracts import AgentResponse
 
 logger = logging.getLogger(__name__)
 
@@ -204,14 +204,18 @@ class StackingAgent:
 
         if frequency in {"one-time", "one_time", "lump_sum"}:
             one_time = amount
-            # Keep annual cash as conservative yearly-equivalent view.
-            annual_cash = amount
+            # Keep recurring annual cash strictly separate from one-time grants/subsidies.
+            annual_cash = 0.0
 
+        future_pension_annual = 0.0
         if benefit_type in NON_CASH_TYPES:
-            # Cover, loans and in-kind support are not cash in hand
+            # Cover, loans, future pensions and in-kind support are not cash in hand
             annual_cash = 0.0
             one_time = 0.0
-            if benefit_type in LOAN_TYPES:
+            if benefit_type == "future_pension":
+                future_pension_annual = amount * multiplier
+                in_kind_estimate = max(future_pension_annual * 0.25, 1000.0 if amount <= 0 else 0.0)
+            elif benefit_type in LOAN_TYPES:
                 # Value of cheap credit ~ interest saved; keeps loans from dominating ranking
                 in_kind_estimate = max(amount * 0.04, 1000.0)
             else:
@@ -223,6 +227,7 @@ class StackingAgent:
         return {
             "annual_cash": annual_cash,
             "one_time": one_time,
+            "future_pension_annual": future_pension_annual,
             "in_kind_estimate": in_kind_estimate,
             "annualized_total": annualized_total,
         }
@@ -421,10 +426,15 @@ class StackingAgent:
         for policy in policies:
             ptype = (policy.get("type") or "").lower()
             category = (policy.get("category") or "").lower()
+            provider_filter = (policy.get("provider_type") or "").lower()
             if not ptype or not category:
                 continue
 
-            category_items = [s for s in kept if (s.get("category") or "").lower() == category]
+            category_items = [
+                s for s in kept
+                if (s.get("category") or "").lower() == category
+                and (not provider_filter or (s.get("provider_type") or "").lower() == provider_filter)
+            ]
             if len(category_items) <= 1:
                 continue
             category_items = sorted(category_items, key=self._scheme_weight, reverse=True)
@@ -470,37 +480,146 @@ class StackingAgent:
         kept.sort(key=self._scheme_weight, reverse=True)
         return kept, removed
 
-    def _build_benefit_breakdown(self, schemes: List[Dict[str, Any]]) -> Dict[str, Any]:
-        """Build normalized household benefit breakdown."""
+    def _estimate_lifetime_amount(
+        self,
+        scheme: Dict[str, Any],
+        normalized: Dict[str, float],
+        head_age: Optional[int],
+    ) -> float:
+        """Conservative, factual lifetime direct cash/pension estimate (excludes loans & insurance cover)."""
+        benefit_type = (scheme.get("benefit_type") or "").lower()
+        sid = scheme.get("scheme_id") or ""
+        one_time = float(normalized.get("one_time") or 0.0)
+        annual_cash = float(normalized.get("annual_cash") or 0.0)
+        future_pension = float(normalized.get("future_pension_annual") or 0.0)
+
+        total = one_time
+        if future_pension > 0:
+            # 20-year standard post-retirement horizon (age 60 to 80)
+            total += future_pension * 20
+        if annual_cash > 0:
+            if sid == "TECH-002":
+                years = 1  # DST NIDHI-EIR fellowship is capped at 12 months
+            elif benefit_type == "scholarship":
+                years = 4
+            elif benefit_type == "subsidy" or sid.startswith(("STARTUP-", "EXPORT-", "ENERGY-", "TECH-", "MFG-")):
+                years = 3
+            elif benefit_type == "pension":
+                years = min(max(80 - (head_age or 65), 10), 20)
+            else:
+                years = min(max(80 - (head_age or 40), 10), 20)
+            total += annual_cash * years
+        return total
+
+    def _build_benefit_breakdown(
+        self,
+        schemes: List[Dict[str, Any]],
+        profile: Optional[Dict[str, Any]] = None,
+    ) -> Dict[str, Any]:
+        """Build normalized benefit breakdown with monthly, annual, one-time, lifetime, loan & cover."""
+        members = (profile or {}).get("family_members") or []
+        head = next((m for m in members if m.get("relationship") == "self"), members[0] if members else {})
+        head_age = head.get("age") if isinstance(head.get("age"), int) else None
+
         annual_cash = 0.0
         one_time = 0.0
         in_kind = 0.0
+        future_pension_annual = 0.0
+        estimated_lifetime = 0.0
         insurance_cover = 0.0
         loan_access = 0.0
         per_scheme = []
+        contributors: Dict[str, List[Dict[str, Any]]] = {
+            "monthly": [],
+            "one_time": [],
+            "future_pension": [],
+            "lifetime": [],
+            "loans": [],
+            "insurance": [],
+        }
         for scheme in schemes:
             normalized = self._annualize_scheme_benefit(scheme)
             annual_cash += normalized["annual_cash"]
             one_time += normalized["one_time"]
             in_kind += normalized["in_kind_estimate"]
+            future_pension_annual += normalized.get("future_pension_annual", 0.0)
+            lifetime_amt = self._estimate_lifetime_amount(scheme, normalized, head_age)
+            estimated_lifetime += lifetime_amt
             benefit_type = (scheme.get("benefit_type") or "").lower()
             amount = float(scheme.get("benefit_amount") or 0)
+            sname = scheme.get("scheme_name", scheme.get("scheme_id"))
+            sname_hi = scheme.get("name_hi") or ""
+            sid = scheme.get("scheme_id")
             if benefit_type in INSURANCE_TYPES:
                 insurance_cover += amount
+                if amount > 0:
+                    contributors["insurance"].append({
+                        "scheme_id": sid, "scheme_name": sname, "name_hi": sname_hi, "amount": int(round(amount))
+                    })
             elif benefit_type in LOAN_TYPES:
                 loan_access += amount
+                if amount > 0:
+                    contributors["loans"].append({
+                        "scheme_id": sid, "scheme_name": sname, "name_hi": sname_hi, "amount": int(round(amount))
+                    })
+            if normalized["annual_cash"] > 0:
+                contributors["monthly"].append({
+                    "scheme_id": sid,
+                    "scheme_name": sname,
+                    "name_hi": sname_hi,
+                    "amount_yearly": int(round(normalized["annual_cash"])),
+                    "amount_monthly": int(round(normalized["annual_cash"] / 12)),
+                })
+            if normalized["one_time"] > 0:
+                contributors["one_time"].append({
+                    "scheme_id": sid, "scheme_name": sname, "name_hi": sname_hi,
+                    "amount": int(round(normalized["one_time"])),
+                })
+            if normalized.get("future_pension_annual", 0.0) > 0:
+                pen_yr = float(normalized["future_pension_annual"])
+                contributors["future_pension"].append({
+                    "scheme_id": sid,
+                    "scheme_name": sname,
+                    "name_hi": sname_hi,
+                    "amount_yearly": int(round(pen_yr)),
+                    "amount_monthly": int(round(pen_yr / 12)),
+                })
+            if lifetime_amt > 0:
+                contributors["lifetime"].append({
+                    "scheme_id": sid, "scheme_name": sname, "name_hi": sname_hi,
+                    "amount": int(round(lifetime_amt)),
+                })
             per_scheme.append({
-                "scheme_id": scheme.get("scheme_id"),
-                "scheme_name": scheme.get("scheme_name", scheme.get("scheme_id")),
+                "scheme_id": sid,
+                "scheme_name": sname,
+                "name_hi": sname_hi,
                 **normalized,
+                "estimated_lifetime": lifetime_amt,
             })
+
+        contributors["monthly"].sort(key=lambda x: x["amount_yearly"], reverse=True)
+        contributors["one_time"].sort(key=lambda x: x["amount"], reverse=True)
+        contributors["future_pension"].sort(key=lambda x: x["amount_yearly"], reverse=True)
+        contributors["lifetime"].sort(key=lambda x: x["amount"], reverse=True)
+        contributors["loans"].sort(key=lambda x: x["amount"], reverse=True)
+        contributors["insurance"].sort(key=lambda x: x["amount"], reverse=True)
+
+        direct_total = int(annual_cash + one_time)
+        total_package = int(direct_total + loan_access + insurance_cover)
         return {
+            "monthly_cash": int(round(annual_cash / 12)),
             "annual_cash": int(annual_cash),
             "one_time": int(one_time),
+            "direct_total": direct_total,
+            "future_pension_monthly": int(round(future_pension_annual / 12)),
+            "future_pension_annual": int(future_pension_annual),
+            "estimated_lifetime_benefit": int(estimated_lifetime),
             "in_kind_estimate": int(in_kind),
             "normalized_total": int(annual_cash + (0.25 * one_time) + in_kind),
             "insurance_cover": int(insurance_cover),
             "loan_access": int(loan_access),
+            "total_package": total_package,
+            "contributors": contributors,
             "per_scheme": per_scheme,
         }
 
@@ -607,8 +726,11 @@ class StackingAgent:
         """
         stacks_detected = []
         final_scheme_ids = {s.get("scheme_id") for s in final_schemes}
+        track = (profile or {}).get("track") or ("startup" if (profile or {}).get("startup") else "family")
 
         for stack in self.stacking_map.get("stacks", []):
+            if (stack.get("track") or "family") != track:
+                continue
             stack_id = stack.get("stack_id", "")
             stack_name = stack.get("name", stack_id)
             stack_schemes = set(stack.get("schemes", []))
@@ -770,7 +892,7 @@ class StackingAgent:
 
             # Step 5: Calculate total annual benefit
             total_annual_benefit = self._calculate_total_annual_benefit(capped_final_schemes)
-            benefit_breakdown = self._build_benefit_breakdown(capped_final_schemes)
+            benefit_breakdown = self._build_benefit_breakdown(capped_final_schemes, profile=profile)
 
             # Step 6: Detect matching stacks
             stacks_detected = self._detect_stacks(capped_final_schemes, profile)

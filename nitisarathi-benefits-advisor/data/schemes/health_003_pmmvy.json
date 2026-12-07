@@ -12,7 +12,8 @@
     "amount_second_girl": 6000,
     "frequency": "one_time",
     "description": "Rs 5,000 for first child, Rs 6,000 for second child if girl",
-    "description_hi": "पहले बच्चे के लिए 5,000 रुपये, अगर दूसरी बच्ची हो तो 6,000 रुपये"
+    "description_hi": "पहले बच्चे के लिए 5,000 रुपये, अगर दूसरी बच्ची हो तो 6,000 रुपये",
+    "amount": 5000
   },
   "eligibility": {
     "hard_rules": [
@@ -75,5 +76,9 @@
   "prerequisites": [],
   "source_url": "https://www.myscheme.gov.in/schemes/pmmvy",
   "last_updated": "2026-02-26",
-  "ministry_hi": "महिला एवं बाल विकास मंत्रालय"
+  "ministry_hi": "महिला एवं बाल विकास मंत्रालय",
+  "track": "family",
+  "provider_type": "government",
+  "sectors": [],
+  "state": "ALL"
 }

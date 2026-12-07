@@ -1,0 +1,72 @@
+{
+  "scheme_id": "FAMILY-FIN-001",
+  "name": "Senior Citizen Savings Scheme (SCSS)",
+  "full_name": "Senior Citizen Savings Scheme (Post Office / Bank)",
+  "name_hi": "वरिष्ठ नागरिक बचत योजना (SCSS - 8.2% ब्याज)",
+  "category": "finance",
+  "ministry": "Ministry of Finance",
+  "ministry_hi": "वित्त मंत्रालय",
+  "level": "central",
+  "state": "ALL",
+  "track": "family",
+  "provider_type": "government",
+  "sectors": [],
+  "income_tier_tags": [
+    "5L",
+    "12L",
+    "35L",
+    "1Cr"
+  ],
+  "official_pdf": "nss_form1.pdf",
+  "benefit": {
+    "type": "savings",
+    "amount": 246000,
+    "frequency": "yearly",
+    "description": "Govt-backed 8.2% p.a. quarterly interest on deposits up to Rs 30 lakh for citizens aged 60+ (all incomes)",
+    "description_hi": "60+ वरिष्ठ नागरिकों के लिए ₹30 लाख तक जमा पर सरकार समर्थित 8.2% वार्षिक ब्याज (आय सीमा नहीं)"
+  },
+  "eligibility": {
+    "hard_rules": [
+      {
+        "field": "member.age",
+        "operator": ">=",
+        "value": 60
+      }
+    ],
+    "soft_rules": [],
+    "exclusions": []
+  },
+  "documents_required": [
+    {
+      "doc_type": "aadhaar",
+      "mandatory": true,
+      "description": "Aadhaar & PAN Card",
+      "description_hi": "आधार व पैन कार्ड"
+    },
+    {
+      "doc_type": "age_proof",
+      "mandatory": true,
+      "description": "Age Proof (60+)",
+      "description_hi": "आयु प्रमाण"
+    },
+    {
+      "doc_type": "passport_photo",
+      "mandatory": true,
+      "description": "2 Passport Photos",
+      "description_hi": "2 पासपोर्ट फोटो"
+    }
+  ],
+  "application": {
+    "portal": "https://www.indiapost.gov.in",
+    "offline_office": "Any Post Office or Authorized Bank Branch",
+    "offline_office_hi": "डाकघर या अधिकृत बैंक शाखा",
+    "process": "Submit Form-1 with KYC and cheque/cash at Post Office or PSU/ICICI/HDFC bank",
+    "process_hi": "डाकघर या बैंक में फॉर्म-1 व केवाईसी दस्तावेज़ जमा करें",
+    "deadline": null
+  },
+  "stacks_with": [],
+  "conflicts_with": [],
+  "prerequisites": [],
+  "source_url": "https://www.indiapost.gov.in",
+  "last_updated": "2026-12-05"
+}

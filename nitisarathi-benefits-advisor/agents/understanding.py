@@ -17,6 +17,8 @@ from utils import azure_ai
 logger = logging.getLogger(__name__)
 
 OCCUPATIONS = ["farmer", "agricultural_laborer", "laborer", "street_vendor", "artisan", "domestic_worker",
+               "sharecropper", "tenant_farmer", "ex_serviceman", "safai_karamchari", "health_worker",
+               "artist", "sportsperson", "journalist", "fisherman", "tea_garden_worker", "teacher", "faculty",
                "self_employed", "employed", "student", "homemaker", "unemployed", "retired", "other"]
 EDUCATION = ["elementary", "secondary", "higher_secondary", "graduate", "postgraduate"]
 HOUSEHOLD_FIELDS = ["total_annual_income", "land_acres", "ration_card_type", "housing_type",

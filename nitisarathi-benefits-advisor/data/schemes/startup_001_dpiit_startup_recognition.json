@@ -1,0 +1,104 @@
+{
+  "scheme_id": "STARTUP-001",
+  "name": "DPIIT Startup Recognition",
+  "full_name": "Startup India DPIIT Recognition",
+  "name_hi": "स्टार्टअप इंडिया DPIIT मान्यता",
+  "category": "startup",
+  "ministry": "Department for Promotion of Industry and Internal Trade (DPIIT)",
+  "ministry_hi": "उद्योग और आंतरिक व्यापार संवर्धन विभाग (DPIIT)",
+  "level": "central",
+  "state": "ALL",
+  "track": "startup",
+  "provider_type": "government",
+  "sectors": [
+    "general",
+    "renewable_energy",
+    "electricity",
+    "ev_mobility",
+    "ai_deeptech",
+    "biotech_health",
+    "manufacturing",
+    "agritech",
+    "food_processing",
+    "textiles",
+    "exports"
+  ],
+  "income_tier_tags": [
+    "5L",
+    "12L",
+    "35L",
+    "1Cr"
+  ],
+  "official_pdf": null,
+  "benefit": {
+    "type": "registration",
+    "amount": 0,
+    "frequency": "one_time",
+    "description": "Official DPIIT Startup certificate unlocking tax holiday, self-certification under 6 labour & 3 environmental laws, and 80% patent fee rebate",
+    "description_hi": "आधिकारिक DPIIT प्रमाणपत्र — टैक्स छूट, श्रम/पर्यावरण स्व-प्रमाणन और पेटेंट शुल्क में 80% छूट"
+  },
+  "eligibility": {
+    "hard_rules": [
+      {
+        "field": "startup.entity_type",
+        "operator": "in",
+        "value": [
+          "pvt_ltd",
+          "llp",
+          "partnership"
+        ]
+      },
+      {
+        "field": "startup.years_in_operation",
+        "operator": "<=",
+        "value": 10
+      },
+      {
+        "field": "startup.annual_turnover",
+        "operator": "<=",
+        "value": 1000000000
+      }
+    ],
+    "soft_rules": [],
+    "exclusions": []
+  },
+  "documents_required": [
+    {
+      "doc_type": "incorporation_certificate",
+      "mandatory": true,
+      "description": "Certificate of Incorporation / Partnership Deed",
+      "description_hi": "निगमन प्रमाण पत्र / पार्टनरशिप डीड"
+    },
+    {
+      "doc_type": "pan_card",
+      "mandatory": true,
+      "description": "Company / Founder PAN Card",
+      "description_hi": "पैन कार्ड"
+    },
+    {
+      "doc_type": "pitch_deck",
+      "mandatory": true,
+      "description": "Startup Innovation Brief / Pitch Deck",
+      "description_hi": "स्टार्टअप नवाचार विवरण"
+    }
+  ],
+  "application": {
+    "portal": "https://www.startupindia.gov.in",
+    "offline_office": "Startup India Hub / NSWS Portal",
+    "offline_office_hi": "स्टार्टअप इंडिया हब / NSWS पोर्टल",
+    "process": "Register on startupindia.gov.in / nsws.gov.in with incorporation certificate and innovation note",
+    "process_hi": "startupindia.gov.in / nsws.gov.in पर कंपनी प्रमाणपत्र और नवाचार विवरण के साथ ऑनलाइन पंजीकरण करें",
+    "deadline": null
+  },
+  "stacks_with": [
+    "STARTUP-002",
+    "STARTUP-003",
+    "STARTUP-004",
+    "STARTUP-005",
+    "STARTUP-007"
+  ],
+  "conflicts_with": [],
+  "prerequisites": [],
+  "source_url": "https://www.startupindia.gov.in",
+  "last_updated": "2026-12-05"
+}

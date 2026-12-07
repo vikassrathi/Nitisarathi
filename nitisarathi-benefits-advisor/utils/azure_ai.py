@@ -19,7 +19,16 @@ import httpx
 logger = logging.getLogger(__name__)
 
 LOCALES = {"hi": "hi-IN", "mr": "mr-IN", "en": "en-IN"}
-VOICES = {"hi": "hi-IN-SwaraNeural", "mr": "mr-IN-AarohiNeural", "en": "en-IN-NeerjaNeural"}
+VOICES = {
+    "hi": "hi-IN-Priya:MAI-Voice-2.1-Flash",
+    "mr": "mr-IN-AarohiNeural",
+    "en": "en-IN-Priya:MAI-Voice-2.1",
+}
+FALLBACK_VOICES = {
+    "hi": "hi-IN-SwaraNeural",
+    "mr": "mr-IN-AarohiNeural",
+    "en": "en-IN-NeerjaNeural",
+}
 
 
 def _env(name: str, default: str = "") -> str:
@@ -119,31 +128,61 @@ def speech_to_text(audio_bytes: bytes, language: Optional[str] = None) -> str:
     return (result.get("DisplayText") or "").strip()
 
 
-def text_to_speech(text: str, language: str = "hi") -> Optional[bytes]:
-    """Neural voice as OGG/Opus (WhatsApp voice-note format). None if not configured or on error."""
-    if not speech_configured() or not text.strip():
-        return None
+def _build_expressive_ssml(text: str, lang: str, expressive: bool = True) -> str:
     from xml.sax.saxutils import escape
 
-    lang = language if language in VOICES else "hi"
-    ssml = (
-        f"<speak version='1.0' xml:lang='{LOCALES[lang]}'>"
-        f"<voice name='{VOICES[lang]}'><prosody rate='-5%'>{escape(text[:1500])}</prosody></voice></speak>"
-    )
-    try:
-        response = httpx.post(
-            f"https://{_env('AZURE_SPEECH_REGION')}.tts.speech.microsoft.com/cognitiveservices/v1",
-            headers={
-                "Ocp-Apim-Subscription-Key": _env("AZURE_SPEECH_KEY"),
-                "Content-Type": "application/ssml+xml",
-                "X-Microsoft-OutputFormat": "ogg-24khz-16bit-mono-opus",
-                "User-Agent": "nitisarathi",
-            },
-            content=ssml.encode("utf-8"),
-            timeout=30,
+    voice = VOICES[lang] if expressive else FALLBACK_VOICES[lang]
+    safe = escape((text or "")[:1500])
+    if expressive and lang == "hi":
+        return (
+            f"<speak version='1.0' xmlns='http://www.w3.org/2001/10/synthesis' "
+            f"xmlns:mstts='https://www.w3.org/2001/mstts' xml:lang='{LOCALES[lang]}'>"
+            f"<voice name='{voice}'>"
+            f"<mstts:express-as style='happy'>{safe}</mstts:express-as>"
+            f"</voice></speak>"
         )
-        response.raise_for_status()
-        return response.content
-    except httpx.HTTPError as e:
-        logger.error("Azure text-to-speech failed: %s", e)
+    if expressive and lang == "en":
+        return (
+            f"<speak version='1.0' xmlns='http://www.w3.org/2001/10/synthesis' "
+            f"xml:lang='{LOCALES[lang]}'>"
+            f"<voice name='{voice}'>{safe}</voice></speak>"
+        )
+    if lang in ("en", "hi"):
+        return (
+            f"<speak version='1.0' xmlns='http://www.w3.org/2001/10/synthesis' "
+            f"xmlns:mstts='https://www.w3.org/2001/mstts' xml:lang='{LOCALES[lang]}'>"
+            f"<voice name='{voice}'>"
+            f"<mstts:express-as style='cheerful'>{safe}</mstts:express-as>"
+            f"</voice></speak>"
+        )
+    return (
+        f"<speak version='1.0' xmlns='http://www.w3.org/2001/10/synthesis' xml:lang='{LOCALES[lang]}'>"
+        f"<voice name='{voice}'>{safe}</voice></speak>"
+    )
+
+
+def text_to_speech(text: str, language: str = "hi") -> Optional[bytes]:
+    """Expressive neural voice bytes (OGG/Opus) via Azure MAI-Voice-2.1, falling back cleanly."""
+    if not speech_configured() or not text or not text.strip():
         return None
+
+    lang = language if language in VOICES else "hi"
+    for expressive in (True, False):
+        ssml = _build_expressive_ssml(text, lang, expressive=expressive)
+        try:
+            response = httpx.post(
+                f"https://{_env('AZURE_SPEECH_REGION')}.tts.speech.microsoft.com/cognitiveservices/v1",
+                headers={
+                    "Ocp-Apim-Subscription-Key": _env("AZURE_SPEECH_KEY"),
+                    "Content-Type": "application/ssml+xml",
+                    "X-Microsoft-OutputFormat": "ogg-24khz-16bit-mono-opus",
+                    "User-Agent": "nitisarathi",
+                },
+                content=ssml.encode("utf-8"),
+                timeout=30,
+            )
+            response.raise_for_status()
+            return response.content
+        except httpx.HTTPError as e:
+            logger.warning("Azure TTS attempt (expressive=%s) failed: %s", expressive, e)
+    return None

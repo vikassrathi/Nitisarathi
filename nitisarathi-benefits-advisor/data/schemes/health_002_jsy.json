@@ -12,7 +12,8 @@
     "amount_urban": 1000,
     "frequency": "one_time",
     "description": "Rs 1,400 (rural) / Rs 1,000 (urban) for institutional delivery",
-    "description_hi": "संस्थागत प्रसव के लिए ग्रामीण क्षेत्र में 1,400 रुपये / शहरी क्षेत्र में 1,000 रुपये"
+    "description_hi": "संस्थागत प्रसव के लिए ग्रामीण क्षेत्र में 1,400 रुपये / शहरी क्षेत्र में 1,000 रुपये",
+    "amount": 1400
   },
   "eligibility": {
     "hard_rules": [
@@ -103,5 +104,9 @@
   "prerequisites": [],
   "source_url": "https://www.myscheme.gov.in/schemes/jsy",
   "last_updated": "2026-02-26",
-  "ministry_hi": "स्वास्थ्य और परिवार कल्याण मंत्रालय"
+  "ministry_hi": "स्वास्थ्य और परिवार कल्याण मंत्रालय",
+  "track": "family",
+  "provider_type": "government",
+  "sectors": [],
+  "state": "ALL"
 }

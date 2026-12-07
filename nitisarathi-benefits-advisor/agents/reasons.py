@@ -10,11 +10,22 @@ from typing import Any, Dict, List, Optional
 OCCUPATION = {
     "en": {"farmer": "a farmer", "agricultural_laborer": "a farm labourer", "laborer": "a labourer",
            "street_vendor": "a street vendor", "artisan": "an artisan", "domestic_worker": "a domestic worker",
+           "ex_serviceman": "an ex-serviceman", "safai_karamchari": "a safai karamchari (sanitation worker)",
+           "health_worker": "a frontline health worker", "artist": "an artist", "sportsperson": "a sportsperson",
+           "journalist": "a journalist", "fisherman": "a fisherman", "tea_garden_worker": "a tea-garden tribe/worker",
+           "teacher": "a teacher", "faculty": "academic faculty",
            "self_employed": "self-employed", "employed": "employed", "student": "a student",
-           "homemaker": "a homemaker", "tenant_farmer": "a tenant farmer", "sharecropper": "a sharecropper"},
+           "homemaker": "a homemaker", "unemployed": "unemployed", "retired": "retired",
+           "tenant_farmer": "a tenant farmer", "sharecropper": "a sharecropper"},
     "hi": {"farmer": "किसान", "agricultural_laborer": "खेत मज़दूर", "laborer": "मज़दूर", "street_vendor": "रेहड़ी-पटरी वाले",
-           "artisan": "कारीगर", "domestic_worker": "घरेलू कामगार", "self_employed": "अपना काम करते", "employed": "नौकरी करते",
-           "student": "विद्यार्थी", "homemaker": "गृहिणी", "tenant_farmer": "बटाईदार किसान", "sharecropper": "बटाईदार किसान"},
+           "artisan": "कारीगर", "domestic_worker": "घरेलू कामगार",
+           "ex_serviceman": "भूतपूर्व सैनिक", "safai_karamchari": "सफाई कर्मचारी",
+           "health_worker": "स्वास्थ्य कर्मी", "artist": "कलाकार", "sportsperson": "खिलाड़ी",
+           "journalist": "पत्रकार", "fisherman": "मछुआरा", "tea_garden_worker": "चाय बागान जनजाति/श्रमिक",
+           "teacher": "शिक्षक", "faculty": "प्रोफेसर / संकाय सदस्य",
+           "self_employed": "अपना काम करते", "employed": "नौकरी करते", "student": "विद्यार्थी",
+           "homemaker": "गृहिणी", "unemployed": "बेरोज़गार", "retired": "सेवानिवृत्त",
+           "tenant_farmer": "बटाईदार किसान", "sharecropper": "बटाईदार किसान"},
 }
 CASTE = {"en": {"SC": "Scheduled Caste (SC)", "ST": "Scheduled Tribe (ST)", "OBC": "Other Backward Class (OBC)",
                 "EBC": "EBC", "DNT": "DNT", "GENERAL": "General"},
@@ -105,6 +116,26 @@ def _household_reason(rule: Dict[str, Any], profile: Dict[str, Any], lang: str) 
         if hi:
             return "आप गाँव में रहते हैं" if rural else "आप शहर में रहते हैं"
         return "You live in a village" if rural else "You live in a town or city"
+    if field.startswith("startup."):
+        st = profile.get("startup") or {}
+        if field == "startup.sector":
+            sec = str(st.get("sector") or "").replace("_", " ").title()
+            return f"आपका स्टार्टअप क्षेत्र ({sec}) इस योजना के अंतर्गत आता है" if hi else f"Your startup sector ({sec}) is covered by this scheme"
+        if field == "startup.entity_type":
+            ent = str(st.get("entity_type") or "").replace("_", " ").upper()
+            return f"आपकी कंपनी का प्रकार ({ent}) पात्र है" if hi else f"Your entity type ({ent}) is eligible"
+        if field == "startup.dpiit_registered":
+            return "आपका स्टार्टअप DPIIT मान्यता प्राप्त है" if hi else "Your startup is DPIIT-recognized"
+        if field == "startup.udyam_registered":
+            return "आपका उद्यम (Udyam MSME) पंजीकृत है" if hi else "Your enterprise has Udyam MSME registration"
+        if field == "startup.annual_turnover":
+            turn = st.get("annual_turnover")
+            return f"आपका वार्षिक टर्नओवर ({_rupees(turn)}) योजना की सीमा में है" if hi else f"Your annual turnover ({_rupees(turn)}) meets the limit"
+        if field == "startup.years_in_operation":
+            yrs = st.get("years_in_operation")
+            return f"कंपनी की आयु ({_num(yrs)} वर्ष) शर्तों के अनुरूप है" if hi else f"Company age ({_num(yrs)} yrs) meets the requirement"
+        if field == "startup.is_exporter":
+            return "आप निर्यात व्यवसाय से जुड़े हैं" if hi else "Your startup is engaged in exports"
     return None
 
 
@@ -184,6 +215,8 @@ def _sub_rule_holds(rule: Dict[str, Any], profile: Dict[str, Any]) -> bool:
         return any(evaluate_rule(rule, m, "member.").passed for m in profile.get("family_members", []))
     if field.startswith("location."):
         return evaluate_rule(rule, profile.get("location", {}), "location.").passed
+    if field.startswith("startup."):
+        return evaluate_rule(rule, profile.get("startup", {}), "startup.").passed
     return evaluate_rule(rule, profile.get("household", {}), "household.").passed
 
 
@@ -310,6 +343,26 @@ def condition_text(rule: Dict[str, Any], lang: str = "en") -> Optional[str]:
     if field == "member.occupation":
         names = list(dict.fromkeys(OCC_PLURAL[lang].get(v, v) for v in values))
         return f"काम: {_join_or(names, lang)}" if hi else f"Work: {_join_or(names, lang)}"
+    if field == "startup.sector":
+        names = [str(v).replace("_", " ").title() for v in values if v != "all"]
+        return f"स्टार्टअप क्षेत्र: {_join_or(names, lang)}" if hi else f"Startup sector: {_join_or(names, lang)}"
+    if field == "startup.entity_type":
+        names = [str(v).replace("_", " ").upper() for v in values]
+        return f"संस्था का प्रकार: {_join_or(names, lang)}" if hi else f"Entity type: {_join_or(names, lang)}"
+    if field == "startup.dpiit_registered":
+        return "DPIIT स्टार्टअप मान्यता आवश्यक" if hi else "DPIIT Startup recognition required"
+    if field == "startup.udyam_registered":
+        return "उद्यम (Udyam) MSME पंजीकरण आवश्यक" if hi else "Udyam MSME registration required"
+    if field == "startup.annual_turnover":
+        return (f"वार्षिक टर्नओवर {_rupees(value)} तक" if hi and less
+                else f"Annual turnover up to {_rupees(value)}" if less
+                else f"वार्षिक टर्नओवर कम से कम {_rupees(value)}" if hi else f"Annual turnover at least {_rupees(value)}")
+    if field == "startup.years_in_operation":
+        return (f"कंपनी {_num(value)} वर्ष से कम पुरानी हो" if hi and less
+                else f"Entity age up to {_num(value)} years" if less
+                else f"कंपनी कम से कम {_num(value)} वर्ष पुरानी हो" if hi else f"Entity age at least {_num(value)} years")
+    if field == "startup.is_exporter":
+        return "निर्यात (Export) गतिविधि आवश्यक" if hi else "Must be engaged in exports"
     return None
 
 
@@ -363,3 +416,47 @@ def exclusion_text(exclusion: Any, lang: str = "en") -> Optional[str]:
     if isinstance(exclusion, dict):
         return condition_text(exclusion, lang)
     return None
+
+
+TYPE_APPROVAL_NOTES = {
+    "en": {
+        "grant": "Competitive selection & milestone verification by the scheme/incubator committee required (not automatic cash)",
+        "subsidy": "Project/expense verification & sanction approval required before subsidy release",
+        "loan": "Subject to bank credit appraisal, KYC, DPR/project viability, and repayment schedule",
+        "insurance": "Coverage applies only after policy enrollment and applicable premium payment",
+        "future_pension": "Requires regular monthly contributions until age 60; pension starts at age 60",
+        "in_kind": "Provided as services, credits, training, or equipment (not direct cash transfer)",
+        "registration": "Portal registration/certification required to unlock linked benefits",
+    },
+    "hi": {
+        "grant": "योजना/इनक्यूबेटर समिति द्वारा चयन और चरणबद्ध सत्यापन ज़रूरी (स्वतः नकद नहीं मिलता)",
+        "subsidy": "सब्सिडी जारी होने से पहले परियोजना/खर्च का सत्यापन और मंज़ूरी आवश्यक",
+        "loan": "बैंक की क्रेडिट जाँच, KYC, प्रोजेक्ट रिपोर्ट (DPR) और पुनर्भुगतान शर्तों के अधीन",
+        "insurance": "बीमा कवच पॉलिसी नामांकन और लागू प्रीमियम भुगतान के बाद ही सक्रिय होता है",
+        "future_pension": "60 वर्ष की आयु तक नियमित मासिक योगदान ज़रूरी; पेंशन 60 की उम्र के बाद शुरू होगी",
+        "in_kind": "सेवा, क्रेडिट, प्रशिक्षण या उपकरण के रूप में सहायता (सीधा नकद ट्रांसफर नहीं)",
+        "registration": "जुड़े हुए लाभ पाने के लिए ऑनलाइन पोर्टल पर पंजीकरण और सत्यापन आवश्यक",
+    },
+}
+
+
+def approval_conditions(scheme: Dict[str, Any], lang: str = "en") -> List[str]:
+    """Return practical approval requirements & exclusions so users never mistake grants/loans for automatic cash."""
+    lang = "hi" if lang == "hi" else "en"
+    out: List[str] = []
+    explicit = scheme.get("conditions_hi") if lang == "hi" and scheme.get("conditions_hi") else scheme.get("conditions")
+    if isinstance(explicit, list):
+        out.extend(str(c).strip() for c in explicit if str(c).strip())
+
+    btype = ((scheme.get("benefit") or {}).get("type") or "").lower()
+    note = TYPE_APPROVAL_NOTES[lang].get(btype)
+    if note and not out:
+        out.append(note)
+
+    exclusions = ((scheme.get("eligibility") or {}).get("exclusions")) or []
+    for ex in exclusions[:3]:
+        txt = exclusion_text(ex, lang)
+        if txt:
+            prefix = "अपवाद / लागू नहीं यदि: " if lang == "hi" else "Not applicable if: "
+            out.append(f"{prefix}{txt}")
+    return out

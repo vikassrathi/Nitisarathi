@@ -1,0 +1,84 @@
+{
+  "scheme_id": "NGO-EDU-003",
+  "name": "Reliance Foundation Scholarship",
+  "full_name": "Reliance Foundation Undergraduate & Postgraduate Scholarships",
+  "name_hi": "रिलायंस फाउंडेशन छात्रवृत्ति (₹2 लाख से ₹6 लाख - CSR)",
+  "category": "education",
+  "ministry": "Reliance Foundation (NGO/CSR)",
+  "ministry_hi": "रिलायंस फाउंडेशन",
+  "level": "central",
+  "state": "ALL",
+  "track": "family",
+  "provider_type": "ngo_csr",
+  "sectors": [],
+  "income_tier_tags": [
+    "5L",
+    "12L"
+  ],
+  "official_pdf": null,
+  "benefit": {
+    "type": "scholarship",
+    "amount": 200000,
+    "amount_max": 600000,
+    "frequency": "one_time",
+    "description": "Up to Rs 2 lakh (UG, household income <= Rs 15 lakh!) and Rs 6 lakh (PG in AI/CS/Renewable Energy/Life Sciences, merit-based)",
+    "description_hi": "UG छात्रों को ₹2 लाख (आय ≤ ₹15 लाख!) और AI/रिन्यूएबल एनर्जी/बायोटेक PG छात्रों को ₹6 लाख तक"
+  },
+  "eligibility": {
+    "hard_rules": [
+      {
+        "field": "member.occupation",
+        "operator": "==",
+        "value": "student"
+      },
+      {
+        "field": "member.education",
+        "operator": "in",
+        "value": [
+          "graduate",
+          "postgraduate"
+        ]
+      },
+      {
+        "field": "household.total_annual_income",
+        "operator": "<=",
+        "value": 1500000
+      }
+    ],
+    "soft_rules": [],
+    "exclusions": []
+  },
+  "documents_required": [
+    {
+      "doc_type": "aadhaar",
+      "mandatory": true,
+      "description": "Aadhaar Card",
+      "description_hi": "आधार कार्ड"
+    },
+    {
+      "doc_type": "marksheet",
+      "mandatory": true,
+      "description": "12th/UG Marksheet + Aptitude Test",
+      "description_hi": "मार्कशीट"
+    },
+    {
+      "doc_type": "income_certificate",
+      "mandatory": true,
+      "description": "Family Income Proof (<= Rs 15L for UG)",
+      "description_hi": "आय प्रमाण (≤ ₹15 लाख)"
+    }
+  ],
+  "application": {
+    "portal": "https://www.scholarships.reliancefoundation.org",
+    "offline_office": "Online Portal",
+    "offline_office_hi": "ऑनलाइन पोर्टल",
+    "process": "Apply on scholarships.reliancefoundation.org and complete online aptitude test",
+    "process_hi": "scholarships.reliancefoundation.org पर आवेदन व ऑनलाइन टेस्ट दें",
+    "deadline": null
+  },
+  "stacks_with": [],
+  "conflicts_with": [],
+  "prerequisites": [],
+  "source_url": "https://www.scholarships.reliancefoundation.org",
+  "last_updated": "2026-12-05"
+}

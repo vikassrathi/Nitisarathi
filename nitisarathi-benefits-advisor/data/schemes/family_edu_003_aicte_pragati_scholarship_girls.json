@@ -1,0 +1,87 @@
+{
+  "scheme_id": "FAMILY-EDU-003",
+  "name": "AICTE Pragati Scholarship (Girls)",
+  "full_name": "AICTE Pragati Scholarship Scheme for Girl Students",
+  "name_hi": "AICTE प्रगति छात्रा छात्रवृत्ति (₹50,000/वर्ष)",
+  "category": "education",
+  "ministry": "AICTE, Ministry of Education",
+  "ministry_hi": "AICTE, शिक्षा मंत्रालय",
+  "level": "central",
+  "state": "ALL",
+  "track": "family",
+  "provider_type": "government",
+  "sectors": [],
+  "income_tier_tags": [
+    "5L"
+  ],
+  "official_pdf": null,
+  "benefit": {
+    "type": "scholarship",
+    "amount": 50000,
+    "frequency": "yearly",
+    "description": "Rs 50,000/year for girl students in AICTE-approved technical Diploma/Degree courses with income <= Rs 8 lakh",
+    "description_hi": "तकनीकी डिप्लोमा/डिग्री पढ़ने वाली छात्राओं को ₹50,000/वर्ष (पारिवारिक आय ≤ ₹8 लाख)"
+  },
+  "eligibility": {
+    "hard_rules": [
+      {
+        "field": "member.gender",
+        "operator": "==",
+        "value": "female"
+      },
+      {
+        "field": "member.occupation",
+        "operator": "==",
+        "value": "student"
+      },
+      {
+        "field": "member.education",
+        "operator": "in",
+        "value": [
+          "higher_secondary",
+          "graduate"
+        ]
+      },
+      {
+        "field": "household.total_annual_income",
+        "operator": "<=",
+        "value": 800000
+      }
+    ],
+    "soft_rules": [],
+    "exclusions": []
+  },
+  "documents_required": [
+    {
+      "doc_type": "aadhaar",
+      "mandatory": true,
+      "description": "Aadhaar Card",
+      "description_hi": "आधार कार्ड"
+    },
+    {
+      "doc_type": "income_certificate",
+      "mandatory": true,
+      "description": "Income Certificate (<= Rs 8L)",
+      "description_hi": "आय प्रमाण पत्र"
+    },
+    {
+      "doc_type": "admission_letter",
+      "mandatory": true,
+      "description": "AICTE College Admission Letter",
+      "description_hi": "कॉलेज प्रवेश पत्र"
+    }
+  ],
+  "application": {
+    "portal": "https://scholarships.gov.in",
+    "offline_office": "National Scholarship Portal (NSP)",
+    "offline_office_hi": "राष्ट्रीय छात्रवृत्ति पोर्टल (NSP)",
+    "process": "Apply under AICTE Pragati on scholarships.gov.in",
+    "process_hi": "scholarships.gov.in पर AICTE प्रगति योजना के तहत आवेदन करें",
+    "deadline": null
+  },
+  "stacks_with": [],
+  "conflicts_with": [],
+  "prerequisites": [],
+  "source_url": "https://scholarships.gov.in",
+  "last_updated": "2026-12-05"
+}

@@ -1,0 +1,65 @@
+{
+  "scheme_id": "AGRI-007",
+  "name": "Namo Drone Didi",
+  "full_name": "Namo Drone Didi (80% Subsidy on Agri-Drones up to Rs 8 Lakh)",
+  "name_hi": "नमो ड्रोन दीदी (कृषि ड्रोन पर 80% सब्सिडी - ₹8 लाख)",
+  "category": "women",
+  "ministry": "Ministry of Agriculture & Rural Development",
+  "ministry_hi": "कृषि व ग्रामीण विकास मंत्रालय",
+  "level": "central",
+  "state": "ALL",
+  "track": "family",
+  "provider_type": "government",
+  "sectors": [],
+  "income_tier_tags": [],
+  "official_pdf": null,
+  "benefit": {
+    "type": "subsidy",
+    "amount": 800000,
+    "frequency": "one_time",
+    "description": "80% subsidy (up to Rs 8 lakh) for Women SHGs to buy agri-drones for spraying services & earn Rs 1 lakh+/yr",
+    "description_hi": "महिला SHG समूहों को कृषि ड्रोन खरीदने पर 80% (₹8 लाख तक) सब्सिडी"
+  },
+  "eligibility": {
+    "hard_rules": [
+      {
+        "field": "member.gender",
+        "operator": "==",
+        "value": "female"
+      },
+      {
+        "field": "member.documents_held",
+        "contains": "shg_membership"
+      }
+    ],
+    "soft_rules": [],
+    "exclusions": []
+  },
+  "documents_required": [
+    {
+      "doc_type": "shg_membership",
+      "mandatory": true,
+      "description": "Women SHG Membership",
+      "description_hi": "महिला SHG सदस्यता"
+    },
+    {
+      "doc_type": "aadhaar",
+      "mandatory": true,
+      "description": "Aadhaar Card",
+      "description_hi": "आधार कार्ड"
+    }
+  ],
+  "application": {
+    "portal": "https://nrlm.gov.in",
+    "offline_office": "Block NRLM/SRLM Office",
+    "offline_office_hi": "ब्लॉक NRLM कार्यालय",
+    "process": "Apply through your Women Self Help Group (SHG) at Block NRLM office",
+    "process_hi": "ब्लॉक NRLM कार्यालय में अपने महिला स्वयं सहायता समूह के ज़रिए आवेदन करें",
+    "deadline": null
+  },
+  "stacks_with": [],
+  "conflicts_with": [],
+  "prerequisites": [],
+  "source_url": "https://nrlm.gov.in",
+  "last_updated": "2026-12-05"
+}

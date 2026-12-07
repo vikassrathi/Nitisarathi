@@ -4,7 +4,7 @@ Handles message processing and session management using contract-driven orchestr
 """
 import uuid
 from datetime import datetime, timezone
-from typing import Optional, List, Any
+from typing import Optional, List
 from pydantic import BaseModel, Field
 
 from fastapi import APIRouter, HTTPException, BackgroundTasks
@@ -49,6 +49,8 @@ class SessionCreateRequest(BaseModel):
     """Create new session request"""
     language: str = "hi"
     user_id: Optional[str] = None
+    track: str = "family"  # "family" | "startup"
+    sector: Optional[str] = None
 
 
 class SessionResponse(BaseModel):
@@ -82,23 +84,29 @@ async def create_session(request: SessionCreateRequest):
         session_id = str(uuid.uuid4())
         created_at = datetime.now(timezone.utc).isoformat()
 
+        track = request.track if request.track in ("family", "startup") else "family"
+        profile_init = {
+            "location": {},
+            "household": {},
+            "family_members": [],
+            "preferred_language": request.language,
+            "track": track,
+        }
+        if track == "startup":
+            profile_init["startup"] = {"sector": request.sector} if request.sector else {}
+
         session_data = {
             "session_id": session_id,
             "language": request.language,
             "user_id": request.user_id,
             "stage": "INTAKE",
-            # The app already asked for the language, so the bot starts at location
+            # The app already asked for the language, so the bot starts at location / sector
             "intake_stage": "LOCATION",
             "created_at": created_at,
             "updated_at": created_at,
             "messages": [],
             "conversation_history": [],
-            "profile": {
-                "location": {},
-                "household": {},
-                "family_members": [],
-                "preferred_language": request.language
-            },
+            "profile": profile_init,
             "pending_fields": [],
             "asked_fields": [],
             "candidate_schemes": [],

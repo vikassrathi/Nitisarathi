@@ -1,0 +1,95 @@
+{
+  "scheme_id": "AGRITECH-002",
+  "name": "PMFME Food Processing Subsidy",
+  "full_name": "PM Formalisation of Micro Food Processing Enterprises",
+  "name_hi": "PM सूक्ष्म खाद्य प्रसंस्करण उद्यम योजना (35% सब्सिडी)",
+  "category": "food_processing",
+  "ministry": "Ministry of Food Processing Industries (MoFPI)",
+  "ministry_hi": "खाद्य प्रसंस्करण उद्योग मंत्रालय",
+  "level": "central",
+  "state": "ALL",
+  "track": "startup",
+  "provider_type": "government",
+  "sectors": [
+    "food_processing",
+    "agritech",
+    "manufacturing"
+  ],
+  "income_tier_tags": [
+    "5L",
+    "12L",
+    "35L",
+    "1Cr"
+  ],
+  "official_pdf": null,
+  "benefit": {
+    "type": "subsidy",
+    "amount": 1000000,
+    "frequency": "one_time",
+    "description": "35% credit-linked capital subsidy up to Rs 10 lakh per unit for food processing, packaging, cold-chain & branding",
+    "description_hi": "फूड प्रोसेसिंग, पैकेजिंग व ब्रांडिंग यूनिट लगाने पर ₹10 लाख तक 35% सरकारी सब्सिडी"
+  },
+  "eligibility": {
+    "hard_rules": [
+      {
+        "condition": "OR",
+        "rules": [
+          {
+            "field": "startup.sector",
+            "operator": "in",
+            "value": [
+              "food_processing",
+              "agritech",
+              "manufacturing"
+            ]
+          },
+          {
+            "field": "startup.sector",
+            "operator": "==",
+            "value": "all"
+          }
+        ]
+      },
+      {
+        "field": "startup.annual_turnover",
+        "operator": "<=",
+        "value": 100000000
+      }
+    ],
+    "soft_rules": [],
+    "exclusions": []
+  },
+  "documents_required": [
+    {
+      "doc_type": "aadhaar",
+      "mandatory": true,
+      "description": "Aadhaar & PAN",
+      "description_hi": "आधार व पैन"
+    },
+    {
+      "doc_type": "udyam_certificate",
+      "mandatory": true,
+      "description": "Udyam / FSSAI Registration",
+      "description_hi": "उद्यम / FSSAI पंजीकरण"
+    },
+    {
+      "doc_type": "project_report",
+      "mandatory": true,
+      "description": "Food Unit DPR & Machinery Quote",
+      "description_hi": "फूड यूनिट DPR"
+    }
+  ],
+  "application": {
+    "portal": "https://pmfme.mofpi.gov.in",
+    "offline_office": "District Resource Person / SNA",
+    "offline_office_hi": "जिला संसाधन व्यक्ति / राज्य नोडल एजेंसी",
+    "process": "Apply online on pmfme.mofpi.gov.in with DPR and bank details",
+    "process_hi": "pmfme.mofpi.gov.in पर DPR व बैंक विवरण के साथ आवेदन करें",
+    "deadline": null
+  },
+  "stacks_with": [],
+  "conflicts_with": [],
+  "prerequisites": [],
+  "source_url": "https://pmfme.mofpi.gov.in",
+  "last_updated": "2026-12-05"
+}

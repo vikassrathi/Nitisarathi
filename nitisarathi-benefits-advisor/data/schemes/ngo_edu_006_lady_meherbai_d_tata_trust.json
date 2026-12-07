@@ -1,0 +1,81 @@
+{
+  "scheme_id": "NGO-EDU-006",
+  "name": "Lady Meherbai D. Tata Trust",
+  "full_name": "Lady Meherbai D. Tata Education Trust (Women Overseas PG)",
+  "name_hi": "लेडी मेहरबाई टाटा महिला विदेश छात्रवृत्ति (₹6 लाख - NGO)",
+  "category": "education",
+  "ministry": "Tata Trusts (Philanthropic Trust)",
+  "ministry_hi": "टाटा ट्रस्ट्स",
+  "level": "central",
+  "state": "ALL",
+  "track": "family",
+  "provider_type": "ngo_csr",
+  "sectors": [],
+  "income_tier_tags": [
+    "5L",
+    "12L",
+    "35L"
+  ],
+  "official_pdf": null,
+  "benefit": {
+    "type": "grant",
+    "amount": 600000,
+    "frequency": "one_time",
+    "description": "Gift scholarship for Indian women graduates pursuing Masters abroad in social work, public health, education or gender studies",
+    "description_hi": "विदेश में सोशल वर्क, पब्लिक हेल्थ व शिक्षा में मास्टर्स करने वाली भारतीय महिलाओं को अनुदान"
+  },
+  "eligibility": {
+    "hard_rules": [
+      {
+        "field": "member.gender",
+        "operator": "==",
+        "value": "female"
+      },
+      {
+        "field": "member.occupation",
+        "operator": "==",
+        "value": "student"
+      },
+      {
+        "field": "member.education",
+        "operator": "==",
+        "value": "postgraduate"
+      }
+    ],
+    "soft_rules": [],
+    "exclusions": []
+  },
+  "documents_required": [
+    {
+      "doc_type": "marksheet",
+      "mandatory": true,
+      "description": "First-Class Graduate Marksheets",
+      "description_hi": "प्रथम श्रेणी स्नातक मार्कशीट"
+    },
+    {
+      "doc_type": "admission_letter",
+      "mandatory": true,
+      "description": "Overseas University Admission",
+      "description_hi": "विदेशी प्रवेश पत्र"
+    }
+  ],
+  "application": {
+    "portal": "https://www.tatatrusts.org",
+    "offline_office": "Tata Trusts, Mumbai",
+    "offline_office_hi": "टाटा ट्रस्ट्स, मुंबई",
+    "process": "Apply online via tatatrusts.org when annual call opens",
+    "process_hi": "tatatrusts.org पर वार्षिक आवेदन खुलने पर ऑनलाइन फॉर्म भरें",
+    "deadline": null
+  },
+  "stacks_with": [],
+  "conflicts_with": [],
+  "prerequisites": [],
+  "source_url": "https://www.tatatrusts.org",
+  "last_updated": "2026-12-05",
+  "conditions": [
+    "Merit grant for Indian women graduates with confirmed admission abroad in Social Work, Social Sciences, Education, or Community Health"
+  ],
+  "conditions_hi": [
+    "केवल विदेश में सोशल वर्क / हेल्थ / एजुकेशन PG प्रवेश प्राप्त भारतीय छात्राओं के लिए"
+  ]
+}

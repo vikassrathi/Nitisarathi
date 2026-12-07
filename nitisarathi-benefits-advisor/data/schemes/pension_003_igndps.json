@@ -86,5 +86,9 @@
   "prerequisites": [],
   "source_url": "https://www.myscheme.gov.in/schemes/igndps",
   "last_updated": "2026-02-26",
-  "ministry_hi": "ग्रामीण विकास मंत्रालय"
+  "ministry_hi": "ग्रामीण विकास मंत्रालय",
+  "track": "family",
+  "provider_type": "government",
+  "sectors": [],
+  "state": "ALL"
 }

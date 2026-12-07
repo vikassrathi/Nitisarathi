@@ -1,0 +1,77 @@
+{
+  "scheme_id": "SPEC-003",
+  "name": "Veteran Artists Pension",
+  "full_name": "Scheme for Financial Assistance for Veteran Artists (Ministry of Culture)",
+  "name_hi": "वयोवृद्ध कलाकारों को वित्तीय सहायता योजना (संस्कृति मंत्रालय)",
+  "category": "pension",
+  "ministry": "Ministry of Culture",
+  "ministry_hi": "संस्कृति मंत्रालय",
+  "level": "central",
+  "state": "ALL",
+  "track": "family",
+  "provider_type": "government",
+  "benefit": {
+    "type": "pension",
+    "amount": 6000,
+    "frequency": "monthly",
+    "description": "Monthly financial assistance up to Rs 6,000/month (Rs 72,000/year, adjusted for any state artist pension) for aged indigent artists aged 60+",
+    "description_hi": "60 वर्ष से अधिक आयु के जरूरतमंद कलाकारों को रु 6,000/माह तक की मासिक वित्तीय सहायता (राज्य पेंशन समायोजन सहित)"
+  },
+  "eligibility": {
+    "hard_rules": [
+      {
+        "field": "member.age",
+        "operator": ">=",
+        "value": 60
+      },
+      {
+        "field": "member.occupation",
+        "operator": "in",
+        "value": ["artist"]
+      },
+      {
+        "field": "household.total_annual_income",
+        "operator": "<=",
+        "value": 72000
+      }
+    ],
+    "soft_rules": [],
+    "exclusions": ["government_employee", "income_tax_payer"]
+  },
+  "conditions": [
+    "Personal/spouse annual income must not exceed Rs 72,000 (Rs 6,000/month)",
+    "Must have made significant lifetime contribution to arts/letters/culture and hold State Artist Pension (>= Rs 500/month) or Zonal Cultural Centre (ZCC) verification",
+    "If receiving a State artist pension, combined Central + State monthly payout is capped at Rs 6,000/month"
+  ],
+  "conditions_hi": [
+    "स्वयं और जीवनसाथी की कुल वार्षिक आय रु 72,000 (रु 6,000/माह) से अधिक नहीं होनी चाहिए",
+    "कला/साहित्य में महत्वपूर्ण योगदान और राज्य कलाकार पेंशन (न्यूनतम रु 500/माह) या ज़ोनल कल्चरल सेंटर (ZCC) सत्यापन आवश्यक",
+    "यदि राज्य कलाकार पेंशन मिल रही है तो केंद्र और राज्य की संयुक्त पेंशन अधिकतम रु 6,000/माह होगी"
+  ],
+  "documents_required": [
+    {
+      "doc_type": "aadhaar",
+      "mandatory": true,
+      "description": "Aadhaar Card & Age Proof (60+ years)",
+      "description_hi": "आधार कार्ड और आयु प्रमाण पत्र (60+ वर्ष)"
+    },
+    {
+      "doc_type": "income_certificate",
+      "mandatory": true,
+      "description": "Income Certificate showing annual income <= Rs 72,000",
+      "description_hi": "वार्षिक आय <= रु 72,000 का आय प्रमाण पत्र"
+    }
+  ],
+  "application": {
+    "portal": "https://indiaculture.gov.in",
+    "offline_office": "State Culture Department / Zonal Cultural Centre (ZCC)",
+    "offline_office_hi": "राज्य संस्कृति विभाग / क्षेत्रीय सांस्कृतिक केंद्र (ZCC)",
+    "process": "Apply through State Culture Dept / CSMS portal of Ministry of Culture with ZCC or State Pension recommendation and income proof",
+    "process_hi": "संस्कृति मंत्रालय के CSMS पोर्टल या राज्य संस्कृति विभाग के माध्यम से आय प्रमाण व ZCC संस्तुति सहित आवेदन करें"
+  },
+  "stacks_with": ["HEALTH-001", "HOUSING-001"],
+  "conflicts_with": ["PENSION-001", "PENSION-002", "PENSION-003"],
+  "prerequisites": [],
+  "source_url": "https://indiaculture.gov.in",
+  "last_updated": "2026-12-06"
+}

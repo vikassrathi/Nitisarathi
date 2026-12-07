@@ -1,0 +1,83 @@
+{
+  "scheme_id": "NGO-EDU-008",
+  "name": "Vidyasaarathi CSR Scholarships",
+  "full_name": "NSDL Vidyasaarathi Corporate CSR Scholarships (ITI / Diploma / B.Tech)",
+  "name_hi": "विद्यासारथी कॉरपोरेट CSR छात्रवृत्ति (₹50,000 तक)",
+  "category": "education",
+  "ministry": "Protean eGov / Vidyasaarathi CSR Partners",
+  "ministry_hi": "प्रोटियन ई-गव / विद्यासारथी CSR",
+  "level": "central",
+  "state": "ALL",
+  "track": "family",
+  "provider_type": "ngo_csr",
+  "sectors": [],
+  "income_tier_tags": [
+    "5L"
+  ],
+  "official_pdf": null,
+  "benefit": {
+    "type": "scholarship",
+    "amount": 30000,
+    "amount_max": 50000,
+    "frequency": "yearly",
+    "description": "Rs 10,000–Rs 50,000/yr CSR scholarships from Protean, Schindler, ACC, Alkem & others for ITI, Diploma, B.E/B.Tech (income <= Rs 5L–8L)",
+    "description_hi": "ITI, डिप्लोमा व बी.टेक छात्रों को ₹10,000–₹50,000/वर्ष की कॉरपोरेट CSR छात्रवृत्ति (आय ≤ ₹5–8 लाख)"
+  },
+  "eligibility": {
+    "hard_rules": [
+      {
+        "field": "member.occupation",
+        "operator": "==",
+        "value": "student"
+      },
+      {
+        "field": "member.education",
+        "operator": "in",
+        "value": [
+          "higher_secondary",
+          "graduate"
+        ]
+      },
+      {
+        "field": "household.total_annual_income",
+        "operator": "<=",
+        "value": 800000
+      }
+    ],
+    "soft_rules": [],
+    "exclusions": []
+  },
+  "documents_required": [
+    {
+      "doc_type": "aadhaar",
+      "mandatory": true,
+      "description": "Aadhaar Card",
+      "description_hi": "आधार कार्ड"
+    },
+    {
+      "doc_type": "income_certificate",
+      "mandatory": true,
+      "description": "Income Certificate",
+      "description_hi": "आय प्रमाण पत्र"
+    },
+    {
+      "doc_type": "marksheet",
+      "mandatory": true,
+      "description": "Last Qualifying Marksheet",
+      "description_hi": "पिछली मार्कशीट"
+    }
+  ],
+  "application": {
+    "portal": "https://www.vidyasaarathi.co.in",
+    "offline_office": "Vidyasaarathi Digital Portal",
+    "offline_office_hi": "विद्यासारथी ऑनलाइन पोर्टल",
+    "process": "Create profile at vidyasaarathi.co.in and apply to matching active CSR scholarships",
+    "process_hi": "vidyasaarathi.co.in पर प्रोफ़ाइल बनाकर सक्रिय CSR छात्रवृत्तियों के लिए आवेदन करें",
+    "deadline": null
+  },
+  "stacks_with": [],
+  "conflicts_with": [],
+  "prerequisites": [],
+  "source_url": "https://www.vidyasaarathi.co.in",
+  "last_updated": "2026-12-05"
+}

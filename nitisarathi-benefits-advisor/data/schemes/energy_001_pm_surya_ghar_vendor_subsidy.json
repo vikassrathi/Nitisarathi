@@ -1,0 +1,110 @@
+{
+  "scheme_id": "ENERGY-001",
+  "name": "PM Surya Ghar Vendor & Subsidy",
+  "full_name": "PM Surya Ghar: Muft Bijli Yojana (Vendor & Solar Installer Support)",
+  "name_hi": "पीएम सूर्य घर मुफ्त बिजली योजना (सोलर वेंडर व सब्सिडी)",
+  "category": "renewable_energy",
+  "ministry": "Ministry of New and Renewable Energy (MNRE)",
+  "ministry_hi": "नवीन एवं नवीकरणीय ऊर्जा मंत्रालय (MNRE)",
+  "level": "central",
+  "state": "ALL",
+  "track": "startup",
+  "provider_type": "government",
+  "sectors": [
+    "renewable_energy",
+    "electricity"
+  ],
+  "income_tier_tags": [
+    "5L",
+    "12L",
+    "35L",
+    "1Cr"
+  ],
+  "official_pdf": null,
+  "benefit": {
+    "type": "registration",
+    "amount": 78000,
+    "frequency": "one_time",
+    "description": "Solar startups can register as empaneled DISCOM vendors to install subsidized residential rooftop systems (Rs 30,000/kW up to 2kW + Rs 18,000 for 3rd kW = Rs 78,000/home)",
+    "description_hi": "सोलर स्टार्टअप DISCOM वेंडर बनकर हर घर सोलर पर ₹78,000 तक सरकारी सब्सिडी वाले ऑर्डर पा सकते हैं"
+  },
+  "eligibility": {
+    "hard_rules": [
+      {
+        "condition": "OR",
+        "rules": [
+          {
+            "field": "startup.sector",
+            "operator": "in",
+            "value": [
+              "renewable_energy",
+              "electricity"
+            ]
+          },
+          {
+            "field": "startup.sector",
+            "operator": "==",
+            "value": "all"
+          }
+        ]
+      },
+      {
+        "field": "startup.entity_type",
+        "operator": "in",
+        "value": [
+          "proprietorship",
+          "partnership",
+          "llp",
+          "pvt_ltd"
+        ]
+      }
+    ],
+    "soft_rules": [],
+    "exclusions": []
+  },
+  "documents_required": [
+    {
+      "doc_type": "udyam_certificate",
+      "mandatory": true,
+      "description": "Udyam / Business Registration",
+      "description_hi": "उद्यम / कंपनी पंजीकरण"
+    },
+    {
+      "doc_type": "pan_card",
+      "mandatory": true,
+      "description": "Company PAN & GST Certificate",
+      "description_hi": "पैन व GST प्रमाणपत्र"
+    },
+    {
+      "doc_type": "bank_account",
+      "mandatory": true,
+      "description": "Business Bank Account (for PBG)",
+      "description_hi": "बैंक खाता"
+    }
+  ],
+  "application": {
+    "portal": "https://pmsuryaghar.gov.in",
+    "offline_office": "State DISCOM / MNRE National Portal",
+    "offline_office_hi": "राज्य बिजली वितरण कंपनी (DISCOM) / MNRE पोर्टल",
+    "process": "Register as a vendor on pmsuryaghar.gov.in under Vendor Registration with DISCOM empanelment",
+    "process_hi": "pmsuryaghar.gov.in पर वेंडर पंजीकरण के तहत अपने राज्य के DISCOM के साथ जुड़ें",
+    "deadline": null
+  },
+  "stacks_with": [
+    "ENERGY-002",
+    "ENERGY-003",
+    "ENERGY-009",
+    "STARTUP-001",
+    "MSME-002"
+  ],
+  "conflicts_with": [],
+  "prerequisites": [],
+  "source_url": "https://pmsuryaghar.gov.in",
+  "last_updated": "2026-12-05",
+  "conditions": [
+    "Requires DISCOM vendor registration & MNRE empanelment to install residential rooftop solar (end homeowners claim the Rs 78k subsidy)"
+  ],
+  "conditions_hi": [
+    "सोलर इंस्टॉलर के रूप में DISCOM व MNRE वेंडर पंजीकरण ज़रूरी (₹78k सब्सिडी घर मालिक को मिलती है)"
+  ]
+}

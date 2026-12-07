@@ -12,9 +12,14 @@ class AudioService {
   async startRecording() {
     try {
       this.stream = await navigator.mediaDevices.getUserMedia({ audio: true })
-      this.mediaRecorder = new MediaRecorder(this.stream, {
-        mimeType: 'audio/webm;codecs=opus'
-      })
+      const preferredTypes = ['audio/webm;codecs=opus', 'audio/webm', 'audio/mp4', 'audio/ogg;codecs=opus']
+      const mimeType = typeof MediaRecorder !== 'undefined' && typeof MediaRecorder.isTypeSupported === 'function'
+        ? preferredTypes.find((t) => MediaRecorder.isTypeSupported(t))
+        : null
+      this.mediaRecorder = mimeType
+        ? new MediaRecorder(this.stream, { mimeType })
+        : new MediaRecorder(this.stream)
+      this.mimeType = this.mediaRecorder.mimeType || mimeType || 'audio/webm'
       this.audioChunks = []
 
       this.mediaRecorder.ondataavailable = (event) => {

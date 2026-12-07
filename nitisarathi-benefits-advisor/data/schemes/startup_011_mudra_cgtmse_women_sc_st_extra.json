@@ -1,0 +1,111 @@
+{
+  "scheme_id": "STARTUP-011",
+  "name": "MUDRA / CGTMSE Women & SC-ST Extra",
+  "full_name": "Special Credit & Margin Support for Women / SC / ST Founders",
+  "name_hi": "महिला व SC/ST उद्यमियों के लिए विशेष ब्याज व गारंटी लाभ",
+  "category": "startup",
+  "ministry": "Ministry of MSME / DFS",
+  "ministry_hi": "MSME मंत्रालय / वित्तीय सेवा विभाग",
+  "level": "central",
+  "state": "ALL",
+  "track": "startup",
+  "provider_type": "government",
+  "sectors": [
+    "general",
+    "renewable_energy",
+    "electricity",
+    "manufacturing",
+    "food_processing",
+    "textiles",
+    "agritech"
+  ],
+  "income_tier_tags": [
+    "5L",
+    "12L",
+    "35L",
+    "1Cr"
+  ],
+  "official_pdf": null,
+  "benefit": {
+    "type": "in_kind",
+    "amount": 500000,
+    "amount_max": 3500000,
+    "frequency": "one_time",
+    "description": "Higher 25%–35% PMEGP subsidy, 85%–90% CGTMSE guarantee cover & 10% reduced guarantee fee for Women, SC & ST entrepreneurs",
+    "description_hi": "महिला व SC/ST उद्यमियों को 35% तक PMEGP सब्सिडी और CGTMSE गारंटी शुल्क में छूट"
+  },
+  "eligibility": {
+    "hard_rules": [
+      {
+        "condition": "OR",
+        "rules": [
+          {
+            "field": "member.gender",
+            "operator": "==",
+            "value": "female"
+          },
+          {
+            "field": "household.caste_category",
+            "operator": "in",
+            "value": [
+              "SC",
+              "ST"
+            ]
+          }
+        ]
+      },
+      {
+        "field": "startup.annual_turnover",
+        "operator": "<=",
+        "value": 100000000
+      },
+      {
+        "field": "startup.entity_type",
+        "operator": "in",
+        "value": [
+          "proprietorship",
+          "partnership",
+          "llp",
+          "pvt_ltd"
+        ]
+      }
+    ],
+    "soft_rules": [],
+    "exclusions": []
+  },
+  "documents_required": [
+    {
+      "doc_type": "aadhaar",
+      "mandatory": true,
+      "description": "Aadhaar & PAN",
+      "description_hi": "आधार व पैन"
+    },
+    {
+      "doc_type": "udyam_certificate",
+      "mandatory": true,
+      "description": "Udyam Registration (Women/SC/ST marked)",
+      "description_hi": "उद्यम प्रमाणपत्र"
+    }
+  ],
+  "application": {
+    "portal": "https://www.jansamarth.in",
+    "offline_office": "DIC / Scheduled Commercial Banks",
+    "offline_office_hi": "जिला उद्योग केंद्र / बैंक",
+    "process": "Select Women/SC/ST category on Udyam, PMEGP and JanSamarth portals to unlock higher subsidy & guarantee",
+    "process_hi": "उद्यम, PMEGP व JanSamarth पोर्टल पर महिला/SC/ST श्रेणी चुनकर अतिरिक्त लाभ लें",
+    "deadline": null
+  },
+  "stacks_with": [],
+  "conflicts_with": [],
+  "prerequisites": [],
+  "source_url": "https://www.jansamarth.in",
+  "last_updated": "2026-12-05",
+  "conditions": [
+    "Not a standalone grant — extra 25%–35% margin subsidy / fee concession applies only on an approved PMEGP, MUDRA, or CGTMSE bank loan",
+    "Requires registered enterprise entity & active bank loan appraisal"
+  ],
+  "conditions_hi": [
+    "यह अलग से नकद अनुदान नहीं है — केवल स्वीकृत PMEGP, MUDRA या CGTMSE बैंक लोन पर अतिरिक्त सब्सिडी/छूट के रूप में लागू",
+    "पंजीकृत व्यवसाय व बैंक लोन स्वीकृति आवश्यक"
+  ]
+}

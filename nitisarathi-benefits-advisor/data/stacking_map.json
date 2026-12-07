@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "last_updated": "2026-11-28",
+  "last_updated": "2026-12-05",
   "stacks": [
     {
       "stack_id": "STACK-AGRI",
@@ -18,7 +18,8 @@
         "aadhaar"
       ],
       "combined_benefit": "Rs 6,000/year + subsidized loan + crop insurance + free soil testing",
-      "target_profile": "Small/marginal farmer with land records"
+      "target_profile": "Small/marginal farmer with land records",
+      "track": "family"
     },
     {
       "stack_id": "STACK-BPL-FAMILY",
@@ -35,7 +36,8 @@
         "aadhaar"
       ],
       "combined_benefit": "Rs 5L health cover + Rs 2,400-6,000/year pension + free LPG",
-      "target_profile": "BPL family with senior citizen and adult woman"
+      "target_profile": "BPL family with senior citizen and adult woman",
+      "track": "family"
     },
     {
       "stack_id": "STACK-SC-STUDENT",
@@ -52,7 +54,8 @@
         "aadhaar"
       ],
       "combined_benefit": "Up to Rs 60,000/year scholarship + Rs 5L health cover",
-      "target_profile": "SC student from BPL family in Class 11+"
+      "target_profile": "SC student from BPL family in Class 11+",
+      "track": "family"
     },
     {
       "stack_id": "STACK-ST-STUDENT",
@@ -69,7 +72,8 @@
         "aadhaar"
       ],
       "combined_benefit": "Up to Rs 60,000/year scholarship + Rs 5L health cover",
-      "target_profile": "ST student from BPL family in Class 11+"
+      "target_profile": "ST student from BPL family in Class 11+",
+      "track": "family"
     },
     {
       "stack_id": "STACK-SENIOR-70",
@@ -85,7 +89,8 @@
         "aadhaar"
       ],
       "combined_benefit": "Rs 5L health (auto-eligible 70+) + Rs 6,000/year pension",
-      "target_profile": "Senior citizen 70+ from any income group"
+      "target_profile": "Senior citizen 70+ from any income group",
+      "track": "family"
     },
     {
       "stack_id": "STACK-MATERNAL",
@@ -103,7 +108,8 @@
         "bank_account"
       ],
       "combined_benefit": "Rs 5,000-6,000 maternity + Rs 1,400 delivery + Rs 5L health",
-      "target_profile": "Pregnant woman from BPL/SC/ST family"
+      "target_profile": "Pregnant woman from BPL/SC/ST family",
+      "track": "family"
     },
     {
       "stack_id": "STACK-WOMEN-ENTREPRENEUR",
@@ -121,7 +127,8 @@
         "bank_account"
       ],
       "combined_benefit": "Rs 1-5L interest-free loan + free LPG + Rs 5L health",
-      "target_profile": "BPL woman in Self Help Group"
+      "target_profile": "BPL woman in Self Help Group",
+      "track": "family"
     },
     {
       "stack_id": "STACK-HOUSING-RURAL",
@@ -138,7 +145,8 @@
         "aadhaar"
       ],
       "combined_benefit": "Rs 1.2-1.3L housing + free LPG + Rs 5L health",
-      "target_profile": "BPL rural family without pucca house"
+      "target_profile": "BPL rural family without pucca house",
+      "track": "family"
     },
     {
       "stack_id": "STACK-GENERAL-SOCIAL",
@@ -155,7 +163,8 @@
         "bank_account"
       ],
       "combined_benefit": "Rs 5L health cover + accident/life insurance coverage",
-      "target_profile": "Any eligible family with Aadhaar and bank linkage"
+      "target_profile": "Any eligible family with Aadhaar and bank linkage",
+      "track": "family"
     },
     {
       "stack_id": "STACK-UNORGANISED-WORKER",
@@ -173,7 +182,8 @@
         "bank_account"
       ],
       "combined_benefit": "e-Shram card + Rs 3,000/month pension at 60 + Rs 2 lakh accident and life cover",
-      "target_profile": "Unorganised worker aged 18-40"
+      "target_profile": "Unorganised worker aged 18-40",
+      "track": "family"
     },
     {
       "stack_id": "STACK-ARTISAN",
@@ -190,7 +200,8 @@
         "bank_account"
       ],
       "combined_benefit": "Rs 3 lakh collateral-free loans + Rs 15,000 toolkit + accident cover",
-      "target_profile": "Carpenter, tailor, potter, cobbler, barber and other Vishwakarma trades"
+      "target_profile": "Carpenter, tailor, potter, cobbler, barber and other Vishwakarma trades",
+      "track": "family"
     },
     {
       "stack_id": "STACK-RURAL-POOR",
@@ -208,7 +219,174 @@
         "aadhaar"
       ],
       "combined_benefit": "Free ration + 125 days guaranteed work + Rs 5 lakh health cover",
-      "target_profile": "Rural BPL / Antyodaya household"
+      "target_profile": "Rural BPL / Antyodaya household",
+      "track": "family"
+    },
+    {
+      "stack_id": "STACK-STARTUP-ENERGY",
+      "track": "startup",
+      "sectors": [
+        "renewable_energy",
+        "electricity"
+      ],
+      "name": "Renewable Energy & Electricity Startup Stack",
+      "name_hi": "नवीकरणीय ऊर्जा व बिजली स्टार्टअप स्टैक",
+      "description": "DPIIT recognition + seed grant + solar/clean-energy subsidies + collateral-free MSME & IREDA debt",
+      "schemes": [
+        "STARTUP-001",
+        "STARTUP-002",
+        "STARTUP-004",
+        "STARTUP-005",
+        "ENERGY-001",
+        "ENERGY-002",
+        "ENERGY-003",
+        "MSME-001",
+        "MSME-002",
+        "NGO-ENERGY-001"
+      ],
+      "prerequisite_docs": [
+        "pan_card",
+        "incorporation_certificate",
+        "dpiit_certificate",
+        "udyam_certificate",
+        "project_report"
+      ],
+      "combined_benefit": "Up to Rs 50L Seed/Grant + 30–60% Solar Subsidy + 3-Yr Tax Holiday + Collateral-Free Debt",
+      "target_profile": "Renewable energy, solar, smart-grid & electricity startup founders"
+    },
+    {
+      "stack_id": "STACK-STARTUP-TECH",
+      "track": "startup",
+      "sectors": [
+        "ai_deeptech"
+      ],
+      "name": "DeepTech & AI Startup Stack",
+      "name_hi": "डीप-टेक व AI स्टार्टअप स्टैक",
+      "description": "DPIIT + NIDHI-PRAYAS + MeitY TIDE/SAMRIDH + IndiaAI GPU compute + 80% Patent rebate",
+      "schemes": [
+        "STARTUP-001",
+        "STARTUP-002",
+        "STARTUP-004",
+        "STARTUP-005",
+        "TECH-001",
+        "TECH-003",
+        "TECH-004",
+        "TECH-005",
+        "NGO-STARTUP-002"
+      ],
+      "prerequisite_docs": [
+        "pan_card",
+        "dpiit_certificate",
+        "pitch_deck"
+      ],
+      "combined_benefit": "Up to Rs 70L+ Non-Dilutive Grants + GPU Compute + 80% Patent Rebate + Tax Holiday",
+      "target_profile": "AI, SaaS, IoT, hardware & deep-tech startup founders"
+    },
+    {
+      "stack_id": "STACK-STARTUP-BIOTECH",
+      "track": "startup",
+      "sectors": [
+        "biotech_health"
+      ],
+      "name": "Biotech & MedTech Startup Stack",
+      "name_hi": "बायोटेक व मेडटेक स्टार्टअप स्टैक",
+      "description": "BIRAC BIG Rs 50L grant + DPIIT + SISFS + Patent Rebate + Villgro impact support",
+      "schemes": [
+        "STARTUP-001",
+        "STARTUP-002",
+        "STARTUP-005",
+        "BIO-001",
+        "BIO-002",
+        "NGO-BIO-001"
+      ],
+      "prerequisite_docs": [
+        "incorporation_certificate",
+        "dpiit_certificate",
+        "pitch_deck"
+      ],
+      "combined_benefit": "Up to Rs 50L–2Cr Biotech Grants + 80% Patent Rebate + Regulatory Support",
+      "target_profile": "Biotech, healthcare & medtech startups"
+    },
+    {
+      "stack_id": "STACK-STARTUP-AGRITECH",
+      "track": "startup",
+      "sectors": [
+        "agritech",
+        "food_processing"
+      ],
+      "name": "AgriTech & Food Processing Startup Stack",
+      "name_hi": "एग्री-टेक व फूड प्रोसेसिंग स्टार्टअप स्टैक",
+      "description": "RKVY-RAFTAAR Rs 25L grant + AIF 3% subvention (Rs 2Cr) + PMFME 35% subsidy + Udyam",
+      "schemes": [
+        "STARTUP-001",
+        "AGRITECH-001",
+        "AGRITECH-002",
+        "AGRITECH-003",
+        "MSME-001",
+        "MSME-002"
+      ],
+      "prerequisite_docs": [
+        "pan_card",
+        "udyam_certificate",
+        "project_report"
+      ],
+      "combined_benefit": "Rs 25L Grant + 35% Capital Subsidy + 3% Interest Subvention up to Rs 2 Cr",
+      "target_profile": "AgriTech, cold-chain & food processing founders"
+    },
+    {
+      "stack_id": "STACK-MSME-GROWTH",
+      "track": "startup",
+      "sectors": [
+        "general",
+        "manufacturing",
+        "ev_mobility",
+        "textiles",
+        "exports"
+      ],
+      "name": "MSME & Export Growth Stack",
+      "name_hi": "MSME व निर्यात विकास स्टैक",
+      "description": "Udyam + CGTMSE Rs 5–10Cr collateral-free + PMEGP 15–35% subsidy + TReDS + RoDTEP",
+      "schemes": [
+        "MSME-001",
+        "MSME-002",
+        "MSME-003",
+        "MSME-004",
+        "MSME-005",
+        "MSME-006",
+        "EXPORT-001",
+        "EXPORT-002"
+      ],
+      "prerequisite_docs": [
+        "aadhaar",
+        "pan_card",
+        "udyam_certificate",
+        "project_report"
+      ],
+      "combined_benefit": "Up to 35% Capital Subsidy + Rs 10Cr Collateral-Free Credit + Export Remission",
+      "target_profile": "Manufacturing, EV, textile & export MSMEs across Rs 5L–1Cr+"
+    },
+    {
+      "stack_id": "STACK-UNIVERSAL-CITIZEN",
+      "track": "family",
+      "name": "Middle-to-Affluent Citizen Stack (5L–1Cr+)",
+      "name_hi": "नागरिक सार्वभौमिक लाभ स्टैक (₹5L–1Cr+)",
+      "description": "Home rooftop solar Rs 78k + 70+ Ayushman Rs 5L + Vidyalaxmi + SCSS/PPF/NPS",
+      "schemes": [
+        "FAMILY-ENERGY-001",
+        "FAMILY-HEALTH-001",
+        "FAMILY-EDU-001",
+        "FAMILY-FIN-001",
+        "FAMILY-FIN-002",
+        "FAMILY-FIN-003"
+      ],
+      "prerequisite_docs": [
+        "aadhaar",
+        "pan_card",
+        "electricity_bill",
+        "bank_account"
+      ],
+      "combined_benefit": "Rs 78k Solar Subsidy + Rs 5L Senior Health Cover + 8.2% SCSS + Tax-Free Savings",
+      "target_profile": "Salaried & urban families across Rs 5L, 12L, 35L and 1 Cr+ incomes"
     }
   ],
   "policies": [
@@ -223,6 +401,13 @@
       "category": "housing",
       "max_count": 1,
       "reason": "Only one housing subsidy should be active at a time"
+    },
+    {
+      "type": "category_max_count",
+      "category": "education",
+      "provider_type": "ngo_csr",
+      "max_count": 1,
+      "reason": "Keep statutory Government scholarships intact and cap overlapping private CSR awards at 1"
     }
   ],
   "conflicts": [
@@ -260,6 +445,56 @@
       "scheme_a": "EMPLOY-003",
       "scheme_b": "EMPLOY-004",
       "reason": "PM Vishwakarma excludes anyone with a PM SVANidhi loan in the past 5 years"
+    },
+    {
+      "scheme_a": "TECH-001",
+      "scheme_b": "TECH-003",
+      "reason": "Cannot simultaneously draw two central prototype/EiR incubator grants (DST NIDHI-PRAYAS and MeitY TIDE 2.0) for the same idea"
+    },
+    {
+      "scheme_a": "TECH-002",
+      "scheme_b": "TECH-003",
+      "reason": "Cannot simultaneously hold DST NIDHI-EIR and MeitY TIDE 2.0 EiR fellowships"
+    },
+    {
+      "scheme_a": "TECH-001",
+      "scheme_b": "TECH-002",
+      "reason": "DST NIDHI-PRAYAS prototype grant and NIDHI-EIR fellowship are evaluated separately at the same pre-seed stage"
+    },
+    {
+      "scheme_a": "STATE-RJ-001",
+      "scheme_b": "HEALTH-001",
+      "reason": "Rajasthan Ayushman Arogya incorporates PM-JAY into a unified Rs 25L family health cover (not Rs 25L + Rs 5L separate)"
+    },
+    {
+      "scheme_a": "STATE-MH-003",
+      "scheme_b": "HEALTH-001",
+      "reason": "Maharashtra MJPJAY and PM-JAY operate as an integrated Rs 5L health assurance cover"
+    },
+    {
+      "scheme_a": "FAMILY-HEALTH-001",
+      "scheme_b": "HEALTH-001",
+      "reason": "Ayushman Vaya Vandana (70+) provides universal Rs 5L PM-JAY coverage for seniors without duplicating the base Rs 5L PM-JAY cover"
+    },
+    {
+      "scheme_a": "FAMILY-HEALTH-001",
+      "scheme_b": "STATE-MH-003",
+      "reason": "Maharashtra MJPJAY and 70+ Vaya Vandana share unified Rs 5L hospitalization coverage"
+    },
+    {
+      "scheme_a": "FAMILY-HEALTH-001",
+      "scheme_b": "STATE-RJ-001",
+      "reason": "Rajasthan Ayushman Arogya already provides Rs 25L universal health cover without stacking separate PM-JAY cover"
+    },
+    {
+      "scheme_a": "PENSION-001",
+      "scheme_b": "PENSION-003",
+      "reason": "Same person cannot receive both NSAP old age pension and disability pension simultaneously"
+    },
+    {
+      "scheme_a": "PENSION-002",
+      "scheme_b": "PENSION-003",
+      "reason": "Same person cannot receive both NSAP widow pension and disability pension simultaneously"
     }
   ],
   "document_unlocks": [

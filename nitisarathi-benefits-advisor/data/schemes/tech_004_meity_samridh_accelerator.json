@@ -1,0 +1,102 @@
+{
+  "scheme_id": "TECH-004",
+  "name": "MeitY SAMRIDH Accelerator",
+  "full_name": "Startup Accelerator of MeitY for Product Innovation, Development and Growth",
+  "name_hi": "MeitY समृद्ध एक्सेलरेटर (₹40 लाख तक मैचिंग फंड)",
+  "category": "ai_deeptech",
+  "ministry": "Ministry of Electronics & IT (MeitY)",
+  "ministry_hi": "इलेक्ट्रॉनिकी और सूचना प्रौद्योगिकी मंत्रालय",
+  "level": "central",
+  "state": "ALL",
+  "track": "startup",
+  "provider_type": "government",
+  "sectors": [
+    "ai_deeptech",
+    "biotech_health",
+    "agritech",
+    "renewable_energy",
+    "general"
+  ],
+  "income_tier_tags": [
+    "12L",
+    "35L",
+    "1Cr"
+  ],
+  "official_pdf": null,
+  "benefit": {
+    "type": "grant",
+    "amount": 4000000,
+    "frequency": "one_time",
+    "description": "Matching funding up to Rs 40 lakh alongside angel/accelerator investment + market scale-up mentorship",
+    "description_hi": "निवेशकों के साथ ₹40 लाख तक मैचिंग फंडिंग और मार्केट स्केल-अप सहायता"
+  },
+  "eligibility": {
+    "hard_rules": [
+      {
+        "condition": "OR",
+        "rules": [
+          {
+            "field": "startup.sector",
+            "operator": "in",
+            "value": [
+              "ai_deeptech",
+              "biotech_health",
+              "agritech",
+              "renewable_energy",
+              "general"
+            ]
+          },
+          {
+            "field": "startup.sector",
+            "operator": "==",
+            "value": "all"
+          }
+        ]
+      },
+      {
+        "field": "startup.dpiit_registered",
+        "operator": "==",
+        "value": true
+      },
+      {
+        "field": "startup.years_in_operation",
+        "operator": "<=",
+        "value": 10
+      },
+      {
+        "field": "startup.annual_turnover",
+        "operator": "<=",
+        "value": 1000000000
+      }
+    ],
+    "soft_rules": [],
+    "exclusions": []
+  },
+  "documents_required": [
+    {
+      "doc_type": "dpiit_certificate",
+      "mandatory": true,
+      "description": "DPIIT Certificate",
+      "description_hi": "DPIIT प्रमाणपत्र"
+    },
+    {
+      "doc_type": "pitch_deck",
+      "mandatory": true,
+      "description": "Traction & Scale-Up Deck",
+      "description_hi": "ग्रोथ व ट्रैक्शन प्रेजेंटेशन"
+    }
+  ],
+  "application": {
+    "portal": "https://msh.meity.gov.in",
+    "offline_office": "MeitY SAMRIDH Accelerators",
+    "offline_office_hi": "MeitY समृद्ध एक्सेलरेटर",
+    "process": "Apply through selected SAMRIDH accelerators on msh.meity.gov.in",
+    "process_hi": "msh.meity.gov.in पर चयनित समृद्ध एक्सेलरेटर के ज़रिए आवेदन करें",
+    "deadline": null
+  },
+  "stacks_with": [],
+  "conflicts_with": [],
+  "prerequisites": [],
+  "source_url": "https://msh.meity.gov.in",
+  "last_updated": "2026-12-05"
+}

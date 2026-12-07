@@ -1,0 +1,69 @@
+{
+  "scheme_id": "NGO-EDU-002",
+  "name": "HDFC Parivartan ECSS Scholarship",
+  "full_name": "HDFC Bank Parivartan's ECSS Programme (CSR)",
+  "name_hi": "HDFC बैंक परिवर्तन ECSS छात्रवृत्ति (₹75,000 तक - CSR)",
+  "category": "education",
+  "ministry": "HDFC Bank CSR",
+  "ministry_hi": "HDFC बैंक CSR",
+  "level": "central",
+  "state": "ALL",
+  "track": "family",
+  "provider_type": "ngo_csr",
+  "sectors": [],
+  "income_tier_tags": [
+    "5L"
+  ],
+  "official_pdf": null,
+  "benefit": {
+    "type": "scholarship",
+    "amount": 15000,
+    "amount_max": 75000,
+    "frequency": "yearly",
+    "description": "Rs 15,000–Rs 75,000/yr need & merit-cum-means support from Class 1 to PG (income <= Rs 2.5L; crisis cases up to Rs 6L)",
+    "description_hi": "कक्षा 1 से PG तक के छात्रों को ₹15,000 से ₹75,000/वर्ष (आय ≤ ₹2.5 लाख; संकट में ₹6 लाख)"
+  },
+  "eligibility": {
+    "hard_rules": [
+      {
+        "field": "member.occupation",
+        "operator": "==",
+        "value": "student"
+      },
+      {
+        "field": "household.total_annual_income",
+        "operator": "<=",
+        "value": 600000
+      }
+    ],
+    "soft_rules": [],
+    "exclusions": []
+  },
+  "documents_required": [
+    {
+      "doc_type": "aadhaar",
+      "mandatory": true,
+      "description": "Aadhaar & Admission Proof",
+      "description_hi": "आधार व प्रवेश प्रमाण"
+    },
+    {
+      "doc_type": "income_certificate",
+      "mandatory": true,
+      "description": "Income Proof",
+      "description_hi": "आय प्रमाण पत्र"
+    }
+  ],
+  "application": {
+    "portal": "https://www.buddy4study.com/page/hdfc-bank-parivartans-ecss-programme",
+    "offline_office": "Online via Buddy4Study",
+    "offline_office_hi": "Buddy4Study पोर्टल",
+    "process": "Apply online with marksheet, fee receipt & family income proof",
+    "process_hi": "मार्कशीट, फीस रसीद और आय प्रमाण के साथ ऑनलाइन आवेदन करें",
+    "deadline": null
+  },
+  "stacks_with": [],
+  "conflicts_with": [],
+  "prerequisites": [],
+  "source_url": "https://www.buddy4study.com/page/hdfc-bank-parivartans-ecss-programme",
+  "last_updated": "2026-12-05"
+}

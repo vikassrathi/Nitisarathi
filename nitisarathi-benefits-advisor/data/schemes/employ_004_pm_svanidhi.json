@@ -82,5 +82,8 @@
     "note": "Loan tranches 15k/25k/50k confirmed; interest subsidy terms not captured"
   },
   "state": "ALL",
-  "ministry_hi": "आवास और शहरी कार्य मंत्रालय"
+  "ministry_hi": "आवास और शहरी कार्य मंत्रालय",
+  "track": "family",
+  "provider_type": "government",
+  "sectors": []
 }

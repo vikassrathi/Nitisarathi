@@ -1,0 +1,84 @@
+{
+  "scheme_id": "STARTUP-006",
+  "name": "GeM Startup Runway",
+  "full_name": "Government e-Marketplace Startup Runway",
+  "name_hi": "GeM स्टार्टअप रनवे (सरकारी खरीद में सीधी बिक्री)",
+  "category": "startup",
+  "ministry": "Ministry of Commerce & Industry (GeM)",
+  "ministry_hi": "वाणिज्य एवं उद्योग मंत्रालय (GeM)",
+  "level": "central",
+  "state": "ALL",
+  "track": "startup",
+  "provider_type": "government",
+  "sectors": [
+    "general",
+    "renewable_energy",
+    "electricity",
+    "ev_mobility",
+    "ai_deeptech",
+    "manufacturing",
+    "textiles"
+  ],
+  "income_tier_tags": [
+    "5L",
+    "12L",
+    "35L",
+    "1Cr"
+  ],
+  "official_pdf": null,
+  "benefit": {
+    "type": "registration",
+    "amount": 0,
+    "frequency": "yearly",
+    "description": "Sell products/services directly to govt ministries & PSUs with exemption from prior turnover, prior experience & EMD",
+    "description_hi": "सरकारी मंत्रालयों व PSU को सीधे बिक्री — पुराने टर्नओवर, अनुभव और EMD से छूट"
+  },
+  "eligibility": {
+    "hard_rules": [
+      {
+        "field": "startup.dpiit_registered",
+        "operator": "==",
+        "value": true
+      },
+      {
+        "field": "startup.years_in_operation",
+        "operator": "<=",
+        "value": 10
+      },
+      {
+        "field": "startup.annual_turnover",
+        "operator": "<=",
+        "value": 1000000000
+      }
+    ],
+    "soft_rules": [],
+    "exclusions": []
+  },
+  "documents_required": [
+    {
+      "doc_type": "dpiit_certificate",
+      "mandatory": true,
+      "description": "DPIIT Recognition Certificate",
+      "description_hi": "DPIIT प्रमाणपत्र"
+    },
+    {
+      "doc_type": "pan_card",
+      "mandatory": true,
+      "description": "Company PAN & Bank Account",
+      "description_hi": "पैन व बैंक विवरण"
+    }
+  ],
+  "application": {
+    "portal": "https://gem.gov.in/startupRunway",
+    "offline_office": "GeM Seller Portal",
+    "offline_office_hi": "GeM विक्रेता पोर्टल",
+    "process": "Register as a DPIIT startup seller on gem.gov.in to list products/innovations",
+    "process_hi": "gem.gov.in पर DPIIT स्टार्टअप विक्रेता के रूप में पंजीकरण करें",
+    "deadline": null
+  },
+  "stacks_with": [],
+  "conflicts_with": [],
+  "prerequisites": [],
+  "source_url": "https://gem.gov.in/startupRunway",
+  "last_updated": "2026-12-05"
+}

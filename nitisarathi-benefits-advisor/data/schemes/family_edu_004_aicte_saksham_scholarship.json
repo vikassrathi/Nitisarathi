@@ -1,0 +1,79 @@
+{
+  "scheme_id": "FAMILY-EDU-004",
+  "name": "AICTE Saksham Scholarship",
+  "full_name": "AICTE Saksham Scholarship for Differently-Abled Students",
+  "name_hi": "AICTE सक्षम दिव्यांग छात्रवृत्ति (₹50,000/वर्ष)",
+  "category": "education",
+  "ministry": "AICTE, Ministry of Education",
+  "ministry_hi": "AICTE, शिक्षा मंत्रालय",
+  "level": "central",
+  "state": "ALL",
+  "track": "family",
+  "provider_type": "government",
+  "sectors": [],
+  "income_tier_tags": [
+    "5L"
+  ],
+  "official_pdf": null,
+  "benefit": {
+    "type": "scholarship",
+    "amount": 50000,
+    "frequency": "yearly",
+    "description": "Rs 50,000/year for students with >=40% disability in AICTE technical courses (income <= Rs 8 lakh)",
+    "description_hi": "तकनीकी शिक्षा ले रहे दिव्यांग छात्रों को ₹50,000/वर्ष (आय ≤ ₹8 लाख)"
+  },
+  "eligibility": {
+    "hard_rules": [
+      {
+        "field": "member.disability",
+        "operator": "==",
+        "value": true
+      },
+      {
+        "field": "member.occupation",
+        "operator": "==",
+        "value": "student"
+      },
+      {
+        "field": "household.total_annual_income",
+        "operator": "<=",
+        "value": 800000
+      }
+    ],
+    "soft_rules": [],
+    "exclusions": []
+  },
+  "documents_required": [
+    {
+      "doc_type": "disability_certificate",
+      "mandatory": true,
+      "description": "UDID / Disability Certificate (>=40%)",
+      "description_hi": "दिव्यांग प्रमाणपत्र (UDID)"
+    },
+    {
+      "doc_type": "income_certificate",
+      "mandatory": true,
+      "description": "Income Certificate (<= Rs 8L)",
+      "description_hi": "आय प्रमाण पत्र"
+    },
+    {
+      "doc_type": "admission_letter",
+      "mandatory": true,
+      "description": "AICTE Admission Proof",
+      "description_hi": "प्रवेश प्रमाण"
+    }
+  ],
+  "application": {
+    "portal": "https://scholarships.gov.in",
+    "offline_office": "National Scholarship Portal (NSP)",
+    "offline_office_hi": "राष्ट्रीय छात्रवृत्ति पोर्टल (NSP)",
+    "process": "Apply via scholarships.gov.in",
+    "process_hi": "scholarships.gov.in पर ऑनलाइन आवेदन करें",
+    "deadline": null
+  },
+  "stacks_with": [],
+  "conflicts_with": [],
+  "prerequisites": [],
+  "source_url": "https://scholarships.gov.in",
+  "last_updated": "2026-12-05"
+}

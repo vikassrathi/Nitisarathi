@@ -1,0 +1,100 @@
+{
+  "scheme_id": "MFG-001",
+  "name": "PM MITRA / Textile Tech Upgradation",
+  "full_name": "PM MITRA Parks & Textile Entrepreneurship Support",
+  "name_hi": "पीएम मित्रा टेक्सटाइल पार्क व उद्योग सहायता",
+  "category": "textiles",
+  "ministry": "Ministry of Textiles",
+  "ministry_hi": "वस्त्र मंत्रालय",
+  "level": "central",
+  "state": "ALL",
+  "track": "startup",
+  "provider_type": "government",
+  "sectors": [
+    "textiles",
+    "manufacturing",
+    "exports"
+  ],
+  "income_tier_tags": [
+    "12L",
+    "35L",
+    "1Cr"
+  ],
+  "official_pdf": null,
+  "benefit": {
+    "type": "subsidy",
+    "amount": 1500000,
+    "amount_max": 10000000,
+    "frequency": "one_time",
+    "description": "Plug-and-play textile manufacturing infrastructure, capital subsidies & power/water incentives in 7 PM MITRA mega parks",
+    "description_hi": "7 पीएम मित्रा मेगा टेक्सटाइल पार्क में प्लग-एंड-प्ले सुविधा, पूंजी सब्सिडी व बिजली छूट"
+  },
+  "eligibility": {
+    "hard_rules": [
+      {
+        "condition": "OR",
+        "rules": [
+          {
+            "field": "startup.sector",
+            "operator": "in",
+            "value": [
+              "textiles",
+              "manufacturing",
+              "exports"
+            ]
+          },
+          {
+            "field": "startup.sector",
+            "operator": "==",
+            "value": "all"
+          }
+        ]
+      },
+      {
+        "field": "startup.entity_type",
+        "operator": "in",
+        "value": [
+          "proprietorship",
+          "partnership",
+          "llp",
+          "pvt_ltd"
+        ]
+      }
+    ],
+    "soft_rules": [],
+    "exclusions": []
+  },
+  "documents_required": [
+    {
+      "doc_type": "udyam_certificate",
+      "mandatory": true,
+      "description": "Udyam / Entity Registration",
+      "description_hi": "उद्यम / कंपनी प्रमाणपत्र"
+    },
+    {
+      "doc_type": "project_report",
+      "mandatory": true,
+      "description": "Textile Manufacturing DPR",
+      "description_hi": "टेक्सटाइल परियोजना DPR"
+    }
+  ],
+  "application": {
+    "portal": "https://texmin.nic.in",
+    "offline_office": "Office of Textile Commissioner / PM MITRA SPVs",
+    "offline_office_hi": "वस्त्र आयुक्त कार्यालय",
+    "process": "Apply to respective State PM MITRA Park SPV or Samarth skill support via texmin.nic.in",
+    "process_hi": "texmin.nic.in के माध्यम से संबंधित राज्य के PM मित्रा पार्क SPV में आवेदन करें",
+    "deadline": null
+  },
+  "stacks_with": [],
+  "conflicts_with": [],
+  "prerequisites": [],
+  "source_url": "https://texmin.nic.in",
+  "last_updated": "2026-12-05",
+  "conditions": [
+    "ATUF/PM MITRA capital subsidy requires Ministry of Textiles benchmarked machinery invoice verification & bank term loan"
+  ],
+  "conditions_hi": [
+    "वस्त्र मंत्रालय की स्वीकृत मशीनरी खरीद, बिल सत्यापन और बैंक टर्म लोन आवश्यक"
+  ]
+}

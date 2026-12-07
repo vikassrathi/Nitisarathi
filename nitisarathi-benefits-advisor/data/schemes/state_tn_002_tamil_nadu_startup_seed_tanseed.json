@@ -1,0 +1,118 @@
+{
+  "scheme_id": "STATE-TN-002",
+  "name": "Tamil Nadu Startup Seed (TANSEED)",
+  "full_name": "TANSEED Startup Grant (Tamil Nadu Startup & Innovation Mission)",
+  "name_hi": "टैनसीड (TANSEED) तमिलनाडु स्टार्टअप ग्रांट (₹10–15 लाख)",
+  "category": "startup",
+  "ministry": "StartupTN, Govt of Tamil Nadu",
+  "ministry_hi": "स्टार्टअप तमिलनाडु",
+  "level": "state",
+  "state": "Tamil Nadu",
+  "track": "startup",
+  "provider_type": "government",
+  "sectors": [
+    "general",
+    "renewable_energy",
+    "electricity",
+    "ev_mobility",
+    "ai_deeptech",
+    "biotech_health",
+    "agritech",
+    "manufacturing"
+  ],
+  "income_tier_tags": [
+    "5L",
+    "12L",
+    "35L"
+  ],
+  "official_pdf": null,
+  "benefit": {
+    "type": "grant",
+    "amount": 1000000,
+    "amount_max": 1500000,
+    "frequency": "one_time",
+    "description": "Up to Rs 10 lakh (Rs 15 lakh for green-tech/rural/women-led) equity-free grant for Tamil Nadu startups",
+    "description_hi": "तमिलनाडु के स्टार्टअप्स (विशेषकर ग्रीन-टेक/महिला) को ₹10–15 लाख ग्रांट"
+  },
+  "eligibility": {
+    "hard_rules": [
+      {
+        "field": "location.state",
+        "operator": "==",
+        "value": "Tamil Nadu"
+      },
+      {
+        "condition": "OR",
+        "rules": [
+          {
+            "field": "startup.sector",
+            "operator": "in",
+            "value": [
+              "general",
+              "renewable_energy",
+              "electricity",
+              "ev_mobility",
+              "ai_deeptech",
+              "biotech_health",
+              "agritech",
+              "manufacturing"
+            ]
+          },
+          {
+            "field": "startup.sector",
+            "operator": "==",
+            "value": "all"
+          }
+        ]
+      },
+      {
+        "field": "startup.years_in_operation",
+        "operator": "<=",
+        "value": 10
+      },
+      {
+        "field": "startup.annual_turnover",
+        "operator": "<=",
+        "value": 1000000000
+      },
+      {
+        "field": "startup.entity_type",
+        "operator": "in",
+        "value": [
+          "pvt_ltd",
+          "llp",
+          "partnership"
+        ]
+      }
+    ],
+    "soft_rules": [],
+    "exclusions": []
+  },
+  "documents_required": [
+    {
+      "doc_type": "dpiit_certificate",
+      "mandatory": true,
+      "description": "StartupTN / DPIIT Registration",
+      "description_hi": "StartupTN / DPIIT पंजीकरण"
+    }
+  ],
+  "application": {
+    "portal": "https://startuptn.in",
+    "offline_office": "StartupTN Hub, Chennai",
+    "offline_office_hi": "स्टार्टअप तमिलनाडु हब",
+    "process": "Apply under TANSEED cohorts at startuptn.in",
+    "process_hi": "startuptn.in पर TANSEED कोहोर्ट में आवेदन करें",
+    "deadline": null
+  },
+  "stacks_with": [],
+  "conflicts_with": [],
+  "prerequisites": [],
+  "source_url": "https://startuptn.in",
+  "last_updated": "2026-12-05",
+  "conditions": [
+    "Requires StartupTN registration (Tamil Nadu registered entity) & selection in TANSEED cohort"
+  ],
+  "conditions_hi": [
+    "StartupTN पंजीकरण (तमिलनाडु कंपनी) और TANSEED जूरी चयन ज़रूरी"
+  ]
+}

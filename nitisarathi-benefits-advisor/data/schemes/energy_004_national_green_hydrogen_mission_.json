@@ -1,0 +1,92 @@
+{
+  "scheme_id": "ENERGY-004",
+  "name": "National Green Hydrogen Mission (R&D)",
+  "full_name": "National Green Hydrogen Mission — R&D & Startup Innovation",
+  "name_hi": "राष्ट्रीय हरित हाइड्रोजन मिशन (R&D व स्टार्टअप अनुदान)",
+  "category": "renewable_energy",
+  "ministry": "Ministry of New and Renewable Energy (MNRE)",
+  "ministry_hi": "नवीन एवं नवीकरणीय ऊर्जा मंत्रालय",
+  "level": "central",
+  "state": "ALL",
+  "track": "startup",
+  "provider_type": "government",
+  "sectors": [
+    "renewable_energy",
+    "electricity"
+  ],
+  "income_tier_tags": [
+    "12L",
+    "35L",
+    "1Cr"
+  ],
+  "official_pdf": null,
+  "benefit": {
+    "type": "grant",
+    "amount": 2500000,
+    "amount_max": 50000000,
+    "frequency": "one_time",
+    "description": "R&D grants (up to 100% for public/consortia, 50%–80% for startups/industry) for electrolysers, fuel cells, H2 storage & clean electricity tech",
+    "description_hi": "इलेक्ट्रोलाइज़र, फ्यूल सेल, ग्रीन हाइड्रोजन स्टोरेज व क्लीन एनर्जी तकनीक पर स्टार्टअप R&D अनुदान"
+  },
+  "eligibility": {
+    "hard_rules": [
+      {
+        "condition": "OR",
+        "rules": [
+          {
+            "field": "startup.sector",
+            "operator": "in",
+            "value": [
+              "renewable_energy",
+              "electricity",
+              "ai_deeptech"
+            ]
+          },
+          {
+            "field": "startup.sector",
+            "operator": "==",
+            "value": "all"
+          }
+        ]
+      },
+      {
+        "field": "startup.entity_type",
+        "operator": "in",
+        "value": [
+          "pvt_ltd",
+          "llp",
+          "partnership"
+        ]
+      }
+    ],
+    "soft_rules": [],
+    "exclusions": []
+  },
+  "documents_required": [
+    {
+      "doc_type": "dpiit_certificate",
+      "mandatory": true,
+      "description": "DPIIT / DSIR / Entity Registration",
+      "description_hi": "DPIIT / कंपनी पंजीकरण"
+    },
+    {
+      "doc_type": "project_report",
+      "mandatory": true,
+      "description": "R&D Proposal & TRL Roadmap",
+      "description_hi": "R&D प्रस्ताव व रोडमैप"
+    }
+  ],
+  "application": {
+    "portal": "https://nghm.mnre.gov.in",
+    "offline_office": "MNRE Green Hydrogen Mission Cell",
+    "offline_office_hi": "MNRE ग्रीन हाइड्रोजन मिशन सेल",
+    "process": "Respond to MNRE R&D Call for Proposals at nghm.mnre.gov.in",
+    "process_hi": "nghm.mnre.gov.in पर MNRE R&D प्रस्ताव आमंत्रण के अंतर्गत आवेदन करें",
+    "deadline": null
+  },
+  "stacks_with": [],
+  "conflicts_with": [],
+  "prerequisites": [],
+  "source_url": "https://nghm.mnre.gov.in",
+  "last_updated": "2026-12-05"
+}

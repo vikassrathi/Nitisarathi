@@ -1,0 +1,83 @@
+{
+  "scheme_id": "STARTUP-007",
+  "name": "SIDBI 59-Minute MSME Loan",
+  "full_name": "PSB Loans in 59 Minutes (MSME In-Principle Approval)",
+  "name_hi": "PSB 59-मिनट MSME ऋण पोर्टल (₹5 करोड़ तक)",
+  "category": "msme",
+  "ministry": "SIDBI & Public Sector Banks",
+  "ministry_hi": "SIDBI व सरकारी बैंक",
+  "level": "central",
+  "state": "ALL",
+  "track": "startup",
+  "provider_type": "government",
+  "sectors": [
+    "general",
+    "manufacturing",
+    "renewable_energy",
+    "electricity",
+    "exports",
+    "textiles"
+  ],
+  "income_tier_tags": [
+    "12L",
+    "35L",
+    "1Cr"
+  ],
+  "official_pdf": null,
+  "benefit": {
+    "type": "loan",
+    "amount": 1000000,
+    "amount_max": 50000000,
+    "frequency": "one_time",
+    "description": "Fast in-principle business loan sanction from Rs 1 lakh to Rs 5 crore using GST, ITR & bank statements",
+    "description_hi": "GST, ITR व बैंक स्टेटमेंट के आधार पर 59 मिनट में ₹5 करोड़ तक बिज़नेस लोन की सैद्धांतिक मंजूरी"
+  },
+  "eligibility": {
+    "hard_rules": [
+      {
+        "field": "startup.udyam_registered",
+        "operator": "==",
+        "value": true
+      },
+      {
+        "field": "startup.years_in_operation",
+        "operator": ">=",
+        "value": 1
+      },
+      {
+        "field": "startup.annual_turnover",
+        "operator": "<=",
+        "value": 1000000000
+      }
+    ],
+    "soft_rules": [],
+    "exclusions": []
+  },
+  "documents_required": [
+    {
+      "doc_type": "itr",
+      "mandatory": true,
+      "description": "ITR & GST Returns",
+      "description_hi": "ITR व GST रिटर्न"
+    },
+    {
+      "doc_type": "udyam_certificate",
+      "mandatory": true,
+      "description": "Udyam Certificate",
+      "description_hi": "उद्यम प्रमाणपत्र"
+    }
+  ],
+  "application": {
+    "portal": "https://www.psbloansin59minutes.com",
+    "offline_office": "Public Sector Banks",
+    "offline_office_hi": "सरकारी बैंक",
+    "process": "Upload GST/ITR/Bank statements at psbloansin59minutes.com",
+    "process_hi": "psbloansin59minutes.com पर GST/ITR अपलोड कर तुरंत मंजूरी पाएं",
+    "deadline": null
+  },
+  "stacks_with": [],
+  "conflicts_with": [],
+  "prerequisites": [],
+  "source_url": "https://www.psbloansin59minutes.com",
+  "last_updated": "2026-12-05"
+}

@@ -31,12 +31,28 @@ WELCOME = {
     "hi": "नमस्ते! आप बस बोलते जाइए, मैं आपके सरकारी योजना के आवेदन भरता जाऊँगा।",
 }
 
-# Completion message: plain sentences (shown on screen and read aloud)
+# Completion message: clean bulleted breakdown with scheme names (shown on screen and read aloud)
 DONE = {
-    "en": {"title": "Your family qualifies for {n} schemes.", "cash": "Direct cash: {amount} a year.",
-           "cover": "Insurance cover: {amount}.", "forms": "Your application forms are ready."},
-    "hi": {"title": "आपका परिवार {n} योजनाओं के लिए पात्र है।", "cash": "सीधा नकद लाभ: {amount} सालाना।",
-           "cover": "बीमा कवर: {amount}।", "forms": "आपके आवेदन फ़ॉर्म तैयार हैं।"},
+    "en": {
+        "title": "You are eligible for {n} schemes:",
+        "monthly": "• Monthly benefit: {monthly}/month ({yearly}/year) — via {schemes}",
+        "one_time": "• One-time subsidies & grants: {amount} — via {schemes}",
+        "pension": "• Monthly pension after age 60: {monthly}/month — via {schemes}",
+        "lifetime": "• Est. lifetime direct benefit: {lifetime} (direct cash + pension — via {schemes})",
+        "loans": "• Eligible loans: up to {amount} — via {schemes}",
+        "cover": "• Insurance cover: {amount} — via {schemes}",
+        "forms": "Your application forms are ready.",
+    },
+    "hi": {
+        "title": "आप {n} योजनाओं के लिए पात्र हैं:",
+        "monthly": "• मासिक लाभ: {monthly}/माह ({yearly}/साल) — {schemes}",
+        "one_time": "• एकमुश्त सब्सिडी व अनुदान: {amount} — {schemes}",
+        "pension": "• 60 वर्ष के बाद मासिक पेंशन: {monthly}/माह — {schemes}",
+        "lifetime": "• अनुमानित आजीवन सीधा लाभ: {lifetime} (सीधा नकद व पेंशन — {schemes})",
+        "loans": "• पात्र लोन सीमा: {amount} तक — {schemes}",
+        "cover": "• बीमा कवर: {amount} — {schemes}",
+        "forms": "आपके आवेदन फ़ॉर्म तैयार हैं।",
+    },
 }
 
 
@@ -49,6 +65,8 @@ class TurnRequest(BaseModel):
     voice_reply: bool = True
     profile: Optional[Dict[str, Any]] = None  # with start: what we already know (from an earlier check)
     focus_scheme: Optional[str] = None        # with start: the scheme the user wants checked
+    track: Optional[str] = None               # optional: "family" | "startup"
+    sector: Optional[str] = None              # optional: startup sector when track == "startup"
 
 
 class TurnResponse(BaseModel):
@@ -63,17 +81,28 @@ class TurnResponse(BaseModel):
     audio_base64: Optional[str] = None
 
 
+class SpeakRequest(BaseModel):
+    text: str
+    language: str = "hi"
+
+
 def _session_id(key: str) -> str:
     return "web-" + hashlib.sha256(key.encode()).hexdigest()[:24]
 
 
 def _public_profile(profile: Dict[str, Any]) -> Dict[str, Any]:
     """Profile for the live form (internal keys removed)."""
-    return {
+    out = {
+        "track": profile.get("track", "family"),
         "location": profile.get("location", {}),
         "family_members": [{k: v for k, v in m.items() if not k.startswith("_")} for m in profile.get("family_members", [])],
         "household": {k: v for k, v in (profile.get("household") or {}).items() if k != "assets"},
     }
+    if profile.get("startup"):
+        out["startup"] = dict(profile["startup"])
+    if profile.get("extracted_documents"):
+        out["extracted_documents"] = dict(profile["extracted_documents"])
+    return out
 
 
 def _hints(field: Optional[str], language: str, profile: Dict[str, Any]) -> List[str]:
@@ -89,7 +118,8 @@ def _hints(field: Optional[str], language: str, profile: Dict[str, Any]) -> List
 
 def _speakable(text: str, language: str) -> str:
     """Text for the neural voice: no symbols/emojis, a pause after every line, amounts read naturally."""
-    text = re.sub(r"[*_~]|[\U0001F000-\U0001FFFF☀-➿]", "", text)
+    text = re.sub(r"[*_~•]|[\U0001F000-\U0001FFFF☀-➿]", "", text)
+    text = text.replace("—", ",")
     unit = "रुपये" if language == "hi" else "rupees"
     text = re.sub(r"₹\s?([\d,]+)", rf"\1 {unit}", text)
     # Read lists naturally: "हाँ / नहीं" -> "हाँ या नहीं"; no brackets or quote marks
@@ -100,7 +130,7 @@ def _speakable(text: str, language: str) -> str:
     stop = "।" if language == "hi" else "."
     lines = [line.strip() for line in text.split("\n") if line.strip()]
     lines = [line if re.search(r"[.!?।:]$", line) else line + stop for line in lines]
-    return re.sub(r"\s+", " ", " ".join(lines)).strip()[:700]
+    return re.sub(r"\s+", " ", " ".join(lines)).strip()[:1100]
 
 
 @router.post("/assistant/turn", response_model=TurnResponse)
@@ -111,11 +141,26 @@ def turn(request: TurnRequest):
     session_id = _session_id(request.session_key)
 
     if request.start:
-        # New check at the location question (the language is already chosen in the app)
+        # New check at the location question (or startup sector question when track == "startup")
+        preexisting = store.get_session(session_id)
+        pre_profile = (preexisting or {}).get("profile") if (preexisting or {}).get("profile", {}).get("extracted_documents") else {}
         supervisor.start_session(session_id=session_id, language=language)
         state = store.get_session(session_id) or {}
+        track = request.track if request.track in ("family", "startup") else pre_profile.get("track") or "family"
         state.update({"intake_stage": "LOCATION", "language": language, "next_question": None})
-        state["profile"] = {**(state.get("profile") or {}), "preferred_language": language}
+        state["profile"] = {**(state.get("profile") or {}), **pre_profile, "preferred_language": language, "track": track}
+        if track == "startup":
+            from agents import startup_intake
+            st = {**(state["profile"].get("startup") or {})}
+            if request.sector:
+                st["sector"] = request.sector
+            state["profile"]["startup"] = st
+            _, field, question = startup_intake.next_startup_step(state["profile"], language)
+            state["profile"]["_last_q"] = {"field": field, "question": question}
+            store.update_session(session_id, state)
+            return TurnResponse(session_id=session_id, reply=question, pending_field=field,
+                                profile=_public_profile(state["profile"]),
+                                audio_base64=_tts(question, language, request.voice_reply))
         if request.focus_scheme:
             state["profile"]["_focus_scheme"] = request.focus_scheme
         known = _known_profile(request.profile)
@@ -161,21 +206,86 @@ def turn(request: TurnRequest):
     summary = None
     if complete:
         breakdown = result.get("benefit_breakdown") or {}
+        monthly = int(breakdown.get("monthly_cash") or 0)
+        recurring = int(breakdown.get("annual_cash") or 0)
+        one_time = int(breakdown.get("one_time") or 0)
+        pension_mo = int(breakdown.get("future_pension_monthly") or 0)
+        lifetime = int(breakdown.get("estimated_lifetime_benefit") or 0)
+        loans = int(breakdown.get("loan_access") or 0)
+        cover = int(breakdown.get("insurance_cover") or 0)
+        direct_total = int(breakdown.get("direct_total") or result.get("total_benefit") or (recurring + one_time))
+        total_package = int(breakdown.get("total_package") or (direct_total + loans + cover))
+
+        contributors = breakdown.get("contributors") or {}
+
+        def _fmt_contribs(key: str, amt_key: str, suffix: str = "", limit: int = 4) -> str:
+            items = contributors.get(key) or []
+            if not items:
+                return "-"
+            parts = []
+            for item in items[:limit]:
+                label = (item.get("name_hi") if language == "hi" else None) or item.get("scheme_name") or item.get("scheme_id")
+                val = int(item.get(amt_key) or 0)
+                parts.append(f"{label} ({_rupees(val)}{suffix})" if val > 0 else str(label))
+            if len(items) > limit:
+                more = len(items) - limit
+                parts.append(f"+{more} अन्य" if language == "hi" else f"+{more} more")
+            return ", ".join(parts)
+
         t = DONE[language]
-        lines = [t["title"].format(n=len(result.get("final_schemes") or [])),
-                 t["cash"].format(amount=_rupees(result.get("total_benefit")))]
-        if breakdown.get("insurance_cover"):
-            lines.append(t["cover"].format(amount=_rupees(breakdown["insurance_cover"])))
+        lines = [t["title"].format(n=len(result.get("final_schemes") or []))]
+        mo_sfx = "/माह" if language == "hi" else "/mo"
+        if recurring > 0:
+            lines.append(t["monthly"].format(
+                monthly=_rupees(monthly),
+                yearly=_rupees(recurring),
+                schemes=_fmt_contribs("monthly", "amount_monthly", mo_sfx),
+            ))
+        if one_time > 0:
+            lines.append(t["one_time"].format(
+                amount=_rupees(one_time),
+                schemes=_fmt_contribs("one_time", "amount"),
+            ))
+        if pension_mo > 0:
+            lines.append(t["pension"].format(
+                monthly=_rupees(pension_mo),
+                schemes=_fmt_contribs("future_pension", "amount_monthly", mo_sfx),
+            ))
+        if lifetime > 0:
+            lines.append(t["lifetime"].format(
+                lifetime=_rupees(lifetime),
+                schemes=_fmt_contribs("lifetime", "amount", limit=3),
+            ))
+        if loans > 0:
+            lines.append(t["loans"].format(
+                amount=_rupees(loans),
+                schemes=_fmt_contribs("loans", "amount"),
+            ))
+        if cover > 0:
+            lines.append(t["cover"].format(
+                amount=_rupees(cover),
+                schemes=_fmt_contribs("insurance", "amount"),
+            ))
         lines.append(t["forms"])
         focus = _focus_result(profile.get("_focus_scheme"), result, profile, language)
         if focus:
             lines.insert(0, focus)
         reply = "\n".join(lines)
         summary = {
+            "track": profile.get("track", "family"),
             "schemes": len(result.get("final_schemes") or []),
-            "cash": result.get("total_benefit") or 0,
-            "insurance_cover": breakdown.get("insurance_cover", 0),
-            "loan_access": breakdown.get("loan_access", 0),
+            "monthly_cash": monthly,
+            "cash": recurring,
+            "one_time": one_time,
+            "direct_total": direct_total,
+            "estimated_lifetime_benefit": lifetime,
+            "total_package": total_package,
+            "insurance_cover": cover,
+            "loan_access": loans,
+            "future_pension_monthly": pension_mo,
+            "future_pension_annual": int(breakdown.get("future_pension_annual") or 0),
+            "contributors": contributors,
+            "pdf_bundle_url": f"/api/forms/session/{session_id}/bundle",
         }
     else:
         reply = result.get("response") or INTAKE_QUESTIONS["CLARIFICATION_GENERIC"][language]
@@ -296,6 +406,13 @@ def _tts(text: str, language: str, wanted: bool) -> Optional[str]:
         return None  # the browser speaks instead
     audio = azure_ai.text_to_speech(_speakable(text, language), language)
     return base64.b64encode(audio).decode() if audio else None
+
+
+@router.post("/assistant/speak")
+def speak_text(request: SpeakRequest):
+    """Synthesize expressive Azure neural speech for Read Aloud."""
+    language = request.language if request.language in LANGUAGES else "hi"
+    return {"audio_base64": _tts(request.text, language, wanted=True)}
 
 
 @router.get("/speech/token")

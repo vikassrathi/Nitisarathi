@@ -28,11 +28,6 @@
         "field": "household.assets.land_acres",
         "operator": ">",
         "value": 0
-      },
-      {
-        "field": "household.total_annual_income",
-        "operator": "<",
-        "value": 250000
       }
     ],
     "soft_rules": [
@@ -94,5 +89,10 @@
   "prerequisites": [],
   "source_url": "https://www.myscheme.gov.in/schemes/pm-kisan",
   "last_updated": "2026-02-26",
-  "ministry_hi": "कृषि और किसान कल्याण मंत्रालय"
+  "ministry_hi": "कृषि और किसान कल्याण मंत्रालय",
+  "official_pdf": "kcc_pmkisan.pdf",
+  "track": "family",
+  "provider_type": "government",
+  "sectors": [],
+  "state": "ALL"
 }

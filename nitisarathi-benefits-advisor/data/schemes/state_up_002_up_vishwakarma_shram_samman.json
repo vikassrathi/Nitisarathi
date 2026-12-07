@@ -1,0 +1,69 @@
+{
+  "scheme_id": "STATE-UP-002",
+  "name": "UP Vishwakarma Shram Samman",
+  "full_name": "Vishwakarma Shram Samman Yojana (UP Artisans)",
+  "name_hi": "विश्वकर्मा श्रम सम्मान योजना (उत्तर प्रदेश)",
+  "category": "employment",
+  "ministry": "MSME Dept, Uttar Pradesh",
+  "ministry_hi": "MSME विभाग, उत्तर प्रदेश",
+  "level": "state",
+  "state": "Uttar Pradesh",
+  "track": "both",
+  "provider_type": "government",
+  "sectors": [
+    "manufacturing"
+  ],
+  "income_tier_tags": [
+    "5L",
+    "12L"
+  ],
+  "official_pdf": null,
+  "benefit": {
+    "type": "grant",
+    "amount": 10000,
+    "amount_max": 1000000,
+    "frequency": "one_time",
+    "description": "6-day free training, free modern toolkit & up to Rs 10 lakh subsidized loan for UP artisans",
+    "description_hi": "उ.प्र. के कारीगरों को मुफ्त प्रशिक्षण, टूलकिट व ₹10 लाख तक रियायती ऋण"
+  },
+  "eligibility": {
+    "hard_rules": [
+      {
+        "field": "location.state",
+        "operator": "==",
+        "value": "Uttar Pradesh"
+      },
+      {
+        "field": "member.occupation",
+        "operator": "in",
+        "value": [
+          "artisan",
+          "self_employed"
+        ]
+      }
+    ],
+    "soft_rules": [],
+    "exclusions": []
+  },
+  "documents_required": [
+    {
+      "doc_type": "aadhaar",
+      "mandatory": true,
+      "description": "Aadhaar & Bank Account",
+      "description_hi": "आधार व बैंक खाता"
+    }
+  ],
+  "application": {
+    "portal": "https://diupmsme.upsdc.gov.in",
+    "offline_office": "District Industries Centre (UP)",
+    "offline_office_hi": "जिला उद्योग केंद्र",
+    "process": "Apply online on diupmsme.upsdc.gov.in",
+    "process_hi": "diupmsme.upsdc.gov.in पर आवेदन करें",
+    "deadline": null
+  },
+  "stacks_with": [],
+  "conflicts_with": [],
+  "prerequisites": [],
+  "source_url": "https://diupmsme.upsdc.gov.in",
+  "last_updated": "2026-12-05"
+}

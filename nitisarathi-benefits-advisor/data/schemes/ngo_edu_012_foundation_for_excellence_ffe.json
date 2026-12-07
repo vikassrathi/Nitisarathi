@@ -1,0 +1,73 @@
+{
+  "scheme_id": "NGO-EDU-012",
+  "name": "Foundation For Excellence (FFE)",
+  "full_name": "FFE Engineering / Medical Scholarship for Bright Low-Income Youth",
+  "name_hi": "फाउंडेशन फॉर एक्सीलेंस (FFE) इंजीनियरिंग/मेडिकल छात्रवृत्ति (NGO)",
+  "category": "education",
+  "ministry": "Foundation For Excellence (NGO)",
+  "ministry_hi": "फाउंडेशन फॉर एक्सीलेंस (FFE)",
+  "level": "central",
+  "state": "ALL",
+  "track": "family",
+  "provider_type": "ngo_csr",
+  "sectors": [],
+  "income_tier_tags": [
+    "5L"
+  ],
+  "official_pdf": null,
+  "benefit": {
+    "type": "scholarship",
+    "amount": 50000,
+    "frequency": "yearly",
+    "description": "Rs 50,000/yr + laptop & mentorship for meritorious B.E/B.Tech, MBBS & Integrated M.Tech students (income <= Rs 3 lakh)",
+    "description_hi": "B.Tech व MBBS के मेधावी छात्रों को ₹50,000/वर्ष व लैपटॉप सहायता (आय ≤ ₹3 लाख)"
+  },
+  "eligibility": {
+    "hard_rules": [
+      {
+        "field": "member.occupation",
+        "operator": "==",
+        "value": "student"
+      },
+      {
+        "field": "member.education",
+        "operator": "==",
+        "value": "graduate"
+      },
+      {
+        "field": "household.total_annual_income",
+        "operator": "<=",
+        "value": 300000
+      }
+    ],
+    "soft_rules": [],
+    "exclusions": []
+  },
+  "documents_required": [
+    {
+      "doc_type": "income_certificate",
+      "mandatory": true,
+      "description": "Family Income Proof (<= Rs 3L)",
+      "description_hi": "आय प्रमाण पत्र (≤ ₹3 लाख)"
+    },
+    {
+      "doc_type": "admission_letter",
+      "mandatory": true,
+      "description": "Engineering / Medical Entrance Rank & Admission",
+      "description_hi": "प्रवेश व रैंक प्रमाण"
+    }
+  ],
+  "application": {
+    "portal": "https://ffe.org",
+    "offline_office": "FFE Online Portal",
+    "offline_office_hi": "FFE ऑनलाइन पोर्टल",
+    "process": "Apply online at ffe.org during first year of B.E/B.Tech/MBBS",
+    "process_hi": "B.Tech/MBBS के प्रथम वर्ष में ffe.org पर आवेदन करें",
+    "deadline": null
+  },
+  "stacks_with": [],
+  "conflicts_with": [],
+  "prerequisites": [],
+  "source_url": "https://ffe.org",
+  "last_updated": "2026-12-05"
+}

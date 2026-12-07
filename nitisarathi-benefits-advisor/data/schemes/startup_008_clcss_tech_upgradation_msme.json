@@ -1,0 +1,94 @@
+{
+  "scheme_id": "STARTUP-008",
+  "name": "CLCSS / Tech Upgradation (MSME)",
+  "full_name": "MSME Technology Upgradation & Patent Reimbursement",
+  "name_hi": "MSME तकनीक उन्नयन व पेटेंट/ISO प्रतिपूर्ति सहायता",
+  "category": "msme",
+  "ministry": "Ministry of MSME",
+  "ministry_hi": "सूक्ष्म, लघु और मध्यम उद्यम मंत्रालय",
+  "level": "central",
+  "state": "ALL",
+  "track": "startup",
+  "provider_type": "government",
+  "sectors": [
+    "manufacturing",
+    "renewable_energy",
+    "electricity",
+    "ev_mobility",
+    "ai_deeptech",
+    "biotech_health"
+  ],
+  "income_tier_tags": [
+    "12L",
+    "35L",
+    "1Cr"
+  ],
+  "official_pdf": null,
+  "benefit": {
+    "type": "subsidy",
+    "amount": 500000,
+    "amount_max": 1500000,
+    "frequency": "one_time",
+    "description": "Reimbursement for domestic/international patents (up to Rs 5L), ISO/quality standards & technology upgradation for MSMEs",
+    "description_hi": "MSME को पेटेंट (₹5 लाख तक), ISO प्रमाणन और तकनीकी अपग्रेडेशन पर सरकारी सब्सिडी"
+  },
+  "eligibility": {
+    "hard_rules": [
+      {
+        "condition": "OR",
+        "rules": [
+          {
+            "field": "startup.sector",
+            "operator": "in",
+            "value": [
+              "manufacturing",
+              "renewable_energy",
+              "electricity",
+              "ev_mobility",
+              "ai_deeptech",
+              "biotech_health"
+            ]
+          },
+          {
+            "field": "startup.sector",
+            "operator": "==",
+            "value": "all"
+          }
+        ]
+      },
+      {
+        "field": "startup.udyam_registered",
+        "operator": "==",
+        "value": true
+      },
+      {
+        "field": "startup.annual_turnover",
+        "operator": "<=",
+        "value": 1000000000
+      }
+    ],
+    "soft_rules": [],
+    "exclusions": []
+  },
+  "documents_required": [
+    {
+      "doc_type": "udyam_certificate",
+      "mandatory": true,
+      "description": "Udyam Certificate",
+      "description_hi": "उद्यम प्रमाणपत्र"
+    }
+  ],
+  "application": {
+    "portal": "https://champions.gov.in",
+    "offline_office": "MSME-DFO",
+    "offline_office_hi": "MSME विकास कार्यालय",
+    "process": "Apply under MSME Innovative (Incubation, Design, IPR) at innovative.msme.gov.in",
+    "process_hi": "innovative.msme.gov.in पर MSME इनोवेटिव (IPR/डिज़ाइन) के तहत आवेदन करें",
+    "deadline": null
+  },
+  "stacks_with": [],
+  "conflicts_with": [],
+  "prerequisites": [],
+  "source_url": "https://champions.gov.in",
+  "last_updated": "2026-12-05"
+}

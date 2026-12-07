@@ -1,0 +1,102 @@
+{
+  "scheme_id": "ENERGY-005",
+  "name": "PLI High-Efficiency Solar PV",
+  "full_name": "Production Linked Incentive for High-Efficiency Solar PV Modules",
+  "name_hi": "सोलर PV मॉड्यूल निर्माण PLI योजना",
+  "category": "renewable_energy",
+  "ministry": "Ministry of New and Renewable Energy (MNRE)",
+  "ministry_hi": "नवीन एवं नवीकरणीय ऊर्जा मंत्रालय",
+  "level": "central",
+  "state": "ALL",
+  "track": "startup",
+  "provider_type": "government",
+  "sectors": [
+    "renewable_energy",
+    "electricity",
+    "manufacturing"
+  ],
+  "income_tier_tags": [
+    "35L",
+    "1Cr"
+  ],
+  "official_pdf": null,
+  "benefit": {
+    "type": "subsidy",
+    "amount": 10000000,
+    "amount_max": 100000000,
+    "frequency": "yearly",
+    "description": "5-year production-linked cash incentives on domestic manufacturing of high-efficiency solar cells, wafers & modules",
+    "description_hi": "उच्च दक्षता वाले सोलर सेल, वेफर और मॉड्यूल निर्माण पर 5 साल तक उत्पादन-आधारित नकद प्रोत्साहन"
+  },
+  "eligibility": {
+    "hard_rules": [
+      {
+        "condition": "OR",
+        "rules": [
+          {
+            "field": "startup.sector",
+            "operator": "in",
+            "value": [
+              "renewable_energy",
+              "electricity",
+              "manufacturing"
+            ]
+          },
+          {
+            "field": "startup.sector",
+            "operator": "==",
+            "value": "all"
+          }
+        ]
+      },
+      {
+        "field": "startup.entity_type",
+        "operator": "in",
+        "value": [
+          "pvt_ltd",
+          "llp"
+        ]
+      },
+      {
+        "field": "startup.annual_turnover",
+        "operator": ">=",
+        "value": 50000000
+      }
+    ],
+    "soft_rules": [],
+    "exclusions": []
+  },
+  "documents_required": [
+    {
+      "doc_type": "incorporation_certificate",
+      "mandatory": true,
+      "description": "Company Incorporation & Net Worth Proof",
+      "description_hi": "कंपनी निगमन व नेट वर्थ प्रमाण"
+    },
+    {
+      "doc_type": "project_report",
+      "mandatory": true,
+      "description": "Manufacturing Capacity & Efficiency DPR",
+      "description_hi": "विनिर्माण क्षमता रिपोर्ट"
+    }
+  ],
+  "application": {
+    "portal": "https://www.ireda.in",
+    "offline_office": "MNRE / IREDA (Implementing Agency)",
+    "offline_office_hi": "MNRE / IREDA",
+    "process": "Apply under MNRE/IREDA PLI Solar PV bidding windows",
+    "process_hi": "MNRE / IREDA के PLI सोलर PV पोर्टल पर आवेदन करें",
+    "deadline": null
+  },
+  "stacks_with": [],
+  "conflicts_with": [],
+  "prerequisites": [],
+  "source_url": "https://www.ireda.in",
+  "last_updated": "2026-12-05",
+  "conditions": [
+    "Large-scale manufacturing PLI tender (>= GWh / MW capacity & net-worth commitments required; small startups ineligible)"
+  ],
+  "conditions_hi": [
+    "बड़े पैमाने की PLI विनिर्माण निविदा (उच्च पूंजी निवेश और MW/GWh उत्पादन क्षमता शर्तें लागू)"
+  ]
+}

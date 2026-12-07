@@ -1,0 +1,97 @@
+{
+  "scheme_id": "HEALTH-004",
+  "name": "Jan Aushadhi Kendra (Store)",
+  "full_name": "Pradhan Mantri Bhartiya Janaushadhi Kendra (Pharmacy Startup)",
+  "name_hi": "प्रधानमंत्री जन औषधि केंद्र खोलने की सहायता (₹2 लाख तक)",
+  "category": "biotech_health",
+  "ministry": "Department of Pharmaceuticals",
+  "ministry_hi": "फार्मास्यूटिकल्स विभाग",
+  "level": "central",
+  "state": "ALL",
+  "track": "startup",
+  "provider_type": "government",
+  "sectors": [
+    "biotech_health",
+    "general"
+  ],
+  "income_tier_tags": [
+    "5L",
+    "12L",
+    "35L"
+  ],
+  "official_pdf": null,
+  "benefit": {
+    "type": "grant",
+    "amount": 200000,
+    "frequency": "one_time",
+    "description": "20% medicine sales margin + up to Rs 2 lakh incentive (furniture/IT) for opening a generic pharmacy kendra",
+    "description_hi": "जन औषधि मेडिकल स्टोर खोलने पर ₹2 लाख तक प्रोत्साहन व 20% बिक्री मार्जिन"
+  },
+  "eligibility": {
+    "hard_rules": [
+      {
+        "condition": "OR",
+        "rules": [
+          {
+            "field": "startup.sector",
+            "operator": "in",
+            "value": [
+              "biotech_health",
+              "general"
+            ]
+          },
+          {
+            "field": "startup.sector",
+            "operator": "==",
+            "value": "all"
+          }
+        ]
+      },
+      {
+        "field": "startup.entity_type",
+        "operator": "in",
+        "value": [
+          "proprietorship",
+          "partnership",
+          "llp",
+          "pvt_ltd"
+        ]
+      }
+    ],
+    "soft_rules": [],
+    "exclusions": []
+  },
+  "documents_required": [
+    {
+      "doc_type": "aadhaar",
+      "mandatory": true,
+      "description": "Aadhaar & PAN",
+      "description_hi": "आधार व पैन"
+    },
+    {
+      "doc_type": "education_certificate",
+      "mandatory": true,
+      "description": "D.Pharma / B.Pharma Certificate (for self or hired pharmacist)",
+      "description_hi": "फार्मेसी डिग्री / लाइसेंस"
+    }
+  ],
+  "application": {
+    "portal": "https://janaushadhi.gov.in",
+    "offline_office": "BPPI / Jan Aushadhi Kendras",
+    "offline_office_hi": "जन औषधि ब्यूरो (PMBI)",
+    "process": "Apply online at janaushadhi.gov.in with 120 sq ft shop proof & pharmacist registration",
+    "process_hi": "janaushadhi.gov.in पर 120 वर्ग फुट दुकान व फार्मासिस्ट पंजीकरण के साथ आवेदन करें",
+    "deadline": null
+  },
+  "stacks_with": [],
+  "conflicts_with": [],
+  "prerequisites": [],
+  "source_url": "https://janaushadhi.gov.in",
+  "last_updated": "2026-12-05",
+  "conditions": [
+    "Requires registered D.Pharma / B.Pharma pharmacist tie-up, >=120 sq ft retail space & PMBI approval"
+  ],
+  "conditions_hi": [
+    "पंजीकृत फार्मासिस्ट (D.Pharma/B.Pharma), 120 वर्ग फुट दुकान व PMBI स्वीकृति आवश्यक"
+  ]
+}

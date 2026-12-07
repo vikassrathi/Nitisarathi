@@ -1,0 +1,103 @@
+{
+  "scheme_id": "TECH-005",
+  "name": "IndiaAI Compute & Innovation",
+  "full_name": "IndiaAI Mission — Subsidized GPU Compute & Startup Innovation",
+  "name_hi": "IndiaAI मिशन (सस्ता GPU कंप्यूट व AI ग्रांट)",
+  "category": "ai_deeptech",
+  "ministry": "Ministry of Electronics & IT (MeitY)",
+  "ministry_hi": "इलेक्ट्रॉनिकी और सूचना प्रौद्योगिकी मंत्रालय",
+  "level": "central",
+  "state": "ALL",
+  "track": "startup",
+  "provider_type": "government",
+  "sectors": [
+    "ai_deeptech"
+  ],
+  "income_tier_tags": [
+    "5L",
+    "12L",
+    "35L",
+    "1Cr"
+  ],
+  "official_pdf": null,
+  "benefit": {
+    "type": "subsidy",
+    "amount": 1000000,
+    "amount_max": 5000000,
+    "frequency": "one_time",
+    "description": "Heavily subsidized AI GPU compute (~Rs 67/hr) + IndiaAI Startup Financing & Application Development grants",
+    "description_hi": "AI स्टार्टअप्स को सस्ते GPU कंप्यूट और भारतीय मॉडल/AI एप्लिकेशन बनाने के लिए फंडिंग"
+  },
+  "eligibility": {
+    "hard_rules": [
+      {
+        "condition": "OR",
+        "rules": [
+          {
+            "field": "startup.sector",
+            "operator": "in",
+            "value": [
+              "ai_deeptech"
+            ]
+          },
+          {
+            "field": "startup.sector",
+            "operator": "==",
+            "value": "all"
+          }
+        ]
+      },
+      {
+        "field": "startup.annual_turnover",
+        "operator": "<=",
+        "value": 1000000000
+      },
+      {
+        "field": "startup.entity_type",
+        "operator": "in",
+        "value": [
+          "pvt_ltd",
+          "llp",
+          "partnership"
+        ]
+      }
+    ],
+    "soft_rules": [],
+    "exclusions": []
+  },
+  "documents_required": [
+    {
+      "doc_type": "dpiit_certificate",
+      "mandatory": true,
+      "description": "DPIIT / Entity Registration",
+      "description_hi": "DPIIT / कंपनी पंजीकरण"
+    },
+    {
+      "doc_type": "pitch_deck",
+      "mandatory": true,
+      "description": "AI Compute & Model Proposal",
+      "description_hi": "AI कंप्यूट व मॉडल प्रस्ताव"
+    }
+  ],
+  "application": {
+    "portal": "https://indiaai.gov.in",
+    "offline_office": "IndiaAI Portal (MeitY)",
+    "offline_office_hi": "IndiaAI पोर्टल",
+    "process": "Apply for AI Compute credits & IndiaAI Innovation Challenges at indiaai.gov.in",
+    "process_hi": "indiaai.gov.in पर AI कंप्यूट क्रेडिट व इनोवेशन चैलेंज के लिए आवेदन करें",
+    "deadline": null
+  },
+  "stacks_with": [],
+  "conflicts_with": [],
+  "prerequisites": [],
+  "source_url": "https://indiaai.gov.in",
+  "last_updated": "2026-12-05",
+  "conditions": [
+    "Must be a registered Indian entity (Pvt Ltd / LLP / Partnership) with an approved AI compute or application proposal on indiaai.gov.in",
+    "Subsidy covers subsidized GPU compute hours (~Rs 67/hr) or approved R&D milestones — not unrestricted cash"
+  ],
+  "conditions_hi": [
+    "पंजीकृत भारतीय कंपनी (Pvt Ltd / LLP / Partnership) होना और indiaai.gov.in पर AI प्रस्ताव स्वीकृत होना ज़रूरी",
+    "यह सब्सिडी GPU कंप्यूट (~₹67/घंटा) या स्वीकृत R&D चरणों के लिए है — सीधा अनियंत्रित नकद नहीं"
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "scheme_id": "NGO-HEALTH-001",
+  "name": "Sankara Eye / Aravind Free Eye Care",
+  "full_name": "Sankara Eye Foundation & Aravind Free Cataract / Eye Surgery (NGO)",
+  "name_hi": "शंकरा आई / अरविंद मुफ़्त नेत्र व मोतियाबिंद उपचार (NGO)",
+  "category": "health",
+  "ministry": "Sankara Eye Foundation / Aravind (NGO)",
+  "ministry_hi": "शंकरा आई फाउंडेशन (NGO)",
+  "level": "central",
+  "state": "ALL",
+  "track": "family",
+  "provider_type": "ngo_csr",
+  "sectors": [],
+  "income_tier_tags": [
+    "5L"
+  ],
+  "official_pdf": null,
+  "benefit": {
+    "type": "in_kind",
+    "amount": 25000,
+    "frequency": "one_time",
+    "description": "Free cataract screening, surgery & eyeglasses for low-income & senior citizens across partner states",
+    "description_hi": "कम आय वर्ग व बुज़ुर्गों को मुफ़्त नेत्र जांच, मोतियाबिंद सर्जरी व चश्मा"
+  },
+  "eligibility": {
+    "hard_rules": [
+      {
+        "field": "member.age",
+        "operator": ">=",
+        "value": 50
+      }
+    ],
+    "soft_rules": [],
+    "exclusions": []
+  },
+  "documents_required": [
+    {
+      "doc_type": "aadhaar",
+      "mandatory": true,
+      "description": "Aadhaar / ID Card",
+      "description_hi": "आधार कार्ड"
+    }
+  ],
+  "application": {
+    "portal": "https://www.sankaraeye.com",
+    "offline_office": "Sankara Eye Hospital / Community Outreach Camp",
+    "offline_office_hi": "शंकरा नेत्र अस्पताल",
+    "process": "Register at Sankara/Aravind outreach camp or hospital",
+    "process_hi": "अस्पताल या नेत्र शिविर में पंजीकरण कराएँ",
+    "deadline": null
+  },
+  "stacks_with": [],
+  "conflicts_with": [],
+  "prerequisites": [],
+  "source_url": "https://www.sankaraeye.com",
+  "last_updated": "2026-12-05"
+}

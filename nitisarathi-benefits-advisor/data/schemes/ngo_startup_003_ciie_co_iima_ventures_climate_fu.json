@@ -1,0 +1,99 @@
+{
+  "scheme_id": "NGO-STARTUP-003",
+  "name": "CIIE.CO / IIMA Ventures Climate Fund",
+  "full_name": "IIMA Ventures / CIIE.CO Clean Energy & Sustainability Incubation",
+  "name_hi": "IIMA वेंचर्स / CIIE.CO क्लीन एनर्जी इनक्यूबेशन (NGO/Academic)",
+  "category": "renewable_energy",
+  "ministry": "IIMA Ventures (CIIE.CO)",
+  "ministry_hi": "IIMA वेंचर्स (CIIE.CO)",
+  "level": "central",
+  "state": "ALL",
+  "track": "startup",
+  "provider_type": "ngo_csr",
+  "sectors": [
+    "renewable_energy",
+    "electricity",
+    "ev_mobility"
+  ],
+  "income_tier_tags": [
+    "5L",
+    "12L",
+    "35L",
+    "1Cr"
+  ],
+  "official_pdf": null,
+  "benefit": {
+    "type": "grant",
+    "amount": 1500000,
+    "amount_max": 5000000,
+    "frequency": "one_time",
+    "description": "Seed catalytic grants, acceleration & venture capital access for climate, renewable energy, power-tech & sustainability startups",
+    "description_hi": "क्लाइमेट, सोलर, बिजली व सस्टेनेबिलिटी स्टार्टअप्स को सीड ग्रांट व वेंचर एक्सेस"
+  },
+  "eligibility": {
+    "hard_rules": [
+      {
+        "condition": "OR",
+        "rules": [
+          {
+            "field": "startup.sector",
+            "operator": "in",
+            "value": [
+              "renewable_energy",
+              "electricity",
+              "ev_mobility"
+            ]
+          },
+          {
+            "field": "startup.sector",
+            "operator": "==",
+            "value": "all"
+          }
+        ]
+      },
+      {
+        "field": "startup.years_in_operation",
+        "operator": "<=",
+        "value": 5
+      },
+      {
+        "field": "startup.annual_turnover",
+        "operator": "<=",
+        "value": 100000000
+      },
+      {
+        "field": "startup.entity_type",
+        "operator": "in",
+        "value": [
+          "pvt_ltd",
+          "llp",
+          "partnership",
+          "section8"
+        ]
+      }
+    ],
+    "soft_rules": [],
+    "exclusions": []
+  },
+  "documents_required": [
+    {
+      "doc_type": "pitch_deck",
+      "mandatory": true,
+      "description": "Climate/Energy Startup Pitch Deck",
+      "description_hi": "क्लाइमेट/एनर्जी पिच डेक"
+    }
+  ],
+  "application": {
+    "portal": "https://iimaventures.com",
+    "offline_office": "IIM Ahmedabad Campus / Online",
+    "offline_office_hi": "IIM अहमदाबाद कैंपस",
+    "process": "Apply to Climate & Energy cohorts at iimaventures.com",
+    "process_hi": "iimaventures.com पर क्लाइमेट/एनर्जी कोहोर्ट में आवेदन करें",
+    "deadline": null
+  },
+  "stacks_with": [],
+  "conflicts_with": [],
+  "prerequisites": [],
+  "source_url": "https://iimaventures.com",
+  "last_updated": "2026-12-05"
+}

@@ -1,0 +1,76 @@
+{
+  "scheme_id": "STATE-MP-002",
+  "name": "Mukhyamantri Kisan Kalyan (MP)",
+  "full_name": "Mukhyamantri Kisan Kalyan Yojana (Madhya Pradesh)",
+  "name_hi": "मुख्यमंत्री किसान कल्याण योजना (मध्य प्रदेश - ₹6,000/वर्ष)",
+  "category": "agriculture",
+  "ministry": "Revenue Department, Madhya Pradesh",
+  "ministry_hi": "राजस्व विभाग, मध्य प्रदेश",
+  "level": "state",
+  "state": "Madhya Pradesh",
+  "track": "family",
+  "provider_type": "government",
+  "sectors": [],
+  "income_tier_tags": [],
+  "official_pdf": null,
+  "benefit": {
+    "type": "recurring_cash",
+    "amount": 6000,
+    "frequency": "yearly",
+    "description": "Rs 6,000/year state top-up to PM-KISAN beneficiary farmers in Madhya Pradesh",
+    "description_hi": "मध्य प्रदेश के पीएम-किसान किसानों को ₹6,000/वर्ष अतिरिक्त सहायता"
+  },
+  "eligibility": {
+    "hard_rules": [
+      {
+        "field": "location.state",
+        "operator": "==",
+        "value": "Madhya Pradesh"
+      },
+      {
+        "field": "member.occupation",
+        "operator": "in",
+        "value": [
+          "farmer",
+          "agricultural_laborer"
+        ]
+      },
+      {
+        "field": "household.assets.land_acres",
+        "operator": ">",
+        "value": 0
+      }
+    ],
+    "soft_rules": [],
+    "exclusions": [
+      "income_tax_payer"
+    ]
+  },
+  "documents_required": [
+    {
+      "doc_type": "aadhaar",
+      "mandatory": true,
+      "description": "Aadhaar & Samagra ID",
+      "description_hi": "आधार व समग्र आईडी"
+    },
+    {
+      "doc_type": "land_records",
+      "mandatory": true,
+      "description": "Khasra / Khatauni",
+      "description_hi": "खसरा / खतौनी"
+    }
+  ],
+  "application": {
+    "portal": "https://saara.mp.gov.in",
+    "offline_office": "Patwari / Tehsil Office",
+    "offline_office_hi": "पटवारी / तहसील कार्यालय",
+    "process": "Verify PM-KISAN & Samagra linkage through Patwari or MP Kisan App",
+    "process_hi": "पटवारी या MP किसान ऐप से पीएम-किसान व समग्र लिंकिंग सत्यापित कराएँ",
+    "deadline": null
+  },
+  "stacks_with": [],
+  "conflicts_with": [],
+  "prerequisites": [],
+  "source_url": "https://saara.mp.gov.in",
+  "last_updated": "2026-12-05"
+}

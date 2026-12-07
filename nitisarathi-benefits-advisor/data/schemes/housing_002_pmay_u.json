@@ -11,7 +11,8 @@
     "amount_max": 267000,
     "frequency": "one_time",
     "description": "Interest subsidy up to Rs 2.67 lakh on home loan (6.5% for 20 years)",
-    "description_hi": "घर के कर्ज पर 2.67 लाख रुपये तक ब्याज छूट (सब्सिडी) (6.5% की दर से 20 साल तक)"
+    "description_hi": "घर के कर्ज पर 2.67 लाख रुपये तक ब्याज छूट (सब्सिडी) (6.5% की दर से 20 साल तक)",
+    "amount": 267000
   },
   "eligibility": {
     "hard_rules": [
@@ -24,6 +25,11 @@
         "field": "household.assets.owns_house",
         "operator": "==",
         "value": false
+      },
+      {
+        "field": "household.total_annual_income",
+        "operator": "<=",
+        "value": 1800000
       }
     ],
     "income_categories": [
@@ -98,5 +104,15 @@
   "prerequisites": [],
   "source_url": "https://www.myscheme.gov.in/schemes/pmay-u",
   "last_updated": "2026-02-26",
-  "ministry_hi": "आवास और शहरी कार्य मंत्रालय"
+  "ministry_hi": "आवास और शहरी कार्य मंत्रालय",
+  "track": "family",
+  "provider_type": "government",
+  "sectors": [],
+  "state": "ALL",
+  "conditions": [
+    "Urban family must not own a pucca house anywhere in India; annual household income must be <= Rs 18 lakh (PMAY-U EWS/LIG/MIG ceiling)"
+  ],
+  "conditions_hi": [
+    "शहरी परिवार के पास भारत में कहीं भी पक्का घर नहीं होना चाहिए; वार्षिक आय ₹18 लाख से कम होनी चाहिए"
+  ]
 }

@@ -1,0 +1,81 @@
+{
+  "scheme_id": "FAMILY-ENERGY-001",
+  "name": "PM Surya Ghar: Muft Bijli Yojana",
+  "full_name": "PM Surya Ghar: Muft Bijli Yojana (Residential Rooftop Solar)",
+  "name_hi": "पीएम सूर्य घर मुफ्त बिजली योजना (₹78,000 सोलर सब्सिडी)",
+  "category": "housing",
+  "ministry": "Ministry of New and Renewable Energy (MNRE)",
+  "ministry_hi": "नवीन एवं नवीकरणीय ऊर्जा मंत्रालय",
+  "level": "central",
+  "state": "ALL",
+  "track": "family",
+  "provider_type": "government",
+  "sectors": [],
+  "income_tier_tags": [
+    "5L",
+    "12L",
+    "35L",
+    "1Cr"
+  ],
+  "official_pdf": null,
+  "benefit": {
+    "type": "subsidy",
+    "amount": 78000,
+    "frequency": "one_time",
+    "description": "Direct DBT subsidy up to Rs 78,000 for 3kW+ rooftop solar + up to 300 units free electricity/month (no income limit)",
+    "description_hi": "छत पर सोलर लगवाने पर ₹78,000 तक सीधी सब्सिडी व हर माह 300 यूनिट तक मुफ्त बिजली (कोई आय सीमा नहीं)"
+  },
+  "eligibility": {
+    "hard_rules": [
+      {
+        "field": "household.housing_type",
+        "operator": "in",
+        "value": [
+          "pucca",
+          "semi_pucca"
+        ]
+      }
+    ],
+    "soft_rules": [],
+    "exclusions": []
+  },
+  "documents_required": [
+    {
+      "doc_type": "aadhaar",
+      "mandatory": true,
+      "description": "Aadhaar Card",
+      "description_hi": "आधार कार्ड"
+    },
+    {
+      "doc_type": "electricity_bill",
+      "mandatory": true,
+      "description": "Latest Residential Electricity Bill",
+      "description_hi": "बिजली का बिल"
+    },
+    {
+      "doc_type": "bank_account",
+      "mandatory": true,
+      "description": "Bank Account for DBT Subsidy",
+      "description_hi": "बैंक खाता"
+    }
+  ],
+  "application": {
+    "portal": "https://pmsuryaghar.gov.in",
+    "offline_office": "State DISCOM / Post Office",
+    "offline_office_hi": "बिजली वितरण कंपनी (DISCOM) / डाकघर",
+    "process": "Apply on pmsuryaghar.gov.in with electricity consumer number and choose an empaneled installer",
+    "process_hi": "pmsuryaghar.gov.in पर बिजली उपभोक्ता नंबर से ऑनलाइन आवेदन करें",
+    "deadline": null
+  },
+  "stacks_with": [],
+  "conflicts_with": [],
+  "prerequisites": [],
+  "source_url": "https://pmsuryaghar.gov.in",
+  "last_updated": "2026-12-05",
+  "conditions": [
+    "Requires owned/residential pucca or semi-pucca roof & domestic electricity connection (pmsuryaghar.gov.in)"
+  ],
+  "conditions_hi": [
+    "अपने पक्के/अर्ध-पक्के घर की छत व घरेलू बिजली कनेक्शन पर 1–3kW सोलर लगाने के लिए लागू"
+  ]
+}

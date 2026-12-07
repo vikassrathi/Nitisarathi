@@ -13,7 +13,7 @@ import logging
 import re
 from typing import Any, Dict, List, Optional
 
-from agents.contracts import AgentResponse, AgentStatus
+from agents.contracts import AgentResponse
 from utils.llm import invoke_llm
 
 logger = logging.getLogger(__name__)
@@ -200,10 +200,12 @@ class ExplanationAgent:
                 )
             if benefit_breakdown:
                 optimization_text += (
-                    f"- Annual cash benefit: Rs. {int(benefit_breakdown.get('annual_cash', 0)):,}\n"
+                    f"- Monthly recurring cash: Rs. {int(benefit_breakdown.get('monthly_cash', 0)):,}/month (Rs. {int(benefit_breakdown.get('annual_cash', 0)):,}/yr)\n"
+                    f"- One-time grants & capital subsidies: Rs. {int(benefit_breakdown.get('one_time', 0)):,}\n"
+                    f"- Monthly pension after age 60: Rs. {int(benefit_breakdown.get('future_pension_monthly', 0)):,}/month (Rs. {int(benefit_breakdown.get('future_pension_annual', 0)):,}/yr)\n"
+                    f"- Estimated lifetime direct benefit (cash + subsidies + pension): Rs. {int(benefit_breakdown.get('estimated_lifetime_benefit', 0)):,}\n"
                     f"- Insurance cover (not cash): Rs. {int(benefit_breakdown.get('insurance_cover', 0)):,}\n"
-                    f"- Loan access (not cash): Rs. {int(benefit_breakdown.get('loan_access', 0)):,}\n"
-                    f"- One-time benefit: Rs. {int(benefit_breakdown.get('one_time', 0)):,}\n"
+                    f"- Loan access (credit, not free cash): Rs. {int(benefit_breakdown.get('loan_access', 0)):,}\n"
                 )
 
             headings, example_name = {
@@ -214,11 +216,11 @@ class ExplanationAgent:
             }.get(language, (("KEY SCHEMES", "WHAT TO DO NEXT", "HOW TO QUALIFY FOR MORE SCHEMES"),
                              "Pradhan Mantri Jan Arogya Yojana (PM-JAY)"))
 
-            prompt = f"""Generate a warm, personalized eligibility summary for {head_name} ji's family.
+            prompt = f"""Generate a warm, personalized eligibility summary for {head_name} ji.
 
 Location: {district}, {state}
-Family size: {len(members)} members
-Total Annual Benefit: Rs. {total_benefit:,}
+Family / Team size: {len(members)}
+Direct Grants, Subsidies & Cash Total: Rs. {total_benefit:,} (ALWAYS keep recurring yearly cash, one-time grants/subsidies, and loans/insurance cover clearly separated)
 
 Eligible Schemes:
 {schemes_text}
@@ -246,7 +248,13 @@ IMPORTANT FORMATTING RULES:
 - For emphasis, use ALL CAPS or quotes instead
 
 Format (in user's preferred language):
-1. Start with a short positive opener like "Great news" (or natural equivalent in that language), then greeting.
+1. Start with a warm one-line opener in the user's selected language, followed IMMEDIATELY by clear bullet points (one bullet per benefit type that has > 0 amount) explicitly naming WHICH eligible schemes provide each:
+   - Monthly benefit (Rs./month & Rs./year) — via [Scheme names]
+   - One-time subsidies & grants (Rs.) — via [Scheme names]
+   - Monthly pension after 60 (Rs./month) — via [Scheme names]
+   - Estimated lifetime direct benefit (Rs.) — via [top direct schemes]
+   - Eligible loans (up to Rs.) — via [Loan scheme names]
+   - Insurance cover (Rs.) — via [Insurance/cover scheme names]
 2. Add one clear sentence on current completed benefits that can be used right away, if any.
 3. {headings[0]} section - list each scheme with:
    - Full name first, acronym in brackets: "{example_name}"
@@ -313,16 +321,78 @@ Keep it 150-200 words (it may be read aloud), warm, clear, and highly actionable
                     guidance = ", ".join(nm.get("how_to_qualify", [])[:1])
                     near_miss_fallback += f"{nm['scheme_name']}: {guidance}. "
 
-            cover = int((benefit_breakdown or {}).get("insurance_cover", 0))
-            loans = int((benefit_breakdown or {}).get("loan_access", 0))
+            bb = benefit_breakdown or {}
+            monthly = int(bb.get("monthly_cash", 0))
+            recurring = int(bb.get("annual_cash", 0))
+            one_time = int(bb.get("one_time", 0))
+            cover = int(bb.get("insurance_cover", 0))
+            loans = int(bb.get("loan_access", 0))
+            future_pen_mo = int(bb.get("future_pension_monthly", 0))
+            future_pen = int(bb.get("future_pension_annual", 0))
+            lifetime = int(bb.get("estimated_lifetime_benefit", 0))
+            direct_tot = int(bb.get("direct_total", total_benefit))
+            overall_tot = int(bb.get("total_package", direct_tot + cover + loans))
+            contribs = bb.get("contributors") or {}
+
+            def _attrib(key: str, amt_key: str, sfx: str = "", limit: int = 4) -> str:
+                items = contribs.get(key) or []
+                out = []
+                for it in items[:limit]:
+                    nm = (it.get("name_hi") if language == "hi" else None) or it.get("scheme_name") or it.get("scheme_id")
+                    val = int(it.get(amt_key) or 0)
+                    out.append(f"{nm} (Rs. {val:,}{sfx})" if val > 0 else str(nm))
+                if len(items) > limit:
+                    more = len(items) - limit
+                    out.append(f"+{more} अन्य" if language == "hi" else f"+{more} more")
+                return ", ".join(out)
+
             if language == "hi":
-                extras = (f" बीमा कवर: Rs. {cover:,}।" if cover else "") + (f" सस्ता ऋण: Rs. {loans:,} तक।" if loans else "")
-                return f"नमस्ते {head_name} जी! आपका परिवार {len(final_schemes)} योजनाओं के लिए पात्र है। सीधा नकद लाभ: Rs. {total_benefit:,}।{extras} मुख्य योजनाएं: {schemes_summary}{near_miss_fallback}"
+                bullets = []
+                if recurring:
+                    bullets.append(f"• मासिक लाभ: Rs. {monthly:,}/माह (Rs. {recurring:,}/साल) — {_attrib('monthly', 'amount_monthly', '/माह')}")
+                if one_time:
+                    bullets.append(f"• एकमुश्त सब्सिडी व अनुदान: Rs. {one_time:,} — {_attrib('one_time', 'amount')}")
+                if future_pen_mo:
+                    bullets.append(f"• 60+ मासिक पेंशन: Rs. {future_pen_mo:,}/माह (Rs. {future_pen:,}/साल) — {_attrib('future_pension', 'amount_monthly', '/माह')}")
+                if lifetime:
+                    bullets.append(f"• अनुमानित आजीवन सीधा लाभ: Rs. {lifetime:,} — {_attrib('lifetime', 'amount', limit=3)}")
+                if loans:
+                    bullets.append(f"• पात्र लोन सीमा: Rs. {loans:,} तक — {_attrib('loans', 'amount')}")
+                if cover:
+                    bullets.append(f"• बीमा कवर: Rs. {cover:,} — {_attrib('insurance', 'amount')}")
+                detail = "\n".join(bullets)
+                return f"नमस्ते {head_name} जी! आप {len(final_schemes)} योजनाओं के लिए पात्र हैं:\n{detail}\n(कुल पात्र सहायता: Rs. {overall_tot:,})।{near_miss_fallback}"
             if language == "mr":
-                extras = (f" विमा संरक्षण: Rs. {cover:,}." if cover else "") + (f" स्वस्त कर्ज: Rs. {loans:,} पर्यंत." if loans else "")
-                return f"नमस्कार {head_name} जी! तुमचे कुटुंब {len(final_schemes)} योजनांसाठी पात्र आहे. थेट रोख लाभ: Rs. {total_benefit:,}.{extras} मुख्य योजना: {schemes_summary}{near_miss_fallback}"
-            extras = (f" Insurance cover: Rs. {cover:,}." if cover else "") + (f" Low-cost loans: up to Rs. {loans:,}." if loans else "")
-            return f"Namaste {head_name} ji! Your family is eligible for {len(final_schemes)} schemes. Direct cash benefit: Rs. {total_benefit:,}.{extras} Key schemes: {schemes_summary}{near_miss_fallback}"
+                bullets = []
+                if recurring:
+                    bullets.append(f"• मासिक रोख: Rs. {monthly:,}/महिना (Rs. {recurring:,}/वर्ष) — {_attrib('monthly', 'amount_monthly', '/महिना')}")
+                if one_time:
+                    bullets.append(f"• एकवेळ अनुदान/सबसिडी: Rs. {one_time:,} — {_attrib('one_time', 'amount')}")
+                if future_pen_mo:
+                    bullets.append(f"• 60+ पेन्शन: Rs. {future_pen_mo:,}/महिना — {_attrib('future_pension', 'amount_monthly', '/महिना')}")
+                if lifetime:
+                    bullets.append(f"• अंदाजे आयुष्यभराचा लाभ: Rs. {lifetime:,} — {_attrib('lifetime', 'amount', limit=3)}")
+                if loans:
+                    bullets.append(f"• कर्ज पात्रता: Rs. {loans:,} पर्यंत — {_attrib('loans', 'amount')}")
+                if cover:
+                    bullets.append(f"• विमा संरक्षण: Rs. {cover:,} — {_attrib('insurance', 'amount')}")
+                detail = "\n".join(bullets)
+                return f"नमस्कार {head_name} जी! तुम्ही {len(final_schemes)} योजनांसाठी पात्र आहात:\n{detail}\n(एकूण पात्र सहाय्य: Rs. {overall_tot:,}).{near_miss_fallback}"
+            bullets = []
+            if recurring:
+                bullets.append(f"• Monthly benefit: Rs. {monthly:,}/month (Rs. {recurring:,}/yr) — via {_attrib('monthly', 'amount_monthly', '/mo')}")
+            if one_time:
+                bullets.append(f"• One-time subsidies & grants: Rs. {one_time:,} — via {_attrib('one_time', 'amount')}")
+            if future_pen_mo:
+                bullets.append(f"• Monthly pension (60+): Rs. {future_pen_mo:,}/month (Rs. {future_pen:,}/yr) — via {_attrib('future_pension', 'amount_monthly', '/mo')}")
+            if lifetime:
+                bullets.append(f"• Est. lifetime direct benefit: Rs. {lifetime:,} — via {_attrib('lifetime', 'amount', limit=3)}")
+            if loans:
+                bullets.append(f"• Eligible loans: up to Rs. {loans:,} — via {_attrib('loans', 'amount')}")
+            if cover:
+                bullets.append(f"• Insurance cover: Rs. {cover:,} — via {_attrib('insurance', 'amount')}")
+            detail = "\n".join(bullets)
+            return f"Namaste {head_name} ji! You are eligible for {len(final_schemes)} schemes:\n{detail}\n(Overall eligible package: Rs. {overall_tot:,}).{near_miss_fallback}"
 
     def _generate_roadmap_steps(
         self,

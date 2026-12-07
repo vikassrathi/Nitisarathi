@@ -1,0 +1,74 @@
+{
+  "scheme_id": "STATE-TN-001",
+  "name": "Pudhumai Penn (Tamil Nadu)",
+  "full_name": "Moovalur Ramamirtham Ammaiyar Pudhumai Penn Scheme",
+  "name_hi": "पुदुमै पेण छात्रा सहायता योजना (तमिलनाडु - ₹1,000/माह)",
+  "category": "education",
+  "ministry": "Social Welfare Dept, Tamil Nadu",
+  "ministry_hi": "तमिलनाडु सरकार",
+  "level": "state",
+  "state": "Tamil Nadu",
+  "track": "family",
+  "provider_type": "government",
+  "sectors": [],
+  "income_tier_tags": [
+    "5L",
+    "12L"
+  ],
+  "official_pdf": null,
+  "benefit": {
+    "type": "recurring_cash",
+    "amount": 12000,
+    "frequency": "yearly",
+    "description": "Rs 1,000/month for girl students in college who studied Class 6–12 in Tamil Nadu govt schools",
+    "description_hi": "तमिलनाडु के सरकारी स्कूल से पढ़ी कॉलेज छात्राओं को ₹1,000/माह"
+  },
+  "eligibility": {
+    "hard_rules": [
+      {
+        "field": "location.state",
+        "operator": "==",
+        "value": "Tamil Nadu"
+      },
+      {
+        "field": "member.gender",
+        "operator": "==",
+        "value": "female"
+      },
+      {
+        "field": "member.occupation",
+        "operator": "==",
+        "value": "student"
+      }
+    ],
+    "soft_rules": [],
+    "exclusions": []
+  },
+  "documents_required": [
+    {
+      "doc_type": "aadhaar",
+      "mandatory": true,
+      "description": "Aadhaar & Bank Account",
+      "description_hi": "आधार व बैंक खाता"
+    }
+  ],
+  "application": {
+    "portal": "https://www.tnsocialwelfare.tn.gov.in",
+    "offline_office": "College Nodal Officer",
+    "offline_office_hi": "कॉलेज नोडल अधिकारी",
+    "process": "Apply through college nodal officer on TN scholarship portal",
+    "process_hi": "कॉलेज नोडल अधिकारी के माध्यम से आवेदन करें",
+    "deadline": null
+  },
+  "stacks_with": [],
+  "conflicts_with": [],
+  "prerequisites": [],
+  "source_url": "https://www.tnsocialwelfare.tn.gov.in",
+  "last_updated": "2026-12-05",
+  "conditions": [
+    "Girl student must have studied Classes 6–12 in a Tamil Nadu Government / Govt-aided school and be enrolled in higher education"
+  ],
+  "conditions_hi": [
+    "छात्रा का कक्षा 6–12 तमिलनाडु सरकारी स्कूल में पढ़ना और कॉलेज में नामांकन आवश्यक"
+  ]
+}

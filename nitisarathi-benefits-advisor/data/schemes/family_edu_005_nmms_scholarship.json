@@ -1,0 +1,82 @@
+{
+  "scheme_id": "FAMILY-EDU-005",
+  "name": "NMMS Scholarship",
+  "full_name": "National Means-cum-Merit Scholarship Scheme",
+  "name_hi": "राष्ट्रीय आय एवं योग्यता आधारित छात्रवृत्ति (NMMS - ₹12,000/वर्ष)",
+  "category": "education",
+  "ministry": "Ministry of Education",
+  "ministry_hi": "शिक्षा मंत्रालय",
+  "level": "central",
+  "state": "ALL",
+  "track": "family",
+  "provider_type": "government",
+  "sectors": [],
+  "income_tier_tags": [
+    "5L"
+  ],
+  "official_pdf": null,
+  "benefit": {
+    "type": "scholarship",
+    "amount": 12000,
+    "frequency": "yearly",
+    "description": "Rs 12,000/year from Class 9 to 12 for meritorious govt-school students with family income <= Rs 3.5 lakh",
+    "description_hi": "सरकारी स्कूल के कक्षा 9–12 के मेधावी छात्रों को ₹12,000/वर्ष (आय ≤ ₹3.5 लाख)"
+  },
+  "eligibility": {
+    "hard_rules": [
+      {
+        "field": "member.occupation",
+        "operator": "==",
+        "value": "student"
+      },
+      {
+        "field": "member.education",
+        "operator": "in",
+        "value": [
+          "secondary",
+          "higher_secondary"
+        ]
+      },
+      {
+        "field": "household.total_annual_income",
+        "operator": "<=",
+        "value": 350000
+      }
+    ],
+    "soft_rules": [],
+    "exclusions": []
+  },
+  "documents_required": [
+    {
+      "doc_type": "aadhaar",
+      "mandatory": true,
+      "description": "Student Aadhaar",
+      "description_hi": "छात्र का आधार"
+    },
+    {
+      "doc_type": "income_certificate",
+      "mandatory": true,
+      "description": "Income Certificate (<= Rs 3.5L)",
+      "description_hi": "आय प्रमाण पत्र"
+    },
+    {
+      "doc_type": "marksheet",
+      "mandatory": true,
+      "description": "Class 7/8 Marksheet",
+      "description_hi": "पिछली कक्षा की मार्कशीट"
+    }
+  ],
+  "application": {
+    "portal": "https://scholarships.gov.in",
+    "offline_office": "State SCERT / NSP",
+    "offline_office_hi": "राज्य SCERT / NSP",
+    "process": "Pass state NMMS exam in Class 8 and claim scholarship on scholarships.gov.in",
+    "process_hi": "कक्षा 8 में NMMS परीक्षा पास कर scholarships.gov.in पर दावा करें",
+    "deadline": null
+  },
+  "stacks_with": [],
+  "conflicts_with": [],
+  "prerequisites": [],
+  "source_url": "https://scholarships.gov.in",
+  "last_updated": "2026-12-05"
+}

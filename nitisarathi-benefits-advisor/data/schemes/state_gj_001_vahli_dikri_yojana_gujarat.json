@@ -1,0 +1,76 @@
+{
+  "scheme_id": "STATE-GJ-001",
+  "name": "Vahli Dikri Yojana (Gujarat)",
+  "full_name": "Vahli Dikri Yojana (Gujarat Girl Child Support)",
+  "name_hi": "वहली दीकरी योजना (गुजरात - ₹1,10,000 सहायता)",
+  "category": "women",
+  "ministry": "Women & Child Development Dept, Gujarat",
+  "ministry_hi": "महिला एवं बाल विकास विभाग, गुजरात",
+  "level": "state",
+  "state": "Gujarat",
+  "track": "family",
+  "provider_type": "government",
+  "sectors": [],
+  "income_tier_tags": [],
+  "official_pdf": null,
+  "benefit": {
+    "type": "one_time_cash",
+    "amount": 110000,
+    "frequency": "one_time",
+    "description": "Rs 1.10 lakh milestone assistance (Class 1, Class 9, age 18) for girl child in Gujarat (income <= Rs 2 lakh)",
+    "description_hi": "गुजरात में बालिका को कक्षा 1, कक्षा 9 व 18 वर्ष पर कुल ₹1.10 लाख सहायता (आय ≤ ₹2 लाख)"
+  },
+  "eligibility": {
+    "hard_rules": [
+      {
+        "field": "location.state",
+        "operator": "==",
+        "value": "Gujarat"
+      },
+      {
+        "field": "member.gender",
+        "operator": "==",
+        "value": "female"
+      },
+      {
+        "field": "member.age",
+        "operator": "<=",
+        "value": 18
+      },
+      {
+        "field": "household.total_annual_income",
+        "operator": "<=",
+        "value": 200000
+      }
+    ],
+    "soft_rules": [],
+    "exclusions": []
+  },
+  "documents_required": [
+    {
+      "doc_type": "aadhaar",
+      "mandatory": true,
+      "description": "Aadhaar & Birth Certificate",
+      "description_hi": "आधार व जन्म प्रमाणपत्र"
+    },
+    {
+      "doc_type": "income_certificate",
+      "mandatory": true,
+      "description": "Income Certificate (<= Rs 2L)",
+      "description_hi": "आय प्रमाण पत्र"
+    }
+  ],
+  "application": {
+    "portal": "https://digitalgujarat.gov.in",
+    "offline_office": "District WCD Office / e-Gram",
+    "offline_office_hi": "जिला महिला एवं बाल विकास कार्यालय",
+    "process": "Submit application at Gram Panchayat / ICDS Anganwadi / Digital Gujarat",
+    "process_hi": "ग्राम पंचायत / आंगनवाड़ी या digitalgujarat.gov.in पर आवेदन करें",
+    "deadline": null
+  },
+  "stacks_with": [],
+  "conflicts_with": [],
+  "prerequisites": [],
+  "source_url": "https://digitalgujarat.gov.in",
+  "last_updated": "2026-12-05"
+}

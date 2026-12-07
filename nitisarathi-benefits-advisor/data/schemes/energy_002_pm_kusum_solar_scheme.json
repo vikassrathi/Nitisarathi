@@ -1,0 +1,104 @@
+{
+  "scheme_id": "ENERGY-002",
+  "name": "PM-KUSUM Solar Scheme",
+  "full_name": "Pradhan Mantri Kisan Urja Suraksha evam Utthaan Mahabhiyan",
+  "name_hi": "पीएम-कुसुम सौर ऊर्जा योजना (30%–60% केंद्रीय सब्सिडी)",
+  "category": "renewable_energy",
+  "ministry": "Ministry of New and Renewable Energy (MNRE)",
+  "ministry_hi": "नवीन एवं नवीकरणीय ऊर्जा मंत्रालय",
+  "level": "central",
+  "state": "ALL",
+  "track": "startup",
+  "provider_type": "government",
+  "sectors": [
+    "renewable_energy",
+    "electricity"
+  ],
+  "income_tier_tags": [
+    "12L",
+    "35L",
+    "1Cr"
+  ],
+  "official_pdf": null,
+  "benefit": {
+    "type": "subsidy",
+    "amount": 1500000,
+    "amount_max": 10000000,
+    "frequency": "one_time",
+    "description": "30%–60% subsidy for decentralized 500kW–2MW solar power plants (Comp A), standalone solar pumps (Comp B), and feeder solarization (Comp C)",
+    "description_hi": "500kW–2MW सौर ऊर्जा संयंत्र (घटक A), सोलर पंप (घटक B) और फीडर सोलराइजेशन (घटक C) पर 30%–60% सब्सिडी"
+  },
+  "eligibility": {
+    "hard_rules": [
+      {
+        "condition": "OR",
+        "rules": [
+          {
+            "field": "startup.sector",
+            "operator": "in",
+            "value": [
+              "renewable_energy",
+              "electricity"
+            ]
+          },
+          {
+            "field": "startup.sector",
+            "operator": "==",
+            "value": "all"
+          }
+        ]
+      },
+      {
+        "field": "startup.entity_type",
+        "operator": "in",
+        "value": [
+          "proprietorship",
+          "partnership",
+          "llp",
+          "pvt_ltd"
+        ]
+      }
+    ],
+    "soft_rules": [],
+    "exclusions": []
+  },
+  "documents_required": [
+    {
+      "doc_type": "incorporation_certificate",
+      "mandatory": true,
+      "description": "Entity Registration / JV / Developer Agreement",
+      "description_hi": "कंपनी पंजीकरण / एग्रीमेंट"
+    },
+    {
+      "doc_type": "project_report",
+      "mandatory": true,
+      "description": "DPR & Land Lease / DISCOM PPA Proposal",
+      "description_hi": "DPR व भूमि/DISCOM प्रस्ताव"
+    },
+    {
+      "doc_type": "pan_card",
+      "mandatory": true,
+      "description": "PAN & Audited Financials",
+      "description_hi": "पैन व वित्तीय विवरण"
+    }
+  ],
+  "application": {
+    "portal": "https://pmkusum.mnre.gov.in",
+    "offline_office": "State Renewable Energy Nodal Agency (SNA / MEDA / MPUVN)",
+    "offline_office_hi": "राज्य अक्षय ऊर्जा एजेंसी (SNA)",
+    "process": "Bid via State Nodal Agency RfS tenders on pmkusum.mnre.gov.in for Component A/B/C EPC or developer contracts",
+    "process_hi": "pmkusum.mnre.gov.in पर राज्य नोडल एजेंसी की निविदाओं (RfS) के तहत आवेदन करें",
+    "deadline": null
+  },
+  "stacks_with": [],
+  "conflicts_with": [],
+  "prerequisites": [],
+  "source_url": "https://www.myscheme.gov.in/schemes/pm-kusum",
+  "last_updated": "2026-12-05",
+  "conditions": [
+    "Requires DISCOM PPA / tender award, land lease near substation (Comp A/C), or MNRE vendor empanelment (Comp B)"
+  ],
+  "conditions_hi": [
+    "DISCOM के साथ PPA/टेंडर अनुबंध, सबस्टेशन के पास भूमि या MNRE वेंडर पात्रता आवश्यक"
+  ]
+}

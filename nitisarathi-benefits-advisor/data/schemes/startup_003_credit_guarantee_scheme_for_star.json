@@ -1,0 +1,101 @@
+{
+  "scheme_id": "STARTUP-003",
+  "name": "Credit Guarantee Scheme for Startups (CGSS)",
+  "full_name": "Credit Guarantee Scheme for Startups",
+  "name_hi": "स्टार्टअप्स के लिए क्रेडिट गारंटी योजना (CGSS)",
+  "category": "startup",
+  "ministry": "DPIIT / NCGTC",
+  "ministry_hi": "DPIIT / NCGTC",
+  "level": "central",
+  "state": "ALL",
+  "track": "startup",
+  "provider_type": "government",
+  "sectors": [
+    "general",
+    "renewable_energy",
+    "electricity",
+    "ev_mobility",
+    "manufacturing",
+    "ai_deeptech",
+    "biotech_health",
+    "agritech",
+    "exports"
+  ],
+  "income_tier_tags": [
+    "12L",
+    "35L",
+    "1Cr"
+  ],
+  "official_pdf": null,
+  "benefit": {
+    "type": "loan",
+    "amount": 10000000,
+    "amount_max": 100000000,
+    "frequency": "one_time",
+    "description": "Collateral-free loans up to Rs 10 crore backed by government guarantee for DPIIT-recognized startups",
+    "description_hi": "DPIIT मान्यता प्राप्त स्टार्टअप्स को बिना गारंटी ₹10 करोड़ तक का ऋण"
+  },
+  "eligibility": {
+    "hard_rules": [
+      {
+        "field": "startup.dpiit_registered",
+        "operator": "==",
+        "value": true
+      },
+      {
+        "field": "startup.entity_type",
+        "operator": "in",
+        "value": [
+          "pvt_ltd",
+          "llp",
+          "partnership"
+        ]
+      },
+      {
+        "field": "startup.years_in_operation",
+        "operator": "<=",
+        "value": 10
+      },
+      {
+        "field": "startup.annual_turnover",
+        "operator": "<=",
+        "value": 1000000000
+      }
+    ],
+    "soft_rules": [],
+    "exclusions": []
+  },
+  "documents_required": [
+    {
+      "doc_type": "dpiit_certificate",
+      "mandatory": true,
+      "description": "DPIIT Recognition Certificate",
+      "description_hi": "DPIIT प्रमाणपत्र"
+    },
+    {
+      "doc_type": "project_report",
+      "mandatory": true,
+      "description": "Financial Projections & Bank Statement",
+      "description_hi": "वित्तीय परियोजना रिपोर्ट व बैंक स्टेटमेंट"
+    },
+    {
+      "doc_type": "pan_card",
+      "mandatory": true,
+      "description": "Company PAN",
+      "description_hi": "कंपनी पैन"
+    }
+  ],
+  "application": {
+    "portal": "https://www.ncgtc.in",
+    "offline_office": "Scheduled Commercial Banks / NBFCs / AIFs",
+    "offline_office_hi": "अनुसूचित वाणिज्यिक बैंक / NBFC",
+    "process": "Apply for term/working capital loan at any Member Institution (Bank/SIDBI) under CGSS cover",
+    "process_hi": "किसी भी सदस्य बैंक/SIDBI में CGSS कवर के तहत ऋण के लिए आवेदन करें",
+    "deadline": null
+  },
+  "stacks_with": [],
+  "conflicts_with": [],
+  "prerequisites": [],
+  "source_url": "https://www.ncgtc.in",
+  "last_updated": "2026-12-05"
+}

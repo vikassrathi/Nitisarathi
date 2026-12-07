@@ -33,7 +33,10 @@
           "agricultural_laborer",
           "street_vendor",
           "artisan",
-          "domestic_worker"
+          "domestic_worker",
+          "safai_karamchari",
+          "fisherman",
+          "tea_garden_worker"
         ]
       },
       {
@@ -96,5 +99,8 @@
     "note": "Not for EPFO/ESIC/NPS members. Income limit is Rs 15,000/month per worker; app uses household income as a proxy"
   },
   "state": "ALL",
-  "ministry_hi": "श्रम और रोजगार मंत्रालय"
+  "ministry_hi": "श्रम और रोजगार मंत्रालय",
+  "track": "family",
+  "provider_type": "government",
+  "sectors": []
 }

@@ -1,0 +1,76 @@
+{
+  "scheme_id": "STATE-UP-001",
+  "name": "Kanya Sumangala Yojana (UP)",
+  "full_name": "Mukhyamantri Kanya Sumangala Yojana (Uttar Pradesh)",
+  "name_hi": "मुख्यमंत्री कन्या सुमंगला योजना (उ.प्र. - ₹25,000 सहायता)",
+  "category": "women",
+  "ministry": "Women Welfare Dept, Uttar Pradesh",
+  "ministry_hi": "महिला कल्याण विभाग, उत्तर प्रदेश",
+  "level": "state",
+  "state": "Uttar Pradesh",
+  "track": "family",
+  "provider_type": "government",
+  "sectors": [],
+  "income_tier_tags": [],
+  "official_pdf": null,
+  "benefit": {
+    "type": "one_time_cash",
+    "amount": 25000,
+    "frequency": "one_time",
+    "description": "Rs 25,000 in 6 milestone stages (birth to graduation) for girl child in UP families with income <= Rs 3 lakh",
+    "description_hi": "उत्तर प्रदेश में बेटी के जन्म से स्नातक तक 6 चरणों में ₹25,000 (आय ≤ ₹3 लाख)"
+  },
+  "eligibility": {
+    "hard_rules": [
+      {
+        "field": "location.state",
+        "operator": "==",
+        "value": "Uttar Pradesh"
+      },
+      {
+        "field": "member.gender",
+        "operator": "==",
+        "value": "female"
+      },
+      {
+        "field": "member.age",
+        "operator": "<=",
+        "value": 21
+      },
+      {
+        "field": "household.total_annual_income",
+        "operator": "<=",
+        "value": 300000
+      }
+    ],
+    "soft_rules": [],
+    "exclusions": []
+  },
+  "documents_required": [
+    {
+      "doc_type": "aadhaar",
+      "mandatory": true,
+      "description": "Parent Aadhaar & Girl Birth Certificate",
+      "description_hi": "माता-पिता का आधार व जन्म प्रमाणपत्र"
+    },
+    {
+      "doc_type": "income_certificate",
+      "mandatory": true,
+      "description": "Income Certificate (<= Rs 3L)",
+      "description_hi": "आय प्रमाण पत्र"
+    }
+  ],
+  "application": {
+    "portal": "https://mksy.up.gov.in",
+    "offline_office": "District Probation Officer / CSC",
+    "offline_office_hi": "जिला प्रोबेशन अधिकारी / CSC",
+    "process": "Apply online at mksy.up.gov.in",
+    "process_hi": "mksy.up.gov.in पर ऑनलाइन आवेदन करें",
+    "deadline": null
+  },
+  "stacks_with": [],
+  "conflicts_with": [],
+  "prerequisites": [],
+  "source_url": "https://mksy.up.gov.in",
+  "last_updated": "2026-12-05"
+}

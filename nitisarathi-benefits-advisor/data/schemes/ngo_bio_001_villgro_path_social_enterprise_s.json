@@ -1,0 +1,94 @@
+{
+  "scheme_id": "NGO-BIO-001",
+  "name": "Villgro & PATH Social Enterprise Support",
+  "full_name": "Villgro / PATH Health & Climate Startup Seed Support",
+  "name_hi": "विलग्रो व PATH हेल्थ/क्लाइमेट स्टार्टअप सपोर्ट (NGO)",
+  "category": "biotech_health",
+  "ministry": "Villgro Innovations Foundation / PATH (NGO)",
+  "ministry_hi": "विलग्रो फाउंडेशन / PATH (NGO)",
+  "level": "central",
+  "state": "ALL",
+  "track": "startup",
+  "provider_type": "ngo_csr",
+  "sectors": [
+    "biotech_health"
+  ],
+  "income_tier_tags": [
+    "5L",
+    "12L",
+    "35L"
+  ],
+  "official_pdf": null,
+  "benefit": {
+    "type": "grant",
+    "amount": 1500000,
+    "amount_max": 5000000,
+    "frequency": "one_time",
+    "description": "Seed grants, catalytic capital & hospital/rural market pilots for health, climate & agri impact startups",
+    "description_hi": "हेल्थटेक, क्लाइमेट व एग्री सोशल एंटरप्राइजेज को सीड ग्रांट व मार्केट पायलट मदद"
+  },
+  "eligibility": {
+    "hard_rules": [
+      {
+        "condition": "OR",
+        "rules": [
+          {
+            "field": "startup.sector",
+            "operator": "in",
+            "value": [
+              "biotech_health"
+            ]
+          },
+          {
+            "field": "startup.sector",
+            "operator": "==",
+            "value": "all"
+          }
+        ]
+      },
+      {
+        "field": "startup.years_in_operation",
+        "operator": "<=",
+        "value": 5
+      },
+      {
+        "field": "startup.annual_turnover",
+        "operator": "<=",
+        "value": 100000000
+      },
+      {
+        "field": "startup.entity_type",
+        "operator": "in",
+        "value": [
+          "pvt_ltd",
+          "llp",
+          "partnership",
+          "section8"
+        ]
+      }
+    ],
+    "soft_rules": [],
+    "exclusions": []
+  },
+  "documents_required": [
+    {
+      "doc_type": "pitch_deck",
+      "mandatory": true,
+      "description": "Social Impact & Business Model Deck",
+      "description_hi": "सामाजिक प्रभाव व बिज़नेस मॉडल"
+    }
+  ],
+  "application": {
+    "portal": "https://www.villgro.org",
+    "offline_office": "Villgro Chennai / Bengaluru",
+    "offline_office_hi": "विलग्रो",
+    "process": "Apply via villgro.org incubation & grant programs",
+    "process_hi": "villgro.org पर इनक्यूबेशन व ग्रांट प्रोग्राम में आवेदन करें",
+    "deadline": null
+  },
+  "stacks_with": [],
+  "conflicts_with": [],
+  "prerequisites": [],
+  "source_url": "https://www.villgro.org",
+  "last_updated": "2026-12-05"
+}

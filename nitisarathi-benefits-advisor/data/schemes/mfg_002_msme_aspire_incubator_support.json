@@ -1,0 +1,114 @@
+{
+  "scheme_id": "MFG-002",
+  "name": "MSME ASPIRE & Incubator Support",
+  "full_name": "ASPIRE (A Scheme for Promotion of Innovation, Rural Industries and Entrepreneurship)",
+  "name_hi": "ASPIRE ग्रामीण उद्योग व इनक्यूबेटर योजना (₹1 करोड़ तक)",
+  "category": "manufacturing",
+  "ministry": "Ministry of MSME",
+  "ministry_hi": "सूक्ष्म, लघु और मध्यम उद्यम मंत्रालय",
+  "level": "central",
+  "state": "ALL",
+  "track": "startup",
+  "provider_type": "government",
+  "sectors": [
+    "manufacturing",
+    "agritech",
+    "food_processing",
+    "textiles",
+    "renewable_energy"
+  ],
+  "income_tier_tags": [
+    "5L",
+    "12L",
+    "35L"
+  ],
+  "official_pdf": null,
+  "benefit": {
+    "type": "grant",
+    "amount": 1000000,
+    "amount_max": 10000000,
+    "frequency": "one_time",
+    "description": "Grants up to Rs 1 crore for Livelihood Business Incubators (LBIs) & Technology Business Incubators in agro/rural manufacturing",
+    "description_hi": "ग्रामीण व कृषि आधारित विनिर्माण इनक्यूबेटर और स्टार्टअप सहायता के लिए ₹1 करोड़ तक अनुदान"
+  },
+  "eligibility": {
+    "hard_rules": [
+      {
+        "condition": "OR",
+        "rules": [
+          {
+            "field": "startup.sector",
+            "operator": "in",
+            "value": [
+              "manufacturing",
+              "agritech",
+              "food_processing",
+              "textiles",
+              "renewable_energy"
+            ]
+          },
+          {
+            "field": "startup.sector",
+            "operator": "==",
+            "value": "all"
+          }
+        ]
+      },
+      {
+        "field": "startup.years_in_operation",
+        "operator": "<=",
+        "value": 5
+      },
+      {
+        "field": "startup.annual_turnover",
+        "operator": "<=",
+        "value": 100000000
+      },
+      {
+        "field": "startup.entity_type",
+        "operator": "in",
+        "value": [
+          "proprietorship",
+          "partnership",
+          "llp",
+          "pvt_ltd"
+        ]
+      }
+    ],
+    "soft_rules": [],
+    "exclusions": []
+  },
+  "documents_required": [
+    {
+      "doc_type": "udyam_certificate",
+      "mandatory": true,
+      "description": "Udyam / Incubator / Entity Proof",
+      "description_hi": "उद्यम / इनक्यूबेटर प्रमाण"
+    },
+    {
+      "doc_type": "project_report",
+      "mandatory": true,
+      "description": "Incubation / Enterprise Project Proposal",
+      "description_hi": "परियोजना प्रस्ताव"
+    }
+  ],
+  "application": {
+    "portal": "https://aspire.msme.gov.in",
+    "offline_office": "Ministry of MSME / KVIC / Coir Board",
+    "offline_office_hi": "MSME मंत्रालय / KVIC",
+    "process": "Apply through aspire.msme.gov.in for LBI/TBI support or rural enterprise training",
+    "process_hi": "aspire.msme.gov.in पर ग्रामीण उद्यम / इनक्यूबेटर सहायता के लिए आवेदन करें",
+    "deadline": null
+  },
+  "stacks_with": [],
+  "conflicts_with": [],
+  "prerequisites": [],
+  "source_url": "https://aspire.msme.gov.in",
+  "last_updated": "2026-12-05",
+  "conditions": [
+    "ASPIRE grants fund agro-rural Livelihood/Technology Business Incubators and startups incubated through them"
+  ],
+  "conditions_hi": [
+    "ASPIRE सहायता ग्रामीण/कृषि MSME इनक्यूबेटर (LBI/TBI) से जुड़ने पर लागू"
+  ]
+}

@@ -6,20 +6,25 @@ import LiveForm from '../components/Voice/LiveForm'
 import ApplicationForms from '../components/Forms/ApplicationForms'
 import ResultsDashboard from '../components/Results/ResultsDashboard'
 import { getPipelineResults } from '../services/api'
+import { formatRupeesShort } from '../utils/format'
 import { sampleFamilies } from '../data/sampleFamilies'
 import { saveRecentCheck, saveLastProfile, getLastProfile } from '../utils/recentChecks'
 
 const T = {
   en: {
     talk: 'Speak', forms: 'Application forms', report: 'Report', demo: 'Watch a demo',
+    demoAll: 'All', demoFamily: 'Family & Rural', demoStartup: 'Startup & MSME',
     ready: (n) => `You qualify for ${n} schemes. Your forms are filled and ready.`, viewForms: 'View my forms', viewReport: 'View report',
+    totalPkg: 'Total eligible package', directBenefit: 'Direct benefit', lifetimeBenefit: 'Est. lifetime benefit', coverLoans: 'Cover & loans',
     tagline: 'Fill government scheme applications just by speaking',
     focus: 'Checking one scheme for you', focusKnown: 'I already have your family details, so I will only ask what is missing.',
     focusTap: 'Tap the mic to start.'
   },
   hi: {
     talk: 'बोलिए', forms: 'आवेदन फ़ॉर्म', report: 'रिपोर्ट', demo: 'डेमो देखें',
+    demoAll: 'सभी', demoFamily: 'परिवार व ग्रामीण', demoStartup: 'स्टार्टअप व MSME',
     ready: (n) => `आप ${n} योजनाओं के लिए पात्र हैं। आपके फ़ॉर्म भरकर तैयार हैं।`, viewForms: 'मेरे फ़ॉर्म देखें', viewReport: 'रिपोर्ट देखें',
+    totalPkg: 'कुल पात्र पैकेज', directBenefit: 'सीधा लाभ', lifetimeBenefit: 'आजीवन लाभ', coverLoans: 'बीमा व लोन',
     tagline: 'सरकारी योजनाओं के फ़ॉर्म, सिर्फ़ बोलकर भरें',
     focus: 'एक योजना की जाँच', focusKnown: 'आपके परिवार की जानकारी पहले से है, इसलिए सिर्फ़ बाकी सवाल पूछे जाएँगे।',
     focusTap: 'शुरू करने के लिए माइक दबाइए।'
@@ -33,8 +38,10 @@ function ChatPage({ language, appStatus, onNewCheck }) {
   const [tab, setTab] = useState('talk')
   const [profile, setProfile] = useState({})
   const [results, setResults] = useState(null)
+  const [summaryFallback, setSummaryFallback] = useState(null)
   const [busy, setBusy] = useState(false)
   const [demoRunning, setDemoRunning] = useState(false)
+  const [demoTrack, setDemoTrack] = useState('all')
   // From "Check my eligibility" on a scheme: check that scheme, reusing the family details we already have
   const focusScheme = location.state?.checkScheme || null
   const focusName = location.state?.schemeName || null
@@ -54,10 +61,11 @@ function ChatPage({ language, appStatus, onNewCheck }) {
       .catch(() => {})
   }, [location.search])
 
-  const handleComplete = async (sessionId) => {
+  const handleComplete = async (sessionId, turnSummary) => {
+    if (turnSummary) setSummaryFallback(turnSummary)
     const data = await getPipelineResults(sessionId).catch(() => null)
     if (!data) return
-    setResults(data)
+    setResults({ ...data, session_id: sessionId })
     saveLastProfile(data.profile)
     const head = (data.profile?.family_members || []).find((m) => m.relationship === 'self')
     saveRecentCheck({
@@ -69,6 +77,9 @@ function ChatPage({ language, appStatus, onNewCheck }) {
   }
 
   const runDemo = async (family) => {
+    setResults(null)
+    setSummaryFallback(null)
+    setProfile({})
     setDemoRunning(true)
     try {
       await assistantRef.current?.runDemo(family)
@@ -126,34 +137,82 @@ function ChatPage({ language, appStatus, onNewCheck }) {
                 </div>
               )}
 
-              {results && (
-                <div className="mt-6 max-w-2xl mx-auto rounded-2xl bg-success/10 border border-success/30 p-4 text-center">
-                  <p className="font-medium text-text-dark flex items-center justify-center gap-2">
-                    <CheckCircle2 size={18} className="text-success" /> {t.ready((results.final_schemes || []).length)}
-                  </p>
-                  <div className="mt-3 flex flex-wrap justify-center gap-2">
-                    <button onClick={() => setTab('forms')} className="btn-primary text-sm">{t.viewForms}</button>
-                    <button onClick={() => setTab('report')} className="btn-secondary text-sm">{t.viewReport}</button>
+              {(results || summaryFallback) && (() => {
+                const bb = results?.benefit_breakdown || summaryFallback || {}
+                const schemeCount = (results?.final_schemes || []).length || summaryFallback?.schemes || 0
+                const directTotal = Number(bb.direct_total ?? results?.total_benefit ?? 0)
+                const lifetimeTotal = Number(bb.estimated_lifetime_benefit ?? 0)
+                const coverAndLoans = (Number(bb.insurance_cover) || 0) + (Number(bb.loan_access) || 0)
+                const totalPackage = Number(bb.total_package ?? (directTotal + coverAndLoans))
+                const stats = [
+                  totalPackage > 0 ? [t.totalPkg, `₹${formatRupeesShort(totalPackage)}`, true] : null,
+                  directTotal > 0 ? [t.directBenefit, `₹${formatRupeesShort(directTotal)}`, false] : null,
+                  lifetimeTotal > 0 ? [t.lifetimeBenefit, `₹${formatRupeesShort(lifetimeTotal)}`, false] : null,
+                  coverAndLoans > 0 ? [t.coverLoans, `₹${formatRupeesShort(coverAndLoans)}`, false] : null,
+                ].filter(Boolean)
+                return (
+                  <div className="mt-6 max-w-2xl mx-auto rounded-2xl bg-success/10 border border-success/30 p-4 sm:p-5 text-center">
+                    <p className="font-bold text-text-dark flex items-center justify-center gap-2">
+                      <CheckCircle2 size={18} className="text-success shrink-0" /> {t.ready(schemeCount)}
+                    </p>
+                    {stats.length > 0 && (
+                      <div className="mt-3 grid grid-cols-2 sm:grid-cols-4 gap-2 text-left">
+                        {stats.map(([label, val, accent]) => (
+                          <div key={label} className="rounded-xl bg-white border border-border-light px-3 py-2">
+                            <p className="text-[11px] text-text-muted">{label}</p>
+                            <p className={`text-base font-bold ${accent ? 'text-primary-orange' : 'text-text-dark'}`}>{val}</p>
+                          </div>
+                        ))}
+                      </div>
+                    )}
+                    {results && (
+                      <div className="mt-4 flex flex-wrap justify-center gap-2">
+                        <button onClick={() => setTab('forms')} className="btn-primary text-sm">{t.viewForms}</button>
+                        <button onClick={() => setTab('report')} className="btn-secondary text-sm">{t.viewReport}</button>
+                      </div>
+                    )}
                   </div>
-                </div>
-              )}
+                )
+              })()}
 
               {!results && !focusScheme && (
-                <div className="mt-8 max-w-2xl mx-auto">
-                  <p className="text-xs text-text-muted text-center mb-2">{t.demo}:</p>
-                  <div className="flex flex-wrap justify-center gap-2">
-                    {sampleFamilies.map((family) => (
+                <div className="mt-8 max-w-3xl mx-auto">
+                  <div className="flex flex-wrap items-center justify-center gap-2 mb-3">
+                    <span className="text-xs text-text-muted">{t.demo}:</span>
+                    {[
+                      ['all', `${t.demoAll} (${sampleFamilies.length})`],
+                      ['family', `${t.demoFamily} (${sampleFamilies.filter((d) => (d.track || 'family') === 'family').length})`],
+                      ['startup', `${t.demoStartup} (${sampleFamilies.filter((d) => d.track === 'startup').length})`],
+                    ].map(([id, label]) => (
                       <button
-                        key={family.id}
-                        disabled={busy || demoRunning}
-                        onClick={() => runDemo(family)}
-                        className="inline-flex items-center gap-2 rounded-full border border-border-light bg-white px-3 py-1.5 text-sm text-text-dark hover:border-primary-orange disabled:opacity-50"
-                        title={family.subtitle[language] || family.subtitle.en}
+                        key={id}
+                        type="button"
+                        onClick={() => setDemoTrack(id)}
+                        className={`px-2.5 py-0.5 rounded-full text-xs border transition-colors ${
+                          demoTrack === id
+                            ? 'bg-primary-orange text-white border-primary-orange'
+                            : 'bg-white text-text-muted border-border-light hover:text-text-dark'
+                        }`}
                       >
-                        <span>{family.emoji}</span> {family.title[language] || family.title.en}
-                        <Play size={12} className="text-primary-orange" />
+                        {label}
                       </button>
                     ))}
+                  </div>
+                  <div className="flex flex-wrap justify-center gap-2 max-h-44 overflow-y-auto px-1">
+                    {sampleFamilies
+                      .filter((d) => demoTrack === 'all' || (d.track || 'family') === demoTrack)
+                      .map((family) => (
+                        <button
+                          key={family.id}
+                          disabled={busy || demoRunning}
+                          onClick={() => runDemo(family)}
+                          className="inline-flex items-center gap-1.5 rounded-full border border-border-light bg-white px-3 py-1 text-xs sm:text-sm text-text-dark hover:border-primary-orange disabled:opacity-50"
+                          title={family.subtitle[language] || family.subtitle.en}
+                        >
+                          <span>{family.emoji}</span> {family.title[language] || family.title.en}
+                          <Play size={11} className="text-primary-orange" />
+                        </button>
+                      ))}
                   </div>
                 </div>
               )}

@@ -1,0 +1,97 @@
+{
+  "scheme_id": "STARTUP-010",
+  "name": "TDB Technology Commercialization",
+  "full_name": "Technology Development Board (TDB) Commercialization Soft Loan",
+  "name_hi": "प्रौद्योगिकी विकास बोर्ड (TDB) सॉफ्ट लोन / इक्विटी (50% तक)",
+  "category": "ai_deeptech",
+  "ministry": "Department of Science & Technology (TDB)",
+  "ministry_hi": "विज्ञान एवं प्रौद्योगिकी विभाग (TDB)",
+  "level": "central",
+  "state": "ALL",
+  "track": "startup",
+  "provider_type": "government",
+  "sectors": [
+    "renewable_energy",
+    "electricity",
+    "ev_mobility",
+    "ai_deeptech",
+    "biotech_health",
+    "manufacturing"
+  ],
+  "income_tier_tags": [
+    "35L",
+    "1Cr"
+  ],
+  "official_pdf": null,
+  "benefit": {
+    "type": "loan",
+    "amount": 5000000,
+    "amount_max": 100000000,
+    "frequency": "one_time",
+    "description": "Up to 50% project cost as 5% p.a. soft loan or equity for commercializing indigenous clean-tech, energy, medtech or deep-tech",
+    "description_hi": "स्वदेशी क्लीन-टेक, ऊर्जा, मेडटेक व डीप-टेक उत्पादों के व्यावसायीकरण हेतु 5% ब्याज पर सॉफ्ट लोन"
+  },
+  "eligibility": {
+    "hard_rules": [
+      {
+        "condition": "OR",
+        "rules": [
+          {
+            "field": "startup.sector",
+            "operator": "in",
+            "value": [
+              "renewable_energy",
+              "electricity",
+              "ev_mobility",
+              "ai_deeptech",
+              "biotech_health",
+              "manufacturing"
+            ]
+          },
+          {
+            "field": "startup.sector",
+            "operator": "==",
+            "value": "all"
+          }
+        ]
+      },
+      {
+        "field": "startup.entity_type",
+        "operator": "in",
+        "value": [
+          "pvt_ltd",
+          "llp"
+        ]
+      }
+    ],
+    "soft_rules": [],
+    "exclusions": []
+  },
+  "documents_required": [
+    {
+      "doc_type": "incorporation_certificate",
+      "mandatory": true,
+      "description": "Company Incorporation & Financials",
+      "description_hi": "कंपनी निगमन व खाते"
+    },
+    {
+      "doc_type": "project_report",
+      "mandatory": true,
+      "description": "Commercialization Project Report",
+      "description_hi": "व्यावसायीकरण परियोजना रिपोर्ट"
+    }
+  ],
+  "application": {
+    "portal": "https://tdb.gov.in",
+    "offline_office": "Technology Development Board, New Delhi",
+    "offline_office_hi": "TDB कार्यालय, नई दिल्ली",
+    "process": "Submit commercial tech proposal online at tdb.gov.in",
+    "process_hi": "tdb.gov.in पर ऑनलाइन तकनीकी प्रस्ताव जमा करें",
+    "deadline": null
+  },
+  "stacks_with": [],
+  "conflicts_with": [],
+  "prerequisites": [],
+  "source_url": "https://tdb.gov.in",
+  "last_updated": "2026-12-05"
+}

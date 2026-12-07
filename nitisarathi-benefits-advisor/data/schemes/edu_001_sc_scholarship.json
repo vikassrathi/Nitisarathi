@@ -12,7 +12,8 @@
     "amount_max": 60000,
     "frequency": "yearly",
     "description": "Up to Rs 60,000 per year depending on course level",
-    "description_hi": "कोर्स स्तर के अनुसार प्रति वर्ष 60,000 रुपये तक"
+    "description_hi": "कोर्स स्तर के अनुसार प्रति वर्ष 60,000 रुपये तक",
+    "amount": 15000
   },
   "eligibility": {
     "hard_rules": [
@@ -112,5 +113,9 @@
   "prerequisites": [],
   "source_url": "https://www.myscheme.gov.in/schemes/pms-sc",
   "last_updated": "2026-02-26",
-  "ministry_hi": "सामाजिक न्याय और अधिकारिता मंत्रालय"
+  "ministry_hi": "सामाजिक न्याय और अधिकारिता मंत्रालय",
+  "track": "family",
+  "provider_type": "government",
+  "sectors": [],
+  "state": "ALL"
 }

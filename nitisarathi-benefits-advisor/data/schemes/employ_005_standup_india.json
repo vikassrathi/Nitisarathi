@@ -97,5 +97,21 @@
     "note": "Greenfield enterprises only"
   },
   "state": "ALL",
-  "ministry_hi": "वित्तीय सेवा विभाग"
+  "ministry_hi": "वित्तीय सेवा विभाग",
+  "track": "both",
+  "sectors": [
+    "general",
+    "manufacturing",
+    "renewable_energy",
+    "agritech",
+    "textiles",
+    "exports"
+  ],
+  "income_tier_tags": [
+    "5L",
+    "12L",
+    "35L",
+    "1Cr"
+  ],
+  "provider_type": "government"
 }

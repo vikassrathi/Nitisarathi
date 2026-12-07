@@ -12,7 +12,8 @@
     "amount_80_plus": 500,
     "frequency": "monthly",
     "description": "Rs 200/month (age 60-79), Rs 500/month (age 80+)",
-    "description_hi": "रु 200 प्रति माह (उम्र 60-79 वर्ष), रु 500 प्रति माह (उम्र 80 वर्ष से ऊपर)"
+    "description_hi": "रु 200 प्रति माह (उम्र 60-79 वर्ष), रु 500 प्रति माह (उम्र 80 वर्ष से ऊपर)",
+    "amount": 200
   },
   "eligibility": {
     "hard_rules": [
@@ -87,5 +88,9 @@
   "prerequisites": [],
   "source_url": "https://www.myscheme.gov.in/schemes/ignoaps",
   "last_updated": "2026-02-26",
-  "ministry_hi": "ग्रामीण विकास मंत्रालय"
+  "ministry_hi": "ग्रामीण विकास मंत्रालय",
+  "track": "family",
+  "provider_type": "government",
+  "sectors": [],
+  "state": "ALL"
 }

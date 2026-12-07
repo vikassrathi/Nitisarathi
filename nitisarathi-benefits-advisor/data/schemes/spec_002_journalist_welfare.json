@@ -1,0 +1,72 @@
+{
+  "scheme_id": "SPEC-002",
+  "name": "Journalist Welfare Scheme",
+  "full_name": "Journalist Welfare Scheme (JWS) - Ministry of Information & Broadcasting",
+  "name_hi": "पत्रकार कल्याण योजना (सूचना एवं प्रसारण मंत्रालय)",
+  "category": "social_security",
+  "ministry": "Ministry of Information and Broadcasting",
+  "ministry_hi": "सूचना एवं प्रसारण मंत्रालय",
+  "level": "central",
+  "state": "ALL",
+  "track": "family",
+  "provider_type": "government",
+  "benefit": {
+    "type": "cover",
+    "amount": 500000,
+    "frequency": "one_time",
+    "description": "One-time ex-gratia financial relief up to Rs 5 lakh in cases of death, permanent disability, or major critical ailment / extreme hardship for working journalists",
+    "description_hi": "कार्यरत पत्रकारों को मृत्यु, स्थायी विकलांगता या गंभीर बीमारी/अत्यंत कठिनाई की स्थिति में रु 5 लाख तक की एकमुश्त अनुग्रह सहायता"
+  },
+  "eligibility": {
+    "hard_rules": [
+      {
+        "field": "member.age",
+        "operator": ">=",
+        "value": 18
+      },
+      {
+        "field": "member.occupation",
+        "operator": "in",
+        "value": ["journalist"]
+      }
+    ],
+    "soft_rules": [],
+    "exclusions": ["government_employee"]
+  },
+  "conditions": [
+    "Grant is strictly event-based (death, permanent disability, major ailment not covered by insurance, or severe distress) — NOT a regular cash payout",
+    "Applicant must be a working journalist accredited by PIB or a State/UT Government (or approved in exceptional distress for non-accredited journalists with >= 5 years service)",
+    "Hospitalisation/medical claims are reimbursed only when recommended by the JWS Committee"
+  ],
+  "conditions_hi": [
+    "यह सहायता केवल मृत्यु, स्थायी विकलांगता, गंभीर बीमारी या विशेष कठिनाई पर ही मिलती है (नियमित भत्ता नहीं है)",
+    "आवेदक PIB या राज्य सरकार से मान्यता प्राप्त कार्यरत पत्रकार होना चाहिए (या 5+ वर्ष के अनुभव वाले पत्रकार को विशेष समिति की मंजूरी से)",
+    "चिकित्सा बिलों की प्रतिपूर्ति JWS समिति की संस्तुति पर निर्भर करती है"
+  ],
+  "documents_required": [
+    {
+      "doc_type": "aadhaar",
+      "mandatory": true,
+      "description": "Aadhaar Card & Press Accreditation / Employer Certificate",
+      "description_hi": "आधार कार्ड और प्रेस मान्यता / नियोक्ता प्रमाण पत्र"
+    },
+    {
+      "doc_type": "bank_account",
+      "mandatory": true,
+      "description": "Bank account details & medical/distress supporting documents",
+      "description_hi": "बैंक खाता विवरण और चिकित्सा/सहायता प्रमाण पत्र"
+    }
+  ],
+  "application": {
+    "portal": "https://accreditation.pib.gov.in/jws/index.aspx",
+    "offline_office": "Press Information Bureau (PIB) Regional Office",
+    "offline_office_hi": "पत्र सूचना कार्यालय (PIB) क्षेत्रीय कार्यालय",
+    "process": "Apply online through the PIB Journalist Welfare Scheme portal with accreditation and medical/hardship documents",
+    "process_hi": "PIB पत्रकार कल्याण योजना पोर्टल पर मान्यता और आवश्यक दस्तावेजों के साथ ऑनलाइन आवेदन करें"
+  },
+  "stacks_with": ["HEALTH-001", "SOCIAL-001", "SOCIAL-002"],
+  "conflicts_with": [],
+  "prerequisites": [],
+  "source_url": "https://accreditation.pib.gov.in/jws/index.aspx",
+  "last_updated": "2026-12-06"
+}

@@ -1,0 +1,80 @@
+{
+  "scheme_id": "AGRI-006",
+  "name": "PM-KISAN Tractor / SMAM",
+  "full_name": "Sub-Mission on Agricultural Mechanization (SMAM - 50%–80% Subsidy)",
+  "name_hi": "कृषि मशीनीकरण उप-मिशन (ट्रैक्टर व यंत्र सब्सिडी 50–80%)",
+  "category": "agriculture",
+  "ministry": "Ministry of Agriculture & Farmers Welfare",
+  "ministry_hi": "कृषि एवं किसान कल्याण मंत्रालय",
+  "level": "central",
+  "state": "ALL",
+  "track": "family",
+  "provider_type": "government",
+  "sectors": [],
+  "income_tier_tags": [
+    "5L",
+    "12L",
+    "35L"
+  ],
+  "official_pdf": null,
+  "benefit": {
+    "type": "subsidy",
+    "amount": 100000,
+    "amount_max": 500000,
+    "frequency": "one_time",
+    "description": "40%–80% subsidy on tractors, harvesters, drones & Custom Hiring Centres for farmers & rural agri-entrepreneurs",
+    "description_hi": "किसानों व कृषि उद्यमियों को ट्रैक्टर, ड्रोन व कस्टम हायरिंग सेंटर पर 40%–80% सब्सिडी"
+  },
+  "eligibility": {
+    "hard_rules": [
+      {
+        "field": "member.occupation",
+        "operator": "in",
+        "value": [
+          "farmer",
+          "agricultural_laborer"
+        ]
+      },
+      {
+        "field": "household.assets.land_acres",
+        "operator": ">",
+        "value": 0
+      }
+    ],
+    "soft_rules": [],
+    "exclusions": []
+  },
+  "documents_required": [
+    {
+      "doc_type": "aadhaar",
+      "mandatory": true,
+      "description": "Aadhaar & Land Record",
+      "description_hi": "आधार व भूमि रिकॉर्ड"
+    },
+    {
+      "doc_type": "bank_account",
+      "mandatory": true,
+      "description": "Bank Account",
+      "description_hi": "बैंक खाता"
+    }
+  ],
+  "application": {
+    "portal": "https://agrimachinery.nic.in",
+    "offline_office": "District Agriculture Engineering Office",
+    "offline_office_hi": "जिला कृषि अभियंत्रण कार्यालय",
+    "process": "Apply online via agrimachinery.nic.in DBT portal",
+    "process_hi": "agrimachinery.nic.in पर ऑनलाइन आवेदन करें",
+    "deadline": null
+  },
+  "stacks_with": [],
+  "conflicts_with": [],
+  "prerequisites": [],
+  "source_url": "https://agrimachinery.nic.in",
+  "last_updated": "2026-12-05",
+  "conditions": [
+    "40%–50% subsidy on agricultural machinery/tractor purchase via State Agri Engineering / SMAM portal (prior sanction required before purchase)"
+  ],
+  "conditions_hi": [
+    "खरीद से पहले राज्य कृषि पोर्टल पर पूर्व मंज़ूरी ज़रूरी; कृषि यंत्रों पर 40%–50% सब्सिडी"
+  ]
+}

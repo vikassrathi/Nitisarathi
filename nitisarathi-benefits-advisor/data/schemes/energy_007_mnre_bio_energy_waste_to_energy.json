@@ -1,0 +1,98 @@
+{
+  "scheme_id": "ENERGY-007",
+  "name": "MNRE Bio-Energy & Waste-to-Energy",
+  "full_name": "National Bioenergy Programme (Biogas, Biomass & Waste-to-Energy)",
+  "name_hi": "राष्ट्रीय बायोएनर्जी व वेस्ट-टू-एनर्जी कार्यक्रम (केंद्रीय सब्सिडी)",
+  "category": "renewable_energy",
+  "ministry": "Ministry of New and Renewable Energy (MNRE)",
+  "ministry_hi": "नवीन एवं नवीकरणीय ऊर्जा मंत्रालय",
+  "level": "central",
+  "state": "ALL",
+  "track": "startup",
+  "provider_type": "government",
+  "sectors": [
+    "renewable_energy",
+    "electricity"
+  ],
+  "income_tier_tags": [
+    "12L",
+    "35L",
+    "1Cr"
+  ],
+  "official_pdf": null,
+  "benefit": {
+    "type": "subsidy",
+    "amount": 2500000,
+    "amount_max": 50000000,
+    "frequency": "one_time",
+    "description": "Central Financial Assistance (CFA) up to Rs 5 crore for Compressed Biogas (CBG), biomass briquette/pellet & waste-to-electricity plants",
+    "description_hi": "बायोगैस, CBG और कचरे से बिजली बनाने वाले संयंत्रों पर ₹5 करोड़ तक केंद्रीय सब्सिडी"
+  },
+  "eligibility": {
+    "hard_rules": [
+      {
+        "condition": "OR",
+        "rules": [
+          {
+            "field": "startup.sector",
+            "operator": "in",
+            "value": [
+              "renewable_energy",
+              "electricity"
+            ]
+          },
+          {
+            "field": "startup.sector",
+            "operator": "==",
+            "value": "all"
+          }
+        ]
+      },
+      {
+        "field": "startup.entity_type",
+        "operator": "in",
+        "value": [
+          "proprietorship",
+          "partnership",
+          "llp",
+          "pvt_ltd"
+        ]
+      }
+    ],
+    "soft_rules": [],
+    "exclusions": []
+  },
+  "documents_required": [
+    {
+      "doc_type": "udyam_certificate",
+      "mandatory": true,
+      "description": "Udyam / Entity Registration",
+      "description_hi": "उद्यम / कंपनी प्रमाणपत्र"
+    },
+    {
+      "doc_type": "project_report",
+      "mandatory": true,
+      "description": "DPR & Feedstock Tie-up Agreement",
+      "description_hi": "DPR व फीडस्टॉक अनुबंध"
+    }
+  ],
+  "application": {
+    "portal": "https://biourja.mnre.gov.in",
+    "offline_office": "MNRE Bioenergy Division / SNA",
+    "offline_office_hi": "MNRE बायोएनर्जी प्रभाग",
+    "process": "Submit project proposal online on biourja.mnre.gov.in through State Nodal Agency",
+    "process_hi": "biourja.mnre.gov.in पर राज्य नोडल एजेंसी के माध्यम से ऑनलाइन प्रस्ताव जमा करें",
+    "deadline": null
+  },
+  "stacks_with": [],
+  "conflicts_with": [],
+  "prerequisites": [],
+  "source_url": "https://biourja.mnre.gov.in",
+  "last_updated": "2026-12-05",
+  "conditions": [
+    "Capital subsidy released only after MNRE CFA sanction, DPR appraisal, term loan & commissioning inspection of CBG/bio-energy plant"
+  ],
+  "conditions_hi": [
+    "MNRE CFA स्वीकृति, प्रोजेक्ट DPR, बैंक लोन और प्लांट चालू होने के निरीक्षण के बाद सब्सिडी जारी"
+  ]
+}

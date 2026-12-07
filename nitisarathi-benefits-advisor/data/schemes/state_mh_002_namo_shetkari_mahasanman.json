@@ -1,0 +1,76 @@
+{
+  "scheme_id": "STATE-MH-002",
+  "name": "Namo Shetkari Mahasanman",
+  "full_name": "Namo Shetkari Mahasanman Nidhi Yojana (Maharashtra)",
+  "name_hi": "नमो शेतकरी महासन्मान निधी (महाराष्ट्र - ₹6,000/वर्ष अतिरिक्त)",
+  "category": "agriculture",
+  "ministry": "Department of Agriculture, Maharashtra",
+  "ministry_hi": "कृषि विभाग, महाराष्ट्र",
+  "level": "state",
+  "state": "Maharashtra",
+  "track": "family",
+  "provider_type": "government",
+  "sectors": [],
+  "income_tier_tags": [],
+  "official_pdf": null,
+  "benefit": {
+    "type": "recurring_cash",
+    "amount": 6000,
+    "frequency": "yearly",
+    "description": "Additional Rs 6,000/year over and above PM-KISAN (= Rs 12,000/yr total) for landholding farmers in Maharashtra",
+    "description_hi": "महाराष्ट्र के किसानों को पीएम-किसान के अलावा ₹6,000/वर्ष अतिरिक्त (कुल ₹12,000/वर्ष)"
+  },
+  "eligibility": {
+    "hard_rules": [
+      {
+        "field": "location.state",
+        "operator": "==",
+        "value": "Maharashtra"
+      },
+      {
+        "field": "member.occupation",
+        "operator": "in",
+        "value": [
+          "farmer",
+          "agricultural_laborer"
+        ]
+      },
+      {
+        "field": "household.assets.land_acres",
+        "operator": ">",
+        "value": 0
+      }
+    ],
+    "soft_rules": [],
+    "exclusions": [
+      "income_tax_payer"
+    ]
+  },
+  "documents_required": [
+    {
+      "doc_type": "aadhaar",
+      "mandatory": true,
+      "description": "Aadhaar Card",
+      "description_hi": "आधार कार्ड"
+    },
+    {
+      "doc_type": "land_records",
+      "mandatory": true,
+      "description": "7/12 Extract (Satbara)",
+      "description_hi": "7/12 उतारा (खतौनी)"
+    }
+  ],
+  "application": {
+    "portal": "https://nsmny.mahait.org",
+    "offline_office": "Taluka Agriculture Office / CSC",
+    "offline_office_hi": "तालुका कृषि कार्यालय / CSC",
+    "process": "Auto-enrolled for PM-KISAN farmers in Maharashtra; verify eKYC on nsmny.mahait.org",
+    "process_hi": "महाराष्ट्र के पीएम-किसान किसान स्वतः पात्र; nsmny.mahait.org पर जांचें",
+    "deadline": null
+  },
+  "stacks_with": [],
+  "conflicts_with": [],
+  "prerequisites": [],
+  "source_url": "https://www.myscheme.gov.in/schemes/namo-shetkari-mahasanman-nidhi-yojana",
+  "last_updated": "2026-12-05"
+}

@@ -7,12 +7,11 @@ INTAKE -> SCHEME_RETRIEVAL -> ELIGIBILITY -> STACKING -> DOCUMENT -> EXPLANATION
 
 import logging
 import uuid
-from datetime import datetime
-from typing import Any, Dict, List, Literal, Optional, TypedDict
+from typing import Any, Dict, List, Optional, TypedDict
 
 from langgraph.graph import END, START, StateGraph
 
-from agents.contracts import AgentResponse, AgentStatus, IntakeStage, Stage
+from agents.contracts import AgentStatus, IntakeStage, Stage
 from agents.intake import IntakeAgent
 from agents.scheme_retrieval import SchemeRetrievalAgent
 from agents.eligibility import EligibilityAgent

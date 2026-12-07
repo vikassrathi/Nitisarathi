@@ -1,0 +1,119 @@
+{
+  "scheme_id": "STATE-GJ-002",
+  "name": "Gujarat Startup Sustenance & Seed",
+  "full_name": "Gujarat Student Startup & Innovation Policy (SSIP 2.0 / Industrial Policy)",
+  "name_hi": "गुजरात स्टार्टअप व SSIP 2.0 सहायता (₹30 लाख)",
+  "category": "startup",
+  "ministry": "Industries Commissionerate, Gujarat",
+  "ministry_hi": "गुजरात उद्योग आयुक्तालय",
+  "level": "state",
+  "state": "Gujarat",
+  "track": "startup",
+  "provider_type": "government",
+  "sectors": [
+    "general",
+    "renewable_energy",
+    "electricity",
+    "ev_mobility",
+    "ai_deeptech",
+    "biotech_health",
+    "manufacturing",
+    "agritech",
+    "food_processing"
+  ],
+  "income_tier_tags": [
+    "5L",
+    "12L",
+    "35L"
+  ],
+  "official_pdf": null,
+  "benefit": {
+    "type": "grant",
+    "amount": 3000000,
+    "frequency": "one_time",
+    "description": "Up to Rs 30 lakh seed funding + Rs 20k/mo sustenance allowance + patent reimbursement for Gujarat startups",
+    "description_hi": "गुजरात के स्टार्टअप्स को ₹30 लाख सीड फंडिंग व ₹20,000/माह भत्ता"
+  },
+  "eligibility": {
+    "hard_rules": [
+      {
+        "field": "location.state",
+        "operator": "==",
+        "value": "Gujarat"
+      },
+      {
+        "condition": "OR",
+        "rules": [
+          {
+            "field": "startup.sector",
+            "operator": "in",
+            "value": [
+              "general",
+              "renewable_energy",
+              "electricity",
+              "ev_mobility",
+              "ai_deeptech",
+              "biotech_health",
+              "manufacturing",
+              "agritech",
+              "food_processing"
+            ]
+          },
+          {
+            "field": "startup.sector",
+            "operator": "==",
+            "value": "all"
+          }
+        ]
+      },
+      {
+        "field": "startup.years_in_operation",
+        "operator": "<=",
+        "value": 10
+      },
+      {
+        "field": "startup.annual_turnover",
+        "operator": "<=",
+        "value": 1000000000
+      },
+      {
+        "field": "startup.entity_type",
+        "operator": "in",
+        "value": [
+          "pvt_ltd",
+          "llp",
+          "partnership"
+        ]
+      }
+    ],
+    "soft_rules": [],
+    "exclusions": []
+  },
+  "documents_required": [
+    {
+      "doc_type": "dpiit_certificate",
+      "mandatory": true,
+      "description": "Startup Gujarat / DPIIT Registration",
+      "description_hi": "स्टार्टअप गुजरात पंजीकरण"
+    }
+  ],
+  "application": {
+    "portal": "https://startup.gujarat.gov.in",
+    "offline_office": "iCreate / Nodal Incubators",
+    "offline_office_hi": "iCreate / नोडल इनक्यूबेटर",
+    "process": "Apply via startup.gujarat.gov.in through Nodal Institution",
+    "process_hi": "startup.gujarat.gov.in पर आवेदन करें",
+    "deadline": null
+  },
+  "stacks_with": [],
+  "conflicts_with": [],
+  "prerequisites": [],
+  "source_url": "https://startup.gujarat.gov.in",
+  "last_updated": "2026-12-05",
+  "conditions": [
+    "Requires Gujarat Startup registration via iHub/Nodal Institute, registered entity in Gujarat, and jury selection"
+  ],
+  "conditions_hi": [
+    "गुजरात नोडल संस्थान के माध्यम से स्टार्टअप पंजीकरण और जूरी चयन आवश्यक"
+  ]
+}

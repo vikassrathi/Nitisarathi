@@ -11,17 +11,16 @@ import re
 from difflib import get_close_matches
 from typing import Any, Dict, List, Optional, Tuple
 
-from agents.contracts import AgentResponse, AgentStatus, IntakeStage, ProfileData
+from agents.contracts import AgentResponse, IntakeStage
 from agents.prompts.intake import (
     CASTE_CATEGORY_MAPPING,
+    CITY_TO_STATE,
     DEVANAGARI_DIGITS,
     DEVANAGARI_KEYWORDS,
     HINDI_NUMBER_WORDS,
     HOUSING_TYPE_MAPPING,
     INTAKE_EXTRACTION_PROMPT,
-    INTAKE_LANGUAGE_DETECTION_PROMPT,
     INTAKE_QUESTIONS,
-    INTAKE_SYSTEM_PROMPT,
     NUMBER_WORDS,
     OCCUPATION_MAPPING,
     RATION_CARD_MAPPING,
@@ -80,6 +79,12 @@ RELATIONSHIP_MAP = {
     'pita': ('father', 'male'),
     'bhai': ('brother', 'male'),
     'behen': ('sister', 'female'),
+    'grandmother': ('grandmother', 'female'),
+    'grandfather': ('grandfather', 'male'),
+    'dadi': ('grandmother', 'female'),
+    'nani': ('grandmother', 'female'),
+    'dada': ('grandfather', 'male'),
+    'nana': ('grandfather', 'male'),
 }
 
 
@@ -108,7 +113,7 @@ SKIP_WORDS = ("skip", "next", "don't want", "dont want", "आगे", "नही
               "नहीं पता")
 
 
-YES_WORDS = ("हाँ", "हां", "हा ", "हाँजी", "जी हाँ", "जी हां", "है", "सबका", "सबके", "yes", "haan", "han ", "ha ", "sabka")
+YES_WORDS = ("हाँ", "हां", "हा ", "हाँजी", "जी हाँ", "जी हां", "है", "हो", "होय", "सबका", "सबके", "yes", "haan", "han ", "ha ", "ho", "sabka")
 NO_WORDS = ("नहीं", "नही", "ना ", "no", "nahi", "nahin", "किसी का", "kisi ka")
 NONE_WORDS = ("कोई नहीं", "कोई नही", "कुछ नहीं", "कुछ नही", "ऐसा कुछ नहीं", "ऐसा कोई नहीं", "नहीं", "none", "nothing",
               "no one", "nobody", "koi nahi", "kuch nahi", "nahi")
@@ -229,6 +234,16 @@ class IntakeAgent:
                     data={"profile": profile, "intake_stage": current_stage.value}
                 )
 
+            # Startup / Sector track: completely separate conversation & scheme pool
+            from agents import startup_intake
+            in_startup_track = profile.get("track") == "startup" or (
+                current_stage in (IntakeStage.LOCATION, IntakeStage.PRIMARY_MEMBER)
+                and not profile.get("family_members")
+                and startup_intake.is_startup_intent(user_message)
+            )
+            if current_stage != IntakeStage.COMPLETE and in_startup_track:
+                return self._handle_startup_turn(user_message, profile, language)
+
             # Foundry understanding of whole spoken sentences (rule parser is the fallback)
             if current_stage not in (IntakeStage.LANGUAGE, IntakeStage.COMPLETE) and understanding.available():
                 response = self._process_with_understanding(user_message, profile, current_stage, language)
@@ -269,6 +284,58 @@ class IntakeAgent:
         except Exception as e:
             logger.error(f"Intake processing error: {str(e)}")
             return AgentResponse.error(f"Error processing input: {str(e)}")
+
+    # ---------- Startup track path ----------
+
+    def _handle_startup_turn(
+        self, user_message: str, profile: Dict[str, Any], language: str
+    ) -> AgentResponse:
+        """Process one conversational turn in the Startup & Sector track."""
+        from agents import startup_intake
+
+        normalized_msg = self._romanize_keywords(user_message or "")
+        normalized_msg = self._number_words_to_digits(normalized_msg)
+        last_q = profile.get("_last_q") or {}
+        last_field = last_q.get("field")
+        last_question = last_q.get("question")
+        had_sector = bool((profile.get("startup") or {}).get("sector"))
+
+        updated = startup_intake.extract_startup_fields(
+            normalized_msg or user_message,
+            profile,
+            self,
+            last_field=last_field,
+            last_question=last_question,
+            raw_message=user_message,
+        )
+        if last_field == "founder_profile":
+            updated["_startup_founder_asked"] = True
+
+        stage, next_field, question = startup_intake.next_startup_step(updated, language)
+        if stage == IntakeStage.COMPLETE:
+            updated.pop("_last_q", None)
+            return AgentResponse.success(
+                data={"profile": updated, "intake_stage": IntakeStage.COMPLETE.value},
+                message="Startup profile collection complete",
+            )
+
+        # On first sector detection, add a reassuring preview so the founder knows we understood
+        sector = (updated.get("startup") or {}).get("sector")
+        if not had_sector and sector and next_field != "sector":
+            sec_label = startup_intake.SECTOR_LABELS.get(language if language in ("en", "hi") else "en", {}).get(sector, sector)
+            prefix = (
+                f"बढ़िया! {sec_label} स्टार्टअप के लिए सरकारी व अनुदान योजनाएँ तैयार करने हेतु बस कुछ जानकारी और चाहिए:\n"
+                if language == "hi"
+                else f"Got it — {sec_label} startup! Let me quickly clarify a few details to match all sector & startup benefits:\n"
+            )
+            question = prefix + question
+
+        updated["_last_q"] = {"field": next_field, "question": question}
+        return AgentResponse.missing_info(
+            required_fields=[next_field] if next_field else [],
+            next_question=question,
+            data={"profile": updated, "intake_stage": stage.value},
+        )
 
     # ---------- Foundry path ----------
 
@@ -616,6 +683,10 @@ class IntakeAgent:
                 "relationship": "self",
                 "occupation": self._normalize_occupation(extracted.get("occupation"))
             }
+            if extracted.get("is_widow"):
+                member["is_widow"] = True
+            if extracted.get("is_pregnant"):
+                member["is_pregnant"] = True
 
             # Check what's missing
             missing = []
@@ -858,8 +929,12 @@ class IntakeAgent:
                 }
             )
 
-        # Check if input has multiple lines (user entered multiple family members)
+        # Check if input has multiple lines or multiple age/member clauses separated by comma/semicolon/'and'/'और'
         lines = user_message.strip().split('\n')
+        if len(lines) == 1 and len(re.findall(r'\b\d{1,3}\b', user_message)) >= 2:
+            split_clauses = [c.strip() for c in re.split(r"[,;]+|\b(?:and|then)\b|और|तथा", user_message) if c.strip()]
+            if len(split_clauses) > 1:
+                lines = split_clauses
         if len(lines) > 1:
             # Process each line as a separate family member
             family_members = profile.get("family_members", [])
@@ -877,6 +952,10 @@ class IntakeAgent:
                             "relationship": member_data.get("relationship", "other"),
                             "occupation": self._normalize_occupation(member_data.get("occupation"))
                         }
+                        if member_data.get("is_widow"):
+                            member["is_widow"] = True
+                        if member_data.get("is_pregnant"):
+                            member["is_pregnant"] = True
                         family_members.append(member)
                         members_added += 1
 
@@ -920,6 +999,10 @@ class IntakeAgent:
                 "relationship": extracted.get("relationship", "other"),
                 "occupation": self._normalize_occupation(extracted.get("occupation"))
             }
+            if extracted.get("is_widow"):
+                member["is_widow"] = True
+            if extracted.get("is_pregnant"):
+                member["is_pregnant"] = True
 
             family_members.append(member)
             profile["family_members"] = family_members
@@ -993,6 +1076,10 @@ class IntakeAgent:
             assets["land_acres"] = household["land_acres"]
         if household.get("housing_type"):
             assets["housing_type"] = household["housing_type"]
+            if household["housing_type"] in ("kutcha", "homeless"):
+                assets.setdefault("owns_house", False)
+        if extracted.get("owns_house") is not None:
+            assets["owns_house"] = extracted["owns_house"]
         if assets:
             household["assets"] = assets
 
@@ -1091,22 +1178,45 @@ class IntakeAgent:
                 extracted["state"] = value
                 break
 
-        # Extract district from comma-separated location like "Rajasthan, Kekri, Rural"
+        # Extract district from comma-separated location ("State, District" or "District, State")
         parts = [p.strip() for p in re.split(r"[,\n]", user_message) if p.strip()]
-        if len(parts) >= 2:
+        if len(parts) >= 2 and not extracted.get("district"):
             first_part = parts[0].lower().strip(" .")
-            if first_part in STATE_MAPPING and not extracted.get("district"):
+            second_part = parts[1].lower().strip(" .")
+            if first_part in STATE_MAPPING:
                 extracted["district"] = parts[1].strip(" .")
+            elif second_part in STATE_MAPPING and not any(w in first_part for w in ("startup", "llp", "pvt", "company")):
+                extracted["district"] = parts[0].strip(" .")
+
+        # Resolve known cities/districts directly inside the sentence BEFORE weak word-after-state guesses
+        if not extracted.get("district") or not extracted.get("state"):
+            for city_key, inferred_state in CITY_TO_STATE.items():
+                if city_key.isascii():
+                    found_city = re.search(rf"(?<![a-z0-9]){re.escape(city_key)}(?![a-z0-9])", message_lower)
+                else:
+                    found_city = city_key in message_lower
+                if found_city:
+                    extracted.setdefault("district", city_key.title())
+                    extracted.setdefault("state", inferred_state)
+                    break
 
         # Extract district (heuristic: word after state token)
+        loc_area_words = {
+            "rural", "urban", "village", "city", "town", "gaon", "gramin", "gaav",
+            "shehar", "shahari", "shahri", "dpiit", "udyam", "neither", "both",
+            "registered", "reg", "startup", "years", "year", "yr", "rs", "inr",
+            "only", "company", "llp", "pvt", "private", "limited", "india",
+        }
         words = user_message.split()
         for i, word in enumerate(words):
             cleaned_word = word.lower().strip(",. ")
             # Skip if it's a state name
             if cleaned_word in STATE_MAPPING:
                 # Next word might be district
-                if i + 1 < len(words):
-                    extracted["district"] = words[i + 1].strip(",. ")
+                if not extracted.get("district") and i + 1 < len(words):
+                    cand = words[i + 1].strip(",. ")
+                    if cand.lower() not in loc_area_words and not cand.isdigit() and len(cand) > 1:
+                        extracted["district"] = cand
                 continue
 
         # Check for rural/urban
@@ -1115,18 +1225,56 @@ class IntakeAgent:
         elif any(w in message_lower for w in ["urban", "city", "shehar", "shahari", "shahri"]):
             extracted["is_rural"] = False
 
-        # If state is already known and user replies with district only (e.g., "kekri")
+        # Clean grammatical phrase extraction for ANY city/district (English or Hinglish)
+        # e.g., "I live in Jaipur", "from Kekri", "my city is Sikar", "Jaipur mein rehta hoon"
+        if not extracted.get("district"):
+            phrase_patterns = [
+                r"\b(?:live in|living in|stay in|staying in|located in|based in|from|city is|district is|town is)\s+([a-zA-Z][a-zA-Z\s-]{1,35})",
+                r"\b([a-zA-Z][a-zA-Z-]{1,25})\s+(?:mein rehta|mein rehti|me rehta|me rehti|se hoon|se hu|city|district)\b",
+            ]
+            stop_tail = {"and", "in", "state", "rural", "urban", "area", "district", "city", "is", "india", "village", "gaon"}
+            for pat in phrase_patterns:
+                m = re.search(pat, user_message, re.I)
+                if m:
+                    words_cand = []
+                    for w in m.group(1).strip(" ,.").split():
+                        wl = w.lower()
+                        if wl in stop_tail or wl in STATE_MAPPING:
+                            break
+                        words_cand.append(w)
+                    cand = " ".join(words_cand[:2]).strip(" ,.")
+                    if cand:
+                        extracted["district"] = cand.title()
+                        break
+
+        # Also check known cities/districts directly inside the sentence to resolve city + state
+        if not extracted.get("district") or not extracted.get("state"):
+            for city_key, inferred_state in CITY_TO_STATE.items():
+                if re.search(rf"(?<![a-z0-9]){re.escape(city_key)}(?![a-z0-9])", message_lower):
+                    extracted.setdefault("district", city_key.title())
+                    extracted.setdefault("state", inferred_state)
+                    break
+
+        # If state is already known and user replies with a bare city/district (strip conversational fillers)
         district_missing = not location.get("district")
         has_known_state = bool(location.get("state") or extracted.get("state"))
         if district_missing and has_known_state and not extracted.get("district"):
             cleaned_msg = re.sub(r"\s+", " ", re.sub(r"[^a-zA-Z\s-]", " ", user_message)).strip()
-            generic_tokens = {
-                "rural", "urban", "village", "city", "gaon", "gramin", "gaav",
-                "yes", "no", "ok", "n", "y", "ha", "haan", "nahi"
+            filler_tokens = {
+                "i", "am", "im", "live", "living", "stay", "staying", "located", "based", "in", "from", "at",
+                "my", "our", "the", "a", "an", "is", "are", "this", "that", "here", "there", "currently", "we",
+                "rural", "urban", "village", "city", "town", "district", "area", "place", "gaon", "gramin", "gaav",
+                "yes", "no", "ok", "n", "y", "ha", "haan", "nahi", "mein", "me", "rehta", "rehti", "hoon", "hu", "se", "hai",
             }
-            tokens = [t for t in cleaned_msg.lower().split() if t]
-            if tokens and not any(t in generic_tokens for t in tokens):
-                extracted["district"] = cleaned_msg
+            tokens = [t for t in cleaned_msg.split() if t.lower() not in filler_tokens and t.lower() not in STATE_MAPPING]
+            if tokens:
+                extracted["district"] = " ".join(tokens[:2]).title()
+
+        # Infer state from district if district was found first
+        if extracted.get("district") and not extracted.get("state") and not location.get("state"):
+            inferred = CITY_TO_STATE.get(extracted["district"].lower())
+            if inferred:
+                extracted["state"] = inferred
 
         # Speech recognition can garble state names ("मद्हिएप रदेश"): fuzzy-match leftover Devanagari
         if not extracted.get("state") and not location.get("state"):
@@ -1176,54 +1324,82 @@ class IntakeAgent:
             if 0 <= age <= 120:
                 extracted["age"] = age
 
-        # Extract gender
+        # Extract gender (check female before male with word boundaries so 'female'/'woman' never match 'male'/'man')
         message_lower = user_message.lower()
-        if any(w in message_lower for w in ["male", "man", "purush", "aadmi", "ladka", "boy"]):
-            extracted["gender"] = "male"
-        elif any(w in message_lower for w in ["female", "woman", "mahila", "aurat", "ladki", "girl", "stri"]):
+        if re.search(r"\b(female|woman|women|girl|lady|mahila|aurat|ladki|stri)\b|महिला|औरत|स्त्री|लड़की", message_lower):
             extracted["gender"] = "female"
+        elif re.search(r"\b(male|man|men|boy|gentleman|purush|aadmi|ladka)\b|पुरुष|आदमी|लड़का", message_lower):
+            extracted["gender"] = "male"
 
-        # Extract occupation
-        for key, value in OCCUPATION_MAPPING.items():
-            if key in message_lower:
+        # Extract occupation (longest match with word boundaries so 'unemployed' never matches 'employed')
+        for key, value in sorted(OCCUPATION_MAPPING.items(), key=lambda kv: -len(kv[0])):
+            matched = (
+                re.search(rf"(?<!\w){re.escape(key)}(?!\w)", message_lower)
+                if key.isascii()
+                else key in message_lower
+            )
+            if matched:
                 extracted["occupation"] = value
                 break
 
-        # Extract relationship (for non-primary members)
+        # Extract relationship (for non-primary members) — support English, Roman Hindi & Devanagari
         if not is_primary:
-            if any(w in message_lower for w in ["wife", "patni", "biwi"]):
+            if re.search(r"\b(wife|patni|biwi)\b|पत्नी|बायको", message_lower):
                 extracted["relationship"] = "spouse"
                 extracted["gender"] = "female"
-            elif any(w in message_lower for w in ["husband", "pati"]):
+            elif re.search(r"\b(husband|pati)\b|पति|पती|नवरा", message_lower):
                 extracted["relationship"] = "spouse"
                 extracted["gender"] = "male"
-            elif any(w in message_lower for w in ["son", "beta", "ladka"]):
+            elif re.search(r"\b(son|beta|ladka)\b|बेटा|मुलगा", message_lower):
                 extracted["relationship"] = "child"
                 extracted["gender"] = "male"
-            elif any(w in message_lower for w in ["daughter", "beti", "ladki"]):
+            elif re.search(r"\b(daughter|beti|ladki)\b|बेटी|मुलगी", message_lower):
                 extracted["relationship"] = "child"
                 extracted["gender"] = "female"
-            elif any(w in message_lower for w in ["father", "papa", "pita", "baap"]):
+            elif re.search(r"\b(grandmother|dadi|nani|aaji)\b|दादी|नानी|आजी", message_lower):
+                extracted["relationship"] = "grandparent"
+                extracted["gender"] = "female"
+            elif re.search(r"\b(grandfather|dada|nana|ajoba)\b|दादा|नाना|आजोबा", message_lower):
+                extracted["relationship"] = "grandparent"
+                extracted["gender"] = "male"
+            elif re.search(r"\b(father|papa|pita|baap)\b|पिता|वडील", message_lower):
                 extracted["relationship"] = "parent"
                 extracted["gender"] = "male"
-            elif any(w in message_lower for w in ["mother", "maa", "mata", "amma"]):
+            elif re.search(r"\b(mother|maa|mata|amma)\b|माँ|माता|आई", message_lower):
                 extracted["relationship"] = "parent"
                 extracted["gender"] = "female"
-            elif any(w in message_lower for w in ["brother", "bhai"]):
+            elif re.search(r"\b(brother|bhai)\b|भाई|भाऊ", message_lower):
                 extracted["relationship"] = "sibling"
                 extracted["gender"] = "male"
-            elif any(w in message_lower for w in ["sister", "behen", "didi"]):
+            elif re.search(r"\b(sister|behen|didi)\b|बहन|बहीण", message_lower):
                 extracted["relationship"] = "sibling"
                 extracted["gender"] = "female"
+            elif "spouse" in message_lower:
+                extracted["relationship"] = "spouse"
+                head_g = next((m.get("gender") for m in (profile.get("family_members") or []) if m.get("relationship") == "self"), None)
+                if head_g == "female":
+                    extracted["gender"] = "male"
+                elif head_g == "male":
+                    extracted["gender"] = "female"
+            elif any(w in message_lower for w in ["child", "baccha", "bachcha"]):
+                extracted["relationship"] = "child"
+
+        if any(w in message_lower for w in ("विधवा", "widow", "vidhwa")):
+            extracted["is_widow"] = True
+        if any(w in message_lower for w in ("pregnant", "गरोदर", "गर्भवती", "garbhvati", "garodar")):
+            extracted["is_pregnant"] = True
 
         # Try to extract name (first word that looks like a name)
         # Exclude common words that are often confused with names
         EXCLUDED_NAMES = {"no", "yes", "ok", "done", "next", "skip", "none", "nahi", "bas", "haan", "ji",
-                          "hi", "hello", "main", "mera", "meri", "naam", "name", "hai", "hoon", "hu"}
+                          "hi", "hello", "main", "mera", "meri", "naam", "name", "hai", "hoon", "hu",
+                          "साल", "वर्ष", "उम्र", "पुरुष", "महिला", "विधवा", "दिव्यांग", "छात्र", "छात्रा", "और"}
         # Also exclude relationship keywords
-        RELATIONSHIP_KEYWORDS = {"wife", "husband", "son", "daughter", "mother", "father", "sister", "brother",
+        RELATIONSHIP_KEYWORDS = {"wife", "husband", "spouse", "son", "daughter", "mother", "father", "sister", "brother",
+                                 "grandmother", "grandfather", "dadi", "nani", "dada", "nana",
                                  "patni", "pati", "beta", "beti", "maa", "mata", "papa", "pita", "bhai", "behen",
-                                 "ladka", "ladki", "baccha", "bachcha", "child"}
+                                 "ladka", "ladki", "baccha", "bachcha", "child",
+                                 "माँ", "माता", "पिता", "पत्नी", "पति", "पती", "नवरा", "बायको", "बेटा", "बेटी", "भाई", "बहन", "मुलगा", "मुलगी", "वडील", "आई", "भाऊ", "बहीण", "दादी", "नानी", "दादा", "नाना", "आजी", "आजोबा"}
 
         words = user_message.split()
 
@@ -1301,9 +1477,15 @@ class IntakeAgent:
             hectares = float(hectare_match.group(1))
             extracted["land_acres"] = round(hectares * 2.47105, 2)
 
-        # Check for no land (a bare "no" only counts when we asked about land)
+        # Extract land in bigha and convert to acres (~0.625 acre pucka bigha)
+        bigha_match = re.search(r'(\d+(?:\.\d+)?)\s*(?:bigha|बीघा)\b', message_lower)
+        if bigha_match and extracted.get("land_acres") is None:
+            bighas = float(bigha_match.group(1))
+            extracted["land_acres"] = round(bighas * 0.625, 2)
+
+        # Check for no land (a bare "no" or "0" only counts when we asked about land)
         if any(w in message_lower for w in ["no land", "zameen nahi", "jamin nahi", "0 acre"]) or (
-            is_bare_negative and current_field == "land_acres"
+            (is_bare_negative or message_lower.strip(" .!") == "0") and current_field == "land_acres"
         ):
             extracted["land_acres"] = 0
 
@@ -1315,11 +1497,14 @@ class IntakeAgent:
                 extracted["ration_card_type"] = value
                 break
 
-        # Extract housing type
+        # Extract housing type & rented ownership hint
         for key, value in HOUSING_TYPE_MAPPING.items():
             if key in message_lower:
                 extracted["housing_type"] = value
                 break
+        if any(w in message_lower for w in ("rented", "rent", "tenant", "kiraye", "किराए", "किराये")):
+            extracted["owns_house"] = False
+            extracted.setdefault("housing_type", "semi_pucca")
 
         # Extract caste category
         for key, value in CASTE_CATEGORY_MAPPING.items():
@@ -1354,8 +1539,8 @@ class IntakeAgent:
         text_lower = text.lower()
 
         # Look for patterns like "80000", "80,000", "80k", "80 thousand"
-        # Pattern 1: Plain numbers
-        match = re.search(r'(\d{1,3}(?:,\d{3})*(?:\.\d+)?|\d+)', text)
+        # Pattern 1: Comma-grouped numbers (Indian 12,00,000 or standard 1,200,000) or full ungrouped numbers
+        match = re.search(r'(\d{1,3}(?:,\d{2,3})+(?:\.\d+)?|\d+(?:\.\d+)?)', text)
         if match:
             num_str = match.group(1).replace(",", "")
             try:
@@ -1393,13 +1578,16 @@ class IntakeAgent:
 
     def _indicates_no_more(self, text: str) -> bool:
         """Check if user indicates no more family members."""
+        if _says_done(text):
+            return True
         text_lower = text.lower()
         no_more_phrases = [
             "no more", "no one", "nobody", "none",
             "that's all", "thats all", "that is all", "all done",
-            "bas", "bas itne", "bas itna", "itne hi",
-            "nahi", "nahi hai", "aur koi nahi",
-            "bas evdhe", "nahiye", "aankhi kon nahi"
+            "bas", "bas itne", "bas itna", "itne hi", "itna hi",
+            "nahi", "nahi hai", "aur koi nahi", "koi aur nahi",
+            "bas evdhe", "nahiye", "aankhi kon nahi",
+            "बस इतना ही", "बस एवढेच", "कोणी नाही", "आणखी कोणी नाही",
         ]
         return any(phrase in text_lower for phrase in no_more_phrases)
 
@@ -1467,14 +1655,17 @@ class IntakeAgent:
         "widow": ["widow", "vidhwa", "vidhva", "विधवा"],
         "disabled": ["disab", "handicap", "viklang", "divyang", "apang", "विकलांग", "दिव्यांग", "अपंग"],
         "student": ["student", "studying", "school", "college", "padh", "vidyarthi", "class", "kaksha",
-                    "विद्यार्थी", "छात्र", "पढ़", "कक्षा", "शिक्षण"],
+                    "postgraduate", "post graduate", "post-graduate", "masters", "phd", "mba", "graduate",
+                    "विद्यार्थी", "छात्र", "छात्रा", "पढ़", "कक्षा", "शिक्षण"],
     }
 
     RELATION_KEYWORDS = [
-        (["wife", "patni", "biwi", "पत्नी"], "spouse", "female"),
-        (["husband", "pati", "पति"], "spouse", "male"),
+        (["wife", "patni", "biwi", "bayko", "पत्नी", "बायको"], "spouse", "female"),
+        (["husband", "pati", "navra", "पति", "पती", "नवरा"], "spouse", "male"),
         (["daughter", "beti", "mulgi", "बेटी", "मुलगी"], "child", "female"),
         (["son", "beta", "mulga", "बेटा", "मुलगा"], "child", "male"),
+        (["grandmother", "dadi", "nani", "aaji", "दादी", "नानी", "आजी"], "grandparent", "female"),
+        (["grandfather", "dada", "nana", "ajoba", "दादा", "नाना", "आजोबा"], "grandparent", "male"),
         (["mother", "maa", "mata", "aai", "माँ", "माता", "आई"], "parent", "female"),
         (["father", "papa", "pita", "baba", "पिता", "वडील"], "parent", "male"),
         (["sister", "behen", "बहन", "बहीण"], "sibling", "female"),
@@ -1597,7 +1788,11 @@ class IntakeAgent:
         text = re.sub(r"[\u0900-\u0963\u0966-\u097F]+", lambda m: number_for(m.group()) or m.group(), text)
 
         for devanagari, roman in DEVANAGARI_KEYWORDS:
-            text = text.replace(devanagari, f" {roman} ")
+            text = re.sub(
+                rf"(?<![\u0900-\u0963\u0966-\u097F]){re.escape(devanagari)}(?![\u0900-\u0963\u0966-\u097F])",
+                f" {roman} ",
+                text,
+            )
         return re.sub(r"\s+", " ", text).replace(" ,", ",").strip()
 
     @staticmethod
@@ -1713,11 +1908,16 @@ class IntakeAgent:
                     if pct:
                         member["disability_percentage"] = int(pct.group(1))
                 elif situation == "student":
-                    member["occupation"] = "student"
-                    member["is_student"] = True
                     level = self._education_level(clause, member)
                     if level:
                         member["education"] = level
+                    explicit_student = any(
+                        w in clause_lower
+                        for w in ("student", "studying", "school", "college", "class", "kaksha", "विद्यार्थी", "छात्र", "छात्रा", "पढ़", "कक्षा")
+                    )
+                    if explicit_student or member.get("occupation") not in ("unemployed", "employed", "self_employed", "farmer", "artisan"):
+                        member["occupation"] = "student"
+                        member["is_student"] = True
                 applied.append(f"{situation}:{member.get('name', idx)}")
 
         profile["family_members"] = members

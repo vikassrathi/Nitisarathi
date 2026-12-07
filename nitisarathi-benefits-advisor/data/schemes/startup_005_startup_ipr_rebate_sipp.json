@@ -1,0 +1,85 @@
+{
+  "scheme_id": "STARTUP-005",
+  "name": "Startup IPR Rebate (SIPP)",
+  "full_name": "Startups Intellectual Property Protection",
+  "name_hi": "स्टार्टअप बौद्धिक संपदा संरक्षण (80% पेटेंट छूट)",
+  "category": "startup",
+  "ministry": "DPIIT / Office of CGPDTM",
+  "ministry_hi": "DPIIT / पेटेंट कार्यालय",
+  "level": "central",
+  "state": "ALL",
+  "track": "startup",
+  "provider_type": "government",
+  "sectors": [
+    "general",
+    "renewable_energy",
+    "electricity",
+    "ev_mobility",
+    "ai_deeptech",
+    "biotech_health",
+    "manufacturing",
+    "agritech"
+  ],
+  "income_tier_tags": [
+    "5L",
+    "12L",
+    "35L",
+    "1Cr"
+  ],
+  "official_pdf": null,
+  "benefit": {
+    "type": "subsidy",
+    "amount": 100000,
+    "frequency": "one_time",
+    "description": "80% rebate on patent filing fees, 50% rebate on trademark fees, plus free IP facilitator support",
+    "description_hi": "पेटेंट शुल्क में 80% छूट, ट्रेडमार्क शुल्क में 50% छूट और निःशुल्क IP सलाहकार सहायता"
+  },
+  "eligibility": {
+    "hard_rules": [
+      {
+        "field": "startup.dpiit_registered",
+        "operator": "==",
+        "value": true
+      },
+      {
+        "field": "startup.years_in_operation",
+        "operator": "<=",
+        "value": 10
+      },
+      {
+        "field": "startup.annual_turnover",
+        "operator": "<=",
+        "value": 1000000000
+      }
+    ],
+    "soft_rules": [],
+    "exclusions": []
+  },
+  "documents_required": [
+    {
+      "doc_type": "dpiit_certificate",
+      "mandatory": true,
+      "description": "DPIIT Recognition Certificate",
+      "description_hi": "DPIIT प्रमाणपत्र"
+    },
+    {
+      "doc_type": "pan_card",
+      "mandatory": true,
+      "description": "Entity PAN",
+      "description_hi": "पैन कार्ड"
+    }
+  ],
+  "application": {
+    "portal": "https://ipindia.gov.in",
+    "offline_office": "Empaneled IP Facilitators / Patent Office",
+    "offline_office_hi": "सूचीबद्ध IP सलाहकार / पेटेंट कार्यालय",
+    "process": "File patent/trademark through an empaneled SIPP facilitator on ipindia.gov.in",
+    "process_hi": "ipindia.gov.in पर SIPP सलाहकार के माध्यम से पेटेंट/ट्रेडमार्क दाखिल करें",
+    "deadline": null
+  },
+  "stacks_with": [],
+  "conflicts_with": [],
+  "prerequisites": [],
+  "source_url": "https://ipindia.gov.in",
+  "last_updated": "2026-12-05"
+}

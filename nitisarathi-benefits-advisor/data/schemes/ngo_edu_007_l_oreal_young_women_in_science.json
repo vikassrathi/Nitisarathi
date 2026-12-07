@@ -1,0 +1,78 @@
+{
+  "scheme_id": "NGO-EDU-007",
+  "name": "L'Oreal Young Women in Science",
+  "full_name": "L'Oreal India For Young Women in Science Scholarship",
+  "name_hi": "लॉरियल महिला विज्ञान छात्रवृत्ति (₹2.5 लाख - CSR)",
+  "category": "education",
+  "ministry": "L'Oreal India CSR",
+  "ministry_hi": "लॉरियल इंडिया CSR",
+  "level": "central",
+  "state": "ALL",
+  "track": "family",
+  "provider_type": "ngo_csr",
+  "sectors": [],
+  "income_tier_tags": [
+    "5L"
+  ],
+  "official_pdf": null,
+  "benefit": {
+    "type": "scholarship",
+    "amount": 250000,
+    "frequency": "one_time",
+    "description": "Rs 2.5 lakh scholarship for girl students who passed Class 12 Science (>=85%) pursuing STEM graduation (income <= Rs 6L)",
+    "description_hi": "12वीं विज्ञान (85%+) पास छात्राओं को STEM ग्रेजुएशन के लिए ₹2.5 लाख (आय ≤ ₹6 लाख)"
+  },
+  "eligibility": {
+    "hard_rules": [
+      {
+        "field": "member.gender",
+        "operator": "==",
+        "value": "female"
+      },
+      {
+        "field": "member.occupation",
+        "operator": "==",
+        "value": "student"
+      },
+      {
+        "field": "member.education",
+        "operator": "==",
+        "value": "graduate"
+      },
+      {
+        "field": "household.total_annual_income",
+        "operator": "<=",
+        "value": 600000
+      }
+    ],
+    "soft_rules": [],
+    "exclusions": []
+  },
+  "documents_required": [
+    {
+      "doc_type": "marksheet",
+      "mandatory": true,
+      "description": "Class 12 Science Marksheet (>=85%)",
+      "description_hi": "12वीं विज्ञान मार्कशीट"
+    },
+    {
+      "doc_type": "income_certificate",
+      "mandatory": true,
+      "description": "Family Income Certificate (<= Rs 6L)",
+      "description_hi": "आय प्रमाण पत्र"
+    }
+  ],
+  "application": {
+    "portal": "https://www.buddy4study.com",
+    "offline_office": "Buddy4Study",
+    "offline_office_hi": "Buddy4Study पोर्टल",
+    "process": "Apply online on Buddy4Study with Class 12 Science marks & income certificate",
+    "process_hi": "Buddy4Study पर 12वीं की मार्कशीट और आय प्रमाण के साथ आवेदन करें",
+    "deadline": null
+  },
+  "stacks_with": [],
+  "conflicts_with": [],
+  "prerequisites": [],
+  "source_url": "https://www.buddy4study.com",
+  "last_updated": "2026-12-05"
+}

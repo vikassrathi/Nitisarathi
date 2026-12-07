@@ -1,0 +1,82 @@
+{
+  "scheme_id": "FAMILY-EDU-001",
+  "name": "PM Vidyalaxmi Education Loan",
+  "full_name": "PM Vidyalaxmi Scheme (QHEI Collateral-Free Loan & Subvention)",
+  "name_hi": "पीएम विद्यालक्ष्मी उच्च शिक्षा ऋण व ब्याज सब्सिडी",
+  "category": "education",
+  "ministry": "Ministry of Education",
+  "ministry_hi": "शिक्षा मंत्रालय",
+  "level": "central",
+  "state": "ALL",
+  "track": "family",
+  "provider_type": "government",
+  "sectors": [],
+  "income_tier_tags": [
+    "5L",
+    "12L",
+    "35L",
+    "1Cr"
+  ],
+  "official_pdf": null,
+  "benefit": {
+    "type": "loan",
+    "amount": 750000,
+    "amount_max": 2000000,
+    "frequency": "one_time",
+    "description": "Collateral-free, guarantor-free loans for top-860 colleges + 75% govt guarantee up to Rs 7.5L + 3% interest subvention if income <= Rs 8L",
+    "description_hi": "शीर्ष 860 कॉलेजों में बिना गारंटी शिक्षा ऋण (₹7.5L तक 75% गारंटी) + ₹8L तक आय पर 3% ब्याज छूट"
+  },
+  "eligibility": {
+    "hard_rules": [
+      {
+        "field": "member.occupation",
+        "operator": "==",
+        "value": "student"
+      },
+      {
+        "field": "member.education",
+        "operator": "in",
+        "value": [
+          "higher_secondary",
+          "graduate",
+          "postgraduate"
+        ]
+      }
+    ],
+    "soft_rules": [],
+    "exclusions": []
+  },
+  "documents_required": [
+    {
+      "doc_type": "aadhaar",
+      "mandatory": true,
+      "description": "Student Aadhaar & PAN",
+      "description_hi": "छात्र का आधार व पैन"
+    },
+    {
+      "doc_type": "admission_letter",
+      "mandatory": true,
+      "description": "QHEI Admission Letter & Fee Structure",
+      "description_hi": "प्रवेश पत्र व शुल्क विवरण"
+    },
+    {
+      "doc_type": "income_certificate",
+      "mandatory": true,
+      "description": "Family Income Certificate (for 3% subvention <= Rs 8L)",
+      "description_hi": "आय प्रमाण पत्र"
+    }
+  ],
+  "application": {
+    "portal": "https://pmvidyalaxmi.co.in",
+    "offline_office": "Participating Scheduled Banks",
+    "offline_office_hi": "भागीदार बैंक",
+    "process": "Apply digitally on pmvidyalaxmi.co.in (unified portal for all banks)",
+    "process_hi": "pmvidyalaxmi.co.in पोर्टल पर ऑनलाइन आवेदन करें",
+    "deadline": null
+  },
+  "stacks_with": [],
+  "conflicts_with": [],
+  "prerequisites": [],
+  "source_url": "https://pmvidyalaxmi.co.in",
+  "last_updated": "2026-12-05"
+}

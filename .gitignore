@@ -16,6 +16,9 @@ Docs
 !/docs/
 notebooks
 tests
+test.md
+difference/
+*.mp3
 
 # Dependencies
 node_modules/
@@ -36,6 +39,8 @@ nitisarathi-benefits-advisor/frontend-react/node_modules/
 
 # Environment
 .env
+.env.*
+!.env.example
 .env.local
 .env.production
 .env*.local
@@ -56,6 +61,9 @@ logs/
 
 # Keys and certificates
 *.pem
+*.key
+*.p12
+*.pfx
 
 # Temporary
 *.tmp

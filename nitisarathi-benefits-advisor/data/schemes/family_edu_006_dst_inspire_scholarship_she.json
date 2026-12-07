@@ -1,0 +1,85 @@
+{
+  "scheme_id": "FAMILY-EDU-006",
+  "name": "DST INSPIRE Scholarship (SHE)",
+  "full_name": "DST INSPIRE Scholarship for Higher Education in Science",
+  "name_hi": "DST इंस्पायर विज्ञान छात्रवृत्ति (₹80,000/वर्ष)",
+  "category": "education",
+  "ministry": "Department of Science & Technology (DST)",
+  "ministry_hi": "विज्ञान एवं प्रौद्योगिकी विभाग",
+  "level": "central",
+  "state": "ALL",
+  "track": "family",
+  "provider_type": "government",
+  "sectors": [],
+  "income_tier_tags": [
+    "5L",
+    "12L",
+    "35L",
+    "1Cr"
+  ],
+  "official_pdf": null,
+  "benefit": {
+    "type": "scholarship",
+    "amount": 80000,
+    "frequency": "yearly",
+    "description": "Rs 80,000/year (Rs 60k cash + Rs 20k mentorship) for top 1% Class 12 students studying B.Sc/B.S./Int. M.Sc (no income cap)",
+    "description_hi": "विज्ञान में स्नातक/मास्टर्स कर रहे शीर्ष 1% मेधावी छात्रों को ₹80,000/वर्ष (कोई आय सीमा नहीं)"
+  },
+  "eligibility": {
+    "hard_rules": [
+      {
+        "field": "member.occupation",
+        "operator": "==",
+        "value": "student"
+      },
+      {
+        "field": "member.education",
+        "operator": "in",
+        "value": [
+          "graduate",
+          "postgraduate"
+        ]
+      },
+      {
+        "field": "member.age",
+        "operator": "<=",
+        "value": 22
+      }
+    ],
+    "soft_rules": [],
+    "exclusions": []
+  },
+  "documents_required": [
+    {
+      "doc_type": "marksheet",
+      "mandatory": true,
+      "description": "Class 12 Marksheet (Top 1% Board / JEE/NEET rank)",
+      "description_hi": "12वीं मार्कशीट"
+    },
+    {
+      "doc_type": "admission_letter",
+      "mandatory": true,
+      "description": "B.Sc / Int. M.Sc Enrollment Certificate",
+      "description_hi": "विज्ञान कॉलेज प्रवेश पत्र"
+    }
+  ],
+  "application": {
+    "portal": "https://online-inspire.gov.in",
+    "offline_office": "DST INSPIRE Portal",
+    "offline_office_hi": "DST इंस्पायर पोर्टल",
+    "process": "Apply online at online-inspire.gov.in after Class 12 results",
+    "process_hi": "12वीं परिणाम के बाद online-inspire.gov.in पर आवेदन करें",
+    "deadline": null
+  },
+  "stacks_with": [],
+  "conflicts_with": [],
+  "prerequisites": [],
+  "source_url": "https://online-inspire.gov.in",
+  "last_updated": "2026-12-05",
+  "conditions": [
+    "Strictly for Top 1% Class 12 Science Board rankers (or JEE/NEET/KVPY top rankers) enrolled in B.Sc./BS/Integrated M.Sc. Basic Sciences"
+  ],
+  "conditions_hi": [
+    "केवल 12वीं विज्ञान बोर्ड में टॉप 1% रैंक वाले B.Sc./M.Sc. (Basic Sciences) छात्रों के लिए"
+  ]
+}

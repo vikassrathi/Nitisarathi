@@ -1,0 +1,78 @@
+{
+  "scheme_id": "STATE-KA-001",
+  "name": "Gruha Lakshmi (Karnataka)",
+  "full_name": "Gruha Lakshmi Scheme (Karnataka)",
+  "name_hi": "गृह लक्ष्मी योजना (कर्नाटक - ₹2,000/माह)",
+  "category": "women",
+  "ministry": "Women & Child Development Dept, Karnataka",
+  "ministry_hi": "कर्नाटक सरकार",
+  "level": "state",
+  "state": "Karnataka",
+  "track": "family",
+  "provider_type": "government",
+  "sectors": [],
+  "income_tier_tags": [],
+  "official_pdf": null,
+  "benefit": {
+    "type": "recurring_cash",
+    "amount": 24000,
+    "frequency": "yearly",
+    "description": "Rs 2,000/month for woman head of household in Karnataka (non-IT/GST taxpayer)",
+    "description_hi": "कर्नाटक में परिवार की महिला मुखिया को ₹2,000/माह (गैर-करदाता)"
+  },
+  "eligibility": {
+    "hard_rules": [
+      {
+        "field": "location.state",
+        "operator": "==",
+        "value": "Karnataka"
+      },
+      {
+        "field": "member.gender",
+        "operator": "==",
+        "value": "female"
+      },
+      {
+        "field": "member.age",
+        "operator": ">=",
+        "value": 18
+      },
+      {
+        "field": "household.total_annual_income",
+        "operator": "<=",
+        "value": 500000
+      }
+    ],
+    "soft_rules": [],
+    "exclusions": [
+      "income_tax_payer"
+    ]
+  },
+  "documents_required": [
+    {
+      "doc_type": "aadhaar",
+      "mandatory": true,
+      "description": "Aadhaar & Ration Card (BPL/APL/Antyodaya)",
+      "description_hi": "आधार व राशन कार्ड"
+    }
+  ],
+  "application": {
+    "portal": "https://sevasindhugs.karnataka.gov.in",
+    "offline_office": "Karnataka One / Grama One / Bapuji Seva Kendra",
+    "offline_office_hi": "ग्राम वन / सेवा सिंधु केंद्र",
+    "process": "Apply free at sevasindhugs.karnataka.gov.in or Grama One",
+    "process_hi": "sevasindhugs.karnataka.gov.in या ग्राम वन केंद्र पर निःशुल्क आवेदन करें",
+    "deadline": null
+  },
+  "stacks_with": [],
+  "conflicts_with": [],
+  "prerequisites": [],
+  "source_url": "https://sevasindhugs.karnataka.gov.in",
+  "last_updated": "2026-12-05",
+  "conditions": [
+    "Woman head of household holding BPL/APL/Antyodaya card in Karnataka; income-tax & GST payers excluded"
+  ],
+  "conditions_hi": [
+    "कर्नाटक की महिला मुखिया जिनके पास राशन कार्ड हो; आयकर/GST देने वाले परिवार पात्र नहीं"
+  ]
+}

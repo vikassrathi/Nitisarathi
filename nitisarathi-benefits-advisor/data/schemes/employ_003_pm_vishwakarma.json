@@ -84,5 +84,11 @@
     "note": "Not eligible with a PMEGP, PM SVANidhi or Mudra loan in the past 5 years; one member per family"
   },
   "state": "ALL",
-  "ministry_hi": "सूक्ष्म, लघु और मध्यम उद्यम मंत्रालय"
+  "ministry_hi": "सूक्ष्म, लघु और मध्यम उद्यम मंत्रालय",
+  "track": "both",
+  "sectors": [
+    "manufacturing",
+    "textiles"
+  ],
+  "provider_type": "government"
 }

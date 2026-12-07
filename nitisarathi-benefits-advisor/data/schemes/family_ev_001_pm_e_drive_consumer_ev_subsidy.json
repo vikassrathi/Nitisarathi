@@ -1,0 +1,61 @@
+{
+  "scheme_id": "FAMILY-EV-001",
+  "name": "PM E-DRIVE Consumer EV Subsidy",
+  "full_name": "PM E-DRIVE Scheme (Electric 2-Wheeler & 3-Wheeler Subsidy)",
+  "name_hi": "पीएम ई-ड्राइव इलेक्ट्रिक वाहन सब्सिडी",
+  "category": "general",
+  "ministry": "Ministry of Heavy Industries",
+  "ministry_hi": "भारी उद्योग मंत्रालय",
+  "level": "central",
+  "state": "ALL",
+  "track": "family",
+  "provider_type": "government",
+  "sectors": [],
+  "income_tier_tags": [
+    "5L",
+    "12L",
+    "35L",
+    "1Cr"
+  ],
+  "official_pdf": null,
+  "benefit": {
+    "type": "subsidy",
+    "amount": 10000,
+    "amount_max": 50000,
+    "frequency": "one_time",
+    "description": "Direct purchase discount (e-voucher) on eligible electric 2-wheelers & 3-wheelers for all citizens",
+    "description_hi": "इलेक्ट्रिक 2-व्हीलर और 3-व्हीलर खरीदने पर सभी नागरिकों को सीधी ई-वाउचर छूट"
+  },
+  "eligibility": {
+    "hard_rules": [
+      {
+        "field": "member.age",
+        "operator": ">=",
+        "value": 18
+      }
+    ],
+    "soft_rules": [],
+    "exclusions": []
+  },
+  "documents_required": [
+    {
+      "doc_type": "aadhaar",
+      "mandatory": true,
+      "description": "Aadhaar Card (for e-Voucher KYC)",
+      "description_hi": "आधार कार्ड"
+    }
+  ],
+  "application": {
+    "portal": "https://pmedrive.heavyindustries.gov.in",
+    "offline_office": "Authorized EV Dealerships",
+    "offline_office_hi": "अधिकृत EV डीलरशिप",
+    "process": "Generate Aadhaar-linked e-voucher at EV dealer via PM E-DRIVE portal",
+    "process_hi": "EV डीलर के माध्यम से PM E-DRIVE पोर्टल पर आधार ई-वाउचर जनरेट करें",
+    "deadline": null
+  },
+  "stacks_with": [],
+  "conflicts_with": [],
+  "prerequisites": [],
+  "source_url": "https://pmedrive.heavyindustries.gov.in",
+  "last_updated": "2026-12-05"
+}

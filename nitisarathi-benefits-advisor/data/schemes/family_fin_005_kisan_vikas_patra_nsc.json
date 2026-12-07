@@ -1,0 +1,60 @@
+{
+  "scheme_id": "FAMILY-FIN-005",
+  "name": "Kisan Vikas Patra / NSC",
+  "full_name": "National Savings Certificate (NSC - 7.7% Sovereign Fixed Deposit)",
+  "name_hi": "राष्ट्रीय बचत पत्र (NSC - 7.7% सरकारी गारंटी ब्याज)",
+  "category": "finance",
+  "ministry": "Ministry of Finance (India Post)",
+  "ministry_hi": "वित्त मंत्रालय (भारतीय डाक)",
+  "level": "central",
+  "state": "ALL",
+  "track": "family",
+  "provider_type": "government",
+  "sectors": [],
+  "income_tier_tags": [
+    "5L",
+    "12L",
+    "35L",
+    "1Cr"
+  ],
+  "official_pdf": "nss_form1.pdf",
+  "benefit": {
+    "type": "savings",
+    "amount": 100000,
+    "frequency": "one_time",
+    "description": "7.7% p.a. compounded sovereign savings (5-year lock-in, no upper limit, no income cap)",
+    "description_hi": "7.7% वार्षिक सरकारी गारंटी ब्याज (5 वर्ष लॉक-इन, अधिकतम निवेश की कोई सीमा नहीं)"
+  },
+  "eligibility": {
+    "hard_rules": [
+      {
+        "field": "member.age",
+        "operator": ">=",
+        "value": 18
+      }
+    ],
+    "soft_rules": [],
+    "exclusions": []
+  },
+  "documents_required": [
+    {
+      "doc_type": "aadhaar",
+      "mandatory": true,
+      "description": "Aadhaar & PAN",
+      "description_hi": "आधार व पैन"
+    }
+  ],
+  "application": {
+    "portal": "https://www.indiapost.gov.in",
+    "offline_office": "Any Post Office",
+    "offline_office_hi": "कोई भी डाकघर",
+    "process": "Submit Form-1 at Post Office",
+    "process_hi": "डाकघर में फॉर्म-1 जमा करें",
+    "deadline": null
+  },
+  "stacks_with": [],
+  "conflicts_with": [],
+  "prerequisites": [],
+  "source_url": "https://www.indiapost.gov.in",
+  "last_updated": "2026-12-05"
+}

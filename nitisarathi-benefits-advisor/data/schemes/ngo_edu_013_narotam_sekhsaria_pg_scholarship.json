@@ -1,0 +1,75 @@
+{
+  "scheme_id": "NGO-EDU-013",
+  "name": "Narotam Sekhsaria PG Scholarship",
+  "full_name": "Narotam Sekhsaria Foundation PG Loan Scholarship (NGO)",
+  "name_hi": "नरोत्तम सेखसरिया पीजी छात्रवृत्ति (NGO)",
+  "category": "education",
+  "ministry": "Narotam Sekhsaria Foundation (NGO)",
+  "ministry_hi": "नरोत्तम सेखसरिया फाउंडेशन",
+  "level": "central",
+  "state": "ALL",
+  "track": "family",
+  "provider_type": "ngo_csr",
+  "sectors": [],
+  "income_tier_tags": [
+    "5L",
+    "12L",
+    "35L"
+  ],
+  "official_pdf": null,
+  "benefit": {
+    "type": "loan",
+    "amount": 2000000,
+    "frequency": "one_time",
+    "description": "Interest-free PG loan scholarship up to Rs 20 lakh for Indian graduates admitted to top Indian/global universities",
+    "description_hi": "शीर्ष भारतीय व विदेशी विश्वविद्यालयों में PG के लिए ₹20 लाख तक ब्याज-मुक्त लोन छात्रवृत्ति"
+  },
+  "eligibility": {
+    "hard_rules": [
+      {
+        "field": "member.occupation",
+        "operator": "==",
+        "value": "student"
+      },
+      {
+        "field": "member.education",
+        "operator": "==",
+        "value": "postgraduate"
+      },
+      {
+        "field": "member.age",
+        "operator": "<=",
+        "value": 30
+      }
+    ],
+    "soft_rules": [],
+    "exclusions": []
+  },
+  "documents_required": [
+    {
+      "doc_type": "admission_letter",
+      "mandatory": true,
+      "description": "Top University Admission Offer",
+      "description_hi": "विश्वविद्यालय प्रवेश पत्र"
+    }
+  ],
+  "application": {
+    "portal": "https://pg.nsfoundation.co.in",
+    "offline_office": "Online Portal",
+    "offline_office_hi": "ऑनलाइन पोर्टल",
+    "process": "Apply online at pg.nsfoundation.co.in (Jan–Mar)",
+    "process_hi": "pg.nsfoundation.co.in पर ऑनलाइन आवेदन करें",
+    "deadline": null
+  },
+  "stacks_with": [],
+  "conflicts_with": [],
+  "prerequisites": [],
+  "source_url": "https://pg.nsfoundation.co.in",
+  "last_updated": "2026-12-05",
+  "conditions": [
+    "Interest-free merit loan-scholarship strictly for Postgraduate students at top Indian or global institutions (high academic merit required)"
+  ],
+  "conditions_hi": [
+    "भारत या विदेश के शीर्ष संस्थानों में Postgraduate पढ़ाई के लिए मेरिट आधारित ब्याज-मुक्त ऋण छात्रवृत्ति"
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "scheme_id": "STATE-MH-004",
+  "name": "Maharashtra State Innovation Society",
+  "full_name": "MSInS Startup IPR & Quality Testing Reimbursement (Maharashtra)",
+  "name_hi": "महाराष्ट्र स्टार्टअप पेटेंट व क्वालिटी टेस्टिंग सहायता (₹10 लाख)",
+  "category": "startup",
+  "ministry": "Maharashtra State Innovation Society",
+  "ministry_hi": "महाराष्ट्र राज्य नवाचार सोसाइटी",
+  "level": "state",
+  "state": "Maharashtra",
+  "track": "startup",
+  "provider_type": "government",
+  "sectors": [
+    "general",
+    "renewable_energy",
+    "electricity",
+    "ev_mobility",
+    "ai_deeptech",
+    "biotech_health",
+    "manufacturing"
+  ],
+  "income_tier_tags": [
+    "5L",
+    "12L",
+    "35L",
+    "1Cr"
+  ],
+  "official_pdf": null,
+  "benefit": {
+    "type": "subsidy",
+    "amount": 200000,
+    "amount_max": 1000000,
+    "frequency": "one_time",
+    "description": "Reimbursement up to Rs 2L–10L for patent filing and product quality testing for DPIIT startups registered in Maharashtra",
+    "description_hi": "महाराष्ट्र के DPIIT स्टार्टअप्स को पेटेंट और प्रोडक्ट टेस्टिंग पर ₹2–10 लाख तक प्रतिपूर्ति"
+  },
+  "eligibility": {
+    "hard_rules": [
+      {
+        "field": "location.state",
+        "operator": "==",
+        "value": "Maharashtra"
+      },
+      {
+        "field": "startup.dpiit_registered",
+        "operator": "==",
+        "value": true
+      },
+      {
+        "field": "startup.years_in_operation",
+        "operator": "<=",
+        "value": 10
+      },
+      {
+        "field": "startup.annual_turnover",
+        "operator": "<=",
+        "value": 1000000000
+      }
+    ],
+    "soft_rules": [],
+    "exclusions": []
+  },
+  "documents_required": [
+    {
+      "doc_type": "dpiit_certificate",
+      "mandatory": true,
+      "description": "DPIIT Certificate (Maharashtra address)",
+      "description_hi": "DPIIT प्रमाणपत्र"
+    }
+  ],
+  "application": {
+    "portal": "https://msins.in",
+    "offline_office": "MSInS Mumbai",
+    "offline_office_hi": "MSInS मुंबई",
+    "process": "Apply online at msins.in under Financial Assistance Scheme",
+    "process_hi": "msins.in पर ऑनलाइन आवेदन करें",
+    "deadline": null
+  },
+  "stacks_with": [],
+  "conflicts_with": [],
+  "prerequisites": [],
+  "source_url": "https://msins.in",
+  "last_updated": "2026-12-05"
+}

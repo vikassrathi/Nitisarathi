@@ -202,7 +202,17 @@ function ApplicationForms({ results, language }) {
         </ul>
 
         <div className="min-w-0">
-          <div className="flex justify-end mb-2">
+          <div className="flex flex-wrap justify-end gap-2 mb-2">
+            {form.id !== 'family' && (
+              <a
+                href={`/api/forms/${encodeURIComponent(form.id)}/pdf${results.session_id ? `?session_id=${encodeURIComponent(results.session_id)}` : ''}`}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="btn-secondary inline-flex items-center gap-2 text-sm"
+              >
+                <Download size={16} /> {language === 'hi' ? 'सरकारी PDF पैकेट' : 'Official PDF Packet'}
+              </a>
+            )}
             <button onClick={downloadOne} disabled={busy} className="btn-primary inline-flex items-center gap-2 text-sm">
               {busy === 'one' ? <Loader2 size={16} className="animate-spin" /> : <Download size={16} />} {t.download}
             </button>

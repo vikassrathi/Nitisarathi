@@ -1,0 +1,82 @@
+{
+  "scheme_id": "FAMILY-EDU-002",
+  "name": "Central Sector Scholarship (CSSS)",
+  "full_name": "PM-USP Central Sector Scheme of Scholarship for College Students",
+  "name_hi": "केंद्रीय क्षेत्र कॉलेज छात्रवृत्ति (₹12,000–₹20,000/वर्ष)",
+  "category": "education",
+  "ministry": "Ministry of Education",
+  "ministry_hi": "शिक्षा मंत्रालय",
+  "level": "central",
+  "state": "ALL",
+  "track": "family",
+  "provider_type": "government",
+  "sectors": [],
+  "income_tier_tags": [
+    "5L"
+  ],
+  "official_pdf": null,
+  "benefit": {
+    "type": "scholarship",
+    "amount": 20000,
+    "frequency": "yearly",
+    "description": "Rs 12,000/yr (UG) and Rs 20,000/yr (PG) for top-20 percentile Class 12 students with family income <= Rs 4.5 lakh",
+    "description_hi": "12वीं में शीर्ष 20% अंक और ₹4.5 लाख से कम आय वाले छात्रों को ₹12,000–₹20,000/वर्ष"
+  },
+  "eligibility": {
+    "hard_rules": [
+      {
+        "field": "member.occupation",
+        "operator": "==",
+        "value": "student"
+      },
+      {
+        "field": "member.education",
+        "operator": "in",
+        "value": [
+          "graduate",
+          "postgraduate"
+        ]
+      },
+      {
+        "field": "household.total_annual_income",
+        "operator": "<=",
+        "value": 450000
+      }
+    ],
+    "soft_rules": [],
+    "exclusions": []
+  },
+  "documents_required": [
+    {
+      "doc_type": "aadhaar",
+      "mandatory": true,
+      "description": "Aadhaar Card",
+      "description_hi": "आधार कार्ड"
+    },
+    {
+      "doc_type": "marksheet",
+      "mandatory": true,
+      "description": "Class 12 Marksheet",
+      "description_hi": "12वीं की मार्कशीट"
+    },
+    {
+      "doc_type": "income_certificate",
+      "mandatory": true,
+      "description": "Family Income Certificate (<= Rs 4.5L)",
+      "description_hi": "आय प्रमाण पत्र"
+    }
+  ],
+  "application": {
+    "portal": "https://scholarships.gov.in",
+    "offline_office": "National Scholarship Portal (NSP)",
+    "offline_office_hi": "राष्ट्रीय छात्रवृत्ति पोर्टल (NSP)",
+    "process": "Register OTR and apply on scholarships.gov.in",
+    "process_hi": "scholarships.gov.in पर OTR पंजीकरण कर ऑनलाइन आवेदन करें",
+    "deadline": null
+  },
+  "stacks_with": [],
+  "conflicts_with": [],
+  "prerequisites": [],
+  "source_url": "https://scholarships.gov.in",
+  "last_updated": "2026-12-05"
+}

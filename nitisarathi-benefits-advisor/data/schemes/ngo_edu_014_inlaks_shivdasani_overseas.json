@@ -1,0 +1,76 @@
+{
+  "scheme_id": "NGO-EDU-014",
+  "name": "Inlaks Shivdasani Overseas",
+  "full_name": "Inlaks Shivdasani Foundation Scholarships (Overseas Masters/MPhil)",
+  "name_hi": "इनलाक्स शिवदासानी विदेश अध्ययन छात्रवृत्ति (NGO)",
+  "category": "education",
+  "ministry": "Inlaks Shivdasani Foundation (NGO)",
+  "ministry_hi": "इनलाक्स फाउंडेशन",
+  "level": "central",
+  "state": "ALL",
+  "track": "family",
+  "provider_type": "ngo_csr",
+  "sectors": [],
+  "income_tier_tags": [
+    "5L",
+    "12L",
+    "35L",
+    "1Cr"
+  ],
+  "official_pdf": null,
+  "benefit": {
+    "type": "grant",
+    "amount": 8000000,
+    "frequency": "one_time",
+    "description": "Up to USD 100,000 full tuition & living grant for exceptional Indian graduates admitted to top US/UK/EU universities",
+    "description_hi": "शीर्ष विदेशी विश्वविद्यालयों में मास्टर्स के लिए पूर्ण ट्यूशन व जीवन निर्वाह अनुदान"
+  },
+  "eligibility": {
+    "hard_rules": [
+      {
+        "field": "member.occupation",
+        "operator": "==",
+        "value": "student"
+      },
+      {
+        "field": "member.education",
+        "operator": "==",
+        "value": "postgraduate"
+      },
+      {
+        "field": "member.age",
+        "operator": "<=",
+        "value": 30
+      }
+    ],
+    "soft_rules": [],
+    "exclusions": []
+  },
+  "documents_required": [
+    {
+      "doc_type": "admission_letter",
+      "mandatory": true,
+      "description": "Foreign University Admission",
+      "description_hi": "विदेशी विश्वविद्यालय प्रवेश पत्र"
+    }
+  ],
+  "application": {
+    "portal": "https://www.inlaksfoundation.org",
+    "offline_office": "Inlaks Foundation",
+    "offline_office_hi": "इनलाक्स फाउंडेशन",
+    "process": "Apply online at inlaksfoundation.org",
+    "process_hi": "inlaksfoundation.org पर आवेदन करें",
+    "deadline": null
+  },
+  "stacks_with": [],
+  "conflicts_with": [],
+  "prerequisites": [],
+  "source_url": "https://www.inlaksfoundation.org",
+  "last_updated": "2026-12-05",
+  "conditions": [
+    "Highly competitive merit grant strictly for Postgraduate Master's/PhD study at top European, UK, or US universities with confirmed admit & interview"
+  ],
+  "conditions_hi": [
+    "केवल UK/US/यूरोप के शीर्ष विश्वविद्यालयों में Master's/PhD प्रवेश व इंटरव्यू चयन के बाद"
+  ]
+}

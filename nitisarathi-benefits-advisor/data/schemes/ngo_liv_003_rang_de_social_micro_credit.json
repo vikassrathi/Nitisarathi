@@ -1,0 +1,74 @@
+{
+  "scheme_id": "NGO-LIV-003",
+  "name": "Rang De Social Micro-Credit",
+  "full_name": "Rang De Peer-to-Peer Low-Interest Micro-Credit (Farmers & Artisans)",
+  "name_hi": "रंग दे सामाजिक माइक्रो-क्रेडिट (किसान व कारीगर - NGO)",
+  "category": "agriculture",
+  "ministry": "Rang De Social Investing (NGO/NBFC-P2P)",
+  "ministry_hi": "रंग दे सोशल इन्वेस्टिंग",
+  "level": "central",
+  "state": "ALL",
+  "track": "family",
+  "provider_type": "ngo_csr",
+  "sectors": [],
+  "income_tier_tags": [
+    "5L"
+  ],
+  "official_pdf": null,
+  "benefit": {
+    "type": "loan",
+    "amount": 50000,
+    "amount_max": 200000,
+    "frequency": "one_time",
+    "description": "Low-interest social credit (5%–9% p.a.) for small farmers, dairy, artisans & women micro-entrepreneurs",
+    "description_hi": "छोटे किसानों, डेयरी, कारीगरों और महिला उद्यमियों को 5%–9% ब्याज पर सामाजिक ऋण"
+  },
+  "eligibility": {
+    "hard_rules": [
+      {
+        "field": "member.age",
+        "operator": ">=",
+        "value": 18
+      },
+      {
+        "field": "member.occupation",
+        "operator": "in",
+        "value": [
+          "farmer",
+          "agricultural_laborer",
+          "artisan",
+          "street_vendor",
+          "self_employed"
+        ]
+      },
+      {
+        "field": "household.total_annual_income",
+        "operator": "<=",
+        "value": 500000
+      }
+    ],
+    "soft_rules": [],
+    "exclusions": []
+  },
+  "documents_required": [
+    {
+      "doc_type": "aadhaar",
+      "mandatory": true,
+      "description": "Aadhaar & Bank Account",
+      "description_hi": "आधार व बैंक खाता"
+    }
+  ],
+  "application": {
+    "portal": "https://www.rangde.in",
+    "offline_office": "Rang De Impact Partners",
+    "offline_office_hi": "रंग दे पार्टनर संस्थाएँ",
+    "process": "Apply via Rang De impact partner organizations listed on rangde.in",
+    "process_hi": "rangde.in पर सूचीबद्ध पार्टनर संस्थाओं के माध्यम से आवेदन करें",
+    "deadline": null
+  },
+  "stacks_with": [],
+  "conflicts_with": [],
+  "prerequisites": [],
+  "source_url": "https://www.rangde.in",
+  "last_updated": "2026-12-05"
+}

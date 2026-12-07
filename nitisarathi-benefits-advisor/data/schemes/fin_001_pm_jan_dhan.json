@@ -68,5 +68,9 @@
   },
   "state": "ALL",
   "suggest_as_near_miss": false,
-  "ministry_hi": "वित्तीय सेवा विभाग"
+  "ministry_hi": "वित्तीय सेवा विभाग",
+  "track": "family",
+  "provider_type": "government",
+  "sectors": [],
+  "official_pdf": "pmjdy_en.pdf"
 }

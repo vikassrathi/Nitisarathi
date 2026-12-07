@@ -1,0 +1,66 @@
+{
+  "scheme_id": "FAMILY-FIN-002",
+  "name": "Public Provident Fund (PPF)",
+  "full_name": "Public Provident Fund (15-Year EEE Tax-Free Sovereign Savings)",
+  "name_hi": "पब्लिक प्रोविडेंट फंड (PPF - 7.1% कर-मुक्त बचत)",
+  "category": "finance",
+  "ministry": "Ministry of Finance",
+  "ministry_hi": "वित्त मंत्रालय",
+  "level": "central",
+  "state": "ALL",
+  "track": "family",
+  "provider_type": "government",
+  "sectors": [],
+  "income_tier_tags": [
+    "5L",
+    "12L",
+    "35L",
+    "1Cr"
+  ],
+  "official_pdf": "nss_form1.pdf",
+  "benefit": {
+    "type": "savings",
+    "amount": 150000,
+    "frequency": "yearly",
+    "description": "Sovereign-guaranteed 7.1% tax-free interest (EEE status); deposit Rs 500 to Rs 1.5 lakh/year for any resident Indian",
+    "description_hi": "सरकार समर्थित 7.1% पूरी तरह कर-मुक्त ब्याज; ₹500 से ₹1.5 लाख/वर्ष निवेश (सभी आय वर्ग)"
+  },
+  "eligibility": {
+    "hard_rules": [
+      {
+        "field": "member.age",
+        "operator": ">=",
+        "value": 18
+      }
+    ],
+    "soft_rules": [],
+    "exclusions": []
+  },
+  "documents_required": [
+    {
+      "doc_type": "aadhaar",
+      "mandatory": true,
+      "description": "Aadhaar Card",
+      "description_hi": "आधार कार्ड"
+    },
+    {
+      "doc_type": "pan_card",
+      "mandatory": true,
+      "description": "PAN Card",
+      "description_hi": "पैन कार्ड"
+    }
+  ],
+  "application": {
+    "portal": "https://www.indiapost.gov.in",
+    "offline_office": "Post Office / Bank Branch / NetBanking",
+    "offline_office_hi": "डाकघर / बैंक शाखा / नेटबैंकिंग",
+    "process": "Open online via bank NetBanking or submit Form-1 at Post Office/Bank",
+    "process_hi": "बैंक नेटबैंकिंग से ऑनलाइन या डाकघर में फॉर्म-1 जमा कर खाता खोलें",
+    "deadline": null
+  },
+  "stacks_with": [],
+  "conflicts_with": [],
+  "prerequisites": [],
+  "source_url": "https://www.indiapost.gov.in",
+  "last_updated": "2026-12-05"
+}

@@ -7,7 +7,7 @@
   "ministry": "Ministry of Agriculture and Farmers Welfare",
   "level": "central",
   "benefit": {
-    "type": "pension",
+    "type": "future_pension",
     "amount": 36000,
     "frequency": "yearly",
     "description": "Rs 3,000 per month pension after age 60",
@@ -90,5 +90,15 @@
   "prerequisites": [],
   "source_url": "https://www.myscheme.gov.in/schemes/pm-kmy",
   "last_updated": "2026-02-26",
-  "ministry_hi": "कृषि और किसान कल्याण मंत्रालय"
+  "ministry_hi": "कृषि और किसान कल्याण मंत्रालय",
+  "track": "family",
+  "provider_type": "government",
+  "sectors": [],
+  "state": "ALL",
+  "conditions": [
+    "Farmer ages 18–40 contribute Rs 55–200/month matched by govt; Rs 3,000/month pension starts at age 60"
+  ],
+  "conditions_hi": [
+    "18–40 वर्ष के किसान ₹55–₹200/माह योगदान देते हैं (सरकार बराबर हिस्सा देती है); ₹3,000/माह पेंशन 60 वर्ष के बाद मिलेगी"
+  ]
 }

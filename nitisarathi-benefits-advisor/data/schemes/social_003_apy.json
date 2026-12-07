@@ -78,5 +78,9 @@
     "source_url": "https://www.pfrda.org.in/schemes/atal-pension-yojana-apy"
   },
   "state": "ALL",
-  "ministry_hi": "वित्त मंत्रालय (PFRDA)"
+  "ministry_hi": "वित्त मंत्रालय (PFRDA)",
+  "track": "family",
+  "provider_type": "government",
+  "sectors": [],
+  "official_pdf": "apy_form.pdf"
 }

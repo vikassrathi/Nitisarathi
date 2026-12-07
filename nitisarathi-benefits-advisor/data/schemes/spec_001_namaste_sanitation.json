@@ -1,0 +1,72 @@
+{
+  "scheme_id": "SPEC-001",
+  "name": "NAMASTE Scheme",
+  "full_name": "National Action for Mechanised Sanitation Ecosystem (NAMASTE)",
+  "name_hi": "नमस्ते योजना (मशीनीकृत स्वच्छता पारिस्थितिकी तंत्र के लिए राष्ट्रीय कार्रवाई)",
+  "category": "social_security",
+  "ministry": "Ministry of Social Justice and Empowerment & Ministry of Housing and Urban Affairs",
+  "ministry_hi": "सामाजिक न्याय और अधिकारिता मंत्रालय एवं आवासन और शहरी कार्य मंत्रालय",
+  "level": "central",
+  "state": "ALL",
+  "track": "family",
+  "provider_type": "government",
+  "benefit": {
+    "type": "in_kind",
+    "amount": 500000,
+    "frequency": "one_time",
+    "description": "Capital subsidy (up to Rs 5 lakh via Swachhta Udyami / mechanised equipment loan), free PPE safety kits, Ayushman PM-JAY linkage, and occupational safety training for profiled sanitation workers & waste pickers",
+    "description_hi": "सफाई कर्मचारियों और कचरा बीनने वालों के लिए मशीनीकृत सफाई उपकरण हेतु पूंजीगत सब्सिडी (रु 5 लाख तक), मुफ्त पीपीई सुरक्षा किट, आयुष्मान पीएम-जेएवाई लिंकेज और प्रशिक्षण"
+  },
+  "eligibility": {
+    "hard_rules": [
+      {
+        "field": "member.age",
+        "operator": ">=",
+        "value": 18
+      },
+      {
+        "field": "member.occupation",
+        "operator": "in",
+        "value": ["safai_karamchari"]
+      }
+    ],
+    "soft_rules": [],
+    "exclusions": ["government_employee"]
+  },
+  "conditions": [
+    "Must be profiled in the ULB / NAMASTE digital survey of Sewer and Septic Tank Workers (SSWs) or Waste Pickers",
+    "Capital subsidy up to Rs 5 lakh applies only when taking an NSKFDC mechanised sanitation vehicle/equipment project loan",
+    "PPE kits and occupational safety training are provided free upon ULB verification"
+  ],
+  "conditions_hi": [
+    "शहरी स्थानीय निकाय (ULB) के नमस्ते सर्वेक्षण में सीवर/सेप्टिक टैंक कर्मी या कचरा बीनने वाले के रूप में पंजीकृत होना आवश्यक",
+    "रु 5 लाख तक की पूंजीगत सब्सिडी केवल NSKFDC मशीनीकृत उपकरण ऋण लेने पर ही लागू होती है",
+    "ULB सत्यापन के बाद पीपीई किट और सुरक्षा प्रशिक्षण मुफ्त प्रदान किया जाता है"
+  ],
+  "documents_required": [
+    {
+      "doc_type": "aadhaar",
+      "mandatory": true,
+      "description": "Aadhaar Card for NAMASTE profiling & eKYC",
+      "description_hi": "नमस्ते प्रोफाइलिंग और ईकेवाईसी के लिए आधार कार्ड"
+    },
+    {
+      "doc_type": "bank_account",
+      "mandatory": true,
+      "description": "Aadhaar-seeded Bank Account for DBT",
+      "description_hi": "डीबीटी के लिए आधार से जुड़ा बैंक खाता"
+    }
+  ],
+  "application": {
+    "portal": "https://nskfdc.nic.in",
+    "offline_office": "Urban Local Body (ULB) / Municipal Sanitation Office",
+    "offline_office_hi": "नगर निगम / शहरी स्थानीय निकाय (ULB) कार्यालय",
+    "process": "Verify inclusion via ULB NAMASTE enumerator app or visit Municipal Office for NAMASTE ID & NSKFDC subsidy application",
+    "process_hi": "ULB नमस्ते ऐप के माध्यम से पंजीकरण कराएं या नगर निगम कार्यालय में नमस्ते आईडी और सब्सिडी के लिए संपर्क करें"
+  },
+  "stacks_with": ["SOCIAL-004", "SOCIAL-005", "HEALTH-001"],
+  "conflicts_with": [],
+  "prerequisites": [],
+  "source_url": "https://socialjustice.gov.in",
+  "last_updated": "2026-12-06"
+}

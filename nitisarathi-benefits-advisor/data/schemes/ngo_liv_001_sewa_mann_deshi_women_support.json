@@ -1,0 +1,74 @@
+{
+  "scheme_id": "NGO-LIV-001",
+  "name": "SEWA & Mann Deshi Women Support",
+  "full_name": "SEWA & Mann Deshi Foundation Women Micro-Enterprise & Credit",
+  "name_hi": "सेवा व मान देशी महिला उद्यमी सहायता (NGO)",
+  "category": "women",
+  "ministry": "SEWA / Mann Deshi Foundation (NGO)",
+  "ministry_hi": "SEWA / मान देशी फाउंडेशन",
+  "level": "central",
+  "state": "ALL",
+  "track": "family",
+  "provider_type": "ngo_csr",
+  "sectors": [],
+  "income_tier_tags": [
+    "5L"
+  ],
+  "official_pdf": null,
+  "benefit": {
+    "type": "loan",
+    "amount": 50000,
+    "amount_max": 300000,
+    "frequency": "one_time",
+    "description": "Business mentorship, digital/financial literacy & collateral-free micro-loans for rural/semi-urban women entrepreneurs",
+    "description_hi": "ग्रामीण व अर्ध-शहरी महिला उद्यमियों को प्रशिक्षण व बिना गारंटी छोटा व्यवसाय ऋण"
+  },
+  "eligibility": {
+    "hard_rules": [
+      {
+        "field": "member.gender",
+        "operator": "==",
+        "value": "female"
+      },
+      {
+        "field": "member.age",
+        "operator": ">=",
+        "value": 18
+      },
+      {
+        "field": "household.total_annual_income",
+        "operator": "<=",
+        "value": 300000
+      }
+    ],
+    "soft_rules": [],
+    "exclusions": []
+  },
+  "documents_required": [
+    {
+      "doc_type": "aadhaar",
+      "mandatory": true,
+      "description": "Aadhaar Card",
+      "description_hi": "आधार कार्ड"
+    },
+    {
+      "doc_type": "bank_account",
+      "mandatory": true,
+      "description": "Savings Bank Account",
+      "description_hi": "बैंक खाता"
+    }
+  ],
+  "application": {
+    "portal": "https://www.manndeshi.org",
+    "offline_office": "Mann Deshi Business School / SEWA Centers",
+    "offline_office_hi": "मान देशी / सेवा केंद्र",
+    "process": "Enroll through nearest SEWA Cooperative or Mann Deshi Rural Business School",
+    "process_hi": "नज़दीकी SEWA सहकारी या मान देशी केंद्र पर जुड़ें",
+    "deadline": null
+  },
+  "stacks_with": [],
+  "conflicts_with": [],
+  "prerequisites": [],
+  "source_url": "https://www.manndeshi.org",
+  "last_updated": "2026-12-05"
+}

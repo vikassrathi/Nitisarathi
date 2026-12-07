@@ -97,7 +97,7 @@ export async function healthCheck() {
 
 
 // Voice assistant: one spoken turn (transcript or audio) -> reply, live form, voice
-export async function assistantTurn({ sessionKey, language, text, audioBase64, start = false, voiceReply = true, profile, focusScheme }) {
+export async function assistantTurn({ sessionKey, language, text, audioBase64, start = false, voiceReply = true, profile, focusScheme, track, sector }) {
   const response = await api.post('/assistant/turn', {
     session_key: sessionKey,
     language,
@@ -106,8 +106,24 @@ export async function assistantTurn({ sessionKey, language, text, audioBase64, s
     start,
     voice_reply: voiceReply,
     profile: start && profile ? profile : null,
-    focus_scheme: start && focusScheme ? focusScheme : null
+    focus_scheme: start && focusScheme ? focusScheme : null,
+    track: start && track ? track : null,
+    sector: start && sector ? sector : null
   }, { timeout: 120000 })
+  return response.data
+}
+
+// Upload a document/certificate (PDF or image) to OCR & prefill the current session
+export async function uploadDocument({ file, sessionKey, sessionId, track }) {
+  const form = new FormData()
+  form.append('file', file)
+  if (sessionId) form.append('session_id', sessionId)
+  if (sessionKey) form.append('session_key', sessionKey)
+  if (track) form.append('track', track)
+  const response = await api.post('/documents/extract', form, {
+    headers: { 'Content-Type': 'multipart/form-data' },
+    timeout: 60000
+  })
   return response.data
 }
 

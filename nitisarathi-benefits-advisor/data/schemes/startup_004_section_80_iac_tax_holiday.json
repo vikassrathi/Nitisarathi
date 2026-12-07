@@ -1,0 +1,100 @@
+{
+  "scheme_id": "STARTUP-004",
+  "name": "Section 80-IAC Tax Holiday",
+  "full_name": "Income Tax Exemption under Section 80-IAC",
+  "name_hi": "धारा 80-IAC आयकर छूट (3 वर्ष टैक्स हॉलिडे)",
+  "category": "startup",
+  "ministry": "DPIIT & Central Board of Direct Taxes",
+  "ministry_hi": "DPIIT और केंद्रीय प्रत्यक्ष कर बोर्ड",
+  "level": "central",
+  "state": "ALL",
+  "track": "startup",
+  "provider_type": "government",
+  "sectors": [
+    "general",
+    "renewable_energy",
+    "electricity",
+    "ev_mobility",
+    "ai_deeptech",
+    "biotech_health",
+    "manufacturing",
+    "agritech",
+    "exports"
+  ],
+  "income_tier_tags": [
+    "12L",
+    "35L",
+    "1Cr"
+  ],
+  "official_pdf": null,
+  "benefit": {
+    "type": "subsidy",
+    "amount": 500000,
+    "amount_max": 10000000,
+    "frequency": "yearly",
+    "description": "100% income tax exemption on profits for any 3 consecutive years out of first 10 years",
+    "description_hi": "पहले 10 वर्षों में से लगातार किसी 3 वर्षों तक मुनाफे पर 100% आयकर छूट"
+  },
+  "eligibility": {
+    "hard_rules": [
+      {
+        "field": "startup.entity_type",
+        "operator": "in",
+        "value": [
+          "pvt_ltd",
+          "llp"
+        ]
+      },
+      {
+        "field": "startup.dpiit_registered",
+        "operator": "==",
+        "value": true
+      },
+      {
+        "field": "startup.annual_turnover",
+        "operator": "<=",
+        "value": 1000000000
+      },
+      {
+        "field": "startup.years_in_operation",
+        "operator": "<=",
+        "value": 10
+      }
+    ],
+    "soft_rules": [],
+    "exclusions": []
+  },
+  "documents_required": [
+    {
+      "doc_type": "dpiit_certificate",
+      "mandatory": true,
+      "description": "DPIIT Certificate",
+      "description_hi": "DPIIT प्रमाणपत्र"
+    },
+    {
+      "doc_type": "itr",
+      "mandatory": true,
+      "description": "Audited Financials & ITR",
+      "description_hi": "ऑडिटेड खाते व ITR"
+    },
+    {
+      "doc_type": "pitch_deck",
+      "mandatory": true,
+      "description": "Board Resolution & Pitch Deck",
+      "description_hi": "बोर्ड प्रस्ताव व पिच डेक"
+    }
+  ],
+  "application": {
+    "portal": "https://www.startupindia.gov.in",
+    "offline_office": "Inter-Ministerial Board (IMB)",
+    "offline_office_hi": "अंतर-मंत्रालयी बोर्ड (IMB)",
+    "process": "Submit Form-1 for 80-IAC IMB approval on Startup India portal",
+    "process_hi": "स्टार्टअप इंडिया पोर्टल पर 80-IAC IMB स्वीकृति के लिए फॉर्म-1 जमा करें",
+    "deadline": null
+  },
+  "stacks_with": [],
+  "conflicts_with": [],
+  "prerequisites": [],
+  "source_url": "https://www.startupindia.gov.in",
+  "last_updated": "2026-12-05"
+}

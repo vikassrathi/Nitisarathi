@@ -1,0 +1,79 @@
+{
+  "scheme_id": "FAMILY-EMP-006",
+  "name": "PM Internship Scheme",
+  "full_name": "PM Internship Scheme in Top 500 Companies (Rs 5,000/mo + Rs 6,000 Grant)",
+  "name_hi": "पीएम इंटर्नशिप योजना (₹5,000/माह + ₹6,000 अनुदान)",
+  "category": "employment",
+  "ministry": "Ministry of Corporate Affairs",
+  "ministry_hi": "कॉर्पोरेट कार्य मंत्रालय",
+  "level": "central",
+  "state": "ALL",
+  "track": "family",
+  "provider_type": "government",
+  "sectors": [],
+  "income_tier_tags": [
+    "5L"
+  ],
+  "official_pdf": null,
+  "benefit": {
+    "type": "recurring_cash",
+    "amount": 66000,
+    "frequency": "yearly",
+    "description": "12-month internship at India's top 500 companies with Rs 5,000/month stipend + Rs 6,000 one-time grant (age 21–24, income <= Rs 8L)",
+    "description_hi": "शीर्ष 500 कंपनियों में 12 माह की इंटर्नशिप — ₹5,000/माह व ₹6,000 एकमुश्त (आय ≤ ₹8 लाख)"
+  },
+  "eligibility": {
+    "hard_rules": [
+      {
+        "field": "member.age",
+        "operator": ">=",
+        "value": 21
+      },
+      {
+        "field": "member.age",
+        "operator": "<=",
+        "value": 24
+      },
+      {
+        "field": "household.total_annual_income",
+        "operator": "<=",
+        "value": 800000
+      }
+    ],
+    "soft_rules": [],
+    "exclusions": []
+  },
+  "documents_required": [
+    {
+      "doc_type": "aadhaar",
+      "mandatory": true,
+      "description": "Aadhaar Card",
+      "description_hi": "आधार कार्ड"
+    },
+    {
+      "doc_type": "education_certificate",
+      "mandatory": true,
+      "description": "Class 10 / 12 / ITI / Diploma / Degree",
+      "description_hi": "शैक्षिक प्रमाणपत्र"
+    }
+  ],
+  "application": {
+    "portal": "https://pminternship.mca.gov.in",
+    "offline_office": "PM Internship Portal",
+    "offline_office_hi": "पीएम इंटर्नशिप पोर्टल",
+    "process": "Register profile & pick up to 5 internship roles at pminternship.mca.gov.in",
+    "process_hi": "pminternship.mca.gov.in पर पंजीकरण कर 5 इंटर्नशिप चुनें",
+    "deadline": null
+  },
+  "stacks_with": [],
+  "conflicts_with": [],
+  "prerequisites": [],
+  "source_url": "https://pminternship.mca.gov.in",
+  "last_updated": "2026-12-05",
+  "conditions": [
+    "Open to youth aged 21–24 not in full-time employment/education; requires selection via pminternship.mca.gov.in for a 12-month company internship"
+  ],
+  "conditions_hi": [
+    "21–24 वर्ष के ऐसे युवाओं के लिए जो पूर्णकालिक नौकरी/पढ़ाई में न हों; pminternship.mca.gov.in पर चयन ज़रूरी"
+  ]
+}

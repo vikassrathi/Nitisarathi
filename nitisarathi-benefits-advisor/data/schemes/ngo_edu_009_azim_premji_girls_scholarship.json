@@ -1,0 +1,84 @@
+{
+  "scheme_id": "NGO-EDU-009",
+  "name": "Azim Premji Girls Scholarship",
+  "full_name": "Azim Premji Foundation Scholarship for Girl Students",
+  "name_hi": "अज़ीम प्रेमजी फाउंडेशन छात्रा छात्रवृत्ति (₹30,000/वर्ष - NGO)",
+  "category": "education",
+  "ministry": "Azim Premji Foundation (NGO)",
+  "ministry_hi": "अज़ीम प्रेमजी फाउंडेशन",
+  "level": "central",
+  "state": "ALL",
+  "track": "family",
+  "provider_type": "ngo_csr",
+  "sectors": [],
+  "income_tier_tags": [
+    "5L"
+  ],
+  "official_pdf": null,
+  "benefit": {
+    "type": "scholarship",
+    "amount": 30000,
+    "frequency": "yearly",
+    "description": "Rs 30,000/year throughout UG/Diploma degree for girls who completed Class 10 & 12 from government schools",
+    "description_hi": "सरकारी स्कूल से 10वीं-12वीं पास छात्राओं को कॉलेज/डिप्लोमा के दौरान ₹30,000/वर्ष"
+  },
+  "eligibility": {
+    "hard_rules": [
+      {
+        "field": "member.gender",
+        "operator": "==",
+        "value": "female"
+      },
+      {
+        "field": "member.occupation",
+        "operator": "==",
+        "value": "student"
+      },
+      {
+        "field": "member.education",
+        "operator": "==",
+        "value": "graduate"
+      },
+      {
+        "field": "household.total_annual_income",
+        "operator": "<=",
+        "value": 600000
+      }
+    ],
+    "soft_rules": [],
+    "exclusions": []
+  },
+  "documents_required": [
+    {
+      "doc_type": "marksheet",
+      "mandatory": true,
+      "description": "Class 10 & 12 Govt School Marksheets",
+      "description_hi": "10वीं व 12वीं की मार्कशीट"
+    },
+    {
+      "doc_type": "admission_letter",
+      "mandatory": true,
+      "description": "UG / Diploma Admission Receipt",
+      "description_hi": "कॉलेज प्रवेश रसीद"
+    }
+  ],
+  "application": {
+    "portal": "https://azimpremjifoundation.org",
+    "offline_office": "Azim Premji Foundation Portal",
+    "offline_office_hi": "अज़ीम प्रेमजी फाउंडेशन पोर्टल",
+    "process": "Apply online at azimpremjifoundation.org/what-we-do/education/azim-premji-scholarship",
+    "process_hi": "azimpremjifoundation.org पर ऑनलाइन आवेदन करें",
+    "deadline": null
+  },
+  "stacks_with": [],
+  "conflicts_with": [],
+  "prerequisites": [],
+  "source_url": "https://azimpremjifoundation.org",
+  "last_updated": "2026-12-05",
+  "conditions": [
+    "Girl student must have passed Class 10 & 12 from a Government school and enrolled in an eligible college degree/diploma"
+  ],
+  "conditions_hi": [
+    "छात्रा ने कक्षा 10 और 12 सरकारी स्कूल से पास की हो और कॉलेज डिग्री/डिप्लोमा में प्रवेश लिया हो"
+  ]
+}

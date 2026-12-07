@@ -29,6 +29,10 @@ class SchemeListItem(BaseModel):
     full_name: Optional[str] = None
     category: str
     level: str
+    track: str = "family"
+    provider_type: str = "government"
+    sectors: List[str] = Field(default_factory=list)
+    official_pdf: Optional[str] = None
     benefit: BenefitInfo
     ministry: Optional[str] = None
     ministry_hi: Optional[str] = None
@@ -41,6 +45,10 @@ class SchemeDetail(BaseModel):
     full_name: Optional[str] = None
     category: str
     level: str
+    track: str = "family"
+    provider_type: str = "government"
+    sectors: List[str] = Field(default_factory=list)
+    official_pdf: Optional[str] = None
     ministry: Optional[str] = None
     ministry_hi: Optional[str] = None
     benefit: BenefitInfo
@@ -70,9 +78,12 @@ def get_all_schemes():
 async def list_schemes(
     category: Optional[str] = Query(None, description="Filter by category"),
     level: Optional[str] = Query(None, description="Filter by level (central/state)"),
+    track: Optional[str] = Query(None, description="Filter by track (family/startup)"),
+    sector: Optional[str] = Query(None, description="Filter by startup sector"),
+    provider_type: Optional[str] = Query(None, description="Filter by provider (government/ngo_csr)"),
     search: Optional[str] = Query(None, description="Search in name"),
     page: int = Query(1, ge=1),
-    page_size: int = Query(20, ge=1, le=100)
+    page_size: int = Query(20, ge=1, le=200)
 ):
     """List all available schemes with optional filters"""
     try:
@@ -87,12 +98,28 @@ async def list_schemes(
         if level:
             filtered = [s for s in filtered if s.get("level", "").lower() == level.lower()]
 
+        if track:
+            t_low = track.lower()
+            filtered = [s for s in filtered if (s.get("track") or "family").lower() in (t_low, "both")]
+
+        if sector:
+            sec_low = sector.lower()
+            filtered = [
+                s for s in filtered
+                if sec_low in [str(x).lower() for x in (s.get("sectors") or [])]
+                or "general" in [str(x).lower() for x in (s.get("sectors") or [])]
+            ]
+
+        if provider_type:
+            filtered = [s for s in filtered if (s.get("provider_type") or "government").lower() == provider_type.lower()]
+
         if search:
             search_lower = search.lower()
             filtered = [
                 s for s in filtered
                 if search_lower in s.get("name", "").lower()
                 or search_lower in s.get("name_hi", "").lower()
+                or search_lower in s.get("full_name", "").lower()
             ]
 
         # Pagination
@@ -111,6 +138,10 @@ async def list_schemes(
                 name_hi=s.get("name_hi"),
                 category=s.get("category", ""),
                 level=s.get("level", ""),
+                track=s.get("track", "family"),
+                provider_type=s.get("provider_type", "government"),
+                sectors=s.get("sectors", []),
+                official_pdf=s.get("official_pdf"),
                 ministry=s.get("ministry"),
                 ministry_hi=s.get("ministry_hi"),
                 full_name=s.get("full_name"),
@@ -164,6 +195,10 @@ async def get_scheme(scheme_id: str):
             name_hi=scheme.get("name_hi"),
             category=scheme.get("category", ""),
             level=scheme.get("level", ""),
+            track=scheme.get("track", "family"),
+            provider_type=scheme.get("provider_type", "government"),
+            sectors=scheme.get("sectors", []),
+            official_pdf=scheme.get("official_pdf"),
             ministry=scheme.get("ministry"),
             ministry_hi=scheme.get("ministry_hi"),
             full_name=scheme.get("full_name"),

@@ -13,7 +13,12 @@ deploy/azure/azure.env
 **/__pycache__
 **/.venv
 *.pdf
+!nitisarathi-benefits-advisor/data/forms/**/*.pdf
+!nitisarathi-benefits-advisor/data/forms/official/*.pdf
 *.png
+*.mp3
+difference
+test.md
 docs
 .kiro
 README.md

@@ -1,0 +1,77 @@
+{
+  "scheme_id": "MSME-006",
+  "name": "TReDS & MSME Samadhaan",
+  "full_name": "Trade Receivables Discounting System & Delayed Payment Portal",
+  "name_hi": "TReDS व MSME समाधान (तुरंत बिल भुगतान सुरक्षा)",
+  "category": "msme",
+  "ministry": "Ministry of MSME & RBI",
+  "ministry_hi": "MSME मंत्रालय व RBI",
+  "level": "central",
+  "state": "ALL",
+  "track": "startup",
+  "provider_type": "government",
+  "sectors": [
+    "general",
+    "renewable_energy",
+    "electricity",
+    "manufacturing",
+    "ev_mobility",
+    "exports"
+  ],
+  "income_tier_tags": [
+    "12L",
+    "35L",
+    "1Cr"
+  ],
+  "official_pdf": null,
+  "benefit": {
+    "type": "registration",
+    "amount": 0,
+    "frequency": "yearly",
+    "description": "Convert B2B corporate/PSU invoices into instant cash via TReDS + legal 45-day payment enforcement via Samadhaan",
+    "description_hi": "बड़ी कंपनियों के बिल पर तुरंत नकद (TReDS) और 45 दिन में भुगतान न मिलने पर कानूनी सुरक्षा"
+  },
+  "eligibility": {
+    "hard_rules": [
+      {
+        "field": "startup.udyam_registered",
+        "operator": "==",
+        "value": true
+      },
+      {
+        "field": "startup.annual_turnover",
+        "operator": "<=",
+        "value": 5000000000
+      }
+    ],
+    "soft_rules": [],
+    "exclusions": []
+  },
+  "documents_required": [
+    {
+      "doc_type": "udyam_certificate",
+      "mandatory": true,
+      "description": "Udyam Registration Certificate",
+      "description_hi": "उद्यम प्रमाणपत्र"
+    },
+    {
+      "doc_type": "pan_card",
+      "mandatory": true,
+      "description": "Entity PAN & GST",
+      "description_hi": "पैन व GST"
+    }
+  ],
+  "application": {
+    "portal": "https://samadhaan.msme.gov.in",
+    "offline_office": "MSEFC / TReDS Platforms (RXIL, M1xchange, Invoicemart)",
+    "offline_office_hi": "MSEFC / TReDS प्लेटफॉर्म",
+    "process": "Onboard onto RXIL/M1xchange/Invoicemart with Udyam & GST; file overdue invoice claims on samadhaan.msme.gov.in",
+    "process_hi": "उद्यम व GST के साथ TReDS प्लेटफॉर्म पर जुड़ें; बकाया बिल के लिए samadhaan.msme.gov.in पर शिकायत दर्ज करें",
+    "deadline": null
+  },
+  "stacks_with": [],
+  "conflicts_with": [],
+  "prerequisites": [],
+  "source_url": "https://samadhaan.msme.gov.in",
+  "last_updated": "2026-12-05"
+}

@@ -1,0 +1,81 @@
+{
+  "scheme_id": "AGRITECH-004",
+  "name": "NHB / MIDH Horticulture & Cold Chain",
+  "full_name": "National Horticulture Board Commercial Horticulture & Cold Storage",
+  "name_hi": "राष्ट्रीय बागवानी बोर्ड / कोल्ड चेन सब्सिडी (35%–50%)",
+  "category": "agritech",
+  "ministry": "Ministry of Agriculture & Farmers Welfare (NHB)",
+  "ministry_hi": "राष्ट्रीय बागवानी बोर्ड (NHB)",
+  "level": "central",
+  "state": "ALL",
+  "track": "startup",
+  "provider_type": "government",
+  "sectors": [
+    "agritech",
+    "food_processing"
+  ],
+  "income_tier_tags": [
+    "35L",
+    "1Cr"
+  ],
+  "official_pdf": null,
+  "benefit": {
+    "type": "subsidy",
+    "amount": 2500000,
+    "amount_max": 10000000,
+    "frequency": "one_time",
+    "description": "35%–50% credit-linked back-ended capital subsidy on polyhouses, tissue culture, cold storage & packhouses",
+    "description_hi": "पॉलीहाउस, कोल्ड स्टोरेज व वाणिज्यिक बागवानी परियोजनाओं पर 35%–50% पूंजीगत सब्सिडी"
+  },
+  "eligibility": {
+    "hard_rules": [
+      {
+        "condition": "OR",
+        "rules": [
+          {
+            "field": "startup.sector",
+            "operator": "in",
+            "value": [
+              "agritech",
+              "food_processing"
+            ]
+          },
+          {
+            "field": "startup.sector",
+            "operator": "==",
+            "value": "all"
+          }
+        ]
+      }
+    ],
+    "soft_rules": [],
+    "exclusions": []
+  },
+  "documents_required": [
+    {
+      "doc_type": "project_report",
+      "mandatory": true,
+      "description": "NHB DPR & Bank Term Loan Sanction",
+      "description_hi": "NHB DPR व बैंक लोन स्वीकृति"
+    },
+    {
+      "doc_type": "land_records",
+      "mandatory": true,
+      "description": "Land Ownership / Long Lease",
+      "description_hi": "भूमि स्वामित्व / लीज़"
+    }
+  ],
+  "application": {
+    "portal": "https://nhb.gov.in",
+    "offline_office": "NHB State Offices",
+    "offline_office_hi": "NHB राज्य कार्यालय",
+    "process": "Apply online on nhb.gov.in with bank-appraised project report",
+    "process_hi": "nhb.gov.in पर बैंक-स्वीकृत DPR के साथ ऑनलाइन आवेदन करें",
+    "deadline": null
+  },
+  "stacks_with": [],
+  "conflicts_with": [],
+  "prerequisites": [],
+  "source_url": "https://nhb.gov.in",
+  "last_updated": "2026-12-05"
+}

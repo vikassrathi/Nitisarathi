@@ -1,0 +1,72 @@
+{
+  "scheme_id": "SPEC-006",
+  "name": "KSB Ex-Servicemen Welfare Grant",
+  "full_name": "Kendriya Sainik Board (KSB) Ex-Servicemen Education & Welfare Assistance",
+  "name_hi": "केंद्रीय सैनिक बोर्ड (KSB) भूतपूर्व सैनिक शिक्षा एवं कल्याण सहायता",
+  "category": "social_security",
+  "ministry": "Department of Ex-Servicemen Welfare (Ministry of Defence)",
+  "ministry_hi": "भूतपूर्व सैनिक कल्याण विभाग (रक्षा मंत्रालय)",
+  "level": "central",
+  "state": "ALL",
+  "track": "family",
+  "provider_type": "government",
+  "benefit": {
+    "type": "grant",
+    "amount": 12000,
+    "frequency": "yearly",
+    "description": "Rs 1,000/month per child (Rs 12,000/year, up to 2 children) Education Grant + Armed Forces Flag Day Fund penury/medical/daughter marriage grants for eligible Ex-Servicemen (Havildar & below / widows)",
+    "description_hi": "पात्र भूतपूर्व सैनिकों (हवलदार रैंक व नीचे) और विधवाओं के बच्चों के लिए रु 1,000/माह (रु 12,000/वर्ष) शिक्षा अनुदान और चिकित्सा/विवाह/कल्याण सहायता"
+  },
+  "eligibility": {
+    "hard_rules": [
+      {
+        "field": "member.age",
+        "operator": ">=",
+        "value": 21
+      },
+      {
+        "field": "member.occupation",
+        "operator": "in",
+        "value": ["ex_serviceman"]
+      }
+    ],
+    "soft_rules": [],
+    "exclusions": []
+  },
+  "conditions": [
+    "Must hold valid Ex-Servicemen (ESM) Identity Card registered with Zila Sainik Board (ZSB)",
+    "Education Grant (Rs 1,000/month/child) and AFFDF Penury/Marriage grants primarily target Non-Commissioned Officers (Havildar & equivalent or below) and widows",
+    "Applicant must not be receiving Children Education Allowance from another Central/State PSU employer"
+  ],
+  "conditions_hi": [
+    "जिला सैनिक बोर्ड (ZSB) में पंजीकृत वैध भूतपूर्व सैनिक (ESM) पहचान पत्र अनिवार्य",
+    "शिक्षा अनुदान (रु 1,000/माह प्रति बच्चा) और कन्या विवाह/निर्धनता अनुदान मुख्यतः हवलदार रैंक व उससे नीचे के कर्मियों और विधवाओं के लिए हैं",
+    "अन्य किसी सरकारी/पीएसयू नियोक्ता से बच्चों की शिक्षा भत्ता नहीं मिलना चाहिए"
+  ],
+  "documents_required": [
+    {
+      "doc_type": "aadhaar",
+      "mandatory": true,
+      "description": "Ex-Servicemen Identity Card, Discharge Book & Aadhaar",
+      "description_hi": "भूतपूर्व सैनिक पहचान पत्र, डिस्चार्ज बुक और आधार"
+    },
+    {
+      "doc_type": "bank_account",
+      "mandatory": true,
+      "description": "SBI/PNB Pension Account details & ZSB countersigned application",
+      "description_hi": "पेंशन बैंक खाता विवरण और जिला सैनिक बोर्ड सत्यापन"
+    }
+  ],
+  "application": {
+    "portal": "https://ksb.gov.in",
+    "offline_office": "Zila Sainik Board (ZSB) / Rajya Sainik Board",
+    "offline_office_hi": "जिला सैनिक बोर्ड (ZSB) / राज्य सैनिक बोर्ड",
+    "process": "Register on ksb.gov.in, upload Discharge Book & ESM ID, and get application recommended online by your Zila Sainik Board",
+    "process_hi": "ksb.gov.in पर पंजीकरण कर डिस्चार्ज बुक व ESM आईडी अपलोड करें और जिला सैनिक बोर्ड से अनुमोदन प्राप्त करें"
+  },
+  "stacks_with": ["HEALTH-001", "SOCIAL-001"],
+  "conflicts_with": [],
+  "prerequisites": [],
+  "source_url": "https://ksb.gov.in",
+  "last_updated": "2026-12-06"
+}

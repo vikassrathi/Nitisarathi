@@ -29,7 +29,10 @@ const PHRASES = [
   'विद्यार्थी', 'गृहिणी', 'किसान', 'मजदूर', 'विधवा', 'गर्भवती', 'दिव्यांग',
   'BPL', 'APL', 'Antyodaya', 'ration card', 'kutcha', 'pucca', 'semi pucca', 'acre', 'acres', 'lakh', 'no land',
   'अंत्योदय', 'बीपीएल', 'एपीएल', 'राशन कार्ड', 'कच्चा', 'पक्का', 'एकड़', 'लाख', 'हज़ार', 'ज़मीन नहीं',
-  'SC', 'ST', 'OBC', 'General', 'एससी', 'एसटी', 'ओबीसी', 'सामान्य', 'bank account', 'बैंक खाता'
+  'SC', 'ST', 'OBC', 'General', 'एससी', 'एसटी', 'ओबीसी', 'सामान्य', 'bank account', 'बैंक खाता',
+  'Jaipur', 'Pune', 'Indore', 'Lucknow', 'Patna', 'Bengaluru', 'Hyderabad', 'Mumbai',
+  'startup', 'DPIIT', 'Udyam', 'idea stage', 'Pvt Ltd', 'LLP', 'renewable energy', 'electricity', 'solar', 'AI',
+  'स्टार्टअप', 'बिजली', 'सोलर', 'उद्यम', 'प्राइवेट लिमिटेड', 'सिर्फ़ आइडिया', 'male', 'female'
 ]
 
 let tokenCache = null // { token, region, expires }
@@ -54,10 +57,11 @@ function loadSdk() {
 }
 
 const BrowserRecognition = typeof window !== 'undefined' && (window.SpeechRecognition || window.webkitSpeechRecognition)
+let browserRecognitionFailed = false
 
 export async function detectEngine() {
   if (await azureToken()) return 'azure'
-  if (BrowserRecognition) return 'browser'
+  if (BrowserRecognition && !browserRecognitionFailed) return 'browser'
   if (navigator.mediaDevices?.getUserMedia) return 'recorder'
   return 'none'
 }
@@ -122,33 +126,91 @@ export async function listenOnce({ engine, language, pauseMs = 1600, onPartial, 
     const recognition = new BrowserRecognition()
     recognition.lang = locale
     recognition.interimResults = true
-    recognition.continuous = false
+    recognition.continuous = true
     let finalText = ''
     let interim = ''
     let cancelled = false
+    let finished = false
+    let silenceTimer = null
+    let initialTimer = null
+
+    const clearTimers = () => {
+      if (silenceTimer) clearTimeout(silenceTimer)
+      if (initialTimer) clearTimeout(initialTimer)
+    }
+
+    const finalize = () => {
+      if (finished || cancelled) return
+      finished = true
+      clearTimers()
+      try { recognition.stop() } catch { /* ignore */ }
+      onFinal((finalText + ' ' + interim).replace(/\s+/g, ' ').trim())
+    }
+
+    // Give user up to 10s to start speaking, and `pauseMs` after last word before ending
+    initialTimer = setTimeout(() => {
+      if (!finalText && !interim) finalize()
+    }, 10000)
+
+    const bumpSilenceTimer = () => {
+      if (initialTimer) { clearTimeout(initialTimer); initialTimer = null }
+      if (silenceTimer) clearTimeout(silenceTimer)
+      silenceTimer = setTimeout(finalize, pauseMs)
+    }
+
     recognition.onresult = (event) => {
-      interim = ''
-      for (let i = event.resultIndex; i < event.results.length; i++) {
-        if (event.results[i].isFinal) finalText += event.results[i][0].transcript
-        else interim += event.results[i][0].transcript
+      let nextFinal = ''
+      let nextInterim = ''
+      for (let i = 0; i < event.results.length; i++) {
+        if (event.results[i].isFinal) nextFinal += event.results[i][0].transcript + ' '
+        else nextInterim += event.results[i][0].transcript
       }
-      onPartial?.((finalText + interim).trim())
+      finalText = nextFinal
+      interim = nextInterim
+      const combined = (finalText + interim).replace(/\s+/g, ' ').trim()
+      onPartial?.(combined)
+      if (combined) bumpSilenceTimer()
     }
     recognition.onerror = (event) => {
+      if (finished || cancelled) return
       if (event.error === 'not-allowed' || event.error === 'service-not-allowed') {
         cancelled = true
+        finished = true
+        clearTimers()
         onError?.(new Error('mic-denied'))
+        return
+      }
+      if (event.error === 'network' || event.error === 'audio-capture' || event.error === 'language-not-supported') {
+        browserRecognitionFailed = true
+        cancelled = true
+        finished = true
+        clearTimers()
+        onError?.(new Error(`browser-stt-${event.error}`))
       }
     }
-    recognition.onend = () => !cancelled && onFinal((finalText || interim).trim())
-    recognition.start()
+    recognition.onend = () => {
+      if (!cancelled && !finished) finalize()
+    }
+    try {
+      recognition.start()
+    } catch (err) {
+      clearTimers()
+      browserRecognitionFailed = true
+      throw err
+    }
     return {
-      stop: () => recognition.stop(),
+      stop: () => finalize(),
       cancel: () => {
         cancelled = true
-        recognition.abort()
+        finished = true
+        clearTimers()
+        try { recognition.abort() } catch { /* ignore */ }
       }
     }
+  }
+
+  if (engine === 'none' || !navigator.mediaDevices?.getUserMedia) {
+    throw new Error('mic-denied')
   }
 
   // Recorder fallback: the caller stops it; the server transcribes
@@ -166,26 +228,92 @@ export async function listenOnce({ engine, language, pauseMs = 1600, onPartial, 
 
 let currentAudio = null
 
+function formatSpeakText(text, language) {
+  let clean = (text || '').replace(/[*_~✅💰🛡️🏦🙏🎤]/gu, ' ').replace(/\s*\/\s*/g, language === 'hi' ? ' या ' : ' or ')
+  if (language === 'hi') {
+    const map = [
+      [/\bDPIIT\b/gi, 'डी पी आई आई टी'],
+      [/\bMSME\b/gi, 'एम एस एम ई'],
+      [/\bUdyam\b/gi, 'उद्यम'],
+      [/\bPMEGP\b/gi, 'पी एम ई जी पी'],
+      [/\bLLP\b/gi, 'एल एल पी'],
+      [/\bPrivate Limited\b|\bPvt\.?\s*Ltd\.?\b/gi, 'प्राइवेट लिमिटेड'],
+      [/\bEV\b/g, 'ई वी'],
+      [/\bAI\b/g, 'ए आई'],
+      [/\bSC\b/g, 'एस सी'],
+      [/\bST\b/g, 'एस टी'],
+      [/\bOBC\b/g, 'ओ बी सी'],
+      [/\bGeneral\b/gi, 'सामान्य'],
+      [/\bBPL\b/gi, 'बी पी एल'],
+      [/\bAPL\b/gi, 'ए पी एल'],
+      [/\bCSC\b/gi, 'सी एस सी'],
+      [/\bFounder\b/gi, 'संस्थापक'],
+    ]
+    for (const [pat, rep] of map) clean = clean.replace(pat, rep)
+  }
+  return clean.replace(/\s+/g, ' ').trim()
+}
+
+function pickBestVoice(language) {
+  const voices = window.speechSynthesis?.getVoices?.() || []
+  if (!voices.length) return null
+  const prefix = language === 'hi' ? 'hi' : 'en'
+  const matching = voices.filter((v) => v.lang && v.lang.toLowerCase().replace('_', '-').startsWith(prefix))
+  // Prefer natural/neural/enhanced voices over flat legacy robotic voices
+  const naturalOrder = [/google/i, /enhanced|premium|natural|neural|siri/i, /swara|neerja|ananya|kavya|lekha/i]
+  if (language === 'hi') {
+    for (const rx of naturalOrder) {
+      const hit = matching.find((v) => rx.test(v.name))
+      if (hit) return hit
+    }
+    return matching.find((v) => v.lang.toLowerCase().replace('_', '-') === 'hi-in') || matching[0] || null
+  }
+  const enIn = matching.filter((v) => v.lang.toLowerCase().replace('_', '-') === 'en-in')
+  for (const rx of naturalOrder) {
+    const hit = enIn.find((v) => rx.test(v.name)) || matching.find((v) => rx.test(v.name))
+    if (hit) return hit
+  }
+  return enIn[0] || matching[0] || null
+}
+
 /** Speak a reply. Resolves when finished (or immediately if interrupted). */
 export function speak({ audioBase64, text, language }) {
   stopSpeaking()
   return new Promise((resolve) => {
+    let settled = false
+    const done = () => {
+      if (settled) return
+      settled = true
+      clearTimeout(timer)
+      resolve()
+    }
+    const maxWaitMs = Math.min(35000, Math.max(6000, (text || '').length * 125))
+    const timer = setTimeout(done, maxWaitMs)
+
     if (audioBase64) {
       currentAudio = new Audio(`data:audio/ogg;base64,${audioBase64}`)
-      currentAudio.onended = resolve
-      currentAudio.onerror = resolve
-      currentAudio.onpause = resolve
-      currentAudio.play().catch(resolve)
+      currentAudio.onended = done
+      currentAudio.onerror = done
+      currentAudio.onpause = done
+      currentAudio.play().catch(done)
       return
     }
-    if (!('speechSynthesis' in window) || !text) return resolve()
-    const utterance = new SpeechSynthesisUtterance(text.replace(/[*_✅💰🛡️🏦🙏🎤]/gu, ' '))
-    utterance.lang = LOCALES[language] || 'en-IN'
-    const voice = window.speechSynthesis.getVoices().find((v) => v.lang === utterance.lang)
-    if (voice) utterance.voice = voice
-    utterance.onend = resolve
-    utterance.onerror = resolve
-    window.speechSynthesis.speak(utterance)
+    if (!('speechSynthesis' in window) || !text) return done()
+    try {
+      window.speechSynthesis.resume()
+      const speakable = formatSpeakText(text, language)
+      const utterance = new SpeechSynthesisUtterance(speakable)
+      utterance.lang = LOCALES[language] || 'en-IN'
+      utterance.rate = language === 'hi' ? 0.98 : 1.02
+      utterance.pitch = 1.05
+      const voice = pickBestVoice(language)
+      if (voice) utterance.voice = voice
+      utterance.onend = done
+      utterance.onerror = done
+      window.speechSynthesis.speak(utterance)
+    } catch {
+      done()
+    }
   })
 }
 

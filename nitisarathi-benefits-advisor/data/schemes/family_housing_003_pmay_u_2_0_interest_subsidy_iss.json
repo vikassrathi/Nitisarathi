@@ -1,0 +1,81 @@
+{
+  "scheme_id": "FAMILY-HOUSING-003",
+  "name": "PMAY-U 2.0 Interest Subsidy (ISS)",
+  "full_name": "Pradhan Mantri Awas Yojana - Urban 2.0 (Interest Subsidy Scheme)",
+  "name_hi": "पीएम आवास योजना शहरी 2.0 (ब्याज सब्सिडी ₹1.8 लाख)",
+  "category": "housing",
+  "ministry": "Ministry of Housing and Urban Affairs",
+  "ministry_hi": "आवास और शहरी कार्य मंत्रालय",
+  "level": "central",
+  "state": "ALL",
+  "track": "family",
+  "provider_type": "government",
+  "sectors": [],
+  "income_tier_tags": [
+    "5L"
+  ],
+  "official_pdf": null,
+  "benefit": {
+    "type": "subsidy",
+    "amount": 180000,
+    "frequency": "one_time",
+    "description": "4% interest subsidy up to Rs 1.80 lakh on first home loan (up to Rs 25L loan, property <= Rs 35L) for urban EWS/LIG/MIG up to Rs 9L income",
+    "description_hi": "शहरी ईडब्ल्यूएस/एलआईजी/एमआईजी परिवारों (आय ≤ ₹9 लाख) को पहले घर के लोन पर ₹1.80 लाख ब्याज सब्सिडी"
+  },
+  "eligibility": {
+    "hard_rules": [
+      {
+        "field": "location.rural_urban",
+        "operator": "==",
+        "value": "urban"
+      },
+      {
+        "field": "household.assets.owns_house",
+        "operator": "==",
+        "value": false
+      },
+      {
+        "field": "household.total_annual_income",
+        "operator": "<=",
+        "value": 900000
+      }
+    ],
+    "soft_rules": [],
+    "exclusions": []
+  },
+  "documents_required": [
+    {
+      "doc_type": "aadhaar",
+      "mandatory": true,
+      "description": "Aadhaar Card",
+      "description_hi": "आधार कार्ड"
+    },
+    {
+      "doc_type": "income_certificate",
+      "mandatory": true,
+      "description": "Income Proof / ITR (<= Rs 9L)",
+      "description_hi": "आय प्रमाण / ITR"
+    },
+    {
+      "doc_type": "bank_account",
+      "mandatory": true,
+      "description": "Home Loan Bank Account",
+      "description_hi": "बैंक खाता"
+    }
+  ],
+  "application": {
+    "portal": "https://pmaymis.gov.in",
+    "offline_office": "Urban Local Body / Housing Finance Banks",
+    "offline_office_hi": "नगर निकाय / होम लोन बैंक",
+    "process": "Apply via PMAY-U 2.0 Unified Web Portal or lending bank",
+    "process_hi": "pmaymis.gov.in या होम लोन बैंक के माध्यम से आवेदन करें",
+    "deadline": null
+  },
+  "stacks_with": [],
+  "conflicts_with": [
+    "HOUSING-001"
+  ],
+  "prerequisites": [],
+  "source_url": "https://pmaymis.gov.in",
+  "last_updated": "2026-12-05"
+}

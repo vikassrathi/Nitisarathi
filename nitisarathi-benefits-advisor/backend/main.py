@@ -4,18 +4,24 @@ NitiSarathi FastAPI backend: the voice assistant, WhatsApp bot, schemes and news
 import logging
 import os
 from contextlib import asynccontextmanager
-from typing import Optional
+from pathlib import Path
 
+from dotenv import load_dotenv
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
+
+# Load root .env automatically for local uvicorn runs (no-op if absent in keyless Docker)
+_root_env = Path(__file__).resolve().parent.parent.parent / ".env"
+if _root_env.is_file():
+    load_dotenv(_root_env, override=False)
 
 logging.basicConfig(
     level=os.getenv("LOG_LEVEL", "INFO").upper(),
     format="%(asctime)s %(levelname)s %(name)s: %(message)s",
 )
 
-from backend.routers import assistant, auth, chat, news, schemes, whatsapp
-from utils import azure_ai, speech_to_text, whatsapp_client
+from backend.routers import assistant, auth, chat, documents, forms, news, schemes, whatsapp
+from utils import apisetu_client, azure_ai, speech_to_text, whatsapp_client
 
 # Lifespan context manager for startup/shutdown
 @asynccontextmanager
@@ -59,6 +65,8 @@ app.include_router(chat.router, prefix="/api/chat", tags=["Chat"])
 app.include_router(schemes.router, prefix="/api/schemes", tags=["Schemes"])
 app.include_router(whatsapp.router, prefix="/api/whatsapp", tags=["WhatsApp"])
 app.include_router(assistant.router, prefix="/api", tags=["Voice assistant"])
+app.include_router(documents.router, prefix="/api/documents", tags=["Documents OCR"])
+app.include_router(forms.router, prefix="/api/forms", tags=["Official PDF Forms"])
 app.include_router(news.router, prefix="/api", tags=["News"])
 
 @app.get("/api/health")
@@ -75,6 +83,7 @@ async def health_check():
         # WhatsApp bot needs Meta WhatsApp Cloud API credentials
         "whatsapp_enabled": whatsapp_client.is_configured(),
         "whatsapp_number": whatsapp_client.display_number(),
+        "apisetu_enabled": apisetu_client.is_configured(),
     }
 
 # Single-container deployments (Azure) also serve the built React app from STATIC_DIR

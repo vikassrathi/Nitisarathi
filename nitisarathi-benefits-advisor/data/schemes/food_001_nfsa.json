@@ -65,5 +65,8 @@
     "note": "Antyodaya 35 kg confirmed via eshram.gov.in; 5 kg/person is the NFSA entitlement"
   },
   "state": "ALL",
-  "ministry_hi": "खाद्य और सार्वजनिक वितरण विभाग"
+  "ministry_hi": "खाद्य और सार्वजनिक वितरण विभाग",
+  "track": "family",
+  "provider_type": "government",
+  "sectors": []
 }

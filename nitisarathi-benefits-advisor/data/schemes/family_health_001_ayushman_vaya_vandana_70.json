@@ -1,0 +1,60 @@
+{
+  "scheme_id": "FAMILY-HEALTH-001",
+  "name": "Ayushman Vaya Vandana (70+)",
+  "full_name": "Ayushman Bharat Vaya Vandana Card (All Senior Citizens 70+)",
+  "name_hi": "आयुष्मान वय वंदना कार्ड (70+ बुज़ुर्गों को ₹5 लाख मुफ्त इलाज)",
+  "category": "health",
+  "ministry": "Ministry of Health and Family Welfare (NHA)",
+  "ministry_hi": "स्वास्थ्य और परिवार कल्याण मंत्रालय",
+  "level": "central",
+  "state": "ALL",
+  "track": "family",
+  "provider_type": "government",
+  "sectors": [],
+  "income_tier_tags": [
+    "5L",
+    "12L",
+    "35L",
+    "1Cr"
+  ],
+  "official_pdf": null,
+  "benefit": {
+    "type": "insurance",
+    "amount": 500000,
+    "frequency": "yearly",
+    "description": "Rs 5 lakh/year free cashless hospital cover for ALL Indian senior citizens aged 70+ regardless of income",
+    "description_hi": "70 वर्ष या अधिक आयु के सभी वरिष्ठ नागरिकों को बिना किसी आय सीमा के ₹5 लाख/वर्ष मुफ्त इलाज"
+  },
+  "eligibility": {
+    "hard_rules": [
+      {
+        "field": "member.age",
+        "operator": ">=",
+        "value": 70
+      }
+    ],
+    "soft_rules": [],
+    "exclusions": []
+  },
+  "documents_required": [
+    {
+      "doc_type": "aadhaar",
+      "mandatory": true,
+      "description": "Senior Citizen Aadhaar Card (with age 70+)",
+      "description_hi": "70+ आयु वाला आधार कार्ड"
+    }
+  ],
+  "application": {
+    "portal": "https://beneficiary.nha.gov.in",
+    "offline_office": "Ayushman Mitra / CSC / Empaneled Hospitals",
+    "offline_office_hi": "आयुष्मान मित्र / CSC / सूचीबद्ध अस्पताल",
+    "process": "Instant e-KYC on beneficiary.nha.gov.in or Ayushman App using Aadhaar OTP",
+    "process_hi": "beneficiary.nha.gov.in या आयुष्मान ऐप पर आधार OTP से तुरंत कार्ड बनवाएँ",
+    "deadline": null
+  },
+  "stacks_with": [],
+  "conflicts_with": [],
+  "prerequisites": [],
+  "source_url": "https://beneficiary.nha.gov.in",
+  "last_updated": "2026-12-05"
+}

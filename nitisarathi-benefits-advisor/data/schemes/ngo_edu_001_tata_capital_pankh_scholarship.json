@@ -1,0 +1,83 @@
+{
+  "scheme_id": "NGO-EDU-001",
+  "name": "Tata Capital Pankh Scholarship",
+  "full_name": "Tata Capital Pankh Scholarship Programme (CSR)",
+  "name_hi": "टाटा कैपिटल पंख छात्रवृत्ति (₹50,000 तक - CSR)",
+  "category": "education",
+  "ministry": "Tata Capital CSR (Buddy4Study)",
+  "ministry_hi": "टाटा कैपिटल CSR",
+  "level": "central",
+  "state": "ALL",
+  "track": "family",
+  "provider_type": "ngo_csr",
+  "sectors": [],
+  "income_tier_tags": [
+    "5L"
+  ],
+  "official_pdf": null,
+  "benefit": {
+    "type": "scholarship",
+    "amount": 12000,
+    "amount_max": 50000,
+    "frequency": "yearly",
+    "description": "Up to 80% tuition fee (Rs 10k–50k) for Class 11–12, Diploma & UG students (>=60% marks, income <= Rs 2.5L–4L)",
+    "description_hi": "कक्षा 11–12, डिप्लोमा व ग्रेजुएशन छात्रों को 80% तक फीस (₹50,000 तक, आय ≤ ₹4 लाख)"
+  },
+  "eligibility": {
+    "hard_rules": [
+      {
+        "field": "member.occupation",
+        "operator": "==",
+        "value": "student"
+      },
+      {
+        "field": "member.education",
+        "operator": "in",
+        "value": [
+          "higher_secondary",
+          "graduate"
+        ]
+      },
+      {
+        "field": "household.total_annual_income",
+        "operator": "<=",
+        "value": 400000
+      }
+    ],
+    "soft_rules": [],
+    "exclusions": []
+  },
+  "documents_required": [
+    {
+      "doc_type": "aadhaar",
+      "mandatory": true,
+      "description": "Aadhaar Card",
+      "description_hi": "आधार कार्ड"
+    },
+    {
+      "doc_type": "marksheet",
+      "mandatory": true,
+      "description": "Previous Year Marksheet (>=60%)",
+      "description_hi": "मार्कशीट (>=60%)"
+    },
+    {
+      "doc_type": "income_certificate",
+      "mandatory": true,
+      "description": "Income Proof (<= Rs 4L)",
+      "description_hi": "आय प्रमाण"
+    }
+  ],
+  "application": {
+    "portal": "https://www.buddy4study.com/page/the-tata-capital-pankh-scholarship-programme",
+    "offline_office": "Online via Buddy4Study",
+    "offline_office_hi": "Buddy4Study ऑनलाइन पोर्टल",
+    "process": "Apply online on Buddy4Study when Tata Capital Pankh window opens",
+    "process_hi": "Buddy4Study पोर्टल पर टाटा कैपिटल पंख छात्रवृत्ति के लिए ऑनलाइन आवेदन करें",
+    "deadline": null
+  },
+  "stacks_with": [],
+  "conflicts_with": [],
+  "prerequisites": [],
+  "source_url": "https://www.buddy4study.com/page/the-tata-capital-pankh-scholarship-programme",
+  "last_updated": "2026-12-05"
+}

@@ -1,0 +1,99 @@
+{
+  "scheme_id": "ENERGY-003",
+  "name": "IREDA Clean Energy Financing",
+  "full_name": "IREDA Renewable Energy & Clean-Tech Project Term Loan",
+  "name_hi": "IREDA नवीकरणीय ऊर्जा व बिजली स्टार्टअप फाइनेंसिंग",
+  "category": "renewable_energy",
+  "ministry": "Indian Renewable Energy Development Agency (IREDA) / MNRE",
+  "ministry_hi": "इरेडा (IREDA) / MNRE",
+  "level": "central",
+  "state": "ALL",
+  "track": "startup",
+  "provider_type": "government",
+  "sectors": [
+    "renewable_energy",
+    "electricity",
+    "ev_mobility"
+  ],
+  "income_tier_tags": [
+    "12L",
+    "35L",
+    "1Cr"
+  ],
+  "official_pdf": null,
+  "benefit": {
+    "type": "loan",
+    "amount": 5000000,
+    "amount_max": 500000000,
+    "frequency": "one_time",
+    "description": "Concessional project debt (up to 70%–75% project cost) for solar, wind, hydro, biomass, smart-grid, and EV charging infrastructure",
+    "description_hi": "सोलर, पवन, बायोमास, स्मार्ट-ग्रिड व EV चार्जिंग परियोजनाओं के लिए 75% तक रियायती ऋण"
+  },
+  "eligibility": {
+    "hard_rules": [
+      {
+        "condition": "OR",
+        "rules": [
+          {
+            "field": "startup.sector",
+            "operator": "in",
+            "value": [
+              "renewable_energy",
+              "electricity",
+              "ev_mobility"
+            ]
+          },
+          {
+            "field": "startup.sector",
+            "operator": "==",
+            "value": "all"
+          }
+        ]
+      },
+      {
+        "field": "startup.entity_type",
+        "operator": "in",
+        "value": [
+          "pvt_ltd",
+          "llp",
+          "partnership"
+        ]
+      }
+    ],
+    "soft_rules": [],
+    "exclusions": []
+  },
+  "documents_required": [
+    {
+      "doc_type": "incorporation_certificate",
+      "mandatory": true,
+      "description": "Company Incorporation & MOA/AOA",
+      "description_hi": "कंपनी निगमन दस्तावेज़"
+    },
+    {
+      "doc_type": "project_report",
+      "mandatory": true,
+      "description": "Techno-Economic Feasibility / DPR",
+      "description_hi": "तकनीकी-आर्थिक व्यवहार्यता रिपोर्ट (DPR)"
+    },
+    {
+      "doc_type": "itr",
+      "mandatory": true,
+      "description": "3-Year ITR / Net Worth Statement",
+      "description_hi": "ITR व नेट वर्थ विवरण"
+    }
+  ],
+  "application": {
+    "portal": "https://www.ireda.in",
+    "offline_office": "IREDA Business Development Offices (New Delhi / Regional)",
+    "offline_office_hi": "IREDA क्षेत्रीय कार्यालय",
+    "process": "Submit online loan application at ireda.in under Project Financing / MSME Renewable scheme",
+    "process_hi": "ireda.in पर प्रोजेक्ट फाइनेंसिंग के तहत ऑनलाइन ऋण आवेदन जमा करें",
+    "deadline": null
+  },
+  "stacks_with": [],
+  "conflicts_with": [],
+  "prerequisites": [],
+  "source_url": "https://www.ireda.in",
+  "last_updated": "2026-12-05"
+}

@@ -8,10 +8,9 @@ Uses LLM for personalized guidance generation.
 """
 
 import logging
-from collections import defaultdict
-from typing import Any, Dict, List, Optional, Set, Tuple
+from typing import Any, Dict, List, Set, Tuple
 
-from agents.contracts import AgentResponse, AgentStatus
+from agents.contracts import AgentResponse
 
 logger = logging.getLogger(__name__)
 

@@ -1,0 +1,87 @@
+{
+  "scheme_id": "AGRITECH-001",
+  "name": "Agri Infrastructure Fund (AIF)",
+  "full_name": "Agriculture Infrastructure Fund",
+  "name_hi": "कृषि अवसंरचना कोष (AIF - 3% ब्याज छूट, ₹2 करोड़)",
+  "category": "agritech",
+  "ministry": "Ministry of Agriculture & Farmers Welfare",
+  "ministry_hi": "कृषि एवं किसान कल्याण मंत्रालय",
+  "level": "central",
+  "state": "ALL",
+  "track": "startup",
+  "provider_type": "government",
+  "sectors": [
+    "agritech",
+    "food_processing"
+  ],
+  "income_tier_tags": [
+    "12L",
+    "35L",
+    "1Cr"
+  ],
+  "official_pdf": null,
+  "benefit": {
+    "type": "loan",
+    "amount": 20000000,
+    "frequency": "one_time",
+    "description": "3% interest subvention for up to 7 years + CGTMSE credit guarantee on loans up to Rs 2 crore for cold storage, warehouses, packhouses, solar dryers",
+    "description_hi": "कोल्ड स्टोरेज, गोदाम, सोलर ड्रायर व पैकहाउस के लिए ₹2 करोड़ तक के लोन पर 3% ब्याज सब्सिडी व गारंटी"
+  },
+  "eligibility": {
+    "hard_rules": [
+      {
+        "condition": "OR",
+        "rules": [
+          {
+            "field": "startup.sector",
+            "operator": "in",
+            "value": [
+              "agritech",
+              "food_processing"
+            ]
+          },
+          {
+            "field": "startup.sector",
+            "operator": "==",
+            "value": "all"
+          }
+        ]
+      }
+    ],
+    "soft_rules": [],
+    "exclusions": []
+  },
+  "documents_required": [
+    {
+      "doc_type": "project_report",
+      "mandatory": true,
+      "description": "Post-Harvest Infra DPR",
+      "description_hi": "प्रोजेक्ट रिपोर्ट (DPR)"
+    },
+    {
+      "doc_type": "land_records",
+      "mandatory": true,
+      "description": "Project Land Lease / Ownership",
+      "description_hi": "भूमि/लीज़ दस्तावेज़"
+    },
+    {
+      "doc_type": "pan_card",
+      "mandatory": true,
+      "description": "PAN & Bank Account",
+      "description_hi": "पैन व बैंक विवरण"
+    }
+  ],
+  "application": {
+    "portal": "https://agriinfra.dac.gov.in",
+    "offline_office": "All Scheduled Commercial Banks / NABARD",
+    "offline_office_hi": "बैंक / नाबार्ड",
+    "process": "Apply on agriinfra.dac.gov.in and select bank branch for sanction",
+    "process_hi": "agriinfra.dac.gov.in पर ऑनलाइन आवेदन कर बैंक शाखा चुनें",
+    "deadline": null
+  },
+  "stacks_with": [],
+  "conflicts_with": [],
+  "prerequisites": [],
+  "source_url": "https://www.myscheme.gov.in/schemes/aif",
+  "last_updated": "2026-12-05"
+}

@@ -1,0 +1,66 @@
+{
+  "scheme_id": "SPEC-007",
+  "name": "Frontline Health Worker PM-JAY Cover",
+  "full_name": "Ayushman Bharat PM-JAY & Social Security Convergence for ASHA & Anganwadi Workers",
+  "name_hi": "आशा एवं आंगनवाड़ी स्वास्थ्य कर्मियों के लिए आयुष्मान पीएम-जेएवाई स्वास्थ्य सुरक्षा",
+  "category": "health",
+  "ministry": "Ministry of Health and Family Welfare & Ministry of Women and Child Development",
+  "ministry_hi": "स्वास्थ्य एवं परिवार कल्याण मंत्रालय एवं महिला और बाल विकास मंत्रालय",
+  "level": "central",
+  "state": "ALL",
+  "track": "family",
+  "provider_type": "government",
+  "benefit": {
+    "type": "insurance",
+    "amount": 500000,
+    "frequency": "yearly",
+    "description": "Rs 5 lakh/year cashless hospitalisation cover under Ayushman Bharat PM-JAY extended to verified ASHA, Anganwadi Workers & Helpers regardless of SECC income status",
+    "description_hi": "सत्यापित आशा कार्यकर्ताओं, आंगनवाड़ी कार्यकर्ताओं व सहायिकाओं के परिवारों के लिए प्रति वर्ष रु 5 लाख का कैशलेस आयुष्मान स्वास्थ्य बीमा"
+  },
+  "eligibility": {
+    "hard_rules": [
+      {
+        "field": "member.age",
+        "operator": ">=",
+        "value": 18
+      },
+      {
+        "field": "member.occupation",
+        "operator": "in",
+        "value": ["health_worker"]
+      }
+    ],
+    "soft_rules": [],
+    "exclusions": []
+  },
+  "conditions": [
+    "Rs 5 lakh is annual secondary/tertiary hospitalisation insurance coverage (not cash in hand)",
+    "Beneficiary must be an active ASHA, Anganwadi Worker (AWW), or Anganwadi Helper (AWH) verified on State NHM / ICDS / Saksham Anganwadi portal",
+    "Convergence with PMJJBY & PMSBY life/accident insurance provides additional accidental/life protection"
+  ],
+  "conditions_hi": [
+    "रु 5 लाख प्रति वर्ष अस्पताल में भर्ती होने पर कैशलेस इलाज का बीमा है (नकद राशि नहीं)",
+    "लाभार्थी को राज्य NHM / ICDS / सक्षम आंगनवाड़ी पोर्टल पर सक्रिय आशा या आंगनवाड़ी कर्मी के रूप में सत्यापित होना अनिवार्य है",
+    "पीएमजेजेबीवाई और पीएमएसबीवाई से अतिरिक्त जीवन व दुर्घटना बीमा सुरक्षा भी उपलब्ध है"
+  ],
+  "documents_required": [
+    {
+      "doc_type": "aadhaar",
+      "mandatory": true,
+      "description": "Aadhaar Card & NHM / ICDS ASHA or Anganwadi Worker ID",
+      "description_hi": "आधार कार्ड और NHM / ICDS आशा या आंगनवाड़ी पहचान पत्र"
+    }
+  ],
+  "application": {
+    "portal": "https://beneficiary.nha.gov.in",
+    "offline_office": "Primary Health Centre (PHC) / ICDS CDPO Office",
+    "offline_office_hi": "प्राथमिक स्वास्थ्य केंद्र (PHC) / बाल विकास परियोजना कार्यालय",
+    "process": "Complete Ayushman eKYC on beneficiary.nha.gov.in or Ayushman App once your worker ID is synced by State NHM/WCD",
+    "process_hi": "राज्य NHM/WCD द्वारा डेटा सिंक होने के बाद beneficiary.nha.gov.in या आयुष्मान ऐप पर ईकेवाईसी पूरा करें"
+  },
+  "stacks_with": ["SOCIAL-001", "SOCIAL-002"],
+  "conflicts_with": ["HEALTH-001"],
+  "prerequisites": [],
+  "source_url": "https://pmjay.gov.in",
+  "last_updated": "2026-12-06"
+}

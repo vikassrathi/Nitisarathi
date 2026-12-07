@@ -10,7 +10,7 @@ Part of the NitiSarathi multi-agent pipeline.
 """
 
 import logging
-from typing import Any, Dict, List, Optional, Set
+from typing import Any, Dict, List, Set
 
 from agents.contracts import AgentResponse, AgentStatus
 from utils.scheme_store import SchemeStore
@@ -132,11 +132,33 @@ def get_relevant_categories(profile: Dict[str, Any]) -> Set[str]:
         age = member.get("age", 0) or 0
         gender = (member.get("gender") or "").lower()
 
-        # Agriculture
-        if occupation in ["farmer", "agricultural_laborer", "agriculture", "kisan"]:
+        # Agriculture & Fisheries
+        if occupation in [
+            "farmer",
+            "agricultural_laborer",
+            "agriculture",
+            "kisan",
+            "fisherman",
+            "sharecropper",
+            "tenant_farmer",
+        ]:
             categories.add("agriculture")
         if land_acres > 0:
             categories.add("agriculture")
+
+        # Specialized occupational social security / welfare
+        if occupation in [
+            "safai_karamchari",
+            "journalist",
+            "ex_serviceman",
+            "tea_garden_worker",
+            "fisherman",
+        ]:
+            categories.add("social_security")
+        if occupation in ["artist", "sportsperson"]:
+            categories.add("pension")
+        if occupation == "health_worker":
+            categories.add("health")
 
         # Education (students or school-age children)
         if member.get("is_student") or occupation == "student":
@@ -224,6 +246,36 @@ def filter_schemes_by_state(schemes: List[Dict], state: str) -> List[Dict]:
         elif normalize_state(scheme.get("state", "")) == normalized_state:
             filtered.append(scheme)
 
+    return filtered
+
+
+def filter_schemes_by_track(schemes: List[Dict], profile: Dict[str, Any]) -> List[Dict]:
+    """
+    Strictly isolate Startup/Sector schemes from Family/Citizen schemes.
+
+    - track == "startup": only schemes with track in ("startup", "both"),
+      and filtered to matching sector or cross-sector ("general") schemes.
+    - track == "family": only schemes with track in ("family", "both").
+    """
+    track = profile.get("track") or ("startup" if profile.get("startup") else "family")
+    startup = profile.get("startup") or {}
+    sector = (startup.get("sector") or "").lower().strip()
+
+    filtered = []
+    for scheme in schemes:
+        scheme_track = (scheme.get("track") or "family").lower()
+        if track == "startup":
+            if scheme_track not in ("startup", "both"):
+                continue
+            scheme_sectors = [str(s).lower() for s in (scheme.get("sectors") or [])]
+            if sector and sector not in ("all", "general") and scheme_sectors:
+                if sector not in scheme_sectors and "general" not in scheme_sectors:
+                    continue
+            filtered.append(scheme)
+        else:
+            if scheme_track not in ("family", "both"):
+                continue
+            filtered.append(scheme)
     return filtered
 
 
@@ -376,13 +428,20 @@ class SchemeRetrievalAgent:
             logger.info(f"Loaded {total_schemes} schemes from source")
 
             # Apply filters
+            # Step 0: Strict track isolation (startup vs family)
+            schemes = filter_schemes_by_track(all_schemes, profile)
+            after_track = len(schemes)
+            logger.info(f"After track filter: {after_track} schemes")
+
             # Step 1: Filter by state
-            schemes = filter_schemes_by_state(all_schemes, state)
+            schemes = filter_schemes_by_state(schemes, state)
             after_state = len(schemes)
             logger.info(f"After state filter: {after_state} schemes")
 
             # Step 2: Basic eligibility pre-filter
-            schemes = basic_eligibility_prefilter(schemes, profile)
+            track = profile.get("track") or ("startup" if profile.get("startup") else "family")
+            if track != "startup":
+                schemes = basic_eligibility_prefilter(schemes, profile)
             after_prefilter = len(schemes)
             logger.info(f"After pre-filter: {after_prefilter} schemes")
 

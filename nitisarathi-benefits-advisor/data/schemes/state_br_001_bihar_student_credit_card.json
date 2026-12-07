@@ -1,0 +1,86 @@
+{
+  "scheme_id": "STATE-BR-001",
+  "name": "Bihar Student Credit Card",
+  "full_name": "Bihar Student Credit Card Scheme (MNSSBY)",
+  "name_hi": "बिहार स्टूडेंट क्रेडिट कार्ड योजना (₹4 लाख शिक्षा ऋण)",
+  "category": "education",
+  "ministry": "Education Department, Bihar",
+  "ministry_hi": "शिक्षा विभाग, बिहार",
+  "level": "state",
+  "state": "Bihar",
+  "track": "family",
+  "provider_type": "government",
+  "sectors": [],
+  "income_tier_tags": [],
+  "official_pdf": null,
+  "benefit": {
+    "type": "loan",
+    "amount": 400000,
+    "frequency": "one_time",
+    "description": "Up to Rs 4 lakh collateral-free education loan at 4% interest (1% for girls/PwD/transgender) for Bihar Class 12+ students",
+    "description_hi": "बिहार के 12वीं पास छात्रों को ₹4 लाख तक शिक्षा ऋण (4% ब्याज; छात्रा/दिव्यांग को 1%)"
+  },
+  "eligibility": {
+    "hard_rules": [
+      {
+        "field": "location.state",
+        "operator": "==",
+        "value": "Bihar"
+      },
+      {
+        "field": "member.occupation",
+        "operator": "==",
+        "value": "student"
+      },
+      {
+        "field": "member.education",
+        "operator": "in",
+        "value": [
+          "higher_secondary",
+          "graduate",
+          "postgraduate"
+        ]
+      },
+      {
+        "field": "member.age",
+        "operator": "<=",
+        "value": 25
+      }
+    ],
+    "soft_rules": [],
+    "exclusions": []
+  },
+  "documents_required": [
+    {
+      "doc_type": "aadhaar",
+      "mandatory": true,
+      "description": "Aadhaar & Bihar Domicile",
+      "description_hi": "आधार व निवास प्रमाण"
+    },
+    {
+      "doc_type": "marksheet",
+      "mandatory": true,
+      "description": "Class 12 Marksheet",
+      "description_hi": "12वीं मार्कशीट"
+    },
+    {
+      "doc_type": "admission_letter",
+      "mandatory": true,
+      "description": "College Admission Proof",
+      "description_hi": "कॉलेज प्रवेश पत्र"
+    }
+  ],
+  "application": {
+    "portal": "https://www.7nishchay-yuvaupmission.bihar.gov.in",
+    "offline_office": "District Registration & Counselling Centre (DRCC)",
+    "offline_office_hi": "जिला निबंधन एवं परामर्श केंद्र (DRCC)",
+    "process": "Register online at 7nishchay-yuvaupmission.bihar.gov.in and verify documents at DRCC",
+    "process_hi": "7nishchay-yuvaupmission.bihar.gov.in पर आवेदन कर DRCC केंद्र पर सत्यापन कराएँ",
+    "deadline": null
+  },
+  "stacks_with": [],
+  "conflicts_with": [],
+  "prerequisites": [],
+  "source_url": "https://www.7nishchay-yuvaupmission.bihar.gov.in",
+  "last_updated": "2026-12-05"
+}

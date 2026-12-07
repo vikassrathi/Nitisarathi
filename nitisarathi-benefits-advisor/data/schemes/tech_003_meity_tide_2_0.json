@@ -1,0 +1,102 @@
+{
+  "scheme_id": "TECH-003",
+  "name": "MeitY TIDE 2.0",
+  "full_name": "Technology Incubation and Development of Entrepreneurs (TIDE 2.0)",
+  "name_hi": "MeitY TIDE 2.0 (₹7 से ₹30 लाख टेक ग्रांट)",
+  "category": "ai_deeptech",
+  "ministry": "Ministry of Electronics & IT (MeitY)",
+  "ministry_hi": "इलेक्ट्रॉनिकी और सूचना प्रौद्योगिकी मंत्रालय",
+  "level": "central",
+  "state": "ALL",
+  "track": "startup",
+  "provider_type": "government",
+  "sectors": [
+    "ai_deeptech",
+    "ev_mobility",
+    "biotech_health"
+  ],
+  "income_tier_tags": [
+    "5L",
+    "12L",
+    "35L"
+  ],
+  "official_pdf": null,
+  "benefit": {
+    "type": "grant",
+    "amount": 700000,
+    "amount_max": 3000000,
+    "frequency": "one_time",
+    "description": "Up to Rs 4L–7L EiR grant + up to Rs 30 lakh prototype/MVP grant for AI, IoT, robotics, fintech & clean-tech startups",
+    "description_hi": "AI, IoT, रोबोटिक्स, फिनटेक व क्लीन-टेक स्टार्टअप्स को ₹7 लाख से ₹30 लाख तक अनुदान"
+  },
+  "eligibility": {
+    "hard_rules": [
+      {
+        "condition": "OR",
+        "rules": [
+          {
+            "field": "startup.sector",
+            "operator": "in",
+            "value": [
+              "ai_deeptech",
+              "ev_mobility",
+              "biotech_health"
+            ]
+          },
+          {
+            "field": "startup.sector",
+            "operator": "==",
+            "value": "all"
+          }
+        ]
+      },
+      {
+        "field": "startup.years_in_operation",
+        "operator": "<=",
+        "value": 5
+      },
+      {
+        "field": "startup.annual_turnover",
+        "operator": "<=",
+        "value": 100000000
+      }
+    ],
+    "soft_rules": [],
+    "exclusions": []
+  },
+  "documents_required": [
+    {
+      "doc_type": "pitch_deck",
+      "mandatory": true,
+      "description": "Tech Architecture & MVP Plan",
+      "description_hi": "तकनीकी योजना"
+    },
+    {
+      "doc_type": "incorporation_certificate",
+      "mandatory": true,
+      "description": "Entity Proof (for >Rs 7L grant)",
+      "description_hi": "कंपनी प्रमाणपत्र"
+    }
+  ],
+  "application": {
+    "portal": "https://msh.meity.gov.in",
+    "offline_office": "51 MeitY TIDE 2.0 Incubators",
+    "offline_office_hi": "MeitY TIDE 2.0 इनक्यूबेटर",
+    "process": "Apply via MeitY Startup Hub (msh.meity.gov.in) under TIDE 2.0 cohorts",
+    "process_hi": "msh.meity.gov.in (MeitY स्टार्टअप हब) पर आवेदन करें",
+    "deadline": null
+  },
+  "stacks_with": [],
+  "conflicts_with": [],
+  "prerequisites": [],
+  "source_url": "https://msh.meity.gov.in",
+  "last_updated": "2026-12-05",
+  "conditions": [
+    "Requires competitive selection & incubation at one of 51 approved MeitY TIDE 2.0 Centres",
+    "Cannot be stacked with DST NIDHI-PRAYAS or NIDHI-EIR for the same prototype stage"
+  ],
+  "conditions_hi": [
+    "51 स्वीकृत MeitY TIDE 2.0 केंद्रों में से किसी एक में चयन व इनक्यूबेशन ज़रूरी",
+    "एक ही स्तर पर DST NIDHI-PRAYAS या NIDHI-EIR के साथ एक साथ नहीं लिया जा सकता"
+  ]
+}

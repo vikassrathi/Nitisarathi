@@ -12,7 +12,8 @@
     "amount_hilly": 130000,
     "frequency": "one_time",
     "description": "Rs 1.2 lakh (plain areas) / Rs 1.3 lakh (hilly/difficult areas) for house construction",
-    "description_hi": "घर बनाने के लिए 1.2 लाख रुपये (साधारण इलाके) / 1.3 लाख रुपये (पहाड़ी/कठिन इलाके)"
+    "description_hi": "घर बनाने के लिए 1.2 लाख रुपये (साधारण इलाके) / 1.3 लाख रुपये (पहाड़ी/कठिन इलाके)",
+    "amount": 120000
   },
   "eligibility": {
     "hard_rules": [
@@ -98,5 +99,9 @@
   "prerequisites": [],
   "source_url": "https://www.myscheme.gov.in/schemes/pmay-g",
   "last_updated": "2026-02-26",
-  "ministry_hi": "ग्रामीण विकास मंत्रालय"
+  "ministry_hi": "ग्रामीण विकास मंत्रालय",
+  "track": "family",
+  "provider_type": "government",
+  "sectors": [],
+  "state": "ALL"
 }

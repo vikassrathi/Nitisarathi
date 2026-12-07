@@ -1,0 +1,130 @@
+{
+  "scheme_id": "MSME-003",
+  "name": "PMEGP",
+  "full_name": "Prime Minister's Employment Generation Programme",
+  "name_hi": "प्रधानमंत्री रोज़गार सृजन कार्यक्रम (PMEGP - 35% तक सब्सिडी)",
+  "category": "msme",
+  "ministry": "Ministry of MSME (KVIC)",
+  "ministry_hi": "MSME मंत्रालय (KVIC)",
+  "level": "central",
+  "state": "ALL",
+  "track": "startup",
+  "provider_type": "government",
+  "sectors": [
+    "general",
+    "renewable_energy",
+    "electricity",
+    "manufacturing",
+    "agritech",
+    "food_processing",
+    "textiles"
+  ],
+  "income_tier_tags": [
+    "5L",
+    "12L",
+    "35L"
+  ],
+  "official_pdf": null,
+  "benefit": {
+    "type": "subsidy",
+    "amount": 700000,
+    "amount_max": 1750000,
+    "frequency": "one_time",
+    "description": "15%–35% margin money subsidy on new manufacturing units up to Rs 50 lakh & service units up to Rs 20 lakh (no income ceiling)",
+    "description_hi": "नए विनिर्माण (₹50 लाख) व सेवा उद्योग (₹20 लाख) पर 15%–35% सरकारी सब्सिडी (आय सीमा नहीं)"
+  },
+  "eligibility": {
+    "hard_rules": [
+      {
+        "condition": "OR",
+        "rules": [
+          {
+            "field": "startup.sector",
+            "operator": "in",
+            "value": [
+              "general",
+              "renewable_energy",
+              "electricity",
+              "manufacturing",
+              "agritech",
+              "food_processing",
+              "textiles"
+            ]
+          },
+          {
+            "field": "startup.sector",
+            "operator": "==",
+            "value": "all"
+          }
+        ]
+      },
+      {
+        "field": "member.age",
+        "operator": ">=",
+        "value": 18
+      },
+      {
+        "field": "startup.years_in_operation",
+        "operator": "<=",
+        "value": 1
+      },
+      {
+        "field": "startup.entity_type",
+        "operator": "in",
+        "value": [
+          "idea",
+          "proprietorship",
+          "partnership"
+        ]
+      },
+      {
+        "field": "startup.annual_turnover",
+        "operator": "<=",
+        "value": 10000000
+      }
+    ],
+    "soft_rules": [],
+    "exclusions": []
+  },
+  "documents_required": [
+    {
+      "doc_type": "aadhaar",
+      "mandatory": true,
+      "description": "Aadhaar Card",
+      "description_hi": "आधार कार्ड"
+    },
+    {
+      "doc_type": "project_report",
+      "mandatory": true,
+      "description": "Detailed Project Report (DPR)",
+      "description_hi": "विस्तृत परियोजना रिपोर्ट (DPR)"
+    },
+    {
+      "doc_type": "education_certificate",
+      "mandatory": true,
+      "description": "Class 8+ Pass Certificate (for >Rs 10L mfg)",
+      "description_hi": "8वीं पास प्रमाणपत्र"
+    }
+  ],
+  "application": {
+    "portal": "https://www.kviconline.gov.in/pmegpeportal",
+    "offline_office": "KVIC / KVIB / District Industries Centre (DIC)",
+    "offline_office_hi": "KVIC / जिला उद्योग केंद्र (DIC)",
+    "process": "Apply online on kviconline.gov.in or jansamarth.in; subsidy is 25%–35% for rural/women/SC/ST/OBC",
+    "process_hi": "kviconline.gov.in या jansamarth.in पर ऑनलाइन आवेदन करें; महिला/ग्रामीण/SC/ST/OBC को 25–35% सब्सिडी",
+    "deadline": null
+  },
+  "stacks_with": [],
+  "conflicts_with": [],
+  "prerequisites": [],
+  "source_url": "https://www.myscheme.gov.in/schemes/pmegp",
+  "last_updated": "2026-12-05",
+  "conditions": [
+    "Requires KVIC/KVIB project (DPR) approval, sanctioned bank loan, 5%–10% promoter contribution & mandatory EDP training",
+    "Applies only to new physical manufacturing/service units (pure IT/software apps & existing businesses excluded)"
+  ],
+  "conditions_hi": [
+    "KVIC/KVIB से DPR मंज़ूरी, बैंक लोन स्वीकृति, 5%–10% स्वयं की पूंजी और अनिवार्य EDP प्रशिक्षण ज़रूरी",
+    "केवल नई विनिर्माण या भौतिक सेवा इकाई के लिए (शुद्ध सॉफ्टवेयर/ट्रेडिंग व्यवसाय शामिल नहीं)"
+  ]
+}

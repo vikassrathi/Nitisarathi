@@ -1,0 +1,93 @@
+{
+  "scheme_id": "BIO-002",
+  "name": "BIRAC SPARSH & SBIRI",
+  "full_name": "Social Innovation (SPARSH) & Small Business Innovation Research (SBIRI)",
+  "name_hi": "BIRAC SPARSH व SBIRI (मेडटेक / सोशल इनोवेशन)",
+  "category": "biotech_health",
+  "ministry": "Department of Biotechnology (BIRAC)",
+  "ministry_hi": "जैव प्रौद्योगिकी विभाग (BIRAC)",
+  "level": "central",
+  "state": "ALL",
+  "track": "startup",
+  "provider_type": "government",
+  "sectors": [
+    "biotech_health"
+  ],
+  "income_tier_tags": [
+    "12L",
+    "35L",
+    "1Cr"
+  ],
+  "official_pdf": null,
+  "benefit": {
+    "type": "grant",
+    "amount": 5000000,
+    "amount_max": 20000000,
+    "frequency": "one_time",
+    "description": "Early-stage grants & soft loans for affordable healthcare, clean water, sanitation & biotech product scale-up",
+    "description_hi": "किफायती स्वास्थ्य, स्वच्छ जल और बायोटेक उत्पाद विस्तार के लिए अनुदान व सॉफ्ट लोन"
+  },
+  "eligibility": {
+    "hard_rules": [
+      {
+        "condition": "OR",
+        "rules": [
+          {
+            "field": "startup.sector",
+            "operator": "in",
+            "value": [
+              "biotech_health"
+            ]
+          },
+          {
+            "field": "startup.sector",
+            "operator": "==",
+            "value": "all"
+          }
+        ]
+      },
+      {
+        "field": "startup.entity_type",
+        "operator": "in",
+        "value": [
+          "pvt_ltd",
+          "llp"
+        ]
+      },
+      {
+        "field": "startup.annual_turnover",
+        "operator": "<=",
+        "value": 5000000000
+      }
+    ],
+    "soft_rules": [],
+    "exclusions": []
+  },
+  "documents_required": [
+    {
+      "doc_type": "incorporation_certificate",
+      "mandatory": true,
+      "description": "Company Certificate (51%+ Indian ownership)",
+      "description_hi": "कंपनी प्रमाणपत्र"
+    },
+    {
+      "doc_type": "project_report",
+      "mandatory": true,
+      "description": "R&D & Clinical Validation Plan",
+      "description_hi": "R&D व क्लिनिकल योजना"
+    }
+  ],
+  "application": {
+    "portal": "https://birac.nic.in",
+    "offline_office": "BIRAC New Delhi / BioNEST Incubators",
+    "offline_office_hi": "BIRAC / बायोनेस्ट इनक्यूबेटर",
+    "process": "Apply online via birac.nic.in under SBIRI / BIPP / SPARSH calls",
+    "process_hi": "birac.nic.in पर SBIRI / SPARSH कॉल के अंतर्गत आवेदन करें",
+    "deadline": null
+  },
+  "stacks_with": [],
+  "conflicts_with": [],
+  "prerequisites": [],
+  "source_url": "https://birac.nic.in",
+  "last_updated": "2026-12-05"
+}

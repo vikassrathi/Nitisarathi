@@ -1,0 +1,66 @@
+{
+  "scheme_id": "FAMILY-FIN-004",
+  "name": "Mahila Samman Savings Certificate",
+  "full_name": "Mahila Samman Savings Certificate (7.5% Fixed Women Savings)",
+  "name_hi": "महिला सम्मान बचत प्रमाणपत्र (7.5% ब्याज)",
+  "category": "women",
+  "ministry": "Ministry of Finance",
+  "ministry_hi": "वित्त मंत्रालय",
+  "level": "central",
+  "state": "ALL",
+  "track": "family",
+  "provider_type": "government",
+  "sectors": [],
+  "income_tier_tags": [
+    "5L",
+    "12L",
+    "35L",
+    "1Cr"
+  ],
+  "official_pdf": "nss_form1.pdf",
+  "benefit": {
+    "type": "savings",
+    "amount": 200000,
+    "frequency": "one_time",
+    "description": "7.5% p.a. guaranteed interest on up to Rs 2 lakh deposit for women & girls (2-year tenure, no income cap)",
+    "description_hi": "महिलाओं व बालिकाओं के लिए ₹2 लाख तक जमा पर 7.5% गारंटीड ब्याज (कोई आय सीमा नहीं)"
+  },
+  "eligibility": {
+    "hard_rules": [
+      {
+        "field": "member.gender",
+        "operator": "==",
+        "value": "female"
+      }
+    ],
+    "soft_rules": [],
+    "exclusions": []
+  },
+  "documents_required": [
+    {
+      "doc_type": "aadhaar",
+      "mandatory": true,
+      "description": "Aadhaar Card",
+      "description_hi": "आधार कार्ड"
+    },
+    {
+      "doc_type": "pan_card",
+      "mandatory": true,
+      "description": "PAN Card",
+      "description_hi": "पैन कार्ड"
+    }
+  ],
+  "application": {
+    "portal": "https://www.indiapost.gov.in",
+    "offline_office": "Post Office / Authorized Public Sector Banks",
+    "offline_office_hi": "डाकघर / सरकारी बैंक",
+    "process": "Submit Form-1 with KYC at Post Office or PSU bank",
+    "process_hi": "डाकघर या सरकारी बैंक में फॉर्म-1 जमा करें",
+    "deadline": null
+  },
+  "stacks_with": [],
+  "conflicts_with": [],
+  "prerequisites": [],
+  "source_url": "https://www.indiapost.gov.in",
+  "last_updated": "2026-12-05"
+}

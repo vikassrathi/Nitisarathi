@@ -54,7 +54,8 @@ def _get_model():
                 from faster_whisper import WhisperModel
 
                 size = os.getenv("LOCAL_STT_MODEL", "small")
-                cache = os.getenv("LOCAL_STT_CACHE_DIR", "/models")
+                default_cache = "/models" if os.access("/", os.W_OK) or os.path.isdir("/models") else os.path.join(tempfile.gettempdir(), "nitisarathi-models")
+                cache = os.getenv("LOCAL_STT_CACHE_DIR", default_cache)
                 logger.info("Loading local speech model '%s' (first load downloads it)", size)
                 # More threads than real cores slows CTranslate2 down (esp. in Docker)
                 threads = int(os.getenv("LOCAL_STT_THREADS", "0") or 0) or min(4, os.cpu_count() or 4)

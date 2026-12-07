@@ -1,0 +1,102 @@
+{
+  "scheme_id": "EV-001",
+  "name": "PM E-DRIVE Startup & Charging",
+  "full_name": "PM Electric Drive Revolution in Innovative Vehicle Enhancement",
+  "name_hi": "पीएम ई-ड्राइव योजना (EV और चार्जिंग स्टेशन सब्सिडी)",
+  "category": "ev_mobility",
+  "ministry": "Ministry of Heavy Industries",
+  "ministry_hi": "भारी उद्योग मंत्रालय",
+  "level": "central",
+  "state": "ALL",
+  "track": "startup",
+  "provider_type": "government",
+  "sectors": [
+    "ev_mobility",
+    "renewable_energy",
+    "electricity",
+    "manufacturing"
+  ],
+  "income_tier_tags": [
+    "12L",
+    "35L",
+    "1Cr"
+  ],
+  "official_pdf": null,
+  "benefit": {
+    "type": "subsidy",
+    "amount": 500000,
+    "amount_max": 10000000,
+    "frequency": "one_time",
+    "description": "Capital subsidy for public EV fast-charging stations (up to 70–100% equipment subsidy) & demand incentives for e-2W/3W/e-trucks OEMs",
+    "description_hi": "पब्लिक EV चार्जिंग स्टेशन लगाने व e-2W/3W/ई-ट्रक निर्माताओं को सरकारी सब्सिडी"
+  },
+  "eligibility": {
+    "hard_rules": [
+      {
+        "condition": "OR",
+        "rules": [
+          {
+            "field": "startup.sector",
+            "operator": "in",
+            "value": [
+              "ev_mobility",
+              "renewable_energy",
+              "electricity",
+              "manufacturing"
+            ]
+          },
+          {
+            "field": "startup.sector",
+            "operator": "==",
+            "value": "all"
+          }
+        ]
+      },
+      {
+        "field": "startup.entity_type",
+        "operator": "in",
+        "value": [
+          "proprietorship",
+          "partnership",
+          "llp",
+          "pvt_ltd"
+        ]
+      }
+    ],
+    "soft_rules": [],
+    "exclusions": []
+  },
+  "documents_required": [
+    {
+      "doc_type": "incorporation_certificate",
+      "mandatory": true,
+      "description": "Entity Incorporation / OEM / CPO Proof",
+      "description_hi": "कंपनी निगमन प्रमाणपत्र"
+    },
+    {
+      "doc_type": "udyam_certificate",
+      "mandatory": true,
+      "description": "Udyam / GST Registration",
+      "description_hi": "उद्यम / GST"
+    }
+  ],
+  "application": {
+    "portal": "https://pmedrive.heavyindustries.gov.in",
+    "offline_office": "Ministry of Heavy Industries / BEE",
+    "offline_office_hi": "भारी उद्योग मंत्रालय / BEE",
+    "process": "Register as OEM or Charging Point Operator (CPO) on pmedrive.heavyindustries.gov.in",
+    "process_hi": "pmedrive.heavyindustries.gov.in पर OEM या चार्जिंग ऑपरेटर के रूप में पंजीकरण करें",
+    "deadline": null
+  },
+  "stacks_with": [],
+  "conflicts_with": [],
+  "prerequisites": [],
+  "source_url": "https://pmedrive.heavyindustries.gov.in",
+  "last_updated": "2026-12-05",
+  "conditions": [
+    "EV charging / OEM incentive requires BIS/ARAI compliance, DISCOM load sanction & PM E-DRIVE portal empanelment"
+  ],
+  "conditions_hi": [
+    "ARAI/BIS मानक, बिजली कनेक्शन मंज़ूरी और PM E-DRIVE पोर्टल पर पंजीकरण आवश्यक"
+  ]
+}

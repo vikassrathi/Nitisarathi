@@ -1,0 +1,77 @@
+{
+  "scheme_id": "SPEC-004",
+  "name": "Sportspersons Welfare Fund (PDUNWFS)",
+  "full_name": "Pandit Deendayal Upadhyay National Welfare Fund for Sportspersons",
+  "name_hi": "पंडित दीनदयाल उपाध्याय राष्ट्रीय खिलाड़ी कल्याण कोष",
+  "category": "pension",
+  "ministry": "Ministry of Youth Affairs and Sports",
+  "ministry_hi": "युवा कार्यक्रम और खेल मंत्रालय",
+  "level": "central",
+  "state": "ALL",
+  "track": "family",
+  "provider_type": "government",
+  "benefit": {
+    "type": "pension",
+    "amount": 5000,
+    "frequency": "monthly",
+    "description": "Rs 5,000/month indigent ex-sportsperson pension (or lump-sum medical/injury assistance up to Rs 5–10 lakh) for meritorious former national/international athletes",
+    "description_hi": "जरूरतमंद पूर्व राष्ट्रीय/अंतर्राष्ट्रीय खिलाड़ियों को रु 5,000/माह पेंशन (या चोट/चिकित्सा हेतु रु 5-10 लाख तक एकमुश्त सहायता)"
+  },
+  "eligibility": {
+    "hard_rules": [
+      {
+        "field": "member.age",
+        "operator": ">=",
+        "value": 18
+      },
+      {
+        "field": "member.occupation",
+        "operator": "in",
+        "value": ["sportsperson"]
+      },
+      {
+        "field": "household.total_annual_income",
+        "operator": "<",
+        "value": 800000
+      }
+    ],
+    "soft_rules": [],
+    "exclusions": ["government_employee"]
+  },
+  "conditions": [
+    "Strictly for meritorious sportspersons who represented India or won medals at National/International level",
+    "Annual family income from all sources must be less than Rs 8,00,000",
+    "Employees of Central/State Government or PSUs are not eligible for indigent financial assistance"
+  ],
+  "conditions_hi": [
+    "केवल उन उत्कृष्ट खिलाड़ियों के लिए जिन्होंने राष्ट्रीय/अंतर्राष्ट्रीय स्तर पर भारत का प्रतिनिधित्व किया या पदक जीता हो",
+    "परिवार की कुल वार्षिक आय रु 8,00,000 से कम होनी चाहिए",
+    "केंद्र/राज्य सरकार या पीएसयू कर्मचारी इस सहायता के लिए पात्र नहीं हैं"
+  ],
+  "documents_required": [
+    {
+      "doc_type": "aadhaar",
+      "mandatory": true,
+      "description": "Aadhaar Card & National/International Sports Medal/Participation Certificates",
+      "description_hi": "आधार कार्ड और राष्ट्रीय/अंतर्राष्ट्रीय खेल पदक/सहभागिता प्रमाण पत्र"
+    },
+    {
+      "doc_type": "income_certificate",
+      "mandatory": true,
+      "description": "Family Income Certificate (< Rs 8 lakh/year)",
+      "description_hi": "पारिवारिक आय प्रमाण पत्र (< रु 8 लाख/वर्ष)"
+    }
+  ],
+  "application": {
+    "portal": "https://dbtyas-sports.gov.in",
+    "offline_office": "Sports Authority of India (SAI) / District Sports Officer",
+    "offline_office_hi": "भारतीय खेल प्राधिकरण (SAI) / जिला खेल अधिकारी",
+    "process": "Submit online application on DBT-Sports portal with NSF/SAI certificate verification and income certificate",
+    "process_hi": "DBT-Sports पोर्टल पर खेल प्रमाण पत्र और आय प्रमाण पत्र के साथ ऑनलाइन आवेदन करें"
+  },
+  "stacks_with": ["HEALTH-001", "SOCIAL-001"],
+  "conflicts_with": ["PENSION-001", "PENSION-002", "PENSION-003"],
+  "prerequisites": [],
+  "source_url": "https://yas.gov.in",
+  "last_updated": "2026-12-06"
+}

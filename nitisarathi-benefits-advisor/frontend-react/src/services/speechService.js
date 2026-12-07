@@ -1,51 +1,20 @@
 /**
- * Browser speech service (Web Speech API)
- *
- * Read-aloud (text-to-speech) in the browser, no API keys. Used by the results report.
- * Speech-to-text happens on the server (Azure AI Speech / local speech model) for chat voice notes.
+ * Unified Read-Aloud service: prefers expressive server neural TTS (/api/assistant/speak),
+ * seamlessly falling back to enhanced browser Web Speech if server audio isn't available.
  */
+import api from './api'
+import { speak as speakWithEngine, stopSpeaking } from './voice'
 
-const LOCALES = {
-  hi: 'hi-IN',
-  mr: 'mr-IN',
-  en: 'en-IN'
-}
-
-function isSpeechSynthesisSupported() {
-  return typeof window !== 'undefined' && 'speechSynthesis' in window
-}
-
-function pickVoice(locale) {
-  const voices = window.speechSynthesis.getVoices()
-  const lang = locale.split('-')[0]
-  return (
-    voices.find((v) => v.lang === locale) ||
-    voices.find((v) => v.lang?.startsWith(lang)) ||
-    // Marathi voices are rare; Hindi voices read Devanagari reasonably well
-    (lang === 'mr' ? voices.find((v) => v.lang?.startsWith('hi')) : null) ||
-    null
-  )
-}
-
-/** Speak text aloud in the given language. Cancels anything already speaking. */
-export function speak(text, language = 'en', { onEnd } = {}) {
-  if (!isSpeechSynthesisSupported() || !text) return
-  window.speechSynthesis.cancel()
-
-  // Strip markdown-ish symbols so they are not read out
-  const clean = text.replace(/[*#_`>|]/g, ' ').replace(/\s+/g, ' ').trim()
-  const locale = LOCALES[language] || LOCALES.en
-  const utterance = new SpeechSynthesisUtterance(clean)
-  utterance.lang = locale
-  const voice = pickVoice(locale)
-  if (voice) utterance.voice = voice
-  utterance.rate = 0.95
-  if (onEnd) utterance.onend = onEnd
-  window.speechSynthesis.speak(utterance)
-}
-
-// Some browsers load voices asynchronously
-if (isSpeechSynthesisSupported()) {
-  window.speechSynthesis.getVoices()
-  window.speechSynthesis.onvoiceschanged = () => window.speechSynthesis.getVoices()
+export async function speak(text, language = 'en', { onEnd } = {}) {
+  if (!text) return
+  stopSpeaking()
+  let audioBase64 = null
+  try {
+    const { data } = await api.post('/assistant/speak', { text, language }, { timeout: 12000 })
+    audioBase64 = data?.audio_base64 || null
+  } catch {
+    // Fallback cleanly to local voice when server TTS is offline
+  }
+  await speakWithEngine({ audioBase64, text, language })
+  onEnd?.()
 }

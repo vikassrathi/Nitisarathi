@@ -1,0 +1,84 @@
+{
+  "scheme_id": "MSME-004",
+  "name": "PM MUDRA (Shishu/Kishore/Tarun Plus)",
+  "full_name": "Pradhan Mantri MUDRA Yojana",
+  "name_hi": "प्रधानमंत्री मुद्रा योजना (₹20 लाख तक बिज़नेस लोन)",
+  "category": "msme",
+  "ministry": "Department of Financial Services",
+  "ministry_hi": "वित्तीय सेवा विभाग",
+  "level": "central",
+  "state": "ALL",
+  "track": "both",
+  "provider_type": "government",
+  "sectors": [
+    "general",
+    "renewable_energy",
+    "electricity",
+    "manufacturing",
+    "food_processing",
+    "textiles"
+  ],
+  "income_tier_tags": [
+    "5L",
+    "12L",
+    "35L"
+  ],
+  "official_pdf": "mudra_pnb.pdf",
+  "benefit": {
+    "type": "loan",
+    "amount": 500000,
+    "amount_max": 2000000,
+    "frequency": "one_time",
+    "description": "Collateral-free micro-enterprise loans: Shishu (up to Rs 50k), Kishore (Rs 5L), Tarun (Rs 10L), Tarun Plus (up to Rs 20L)",
+    "description_hi": "बिना गारंटी व्यवसाय ऋण: शिशु (₹50 हजार), किशोर (₹5 लाख), तरुण (₹10 लाख), तरुण प्लस (₹20 लाख)"
+  },
+  "eligibility": {
+    "hard_rules": [
+      {
+        "field": "member.age",
+        "operator": ">=",
+        "value": 18
+      },
+      {
+        "field": "startup.annual_turnover",
+        "operator": "<=",
+        "value": 50000000
+      }
+    ],
+    "soft_rules": [],
+    "exclusions": []
+  },
+  "documents_required": [
+    {
+      "doc_type": "aadhaar",
+      "mandatory": true,
+      "description": "Aadhaar Card",
+      "description_hi": "आधार कार्ड"
+    },
+    {
+      "doc_type": "pan_card",
+      "mandatory": true,
+      "description": "PAN Card",
+      "description_hi": "पैन कार्ड"
+    },
+    {
+      "doc_type": "project_report",
+      "mandatory": true,
+      "description": "Business Plan / Machinery Quotation",
+      "description_hi": "व्यवसाय योजना / कोटेशन"
+    }
+  ],
+  "application": {
+    "portal": "https://www.jansamarth.in",
+    "offline_office": "Any Public/Private Bank / RRB / MFI",
+    "offline_office_hi": "कोई भी बैंक शाखा",
+    "process": "Apply online via jansamarth.in or download MUDRA Common Loan Form and submit at bank branch",
+    "process_hi": "jansamarth.in पर ऑनलाइन या डाउनलोड किए गए मुद्रा फॉर्म के साथ बैंक में जमा करें",
+    "deadline": null
+  },
+  "stacks_with": [],
+  "conflicts_with": [],
+  "prerequisites": [],
+  "source_url": "https://www.jansamarth.in",
+  "last_updated": "2026-12-05"
+}

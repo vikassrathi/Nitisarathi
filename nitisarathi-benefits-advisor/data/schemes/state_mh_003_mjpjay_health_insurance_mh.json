@@ -1,0 +1,58 @@
+{
+  "scheme_id": "STATE-MH-003",
+  "name": "MJPJAY Health Insurance (MH)",
+  "full_name": "Mahatma Jyotirao Phule Jan Arogya Yojana (Maharashtra)",
+  "name_hi": "महात्मा ज्योतिराव फुले जन आरोग्य योजना (महाराष्ट्र - ₹5 लाख)",
+  "category": "health",
+  "ministry": "Public Health Dept, Maharashtra",
+  "ministry_hi": "महाराष्ट्र स्वास्थ्य विभाग",
+  "level": "state",
+  "state": "Maharashtra",
+  "track": "family",
+  "provider_type": "government",
+  "sectors": [],
+  "income_tier_tags": [
+    "5L",
+    "12L"
+  ],
+  "official_pdf": null,
+  "benefit": {
+    "type": "insurance",
+    "amount": 500000,
+    "frequency": "yearly",
+    "description": "Rs 5 lakh/family/year cashless tertiary healthcare across Maharashtra (all ration card / domicile families)",
+    "description_hi": "महाराष्ट्र के परिवारों को ₹5 लाख/वर्ष कैशलेस इलाज"
+  },
+  "eligibility": {
+    "hard_rules": [
+      {
+        "field": "location.state",
+        "operator": "==",
+        "value": "Maharashtra"
+      }
+    ],
+    "soft_rules": [],
+    "exclusions": []
+  },
+  "documents_required": [
+    {
+      "doc_type": "aadhaar",
+      "mandatory": true,
+      "description": "Aadhaar & Ration Card",
+      "description_hi": "आधार व राशन कार्ड"
+    }
+  ],
+  "application": {
+    "portal": "https://www.jeevandayee.gov.in",
+    "offline_office": "Empaneled Hospitals / Arogyamitra",
+    "offline_office_hi": "आरोग्य मित्र / अस्पताल",
+    "process": "Visit any MJPJAY empaneled hospital with Ration Card & Aadhaar",
+    "process_hi": "राशन कार्ड व आधार के साथ सूचीबद्ध अस्पताल जाएँ",
+    "deadline": null
+  },
+  "stacks_with": [],
+  "conflicts_with": [],
+  "prerequisites": [],
+  "source_url": "https://www.jeevandayee.gov.in",
+  "last_updated": "2026-12-05"
+}

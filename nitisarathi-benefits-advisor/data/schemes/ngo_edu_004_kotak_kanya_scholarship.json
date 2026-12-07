@@ -1,0 +1,84 @@
+{
+  "scheme_id": "NGO-EDU-004",
+  "name": "Kotak Kanya Scholarship",
+  "full_name": "Kotak Kanya Scholarship (CSR for Meritorious Girls)",
+  "name_hi": "कोटक कन्या छात्रवृत्ति (छात्राओं को ₹1.5 लाख/वर्ष - CSR)",
+  "category": "education",
+  "ministry": "Kotak Education Foundation (CSR)",
+  "ministry_hi": "कोटक एजुकेशन फाउंडेशन",
+  "level": "central",
+  "state": "ALL",
+  "track": "family",
+  "provider_type": "ngo_csr",
+  "sectors": [],
+  "income_tier_tags": [
+    "5L"
+  ],
+  "official_pdf": null,
+  "benefit": {
+    "type": "scholarship",
+    "amount": 150000,
+    "frequency": "yearly",
+    "description": "Rs 1.5 lakh/year till graduation for meritorious girl students pursuing Engineering, MBBS, Architecture, Design or Law (income <= Rs 6L)",
+    "description_hi": "इंजीनियरिंग/MBBS/लॉ पढ़ने वाली मेधावी छात्राओं को ₹1.5 लाख/वर्ष (आय ≤ ₹6 लाख)"
+  },
+  "eligibility": {
+    "hard_rules": [
+      {
+        "field": "member.gender",
+        "operator": "==",
+        "value": "female"
+      },
+      {
+        "field": "member.occupation",
+        "operator": "==",
+        "value": "student"
+      },
+      {
+        "field": "member.education",
+        "operator": "==",
+        "value": "graduate"
+      },
+      {
+        "field": "household.total_annual_income",
+        "operator": "<=",
+        "value": 600000
+      }
+    ],
+    "soft_rules": [],
+    "exclusions": []
+  },
+  "documents_required": [
+    {
+      "doc_type": "marksheet",
+      "mandatory": true,
+      "description": "Class 12 Marksheet (>=75%)",
+      "description_hi": "12वीं मार्कशीट (75%+)"
+    },
+    {
+      "doc_type": "income_certificate",
+      "mandatory": true,
+      "description": "Income Certificate (<= Rs 6L)",
+      "description_hi": "आय प्रमाण पत्र (≤ ₹6 लाख)"
+    },
+    {
+      "doc_type": "admission_letter",
+      "mandatory": true,
+      "description": "NAAC/NIRF College Admission Letter",
+      "description_hi": "प्रवेश पत्र"
+    }
+  ],
+  "application": {
+    "portal": "https://www.kotakeducation.org",
+    "offline_office": "Kotak Education Foundation / Buddy4Study",
+    "offline_office_hi": "कोटक एजुकेशन फाउंडेशन",
+    "process": "Apply online via Buddy4Study / kotakeducation.org",
+    "process_hi": "kotakeducation.org / Buddy4Study पर ऑनलाइन आवेदन करें",
+    "deadline": null
+  },
+  "stacks_with": [],
+  "conflicts_with": [],
+  "prerequisites": [],
+  "source_url": "https://www.kotakeducation.org",
+  "last_updated": "2026-12-05"
+}

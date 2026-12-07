@@ -81,5 +81,8 @@
   },
   "state": "ALL",
   "suggest_as_near_miss": false,
-  "ministry_hi": "ग्रामीण विकास मंत्रालय"
+  "ministry_hi": "ग्रामीण विकास मंत्रालय",
+  "track": "family",
+  "provider_type": "government",
+  "sectors": []
 }

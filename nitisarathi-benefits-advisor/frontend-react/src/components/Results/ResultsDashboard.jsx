@@ -1,19 +1,42 @@
-import { useState } from 'react'
+import { useState, useRef } from 'react'
 import { IndianRupee, FileText, RefreshCw, ChevronDown, ChevronUp, AlertTriangle, CheckCircle, Clock, FileCheck, MessageCircle, ShieldCheck, Landmark, ExternalLink } from 'lucide-react'
 import { formatRupees, formatRupeesShort } from '../../utils/format'
 import { speak } from '../../services/speechService'
 import StatusBadge from '../Common/StatusBadge'
-import { schemeTitle, schemeFullName, categoryLabel, frequencyLabel, benefitTypeLabel, localized } from '../../utils/i18n'
+import SummaryBreakdown from '../Common/SummaryBreakdown'
+import { schemeTitle, schemeFullName, categoryLabel, frequencyLabel, benefitTypeLabel, localized, buildBreakdownBullets } from '../../utils/i18n'
 
 const T = {
   en: {
     title: 'Your eligibility results', subtitle: 'Based on what you told us',
-    cash: 'Direct cash benefit', cashNote: 'Money paid to you (first year)', cover: 'Insurance cover', loans: 'Loans up to',
-    eligible: 'Eligible schemes', docsNeeded: 'Documents needed',
+    directTotal: 'Direct grants & cash',
+    monthlyLabel: 'Monthly',
+    recurring: 'Yearly',
+    oneTime: 'One-time subsidies',
+    perMo: '/mo',
+    perYr: '/yr',
+    cover: 'Insurance cover', loans: 'Loans up to', futurePension: 'Pension (60+)',
+    lifetimeTitle: 'Est. lifetime benefit', lifetimeNote: 'One-time + recurring + 20-yr pension',
+    overallPkg: 'Total eligible package',
+    eligible: 'Eligible schemes', docsNeeded: 'Documents',
+    summaryLine: ({ n, monthly, recurring, oneTime, pensionMo, lifetime, loans, cover }) => {
+      const bits = []
+      if (recurring > 0) bits.push(`₹${monthly}/month (₹${recurring}/year)`)
+      if (oneTime > 0) bits.push(`₹${oneTime} in one-time subsidies & grants`)
+      if (pensionMo > 0) bits.push(`₹${pensionMo}/month pension after 60`)
+      if (loans > 0) bits.push(`loans up to ₹${loans}`)
+      if (cover > 0) bits.push(`₹${cover} insurance cover`)
+      const details = bits.length ? ` — ${bits.join(', ')}` : ''
+      const lifeText = lifetime > 0 ? ` Estimated lifetime direct benefit: ₹${lifetime}.` : ''
+      return `You are eligible for ${n} schemes${details}.${lifeText}`
+    },
+    filterAll: 'All', filterRecurring: 'Recurring / Cash', filterOneTime: 'One-time Grants & Subsidies',
+    filterLoans: 'Loans & Credit', filterCover: 'Insurance / Pension / Reg.',
     share: 'Share on WhatsApp', readAloud: 'Read aloud', startOver: 'Start over',
     tabs: { schemes: 'Schemes', documents: 'Documents', roadmap: 'Steps', family: 'Family' },
-    eligibleBadge: 'Eligible', applicant: 'For', category: 'Category', whereApply: 'Where to apply', applyOnline: 'Apply online',
+    eligibleBadge: 'Eligible', applicant: 'For', category: 'Category', ministry: 'Ministry / Dept.', whatYouGet: 'Benefit details', officialSource: 'Official details', whereApply: 'Where to apply', applyOnline: 'Apply online',
     why: 'Why you qualify', whyLead: 'You qualify because:', requiredDocs: 'Documents needed',
+    conditionsTitle: 'Important conditions & approval steps', conditionsBadge: 'Conditions apply',
     nearTitle: 'You can become eligible for more schemes', nearNone: 'No other scheme is within reach right now. If your situation changes (land, income, a new family member), check again.',
     nearCols: ['Scheme', 'What to do', 'Where'], alternates: 'More schemes to explore',
     docsTitle: 'Documents checklist', docsNote: 'Keep these ready (original and one photocopy each).',
@@ -26,12 +49,34 @@ const T = {
   },
   hi: {
     title: 'आपकी पात्रता का नतीजा', subtitle: 'आपकी बताई जानकारी के आधार पर',
-    cash: 'सीधा नकद लाभ', cashNote: 'आपके खाते में आने वाली राशि (पहला साल)', cover: 'बीमा कवर', loans: 'ऋण (लोन)',
-    eligible: 'पात्र योजनाएँ', docsNeeded: 'ज़रूरी दस्तावेज़',
+    directTotal: 'सीधा नकद व अनुदान',
+    monthlyLabel: 'मासिक',
+    recurring: 'सालाना',
+    oneTime: 'एकमुश्त सब्सिडी/अनुदान',
+    perMo: '/माह',
+    perYr: '/साल',
+    cover: 'बीमा कवर', loans: 'लोन पात्रता (तक)', futurePension: 'पेंशन (60+)',
+    lifetimeTitle: 'अनुमानित आजीवन लाभ', lifetimeNote: 'एकमुश्त + सालाना + 20-साल पेंशन',
+    overallPkg: 'कुल पात्र सहायता',
+    eligible: 'पात्र योजनाएँ', docsNeeded: 'दस्तावेज़',
+    summaryLine: ({ n, monthly, recurring, oneTime, pensionMo, lifetime, loans, cover }) => {
+      const bits = []
+      if (recurring > 0) bits.push(`₹${monthly}/माह (₹${recurring}/साल)`)
+      if (oneTime > 0) bits.push(`₹${oneTime} एकमुश्त सब्सिडी/अनुदान`)
+      if (pensionMo > 0) bits.push(`60+ पर ₹${pensionMo}/माह पेंशन`)
+      if (loans > 0) bits.push(`₹${loans} तक लोन`)
+      if (cover > 0) bits.push(`₹${cover} बीमा कवर`)
+      const details = bits.length ? ` — ${bits.join(', ')}` : ''
+      const lifeText = lifetime > 0 ? ` अनुमानित आजीवन सीधा लाभ: ₹${lifetime}।` : ''
+      return `आप ${n} योजनाओं के लिए पात्र हैं${details}।${lifeText}`
+    },
+    filterAll: 'सभी', filterRecurring: 'सालाना / नकद', filterOneTime: 'एकमुश्त अनुदान / सब्सिडी',
+    filterLoans: 'लोन / ऋण', filterCover: 'बीमा / पेंशन / रजिस्ट्रेशन',
     share: 'WhatsApp पर भेजें', readAloud: 'सुनिए', startOver: 'नई जाँच',
     tabs: { schemes: 'योजनाएँ', documents: 'दस्तावेज़', roadmap: 'आगे के कदम', family: 'परिवार' },
-    eligibleBadge: 'पात्र', applicant: 'किसके लिए', category: 'श्रेणी', whereApply: 'कहाँ आवेदन करें', applyOnline: 'ऑनलाइन आवेदन',
+    eligibleBadge: 'पात्र', applicant: 'किसके लिए', category: 'श्रेणी', ministry: 'मंत्रालय / विभाग', whatYouGet: 'योजना से मिलने वाला लाभ', officialSource: 'आधिकारिक जानकारी', whereApply: 'कहाँ आवेदन करें', applyOnline: 'ऑनलाइन आवेदन',
     why: 'आप पात्र क्यों हैं', whyLead: 'इन कारणों से आप इस योजना के लिए पात्र हैं:', requiredDocs: 'ज़रूरी दस्तावेज़',
+    conditionsTitle: 'ज़रूरी शर्तें और मंज़ूरी की प्रक्रिया', conditionsBadge: 'शर्तें लागू',
     nearTitle: 'इन योजनाओं के लिए भी पात्र बन सकते हैं', nearNone: 'अभी कोई और योजना पास में नहीं है। अगर हालात बदलें (ज़मीन, आय, परिवार में नया सदस्य), तो फिर से जाँच करें।',
     nearCols: ['योजना', 'क्या करें', 'कहाँ'], alternates: 'और योजनाएँ देखें',
     docsTitle: 'दस्तावेज़ों की सूची', docsNote: 'ये दस्तावेज़ तैयार रखें (असली और एक-एक फ़ोटोकॉपी)।',
@@ -50,6 +95,26 @@ function ResultsDashboard({ results, onStartOver, language = 'en' }) {
   const t = T[language] || T.en
   const [expanded, setExpanded] = useState(null)
   const [tab, setTab] = useState('schemes')
+  const [schemeGroup, setSchemeGroup] = useState('all')
+  const schemesSectionRef = useRef(null)
+
+  const jumpToScheme = (schemeId, bulletKey) => {
+    setTab('schemes')
+    if (schemeId && schemeId !== 'more') {
+      setSchemeGroup('all')
+      setExpanded(schemeId)
+      setTimeout(() => {
+        const el = document.getElementById(`scheme-card-${schemeId}`)
+        if (el) el.scrollIntoView({ behavior: 'smooth', block: 'center' })
+      }, 60)
+    } else {
+      const groupMap = { monthly: 'recurring', one_time: 'one_time', loans: 'loans', cover: 'cover', pension: 'cover', lifetime: 'all' }
+      setSchemeGroup(groupMap[bulletKey] || 'all')
+      setTimeout(() => {
+        schemesSectionRef.current?.scrollIntoView({ behavior: 'smooth', block: 'start' })
+      }, 60)
+    }
+  }
 
   if (!results) return null
 
@@ -60,6 +125,28 @@ function ResultsDashboard({ results, onStartOver, language = 'en' }) {
   const documents = results.documents_required || []
   const steps = results.roadmap_steps || []
   const breakdown = results.benefit_breakdown || {}
+  const monthlyCash = breakdown.monthly_cash !== undefined ? Number(breakdown.monthly_cash) : Math.round((Number(breakdown.annual_cash) || 0) / 12)
+  const recurringCash = Number(breakdown.annual_cash) || 0
+  const oneTimeSubsidy = Number(breakdown.one_time) || 0
+  const directTotal = breakdown.direct_total !== undefined ? Number(breakdown.direct_total) : totalBenefit
+  const loanAccess = Number(breakdown.loan_access) || 0
+  const insuranceCover = Number(breakdown.insurance_cover) || 0
+  const futurePension = Number(breakdown.future_pension_annual) || 0
+  const futurePensionMo = breakdown.future_pension_monthly !== undefined ? Number(breakdown.future_pension_monthly) : Math.round(futurePension / 12)
+  const lifetimeBenefit = breakdown.estimated_lifetime_benefit !== undefined ? Number(breakdown.estimated_lifetime_benefit) : directTotal
+  const totalPackage = breakdown.total_package !== undefined
+    ? Number(breakdown.total_package)
+    : directTotal + loanAccess + insuranceCover
+
+  const classifyScheme = (s) => {
+    const bt = (s.benefit_type || '').toLowerCase()
+    const bf = (s.benefit_frequency || '').toLowerCase()
+    if (bt === 'loan' || bt === 'credit') return 'loans'
+    if (['insurance', 'cover', 'future_pension', 'registration', 'account', 'in_kind', 'savings', 'employment', 'food', 'service'].includes(bt)) return 'cover'
+    if (['one_time', 'one-time', 'lump_sum'].includes(bf) || bt === 'one_time_cash') return 'one_time'
+    return 'recurring'
+  }
+  const filteredSchemes = schemeGroup === 'all' ? schemes : schemes.filter((s) => classifyScheme(s) === schemeGroup)
   const explanation = results.explanation || ''
   const members = results.profile?.family_members || []
   const headMember = members.find((m) => m.relationship === 'self') || members[0] || null
@@ -73,13 +160,16 @@ function ResultsDashboard({ results, onStartOver, language = 'en' }) {
     return [kind, amount > 0 ? formatRupees(amount) : null, freq].filter(Boolean).join(' · ')
   }
 
+  const summaryBullets = buildBreakdownBullets(breakdown, schemes, language)
+
   const buildShareText = () => {
     const name = headMember?.name
     const lines = [language === 'hi'
       ? `*नीतिसारथी: ${name ? `${name} जी का परिवार` : 'हमारा परिवार'} ${schemes.length} सरकारी योजनाओं के लिए पात्र है*`
       : `*NitiSarathi: ${name ? `${name}'s family` : 'Our family'} is eligible for ${schemes.length} government schemes*`]
-    lines.push(`${t.cash}: ${formatRupees(totalBenefit)}`)
-    if (breakdown.insurance_cover) lines.push(`${t.cover}: ${formatRupees(breakdown.insurance_cover)}`)
+    summaryBullets.forEach((b) => {
+      lines.push(`• ${b.label}: ${b.value}${b.schemesText ? ` — ${b.schemesText}` : ''}`)
+    })
     lines.push('')
     schemes.slice(0, 15).forEach((s) => lines.push(`• ${schemeTitle(s, language)}`))
     const docNames = documents.map((d) => (typeof d === 'string' ? d : d.name || d.doc_type)).filter(Boolean)
@@ -111,32 +201,87 @@ function ResultsDashboard({ results, onStartOver, language = 'en' }) {
           <p className="text-text-muted">{t.subtitle}</p>
         </div>
 
-        {/* Summary cards */}
-        <div className="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4 mb-8">
-          <div className="bg-primary-orange text-white rounded-xl p-4 sm:p-6 col-span-2 lg:col-span-1">
-            <p className="text-white/80 text-sm mb-1">{t.cash}</p>
-            <div className="flex items-center gap-1">
-              <IndianRupee size={28} />
-              <span className="text-3xl font-bold">{formatRupeesShort(totalBenefit)}</span>
-            </div>
-            <p className="text-white/70 text-xs mt-1">{t.cashNote}</p>
-          </div>
-          <div className="bg-white rounded-xl shadow-card p-4 sm:p-6 col-span-2 lg:col-span-1">
-            <p className="text-text-muted text-sm mb-1 flex items-center gap-1"><ShieldCheck size={14} /> {t.cover}</p>
-            <span className="text-2xl font-bold text-info">₹{formatRupeesShort(breakdown.insurance_cover || 0)}</span>
-            {breakdown.loan_access > 0 && (
-              <p className="text-xs text-text-muted mt-1 flex items-center gap-1">
-                <Landmark size={12} /> {t.loans} ₹{formatRupeesShort(breakdown.loan_access)}
-              </p>
+        {/* Clear scannable scheme-attributed eligibility summary */}
+        <div className="bg-bg-cream border border-border-light rounded-xl p-4 sm:p-5 mb-6 text-sm text-text-dark">
+          <div className="flex flex-wrap items-center justify-between gap-2 mb-3">
+            <p className="font-bold text-base">
+              {language === 'hi'
+                ? `आप ${schemes.length} योजनाओं के लिए पात्र हैं:`
+                : `You are eligible for ${schemes.length} schemes:`}
+            </p>
+            {totalPackage > 0 && (
+              <span className="rounded-full bg-white border border-border-light px-3 py-0.5 text-xs font-medium text-text-muted">
+                {t.overallPkg}: <strong className="text-text-dark">₹{formatRupeesShort(totalPackage)}</strong>
+              </span>
             )}
           </div>
-          <div className="bg-white rounded-xl shadow-card p-4 sm:p-6">
-            <p className="text-text-muted text-sm mb-1">{t.eligible}</p>
-            <span className="text-3xl font-bold text-success">{schemes.length}</span>
+          {summaryBullets.length > 0 ? (
+            <SummaryBreakdown breakdown={breakdown} schemes={schemes} language={language} onSelectScheme={jumpToScheme} />
+          ) : (
+            <p className="text-text-muted">
+              {t.summaryLine({
+                n: schemes.length,
+                monthly: monthlyCash > 0 ? formatRupeesShort(monthlyCash) : 0,
+                recurring: recurringCash > 0 ? formatRupeesShort(recurringCash) : 0,
+                oneTime: oneTimeSubsidy > 0 ? formatRupeesShort(oneTimeSubsidy) : 0,
+                pensionMo: futurePensionMo > 0 ? formatRupeesShort(futurePensionMo) : 0,
+                lifetime: lifetimeBenefit > 0 ? formatRupeesShort(lifetimeBenefit) : 0,
+                loans: loanAccess > 0 ? formatRupeesShort(loanAccess) : 0,
+                cover: insuranceCover > 0 ? formatRupeesShort(insuranceCover) : 0,
+              })}
+            </p>
+          )}
+        </div>
+
+        {/* Summary cards */}
+        <div className="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4 mb-8">
+          <div className="bg-primary-orange text-white rounded-xl p-4 sm:p-5 col-span-2 lg:col-span-1">
+            <p className="text-white/80 text-xs sm:text-sm mb-1">{t.directTotal}</p>
+            <div className="flex items-center gap-1">
+              <IndianRupee size={24} />
+              <span className="text-2xl sm:text-3xl font-bold">{formatRupeesShort(directTotal)}</span>
+            </div>
+            <div className="text-white/85 text-xs mt-1.5 space-y-0.5">
+              {recurringCash > 0 && (
+                <p>{t.monthlyLabel}: ₹{formatRupeesShort(monthlyCash)}{t.perMo} (₹{formatRupeesShort(recurringCash)}{t.perYr})</p>
+              )}
+              {oneTimeSubsidy > 0 && <p>{t.oneTime}: ₹{formatRupeesShort(oneTimeSubsidy)}</p>}
+              {futurePensionMo > 0 && (
+                <p>{t.futurePension}: ₹{formatRupeesShort(futurePensionMo)}{t.perMo}</p>
+              )}
+              {recurringCash === 0 && oneTimeSubsidy === 0 && futurePensionMo === 0 && <p>₹0</p>}
+            </div>
           </div>
-          <div className="bg-white rounded-xl shadow-card p-4 sm:p-6">
-            <p className="text-text-muted text-sm mb-1">{t.docsNeeded}</p>
-            <span className="text-3xl font-bold text-primary-orange">{documents.length}</span>
+
+          <div className="bg-white rounded-xl shadow-card p-4 sm:p-5 col-span-2 lg:col-span-1">
+            <p className="text-text-muted text-xs sm:text-sm mb-1">{t.lifetimeTitle}</p>
+            <span className="text-2xl sm:text-3xl font-bold text-primary-orange">₹{formatRupeesShort(lifetimeBenefit)}</span>
+            <p className="text-[11px] text-text-muted mt-1">{t.lifetimeNote}</p>
+          </div>
+
+          <div className="bg-white rounded-xl shadow-card p-4 sm:p-5 col-span-2 lg:col-span-1">
+            {loanAccess > 0 && insuranceCover === 0 ? (
+              <>
+                <p className="text-text-muted text-xs sm:text-sm mb-1 flex items-center gap-1"><Landmark size={14} /> {t.loans}</p>
+                <span className="text-2xl sm:text-3xl font-bold text-info">₹{formatRupeesShort(loanAccess)}</span>
+              </>
+            ) : (
+              <>
+                <p className="text-text-muted text-xs sm:text-sm mb-1 flex items-center gap-1"><ShieldCheck size={14} /> {t.cover}</p>
+                <span className="text-2xl sm:text-3xl font-bold text-info">₹{formatRupeesShort(insuranceCover)}</span>
+                {loanAccess > 0 && (
+                  <p className="text-xs text-text-muted mt-1 flex items-center gap-1">
+                    <Landmark size={12} /> {t.loans} ₹{formatRupeesShort(loanAccess)}
+                  </p>
+                )}
+              </>
+            )}
+          </div>
+
+          <div className="bg-white rounded-xl shadow-card p-4 sm:p-5 col-span-2 lg:col-span-1">
+            <p className="text-text-muted text-xs sm:text-sm mb-1">{t.eligible}</p>
+            <span className="text-2xl sm:text-3xl font-bold text-success">{schemes.length}</span>
+            <p className="text-xs text-text-muted mt-1">{t.docsNeeded}: {documents.length}</p>
           </div>
         </div>
 
@@ -165,14 +310,42 @@ function ResultsDashboard({ results, onStartOver, language = 'en' }) {
 
         {tab === 'schemes' && (
           <>
-            <section className="mb-8 space-y-3">
-              {schemes.map((s, i) => {
+            <div className="flex flex-wrap gap-2 mb-4">
+              {[
+                ['all', `${t.filterAll} (${schemes.length})`],
+                ['recurring', `${t.filterRecurring} (${schemes.filter((s) => classifyScheme(s) === 'recurring').length})`],
+                ['one_time', `${t.filterOneTime} (${schemes.filter((s) => classifyScheme(s) === 'one_time').length})`],
+                ['loans', `${t.filterLoans} (${schemes.filter((s) => classifyScheme(s) === 'loans').length})`],
+                ['cover', `${t.filterCover} (${schemes.filter((s) => classifyScheme(s) === 'cover').length})`],
+              ].filter(([id]) => id === 'all' || schemes.some((s) => classifyScheme(s) === id)).map(([id, label]) => (
+                <button
+                  key={id}
+                  onClick={() => setSchemeGroup(id)}
+                  className={`px-3 py-1 rounded-full text-xs font-medium border transition-colors ${
+                    schemeGroup === id
+                      ? 'bg-primary-orange text-white border-primary-orange'
+                      : 'bg-white text-text-muted border-border-light hover:text-text-dark'
+                  }`}
+                >
+                  {label}
+                </button>
+              ))}
+            </div>
+            <section ref={schemesSectionRef} className="mb-8 space-y-3">
+              {filteredSchemes.map((s, i) => {
                 const open = expanded === s.scheme_id
+                const desc = localized(s, 'benefit_description', language) || localized(s, 'description', language)
+                const ministry = localized(s, 'ministry', language)
                 const reasons = Array.isArray(s.reasons) && s.reasons.length ? s.reasons : (s.reasoning ? [s.reasoning] : [])
+                const conditions = Array.isArray(s.approval_conditions) ? s.approval_conditions : []
                 const docs = (s.documents_required || []).map((d) => (typeof d === 'string' ? d : localized(d, 'description', language) || d.doc_type))
                 const office = localized(s.application, 'offline_office', language) || t.officeDefault
                 return (
-                  <div key={s.scheme_id || i} className="bg-white rounded-xl shadow-card overflow-hidden">
+                  <div
+                    key={s.scheme_id || i}
+                    id={s.scheme_id ? `scheme-card-${s.scheme_id}` : undefined}
+                    className={`bg-white rounded-xl shadow-card overflow-hidden transition-shadow ${open ? 'ring-2 ring-primary-orange/40' : ''}`}
+                  >
                     <button onClick={() => setExpanded(open ? null : s.scheme_id)} className="w-full p-4 flex items-center justify-between gap-3 text-left">
                       <div className="flex items-center gap-4 min-w-0">
                         <div className="w-10 h-10 bg-success/10 rounded-full flex items-center justify-center shrink-0">
@@ -182,6 +355,9 @@ function ResultsDashboard({ results, onStartOver, language = 'en' }) {
                           <h3 className="font-semibold text-text-dark">{schemeFullName(s, language)}</h3>
                           <p className="text-xs text-text-light">{s.scheme_name}</p>
                           <p className="text-sm text-text-muted">{amountLine(s)}</p>
+                          {conditions.length > 0 && (
+                            <p className="text-[11px] text-warning mt-0.5 truncate">{t.conditionsBadge}: {conditions[0]}</p>
+                          )}
                         </div>
                       </div>
                       <div className="flex items-center gap-3 shrink-0">
@@ -191,6 +367,12 @@ function ResultsDashboard({ results, onStartOver, language = 'en' }) {
                     </button>
                     {open && (
                       <div className="px-4 pb-4 border-t border-border-light pt-4 space-y-4">
+                        {desc && (
+                          <div className="rounded-lg bg-bg-cream border border-border-light p-3">
+                            <p className="text-xs font-semibold text-text-muted mb-1">{t.whatYouGet}</p>
+                            <p className="text-sm text-text-dark">{desc}</p>
+                          </div>
+                        )}
                         {reasons.length > 0 && (
                           <div className="rounded-lg bg-success/5 border border-success/20 p-3">
                             <p className="text-sm font-semibold text-text-dark mb-1">{t.why}</p>
@@ -198,6 +380,18 @@ function ResultsDashboard({ results, onStartOver, language = 'en' }) {
                             <ul className="space-y-1">
                               {reasons.map((r) => (
                                 <li key={r} className="flex gap-2 text-sm text-text-dark"><CheckCircle size={15} className="text-success mt-0.5 shrink-0" /> {r}</li>
+                              ))}
+                            </ul>
+                          </div>
+                        )}
+                        {conditions.length > 0 && (
+                          <div className="rounded-lg bg-warning/10 border border-warning/30 p-3">
+                            <p className="text-sm font-semibold text-text-dark mb-1 flex items-center gap-1.5">
+                              <AlertTriangle size={15} className="text-warning shrink-0" /> {t.conditionsTitle}
+                            </p>
+                            <ul className="space-y-1">
+                              {conditions.map((c) => (
+                                <li key={c} className="text-sm text-text-dark">• {c}</li>
                               ))}
                             </ul>
                           </div>
@@ -211,14 +405,27 @@ function ResultsDashboard({ results, onStartOver, language = 'en' }) {
                             <p className="text-sm text-text-muted">{t.category}</p>
                             <p className="text-text-dark">{categoryLabel(s.category, language)}</p>
                           </div>
+                          {ministry && (
+                            <div className="sm:col-span-2">
+                              <p className="text-sm text-text-muted">{t.ministry}</p>
+                              <p className="text-sm text-text-dark">{ministry}</p>
+                            </div>
+                          )}
                           <div className="sm:col-span-2">
                             <p className="text-sm text-text-muted mb-1">{t.whereApply}</p>
                             <p className="text-sm text-text-dark">{office}</p>
-                            {s.application?.portal && (
-                              <a href={s.application.portal} target="_blank" rel="noopener noreferrer" className="text-sm text-primary-orange underline inline-flex items-center gap-1">
-                                {t.applyOnline} <ExternalLink size={12} />
-                              </a>
-                            )}
+                            <div className="flex flex-wrap gap-4 mt-1">
+                              {s.application?.portal && (
+                                <a href={s.application.portal} target="_blank" rel="noopener noreferrer" className="text-sm text-primary-orange underline inline-flex items-center gap-1">
+                                  {t.applyOnline} <ExternalLink size={12} />
+                                </a>
+                              )}
+                              {s.source_url && s.source_url !== s.application?.portal && (
+                                <a href={s.source_url} target="_blank" rel="noopener noreferrer" className="text-sm text-info underline inline-flex items-center gap-1">
+                                  {t.officialSource} <ExternalLink size={12} />
+                                </a>
+                              )}
+                            </div>
                           </div>
                           {docs.length > 0 && (
                             <div className="sm:col-span-2">

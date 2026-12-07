@@ -9,7 +9,7 @@ import logging
 from copy import deepcopy
 from dataclasses import dataclass, field
 from enum import Enum
-from typing import Any, Dict, List, Optional, Tuple, Union
+from typing import Any, Dict, List, Optional, Tuple
 
 logger = logging.getLogger(__name__)
 
@@ -106,6 +106,20 @@ def normalize_profile_for_rules(profile: Dict[str, Any]) -> Dict[str, Any]:
             location["rural_urban"] = "rural"
         elif is_rural is False:
             location["rural_urban"] = "urban"
+
+    startup = normalized.setdefault("startup", {})
+    if isinstance(startup, dict) and startup:
+        if startup.get("founder_category") and not household.get("caste_category"):
+            household["caste_category"] = startup["founder_category"]
+        if not normalized.get("family_members"):
+            normalized["family_members"] = [{
+                "relationship": "self",
+                "name": startup.get("founder_name") or "Founder",
+                "age": startup.get("founder_age") or 28,
+                "gender": startup.get("founder_gender") or "male",
+                "occupation": "self_employed",
+                "documents_held": list(startup.get("documents_held") or []),
+            }]
 
     return normalized
 
@@ -313,6 +327,12 @@ def evaluate_composite_rule(
                 return True, []
             if result.missing_field:
                 missing.append(result.missing_field)
+        elif is_startup_rule(sub):
+            result = evaluate_rule(sub, profile.get("startup", {}), "startup.")
+            if result.passed:
+                return True, []
+            if result.missing_field:
+                missing.append(result.missing_field)
     return False, missing
 
 
@@ -332,6 +352,12 @@ def is_location_rule(rule: Dict[str, Any]) -> bool:
     """Check if rule applies to location."""
     field = rule.get("field", "")
     return field.startswith("location.")
+
+
+def is_startup_rule(rule: Dict[str, Any]) -> bool:
+    """Check if rule applies to startup/business entity."""
+    field = rule.get("field", "")
+    return field.startswith("startup.")
 
 
 def evaluate_member_rules(
@@ -431,6 +457,12 @@ def check_exclusion(
         if exists and evaluate_operator(actual, operator, expected):
             return True, None
 
+    elif field_path.startswith("startup."):
+        startup_field = field_path[8:]  # Strip "startup."
+        actual, exists = get_nested_value(profile.get("startup", {}), startup_field)
+        if exists and evaluate_operator(actual, operator, expected):
+            return True, None
+
     return False, None
 
 
@@ -478,6 +510,9 @@ def calculate_soft_rules_score(
         elif is_location_rule(rule):
             result = evaluate_rule(rule, profile.get("location", {}), "location.")
             rule_passed = result.passed
+        elif is_startup_rule(rule):
+            result = evaluate_rule(rule, profile.get("startup", {}), "startup.")
+            rule_passed = result.passed
 
         if rule_passed:
             earned_weight += weight
@@ -517,6 +552,7 @@ def evaluate_scheme_eligibility(
     member_rules = [r for r in hard_rules if is_member_rule(r)]
     household_rules = [r for r in hard_rules if is_household_rule(r)]
     location_rules = [r for r in hard_rules if is_location_rule(r)]
+    startup_rules = [r for r in hard_rules if is_startup_rule(r)]
     composite_rules = [r for r in hard_rules if is_composite_rule(r)]
 
     failed_hard_rules = []
@@ -560,6 +596,20 @@ def evaluate_scheme_eligibility(
         else:
             failed_hard_rules.append(rule)
             location_passed = False
+
+    # Step 2b: Evaluate startup rules
+    startup = profile.get("startup", {})
+    startup_passed = True
+    for rule in startup_rules:
+        result = evaluate_rule(rule, startup, "startup.")
+        if result.missing_field:
+            household_location_missing.append(result.missing_field)
+            startup_passed = False
+        elif result.passed:
+            passed_hard_rules.append(rule)
+        else:
+            failed_hard_rules.append(rule)
+            startup_passed = False
 
     # Step 3: Evaluate member rules - find qualifying members
     family_members = profile.get("family_members", [])
@@ -605,7 +655,7 @@ def evaluate_scheme_eligibility(
             break
 
     # Step 5: Determine overall eligibility
-    household_location_passed = household_passed and location_passed
+    household_location_passed = household_passed and location_passed and startup_passed
     has_qualifying_member = len(qualifying_members) > 0
 
     is_eligible = (

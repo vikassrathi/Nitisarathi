@@ -1,0 +1,83 @@
+{
+  "scheme_id": "AGRITECH-005",
+  "name": "PM Matsya Sampada (PMMSY)",
+  "full_name": "Pradhan Mantri Matsya Sampada Yojana — Fisheries & Aquaculture",
+  "name_hi": "प्रधानमंत्री मत्स्य संपदा योजना (40%–60% सब्सिडी)",
+  "category": "agritech",
+  "ministry": "Department of Fisheries",
+  "ministry_hi": "मत्स्य पालन विभाग",
+  "level": "central",
+  "state": "ALL",
+  "track": "startup",
+  "provider_type": "government",
+  "sectors": [
+    "agritech",
+    "food_processing"
+  ],
+  "income_tier_tags": [
+    "5L",
+    "12L",
+    "35L",
+    "1Cr"
+  ],
+  "official_pdf": null,
+  "benefit": {
+    "type": "subsidy",
+    "amount": 1000000,
+    "amount_max": 6000000,
+    "frequency": "one_time",
+    "description": "40% subsidy (60% for SC/ST/Women) on RAS, biofloc, hatcheries, cold chain & aquaculture startups",
+    "description_hi": "मत्स्य पालन, बायोफ्लॉक, हैचरी व कोल्ड चेन स्टार्टअप्स पर 40% (महिला/SC/ST को 60%) सब्सिडी"
+  },
+  "eligibility": {
+    "hard_rules": [
+      {
+        "condition": "OR",
+        "rules": [
+          {
+            "field": "startup.sector",
+            "operator": "in",
+            "value": [
+              "agritech",
+              "food_processing"
+            ]
+          },
+          {
+            "field": "startup.sector",
+            "operator": "==",
+            "value": "all"
+          }
+        ]
+      }
+    ],
+    "soft_rules": [],
+    "exclusions": []
+  },
+  "documents_required": [
+    {
+      "doc_type": "aadhaar",
+      "mandatory": true,
+      "description": "Aadhaar & Bank Account",
+      "description_hi": "आधार व बैंक खाता"
+    },
+    {
+      "doc_type": "project_report",
+      "mandatory": true,
+      "description": "Self-Contained Project Proposal (DPR)",
+      "description_hi": "मत्स्य परियोजना DPR"
+    }
+  ],
+  "application": {
+    "portal": "https://pmmsy.dof.gov.in",
+    "offline_office": "District Fisheries Office",
+    "offline_office_hi": "जिला मत्स्य पालन कार्यालय",
+    "process": "Submit DPR to District Fisheries Officer / state fisheries portal",
+    "process_hi": "जिला मत्स्य अधिकारी या राज्य पोर्टल पर DPR जमा करें",
+    "deadline": null
+  },
+  "stacks_with": [],
+  "conflicts_with": [],
+  "prerequisites": [],
+  "source_url": "https://pmmsy.dof.gov.in",
+  "last_updated": "2026-12-05"
+}

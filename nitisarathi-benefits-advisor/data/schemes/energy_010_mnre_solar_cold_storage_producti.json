@@ -1,0 +1,101 @@
+{
+  "scheme_id": "ENERGY-010",
+  "name": "MNRE Solar Cold Storage & Productive Use",
+  "full_name": "MNRE Decentralized Renewable Energy (DRE) Livelihood Subsidy",
+  "name_hi": "MNRE विकेंद्रीकृत सौर आजीविका उपकरण सब्सिडी",
+  "category": "renewable_energy",
+  "ministry": "Ministry of New and Renewable Energy (MNRE)",
+  "ministry_hi": "नवीन एवं नवीकरणीय ऊर्जा मंत्रालय",
+  "level": "central",
+  "state": "ALL",
+  "track": "startup",
+  "provider_type": "government",
+  "sectors": [
+    "renewable_energy",
+    "electricity",
+    "agritech",
+    "food_processing"
+  ],
+  "income_tier_tags": [
+    "5L",
+    "12L",
+    "35L"
+  ],
+  "official_pdf": null,
+  "benefit": {
+    "type": "subsidy",
+    "amount": 300000,
+    "amount_max": 1500000,
+    "frequency": "one_time",
+    "description": "Support for startups deploying solar cold storage, solar milk chillers, solar looms & micro-grids in rural India",
+    "description_hi": "सोलर कोल्ड स्टोरेज, सोलर चिलर व ग्रामीण माइक्रोग्रिड लगाने वाले स्टार्टअप्स को सरकारी सहायता"
+  },
+  "eligibility": {
+    "hard_rules": [
+      {
+        "condition": "OR",
+        "rules": [
+          {
+            "field": "startup.sector",
+            "operator": "in",
+            "value": [
+              "renewable_energy",
+              "electricity",
+              "agritech",
+              "food_processing"
+            ]
+          },
+          {
+            "field": "startup.sector",
+            "operator": "==",
+            "value": "all"
+          }
+        ]
+      },
+      {
+        "field": "startup.annual_turnover",
+        "operator": "<=",
+        "value": 100000000
+      },
+      {
+        "field": "startup.entity_type",
+        "operator": "in",
+        "value": [
+          "proprietorship",
+          "partnership",
+          "llp",
+          "pvt_ltd"
+        ]
+      }
+    ],
+    "soft_rules": [],
+    "exclusions": []
+  },
+  "documents_required": [
+    {
+      "doc_type": "project_report",
+      "mandatory": true,
+      "description": "DRE Deployment Proposal",
+      "description_hi": "DRE परियोजना प्रस्ताव"
+    }
+  ],
+  "application": {
+    "portal": "https://mnre.gov.in",
+    "offline_office": "MNRE / State Nodal Agencies",
+    "offline_office_hi": "MNRE / राज्य नोडल एजेंसी",
+    "process": "Apply under MNRE DRE livelihood frameworks via state SNA",
+    "process_hi": "राज्य नोडल एजेंसी के माध्यम से MNRE DRE फ्रेमवर्क में आवेदन करें",
+    "deadline": null
+  },
+  "stacks_with": [],
+  "conflicts_with": [],
+  "prerequisites": [],
+  "source_url": "https://mnre.gov.in",
+  "last_updated": "2026-12-05",
+  "conditions": [
+    "MNRE CFA applies after technical feasibility check and commissioning via state nodal renewable agency (SNA)"
+  ],
+  "conditions_hi": [
+    "राज्य अक्षय ऊर्जा एजेंसी (SNA) से तकनीकी स्वीकृति और प्रोजेक्ट स्थापना के बाद सब्सिडी"
+  ]
+}
