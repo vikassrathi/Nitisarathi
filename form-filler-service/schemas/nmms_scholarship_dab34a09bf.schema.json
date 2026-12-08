@@ -1,0 +1,2953 @@
+{
+  "form_name": "nmms_scholarship.pdf",
+  "sha256_10": "dab34a09bf",
+  "page_count": 2,
+  "pages": [
+    {
+      "page": 0,
+      "width": 612.0,
+      "height": 1008.0,
+      "is_scanned": true,
+      "ocr_rotation": 0,
+      "word_count": 539
+    },
+    {
+      "page": 1,
+      "width": 612.0,
+      "height": 1008.0,
+      "is_scanned": true,
+      "ocr_rotation": 0,
+      "word_count": 587
+    }
+  ],
+  "slots": [
+    {
+      "slot_id": "p0_comb_1",
+      "page": 0,
+      "slot_type": "comb_grid",
+      "rect": [
+        197.4,
+        224.4,
+        306.9,
+        238.8
+      ],
+      "x_edges": [
+        197.4,
+        214.9,
+        231.4,
+        249.9,
+        268.1,
+        290.5,
+        306.9
+      ],
+      "cell_count": 6,
+      "label": "1 Lito] 1 6 [2]s| 2 5",
+      "section": "Class 8 State Code Year Centre Code Serial No.(Office to fill) Date of birth",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "dob_digits",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_comb_2",
+      "page": 0,
+      "slot_type": "comb_grid",
+      "rect": [
+        297.4,
+        264.4,
+        553.8,
+        278.0
+      ],
+      "x_edges": [
+        297.4,
+        316.9,
+        333.8,
+        352.7,
+        370.4,
+        388.4,
+        407.0,
+        425.2,
+        444.0,
+        462.0,
+        480.4,
+        498.8,
+        517.2,
+        535.6,
+        553.8
+      ],
+      "cell_count": 14,
+      "label": "LIU ऋ_]] Date Month Year",
+      "section": "Class 8 State Code Year Centre Code Serial No.(Office to fill) Date of birth",
+      "preprinted": "tt)",
+      "rotate": 0,
+      "profile_key": "dob_digits",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_comb_3",
+      "page": 0,
+      "slot_type": "comb_grid",
+      "rect": [
+        297.4,
+        294.4,
+        553.8,
+        307.6
+      ],
+      "x_edges": [
+        297.4,
+        316.9,
+        333.8,
+        352.7,
+        370.4,
+        388.4,
+        407.0,
+        425.2,
+        444.0,
+        462.0,
+        480.4,
+        498.8,
+        517.2,
+        535.6,
+        553.8
+      ],
+      "cell_count": 14,
+      "label": "ETT",
+      "section": "2. Father’s name (Do not write Mr./Dr./Prof)",
+      "preprinted": "tt tet tt tT te TP TT",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_comb_4",
+      "page": 0,
+      "slot_type": "comb_grid",
+      "rect": [
+        297.4,
+        325.0,
+        553.8,
+        338.4
+      ],
+      "x_edges": [
+        297.4,
+        316.9,
+        333.8,
+        352.7,
+        370.4,
+        388.4,
+        407.0,
+        425.2,
+        444.0,
+        462.0,
+        480.4,
+        498.8,
+        517.2,
+        535.6,
+        553.8
+      ],
+      "cell_count": 14,
+      "label": "tt tet tt tT te TP TT",
+      "section": "2. Father’s name (Do not write Mr./Dr./Prof)",
+      "preprinted": "ttt ttt",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_comb_5",
+      "page": 0,
+      "slot_type": "comb_grid",
+      "rect": [
+        297.4,
+        459.4,
+        553.8,
+        473.0
+      ],
+      "x_edges": [
+        297.4,
+        316.9,
+        333.8,
+        352.7,
+        370.4,
+        388.4,
+        407.0,
+        425.2,
+        444.0,
+        462.0,
+        480.4,
+        498.8,
+        517.2,
+        535.6,
+        553.8
+      ],
+      "cell_count": 14,
+      "label": "&7) support not write father’s name) or your",
+      "section": "8 Postal address of the candidate for correspondence (Do not write father’s or your name)",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "father_spouse_name",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_comb_6",
+      "page": 0,
+      "slot_type": "comb_grid",
+      "rect": [
+        297.4,
+        478.0,
+        553.8,
+        492.7
+      ],
+      "x_edges": [
+        297.4,
+        316.9,
+        333.8,
+        352.7,
+        370.4,
+        388.4,
+        407.0,
+        425.2,
+        444.0,
+        462.0,
+        480.4,
+        498.8,
+        517.2,
+        535.6,
+        553.8
+      ],
+      "cell_count": 14,
+      "label": "",
+      "section": "8 Postal address of the candidate for correspondence (Do not write father’s or your name)",
+      "preprinted": "tt ttt] tT Tt tt tt",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_comb_7",
+      "page": 0,
+      "slot_type": "comb_grid",
+      "rect": [
+        297.4,
+        492.7,
+        407.0,
+        506.6
+      ],
+      "x_edges": [
+        297.4,
+        316.9,
+        333.8,
+        352.7,
+        370.4,
+        388.4,
+        407.0
+      ],
+      "cell_count": 6,
+      "label": "",
+      "section": "8 Postal address of the candidate for correspondence (Do not write father’s or your name)",
+      "preprinted": "ttt tt",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_comb_8",
+      "page": 0,
+      "slot_type": "comb_grid",
+      "rect": [
+        444.0,
+        492.7,
+        553.8,
+        506.6
+      ],
+      "x_edges": [
+        444.0,
+        462.0,
+        480.4,
+        498.8,
+        517.2,
+        535.6,
+        553.8
+      ],
+      "cell_count": 6,
+      "label": "ttt tt",
+      "section": "8 Postal address of the candidate for correspondence (Do not write father’s or your name)",
+      "preprinted": "[ [ [ [",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_comb_9",
+      "page": 0,
+      "slot_type": "comb_grid",
+      "rect": [
+        297.4,
+        522.2,
+        553.8,
+        535.6
+      ],
+      "x_edges": [
+        297.4,
+        316.9,
+        333.8,
+        352.7,
+        370.4,
+        388.4,
+        407.0,
+        425.2,
+        444.0,
+        462.0,
+        480.4,
+        498.8,
+        517.2,
+        535.6,
+        553.8
+      ],
+      "cell_count": 14,
+      "label": "[ [ [ studying at Class 8 level",
+      "section": "9 Name and address of the School/Institution in which studying at Class 8 level",
+      "preprinted": "ti",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_comb_10",
+      "page": 0,
+      "slot_type": "comb_grid",
+      "rect": [
+        297.4,
+        540.4,
+        553.8,
+        553.8
+      ],
+      "x_edges": [
+        297.4,
+        316.9,
+        333.8,
+        352.7,
+        370.4,
+        388.4,
+        407.0,
+        425.2,
+        444.0,
+        462.0,
+        480.4,
+        498.8,
+        517.2,
+        535.6,
+        553.8
+      ],
+      "cell_count": 14,
+      "label": "studying at Class 8 level ti",
+      "section": "9 Name and address of the School/Institution in which studying at Class 8 level",
+      "preprinted": "tt tt tT)",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_comb_11",
+      "page": 0,
+      "slot_type": "comb_grid",
+      "rect": [
+        297.4,
+        559.2,
+        407.0,
+        572.8
+      ],
+      "x_edges": [
+        297.4,
+        316.9,
+        333.8,
+        352.7,
+        370.4,
+        388.4,
+        407.0
+      ],
+      "cell_count": 6,
+      "label": "tt",
+      "section": "9 Name and address of the School/Institution in which studying at Class 8 level",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_comb_12",
+      "page": 0,
+      "slot_type": "comb_grid",
+      "rect": [
+        444.0,
+        559.2,
+        553.8,
+        572.8
+      ],
+      "x_edges": [
+        444.0,
+        462.0,
+        480.4,
+        498.8,
+        517.2,
+        535.6,
+        553.8
+      ],
+      "cell_count": 6,
+      "label": "Pin Code",
+      "section": "9 Name and address of the School/Institution in which studying at Class 8 level",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "pincode",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cb_13",
+      "page": 0,
+      "slot_type": "checkbox",
+      "rect": [
+        342.5,
+        355.2,
+        352.7,
+        369.2
+      ],
+      "label": "हि 2]",
+      "option_text": "BJ",
+      "section": "2. Father’s name (Do not write Mr./Dr./Prof)",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cb_14",
+      "page": 0,
+      "slot_type": "checkbox",
+      "rect": [
+        342.5,
+        224.4,
+        352.7,
+        238.8
+      ],
+      "label": "[2]s| 2 5",
+      "option_text": "LT] LI]",
+      "section": "Class 8 State Code Year Centre Code Serial No.(Office to fill) Date of birth",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cb_15",
+      "page": 0,
+      "slot_type": "checkbox",
+      "rect": [
+        186.6,
+        594.6,
+        197.4,
+        608.8
+      ],
+      "label": "Govt Body i]",
+      "option_text": "Private aided Private",
+      "section": "9 Name and address of the School/Institution in which studying at Class 8 level",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cb_16",
+      "page": 0,
+      "slot_type": "checkbox",
+      "rect": [
+        162.3,
+        785.4,
+        177.5,
+        798.8
+      ],
+      "label": "24. Mobile",
+      "option_text": "TLIO",
+      "section": "STD Code Phone 23. E-mail address",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cb_17",
+      "page": 0,
+      "slot_type": "checkbox",
+      "rect": [
+        162.3,
+        355.2,
+        177.5,
+        369.2
+      ],
+      "label": "i]",
+      "option_text": "",
+      "section": "2. Father’s name (Do not write Mr./Dr./Prof)",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cb_18",
+      "page": 0,
+      "slot_type": "checkbox",
+      "rect": [
+        364.2,
+        355.2,
+        379.6,
+        369.2
+      ],
+      "label": "हि 2] BIEJE",
+      "option_text": "BJ BJ",
+      "section": "2. Father’s name (Do not write Mr./Dr./Prof)",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cb_19",
+      "page": 0,
+      "slot_type": "checkbox",
+      "rect": [
+        223.6,
+        294.4,
+        241.3,
+        307.6
+      ],
+      "label": "Mr./Dr./Prof)",
+      "option_text": "tt",
+      "section": "2. Father’s name (Do not write Mr./Dr./Prof)",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cb_20",
+      "page": 0,
+      "slot_type": "checkbox",
+      "rect": [
+        58.3,
+        355.2,
+        75.2,
+        369.2
+      ],
+      "label": "6. Caste category of candidate 7. Disability status",
+      "option_text": "i] हि",
+      "section": "2. Father’s name (Do not write Mr./Dr./Prof)",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cb_21",
+      "page": 0,
+      "slot_type": "checkbox",
+      "rect": [
+        316.9,
+        355.2,
+        333.8,
+        369.2
+      ],
+      "label": "i] हि 2]",
+      "option_text": "",
+      "section": "2. Father’s name (Do not write Mr./Dr./Prof)",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cb_22",
+      "page": 0,
+      "slot_type": "checkbox",
+      "rect": [
+        223.6,
+        325.0,
+        241.3,
+        338.4
+      ],
+      "label": "ETT Mr./Dr./Prof)",
+      "option_text": "",
+      "section": "2. Father’s name (Do not write Mr./Dr./Prof)",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cb_23",
+      "page": 0,
+      "slot_type": "checkbox",
+      "rect": [
+        223.6,
+        522.2,
+        241.3,
+        535.6
+      ],
+      "label": "School/Institution in which studying",
+      "option_text": "",
+      "section": "9 Name and address of the School/Institution in which studying at Class 8 level",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cb_24",
+      "page": 0,
+      "slot_type": "checkbox",
+      "rect": [
+        223.6,
+        540.4,
+        241.3,
+        553.8
+      ],
+      "label": "",
+      "option_text": "",
+      "section": "9 Name and address of the School/Institution in which studying at Class 8 level",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cb_25",
+      "page": 0,
+      "slot_type": "checkbox",
+      "rect": [
+        58.3,
+        594.6,
+        75.2,
+        608.8
+      ],
+      "label": "overleaf*) Area in which the school is located",
+      "option_text": "Govt Body",
+      "section": "9 Name and address of the School/Institution in which studying at Class 8 level",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cb_26",
+      "page": 0,
+      "slot_type": "checkbox",
+      "rect": [
+        223.6,
+        559.2,
+        241.3,
+        572.8
+      ],
+      "label": "",
+      "option_text": "",
+      "section": "9 Name and address of the School/Institution in which studying at Class 8 level",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cb_27",
+      "page": 0,
+      "slot_type": "checkbox",
+      "rect": [
+        223.6,
+        264.4,
+        241.3,
+        278.0
+      ],
+      "label": "write Miss/Master)",
+      "option_text": "",
+      "section": "Class 8 State Code Year Centre Code Serial No.(Office to fill) Date of birth",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cb_28",
+      "page": 0,
+      "slot_type": "checkbox",
+      "rect": [
+        223.6,
+        459.4,
+        241.3,
+        473.0
+      ],
+      "label": "correspondence (Do not",
+      "option_text": "",
+      "section": "8 Postal address of the candidate for correspondence (Do not write father’s or your name)",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cb_29",
+      "page": 0,
+      "slot_type": "checkbox",
+      "rect": [
+        205.2,
+        294.4,
+        223.6,
+        307.6
+      ],
+      "label": "Mr./Dr./Prof)",
+      "option_text": "ETT",
+      "section": "2. Father’s name (Do not write Mr./Dr./Prof)",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cb_30",
+      "page": 0,
+      "slot_type": "checkbox",
+      "rect": [
+        249.9,
+        785.4,
+        268.1,
+        798.8
+      ],
+      "label": "24. Mobile ELIT_LLELIT",
+      "option_text": "",
+      "section": "STD Code Phone 23. E-mail address",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cb_31",
+      "page": 0,
+      "slot_type": "checkbox",
+      "rect": [
+        186.6,
+        294.4,
+        205.2,
+        307.6
+      ],
+      "label": "write Mr./Dr./Prof)",
+      "option_text": "ETT",
+      "section": "2. Father’s name (Do not write Mr./Dr./Prof)",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cb_32",
+      "page": 0,
+      "slot_type": "checkbox",
+      "rect": [
+        223.6,
+        492.7,
+        241.3,
+        506.6
+      ],
+      "label": "",
+      "option_text": "ttt",
+      "section": "8 Postal address of the candidate for correspondence (Do not write father’s or your name)",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cb_33",
+      "page": 0,
+      "slot_type": "checkbox",
+      "rect": [
+        205.2,
+        325.0,
+        223.6,
+        338.4
+      ],
+      "label": "ETT write Mr./Dr./Prof)",
+      "option_text": "",
+      "section": "2. Father’s name (Do not write Mr./Dr./Prof)",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cb_34",
+      "page": 0,
+      "slot_type": "checkbox",
+      "rect": [
+        205.2,
+        522.2,
+        223.6,
+        535.6
+      ],
+      "label": "School/Institution in which",
+      "option_text": "",
+      "section": "9 Name and address of the School/Institution in which studying at Class 8 level",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cb_35",
+      "page": 0,
+      "slot_type": "checkbox",
+      "rect": [
+        205.2,
+        540.4,
+        223.6,
+        553.8
+      ],
+      "label": "",
+      "option_text": "",
+      "section": "9 Name and address of the School/Institution in which studying at Class 8 level",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cb_36",
+      "page": 0,
+      "slot_type": "checkbox",
+      "rect": [
+        186.6,
+        325.0,
+        205.2,
+        338.4
+      ],
+      "label": "ETT not write Mr./Dr./Prof)",
+      "option_text": "",
+      "section": "2. Father’s name (Do not write Mr./Dr./Prof)",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cb_37",
+      "page": 0,
+      "slot_type": "checkbox",
+      "rect": [
+        186.6,
+        522.2,
+        205.2,
+        535.6
+      ],
+      "label": "School/Institution in which",
+      "option_text": "",
+      "section": "9 Name and address of the School/Institution in which studying at Class 8 level",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cb_38",
+      "page": 0,
+      "slot_type": "checkbox",
+      "rect": [
+        186.6,
+        540.4,
+        205.2,
+        553.8
+      ],
+      "label": "",
+      "option_text": "",
+      "section": "9 Name and address of the School/Institution in which studying at Class 8 level",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cb_39",
+      "page": 0,
+      "slot_type": "checkbox",
+      "rect": [
+        205.2,
+        559.2,
+        223.6,
+        572.8
+      ],
+      "label": "",
+      "option_text": "",
+      "section": "9 Name and address of the School/Institution in which studying at Class 8 level",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cb_40",
+      "page": 0,
+      "slot_type": "checkbox",
+      "rect": [
+        205.2,
+        264.4,
+        223.6,
+        278.0
+      ],
+      "label": "not write Miss/Master)",
+      "option_text": "",
+      "section": "Class 8 State Code Year Centre Code Serial No.(Office to fill) Date of birth",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cb_41",
+      "page": 0,
+      "slot_type": "checkbox",
+      "rect": [
+        205.2,
+        459.4,
+        223.6,
+        473.0
+      ],
+      "label": "candidate for correspondence (Do",
+      "option_text": "",
+      "section": "8 Postal address of the candidate for correspondence (Do not write father’s or your name)",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cb_42",
+      "page": 0,
+      "slot_type": "checkbox",
+      "rect": [
+        186.6,
+        559.2,
+        205.2,
+        572.8
+      ],
+      "label": "",
+      "option_text": "",
+      "section": "9 Name and address of the School/Institution in which studying at Class 8 level",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cb_43",
+      "page": 0,
+      "slot_type": "checkbox",
+      "rect": [
+        186.6,
+        264.4,
+        205.2,
+        278.0
+      ],
+      "label": "(Do not write Miss/Master)",
+      "option_text": "",
+      "section": "Class 8 State Code Year Centre Code Serial No.(Office to fill) Date of birth",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cb_44",
+      "page": 0,
+      "slot_type": "checkbox",
+      "rect": [
+        186.6,
+        459.4,
+        205.2,
+        473.0
+      ],
+      "label": "candidate for correspondence",
+      "option_text": "",
+      "section": "8 Postal address of the candidate for correspondence (Do not write father’s or your name)",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cb_45",
+      "page": 0,
+      "slot_type": "checkbox",
+      "rect": [
+        249.9,
+        687.8,
+        268.1,
+        701.8
+      ],
+      "label": "7 No. of family members living in the house",
+      "option_text": "No. of brothers LT]",
+      "section": "Father’s education Father’s Occupation Mother’s education Mother’s Occupation",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cb_46",
+      "page": 0,
+      "slot_type": "checkbox",
+      "rect": [
+        205.2,
+        492.7,
+        223.6,
+        506.6
+      ],
+      "label": "",
+      "option_text": "ttt",
+      "section": "8 Postal address of the candidate for correspondence (Do not write father’s or your name)",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cb_47",
+      "page": 0,
+      "slot_type": "checkbox",
+      "rect": [
+        186.6,
+        492.7,
+        205.2,
+        506.6
+      ],
+      "label": "",
+      "option_text": "",
+      "section": "8 Postal address of the candidate for correspondence (Do not write father’s or your name)",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cb_48",
+      "page": 0,
+      "slot_type": "checkbox",
+      "rect": [
+        231.4,
+        687.8,
+        249.9,
+        701.8
+      ],
+      "label": "7 No. of family members living in the house",
+      "option_text": "No. of brothers LT]",
+      "section": "Father’s education Father’s Occupation Mother’s education Mother’s Occupation",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cb_49",
+      "page": 0,
+      "slot_type": "checkbox",
+      "rect": [
+        444.0,
+        224.4,
+        462.0,
+        238.8
+      ],
+      "label": "LITT) LT]",
+      "option_text": "LIU ऋ_]]",
+      "section": "Class 8 State Code Year Centre Code Serial No.(Office to fill) Date of birth",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cb_50",
+      "page": 0,
+      "slot_type": "checkbox",
+      "rect": [
+        223.6,
+        478.0,
+        241.3,
+        492.7
+      ],
+      "label": "",
+      "option_text": "tt",
+      "section": "8 Postal address of the candidate for correspondence (Do not write father’s or your name)",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cb_51",
+      "page": 0,
+      "slot_type": "checkbox",
+      "rect": [
+        205.2,
+        478.0,
+        223.6,
+        492.7
+      ],
+      "label": "",
+      "option_text": "",
+      "section": "8 Postal address of the candidate for correspondence (Do not write father’s or your name)",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cb_52",
+      "page": 0,
+      "slot_type": "checkbox",
+      "rect": [
+        186.6,
+        478.0,
+        205.2,
+        492.7
+      ],
+      "label": "",
+      "option_text": "",
+      "section": "8 Postal address of the candidate for correspondence (Do not write father’s or your name)",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_box_53",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        150.0,
+        294.4,
+        186.6,
+        307.6
+      ],
+      "label": "(Do not write Mr./Dr./Prof) name",
+      "section": "2. Father’s name (Do not write Mr./Dr./Prof)",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_box_54",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        150.0,
+        325.0,
+        186.6,
+        338.4
+      ],
+      "label": "ETT Name (Do not write Mr./Dr./Prof)",
+      "section": "2. Father’s name (Do not write Mr./Dr./Prof)",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_box_55",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        150.0,
+        522.2,
+        186.6,
+        535.6
+      ],
+      "label": "address of the School/Institution",
+      "section": "9 Name and address of the School/Institution in which studying at Class 8 level",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "address",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_box_56",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        150.0,
+        540.4,
+        186.6,
+        553.8
+      ],
+      "label": "address of the School/Institution",
+      "section": "9 Name and address of the School/Institution in which studying at Class 8 level",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "address",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_box_57",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        150.0,
+        264.4,
+        186.6,
+        278.0
+      ],
+      "label": "candidate (Do not write Miss/Master)",
+      "section": "Class 8 State Code Year Centre Code Serial No.(Office to fill) Date of birth",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "today",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_box_58",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        150.0,
+        459.4,
+        186.6,
+        473.0
+      ],
+      "label": "copy of the candidate for correspondence",
+      "section": "8 Postal address of the candidate for correspondence (Do not write father’s or your name)",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "today",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_box_59",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        177.5,
+        785.4,
+        214.9,
+        798.8
+      ],
+      "label": "24. Mobile",
+      "section": "STD Code Phone 23. E-mail address",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "mobile",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_box_60",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        241.3,
+        294.4,
+        297.4,
+        307.6
+      ],
+      "label": "Mr./Dr./Prof)",
+      "section": "2. Father’s name (Do not write Mr./Dr./Prof)",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_box_61",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        241.3,
+        325.0,
+        297.4,
+        338.4
+      ],
+      "label": "ETT tt Mr./Dr./Prof)",
+      "section": "2. Father’s name (Do not write Mr./Dr./Prof)",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_box_62",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        241.3,
+        522.2,
+        297.4,
+        535.6
+      ],
+      "label": "ttt School/Institution in which studying at Class 8",
+      "section": "9 Name and address of the School/Institution in which studying at Class 8 level",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_box_63",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        241.3,
+        540.4,
+        297.4,
+        553.8
+      ],
+      "label": "School/Institution in which studying at Class 8",
+      "section": "9 Name and address of the School/Institution in which studying at Class 8 level",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_box_64",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        241.3,
+        264.4,
+        297.4,
+        278.0
+      ],
+      "label": "Miss/Master)",
+      "section": "Class 8 State Code Year Centre Code Serial No.(Office to fill) Date of birth",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_box_65",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        241.3,
+        459.4,
+        297.4,
+        473.0
+      ],
+      "label": "support correspondence (Do not write father’s",
+      "section": "8 Postal address of the candidate for correspondence (Do not write father’s or your name)",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "father_spouse_name",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_box_66",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        58.3,
+        294.4,
+        150.0,
+        307.6
+      ],
+      "label": "tt) 2. Father’s (Do not write Mr./Dr./Prof) name",
+      "section": "2. Father’s name (Do not write Mr./Dr./Prof)",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "father_spouse_name",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_box_67",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        58.3,
+        325.0,
+        150.0,
+        338.4
+      ],
+      "label": "TT 3. Mother’s Name (Do not write Mr./Dr./Prof)",
+      "section": "2. Father’s name (Do not write Mr./Dr./Prof)",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "mother_name",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_box_68",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        58.3,
+        522.2,
+        150.0,
+        535.6
+      ],
+      "label": "School/Institution in which studying at Class 8 level",
+      "section": "9 Name and address of the School/Institution in which studying at Class 8 level",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_box_69",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        58.3,
+        540.4,
+        150.0,
+        553.8
+      ],
+      "label": "in which studying at Class 8 level ti",
+      "section": "9 Name and address of the School/Institution in which studying at Class 8 level",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_box_70",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        58.3,
+        559.2,
+        150.0,
+        572.8
+      ],
+      "label": "ti tt tt tT)",
+      "section": "9 Name and address of the School/Institution in which studying at Class 8 level",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_box_71",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        58.3,
+        264.4,
+        150.0,
+        278.0
+      ],
+      "label": "Name of the candidate (Do not write Miss/Master)",
+      "section": "Class 8 State Code Year Centre Code Serial No.(Office to fill) Date of birth",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "today",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_box_72",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        58.3,
+        459.4,
+        150.0,
+        473.0
+      ],
+      "label": "correspondence (Do not write father’s name) or your",
+      "section": "8 Postal address of the candidate for correspondence (Do not write father’s or your name)",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "father_spouse_name",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_box_73",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        162.3,
+        410.2,
+        297.4,
+        424.0
+      ],
+      "label": "No [2 State",
+      "section": "2. Father’s name (Do not write Mr./Dr./Prof)",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "state",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_74",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        475.2,
+        209.2,
+        540.4,
+        221.7
+      ],
+      "label": "Serial No.(Office to fill) Date of birth",
+      "section": "Name & Address of the agency conducting the NMMSS Examination: SCERT, endorsed by the Head",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "dob",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_75",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        334.4,
+        396.2,
+        474.8,
+        408.7
+      ],
+      "label": "belong to OBC Category (Please Refer details given on",
+      "section": "2. Father’s name (Do not write Mr./Dr./Prof)",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "caste_category",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_76",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        334.4,
+        410.0,
+        474.8,
+        422.5
+      ],
+      "label": "State Name &7)",
+      "section": "2. Father’s name (Do not write Mr./Dr./Prof)",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "state",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_77",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        345.6,
+        673.8,
+        383.2,
+        686.3
+      ],
+      "label": "education [ Father’s Occupation [ Mother’s",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "father_spouse_name",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_78",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        509.6,
+        751.6,
+        551.6,
+        764.1
+      ],
+      "label": "4,00,000 Mora than 4,00,000",
+      "section": "Father’s education Father’s Occupation Mother’s education Mother’s Occupation",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_79",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        398.0,
+        760.2,
+        551.6,
+        772.7
+      ],
+      "label": "TT) CTT TT TT]",
+      "section": "Father’s education Father’s Occupation Mother’s education Mother’s Occupation",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_80",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        172.4,
+        771.4,
+        288.4,
+        783.9
+      ],
+      "label": "Code STD",
+      "section": "Father’s education Father’s Occupation Mother’s education Mother’s Occupation",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_cb_81",
+      "page": 1,
+      "slot_type": "checkbox",
+      "rect": [
+        259.2,
+        319.2,
+        276.4,
+        333.3
+      ],
+      "label": "I",
+      "option_text": "J? [A]?",
+      "section": "Postal Address: do not try to write complete address in one line. Break it appropriately a",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_cb_82",
+      "page": 1,
+      "slot_type": "checkbox",
+      "rect": [
+        111.4,
+        319.2,
+        129.4,
+        333.3
+      ],
+      "label": "Address: do not try to write",
+      "option_text": "",
+      "section": "Postal Address: do not try to write complete address in one line. Break it appropriately a",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_cb_83",
+      "page": 1,
+      "slot_type": "checkbox",
+      "rect": [
+        242.4,
+        279.2,
+        259.2,
+        294.4
+      ],
+      "label": "Father’s Name oO |? 6 U Pp",
+      "option_text": "A",
+      "section": "Example for writing Name and Address.",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_cb_84",
+      "page": 1,
+      "slot_type": "checkbox",
+      "rect": [
+        129.4,
+        319.2,
+        148.0,
+        333.3
+      ],
+      "label": "Address: do not try to write complete",
+      "option_text": "",
+      "section": "Postal Address: do not try to write complete address in one line. Break it appropriately a",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_cb_85",
+      "page": 1,
+      "slot_type": "checkbox",
+      "rect": [
+        92.6,
+        319.2,
+        111.4,
+        333.3
+      ],
+      "label": "Postal Address: do not try",
+      "option_text": "",
+      "section": "Postal Address: do not try to write complete address in one line. Break it appropriately a",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_cb_86",
+      "page": 1,
+      "slot_type": "checkbox",
+      "rect": [
+        259.2,
+        344.4,
+        276.4,
+        364.4
+      ],
+      "label": "Cl E|N N A I PIN",
+      "option_text": "",
+      "section": "Postal Address: do not try to write complete address in one line. Break it appropriately a",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_cb_87",
+      "page": 1,
+      "slot_type": "checkbox",
+      "rect": [
+        111.4,
+        344.4,
+        129.4,
+        364.4
+      ],
+      "label": "Cl",
+      "option_text": "N A I PIN",
+      "section": "Postal Address: do not try to write complete address in one line. Break it appropriately a",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_cb_88",
+      "page": 1,
+      "slot_type": "checkbox",
+      "rect": [
+        129.4,
+        344.4,
+        148.0,
+        364.4
+      ],
+      "label": "Cl E|N",
+      "option_text": "A I PIN",
+      "section": "Postal Address: do not try to write complete address in one line. Break it appropriately a",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_cb_89",
+      "page": 1,
+      "slot_type": "checkbox",
+      "rect": [
+        92.6,
+        344.4,
+        111.4,
+        364.4
+      ],
+      "label": "Cl",
+      "option_text": "N A I",
+      "section": "Postal Address: do not try to write complete address in one line. Break it appropriately a",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_cb_90",
+      "page": 1,
+      "slot_type": "checkbox",
+      "rect": [
+        276.4,
+        344.4,
+        297.1,
+        364.4
+      ],
+      "label": "Cl E|N N A I PIN",
+      "option_text": "",
+      "section": "Postal Address: do not try to write complete address in one line. Break it appropriately a",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_cell_91",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        540.6,
+        364.4,
+        582.4,
+        382.0
+      ],
+      "label": "Assam",
+      "section": "Postal Address: do not try to write complete address in one line. Break it appropriately a",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_cell_92",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        540.6,
+        382.0,
+        582.4,
+        393.6
+      ],
+      "label": "Manipur",
+      "section": "Postal Address: do not try to write complete address in one line. Break it appropriately a",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_cell_93",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        540.6,
+        431.3,
+        582.4,
+        446.6
+      ],
+      "label": "Sikkim",
+      "section": "Medium of Examination Education of Father or Mother Manipur",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_cell_94",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        307.2,
+        440.8,
+        341.0,
+        452.8
+      ],
+      "label": "Up to prima:",
+      "section": "Medium of Examination Education of Father or Mother Manipur",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_cell_95",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        540.6,
+        446.6,
+        582.4,
+        462.2
+      ],
+      "label": "Tripura",
+      "section": "Medium of Examination Education of Father or Mother Manipur",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_cell_96",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        307.2,
+        462.2,
+        341.0,
+        474.7
+      ],
+      "label": "Seconda",
+      "section": "Medium of Examination Education of Father or Mother Manipur",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_cell_97",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        540.6,
+        462.2,
+        582.4,
+        474.7
+      ],
+      "label": "A& N Islands",
+      "section": "Medium of Examination Education of Father or Mother Manipur",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "land_acres",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_cell_98",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        307.2,
+        474.7,
+        341.0,
+        487.2
+      ],
+      "label": "Senior secondar",
+      "section": "Medium of Examination Education of Father or Mother Manipur",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_cell_99",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        307.2,
+        487.2,
+        341.0,
+        499.6
+      ],
+      "label": "Graduation",
+      "section": "Medium of Examination Education of Father or Mother Manipur",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_cell_100",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        307.2,
+        499.6,
+        341.0,
+        511.4
+      ],
+      "label": "Post graduation",
+      "section": "Medium of Examination Education of Father or Mother Manipur",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_cell_101",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        185.6,
+        557.2,
+        307.2,
+        569.6
+      ],
+      "label": "Punjabi 20",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_cell_102",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        185.6,
+        569.6,
+        307.2,
+        582.1
+      ],
+      "label": "Tamil",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_cell_103",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        185.6,
+        582.1,
+        307.2,
+        594.6
+      ],
+      "label": "Telugu 22",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_cell_104",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        455.2,
+        875.6,
+        540.6,
+        891.2
+      ],
+      "label": "Abroad",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "street",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_col_105",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        409.0,
+        364.4,
+        455.2,
+        382.0
+      ],
+      "label": "[ Region ion",
+      "section": "Postal Address: do not try to write complete address in one line. Break it appropriately a",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_col_106",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        409.0,
+        382.0,
+        455.2,
+        393.6
+      ],
+      "label": "North East",
+      "section": "Postal Address: do not try to write complete address in one line. Break it appropriately a",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_col_107",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        409.0,
+        474.7,
+        455.2,
+        487.2
+      ],
+      "label": "East",
+      "section": "Medium of Examination Education of Father or Mother Manipur",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_col_108",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        307.2,
+        557.2,
+        341.0,
+        569.6
+      ],
+      "label": "9",
+      "section": "Medium of Examination Education of Father or Mother Manipur",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_col_109",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        409.0,
+        543.6,
+        455.2,
+        557.2
+      ],
+      "label": "North",
+      "section": "Medium of Examination Education of Father or Mother Manipur",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_col_110",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        409.0,
+        670.4,
+        455.2,
+        687.4
+      ],
+      "label": "West",
+      "section": "Father’s/ Mother’s occupation",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_col_111",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        409.0,
+        781.4,
+        455.2,
+        797.2
+      ],
+      "label": "South",
+      "section": "Father’s/ Mother’s occupation",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_box_112",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        409.0,
+        420.4,
+        455.2,
+        431.3
+      ],
+      "label": "Examination",
+      "section": "Medium of Examination Education of Father or Mother Manipur",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_box_113",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        409.0,
+        557.2,
+        455.2,
+        569.6
+      ],
+      "label": "North Chandigarh Delhi",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_box_114",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        409.0,
+        487.2,
+        455.2,
+        499.6
+      ],
+      "label": "East A& N Islands Bihar",
+      "section": "Medium of Examination Education of Father or Mother Manipur",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "land_acres",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_box_115",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        409.0,
+        569.6,
+        455.2,
+        582.1
+      ],
+      "label": "Delhi Jammu &",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_box_116",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        409.0,
+        582.1,
+        455.2,
+        594.6
+      ],
+      "label": "Jammu & Haryana",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_box_117",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        409.0,
+        517.2,
+        455.2,
+        530.4
+      ],
+      "label": "Oriya Professional degree 9",
+      "section": "Medium of Examination Education of Father or Mother Manipur",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "occupation",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_box_118",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        409.0,
+        611.6,
+        455.2,
+        624.8
+      ],
+      "label": "Father’s/ Mother’s occupation",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "father_spouse_name",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_box_119",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        409.0,
+        393.6,
+        455.2,
+        406.8
+      ],
+      "label": "(Refer to item (Refer to item Nos &",
+      "section": "Medium of Examination Education of Father or Mother Manipur",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_box_120",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        409.0,
+        406.8,
+        455.2,
+        420.4
+      ],
+      "label": "Medium of Code Education Code",
+      "section": "Medium of Examination Education of Father or Mother Manipur",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_box_121",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        409.0,
+        704.6,
+        455.2,
+        718.4
+      ],
+      "label": "‘Agriculture fishery",
+      "section": "Father’s/ Mother’s occupation",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_box_122",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        409.0,
+        642.4,
+        455.2,
+        656.4
+      ],
+      "label": "‘Occupation Code",
+      "section": "Father’s/ Mother’s occupation",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "occupation",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_box_123",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        409.0,
+        718.4,
+        455.2,
+        732.6
+      ],
+      "label": "Production and Transport 6",
+      "section": "Father’s/ Mother’s occupation",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_box_124",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        409.0,
+        431.3,
+        455.2,
+        446.6
+      ],
+      "label": "Assamese ll No Formal Education",
+      "section": "Medium of Examination Education of Father or Mother Manipur",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_box_125",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        409.0,
+        828.6,
+        455.2,
+        844.0
+      ],
+      "label": "and local body institutions such as Zila Parichad, municipal",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_box_126",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        409.0,
+        446.6,
+        455.2,
+        462.2
+      ],
+      "label": "Nagaland Sikkim",
+      "section": "Medium of Examination Education of Father or Mother Manipur",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "land_acres",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_box_127",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        409.0,
+        813.0,
+        455.2,
+        828.6
+      ],
+      "label": "A Local Body School is that which is run by Panchayati Raj",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "gram_panchayat",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_box_128",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        409.0,
+        860.0,
+        455.2,
+        875.6
+      ],
+      "label": "A private aided school is that which is run by an individual",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_box_129",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        409.0,
+        797.2,
+        455.2,
+        813.0
+      ],
+      "label": "Government or Public Sector undertaking or an Autonomous",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_box_130",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        409.0,
+        750.0,
+        455.2,
+        766.0
+      ],
+      "label": "Gujarat Madhya Pradesh",
+      "section": "Father’s/ Mother’s occupation",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_box_131",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        409.0,
+        844.0,
+        455.2,
+        860.0
+      ],
+      "label": "Corporation, Municipal Committee, Notified Area",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_box_132",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        409.0,
+        594.6,
+        455.2,
+        611.6
+      ],
+      "label": "Urdu 23",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_box_133",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        409.0,
+        687.4,
+        455.2,
+        704.6
+      ],
+      "label": "Business|",
+      "section": "Father’s/ Mother’s occupation",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_box_134",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        409.0,
+        732.6,
+        455.2,
+        750.0
+      ],
+      "label": "‘Operators and labourers",
+      "section": "Father’s/ Mother’s occupation",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_box_135",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        409.0,
+        499.6,
+        455.2,
+        517.2
+      ],
+      "label": "Bihar Jharkhand",
+      "section": "Medium of Examination Education of Father or Mother Manipur",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_box_136",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        409.0,
+        624.8,
+        455.2,
+        642.4
+      ],
+      "label": "(refer to item Nos &",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_line_137",
+      "page": 1,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        209.6,
+        265.2,
+        298.0,
+        277.7
+      ],
+      "label": "writing Name and Address.",
+      "section": "5. It is the responsibility of the candidate and the principal of the school to deposit th",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "address",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_line_138",
+      "page": 1,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        408.4,
+        318.2,
+        582.8,
+        330.7
+      ],
+      "label": "I J? [A]?",
+      "section": "Postal Address: do not try to write complete address in one line. Break it appropriately a",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_line_139",
+      "page": 1,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        56.0,
+        330.0,
+        203.6,
+        342.5
+      ],
+      "label": "J? [A]? I",
+      "section": "Postal Address: do not try to write complete address in one line. Break it appropriately a",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_line_140",
+      "page": 1,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        239.2,
+        330.0,
+        350.4,
+        342.5
+      ],
+      "label": "J? [A]? I",
+      "section": "Postal Address: do not try to write complete address in one line. Break it appropriately a",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_line_141",
+      "page": 1,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        434.0,
+        352.0,
+        582.8,
+        364.5
+      ],
+      "label": "East",
+      "section": "Postal Address: do not try to write complete address in one line. Break it appropriately a",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_line_142",
+      "page": 1,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        44.4,
+        369.4,
+        340.8,
+        381.9
+      ],
+      "label": "Cl E|N N A I PIN East Assam",
+      "section": "Postal Address: do not try to write complete address in one line. Break it appropriately a",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_line_143",
+      "page": 1,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        292.0,
+        392.8,
+        340.8,
+        405.3
+      ],
+      "label": "(Refer item (Refer item Nos & to to",
+      "section": "Medium of Examination Education of Father or Mother Manipur",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_line_144",
+      "page": 1,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        105.6,
+        415.2,
+        340.8,
+        427.7
+      ],
+      "label": "Examination",
+      "section": "Medium of Examination Education of Father or Mother Manipur",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_line_145",
+      "page": 1,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        498.4,
+        419.4,
+        582.8,
+        431.9
+      ],
+      "label": "Nagaland",
+      "section": "Medium of Examination Education of Father or Mother Manipur",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "land_acres",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_line_146",
+      "page": 1,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        281.2,
+        426.8,
+        340.8,
+        439.3
+      ],
+      "label": "Assamese ll No Formal Education",
+      "section": "Medium of Examination Education of Father or Mother Manipur",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_line_147",
+      "page": 1,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        229.2,
+        509.2,
+        340.8,
+        521.7
+      ],
+      "label": "Malayalam Doctoral",
+      "section": "Medium of Examination Education of Father or Mother Manipur",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_line_148",
+      "page": 1,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        266.4,
+        543.2,
+        340.8,
+        555.7
+      ],
+      "label": "Medicaine, MCA,",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_line_149",
+      "page": 1,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        172.0,
+        590.4,
+        340.8,
+        602.9
+      ],
+      "label": "Urdu 23",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    }
+  ]
+}

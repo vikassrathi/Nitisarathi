@@ -88,3 +88,8 @@ README copy.md
 
 # Pitch decks (kept local)
 pitch/
+
+# Local demo PDF outputs and screenshots (never push demo filled PDFs)
+pdfdemo/
+pdfdemonewservicebuilt/
+pdfdemohindiscanned/

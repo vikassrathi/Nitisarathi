@@ -1,0 +1,705 @@
+{
+  "form_name": "pmsby_form.pdf",
+  "sha256_10": "9c7b435148",
+  "page_count": 3,
+  "pages": [
+    {
+      "page": 0,
+      "width": 612.0,
+      "height": 792.0,
+      "is_scanned": false,
+      "ocr_rotation": 0,
+      "word_count": 391
+    },
+    {
+      "page": 1,
+      "width": 612.0,
+      "height": 792.0,
+      "is_scanned": false,
+      "ocr_rotation": 0,
+      "word_count": 301
+    },
+    {
+      "page": 2,
+      "width": 612.0,
+      "height": 792.0,
+      "is_scanned": false,
+      "ocr_rotation": 0,
+      "word_count": 101
+    }
+  ],
+  "slots": [
+    {
+      "slot_id": "p0_line_1",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        57.6,
+        178.3,
+        105.6,
+        193.1
+      ],
+      "label": "member of ‘Pradhan Mantri Suraksha Bima Yojana’ of (Name of Insurer) which will",
+      "section": "CONSENT-CUM-DECLARATION FORM",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "insurer_name",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_2",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        111.8,
+        192.1,
+        255.9,
+        206.9
+      ],
+      "label": "Policy No.",
+      "section": "………… (Name of Insurer) which will be administered by your Bank / Post Office under Master",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_3",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        298.1,
+        438.7,
+        340.1,
+        453.4
+      ],
+      "label": "admission into the group insurance scheme to (Name of Insurer)",
+      "section": "I authorize the Bank /Post Office to convey my personal details, given below, as required,",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "insurer_name",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_cell_4",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        181.9,
+        12.4,
+        296.1,
+        40.2
+      ],
+      "label": "Name of the account holder**",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "applicant_name",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_cell_5",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        436.1,
+        12.4,
+        534.0,
+        40.2
+      ],
+      "label": "Father’s / husband’s name**",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "father_spouse_name",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_cell_6",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        181.9,
+        40.2,
+        296.1,
+        68.0
+      ],
+      "label": "Address of the account holder",
+      "section": "Name of the account Father’s / husband’s",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "address",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_cell_7",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        436.1,
+        40.2,
+        534.0,
+        68.0
+      ],
+      "label": "Name of City / town / village",
+      "section": "Name of the account Father’s / husband’s",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "village_or_district",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_cell_8",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        181.9,
+        68.0,
+        296.1,
+        82.1
+      ],
+      "label": "Name of District",
+      "section": "Address of the Name of City / town /",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "district",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_cell_9",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        436.1,
+        68.0,
+        534.0,
+        82.1
+      ],
+      "label": "Name of State",
+      "section": "Address of the Name of City / town /",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "state",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_cell_10",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        181.9,
+        82.1,
+        296.1,
+        109.9
+      ],
+      "label": "Pin Code",
+      "section": "Address of the Name of City / town /",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "pincode",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_cell_11",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        436.1,
+        82.1,
+        534.0,
+        109.9
+      ],
+      "label": "Mobile number of account holder",
+      "section": "Address of the Name of City / town /",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "mobile",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_cell_12",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        181.9,
+        109.9,
+        296.1,
+        137.8
+      ],
+      "label": "Bank / Post Office Account No.**",
+      "section": "Address of the Name of City / town /",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "bank_account_no",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_cell_13",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        436.1,
+        109.9,
+        534.0,
+        137.8
+      ],
+      "label": "IFSC Code of Bank Branch**",
+      "section": "Address of the Name of City / town /",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "bank_ifsc",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_cell_14",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        181.9,
+        137.8,
+        296.1,
+        165.6
+      ],
+      "label": "Name of the KYC *document submitted",
+      "section": "Bank / Post Office IFSC Code of Bank",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "kyc_doc_name",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_cell_15",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        436.1,
+        137.8,
+        534.0,
+        165.6
+      ],
+      "label": "KYC* Id number",
+      "section": "Bank / Post Office IFSC Code of Bank",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "kyc_doc_number",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_cell_16",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        181.9,
+        165.6,
+        296.1,
+        193.6
+      ],
+      "label": "PAN Number, if available**",
+      "section": "Bank / Post Office IFSC Code of Bank",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "pan",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_cell_17",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        436.1,
+        165.6,
+        534.0,
+        193.6
+      ],
+      "label": "AADHAAR Number, if available**",
+      "section": "Bank / Post Office IFSC Code of Bank",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "aadhaar_spaced",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_cell_18",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        181.9,
+        193.6,
+        296.1,
+        221.4
+      ],
+      "label": "Date of birth **",
+      "section": "Bank / Post Office IFSC Code of Bank",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "dob",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_cell_19",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        436.1,
+        193.6,
+        534.0,
+        221.4
+      ],
+      "label": "E-mail Id**",
+      "section": "Bank / Post Office IFSC Code of Bank",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "email",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_cell_20",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        181.9,
+        221.4,
+        296.1,
+        249.3
+      ],
+      "label": "Whether suffering from any disability",
+      "section": "Bank / Post Office IFSC Code of Bank",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "disability_yes_no",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_cell_21",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        436.1,
+        221.4,
+        534.0,
+        249.3
+      ],
+      "label": "If yes, details thereof",
+      "section": "Bank / Post Office IFSC Code of Bank",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_cell_22",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        181.9,
+        249.3,
+        296.1,
+        305.0
+      ],
+      "label": "Name and address of nominee",
+      "section": "Bank / Post Office IFSC Code of Bank",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "nominee_address",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_cell_23",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        436.1,
+        249.3,
+        534.0,
+        277.1
+      ],
+      "label": "Date of Birth of nominee",
+      "section": "Bank / Post Office IFSC Code of Bank",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "nominee_dob",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_cell_24",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        436.1,
+        277.1,
+        534.0,
+        305.0
+      ],
+      "label": "Relationship of nominee with the account holder",
+      "section": "Name and address of",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "nominee_relation",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_cell_25",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        181.9,
+        305.0,
+        296.1,
+        346.6
+      ],
+      "label": "Name and address of Guardian / appointee (if nominee is minor)",
+      "section": "Relationship of nominee",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "guardian_name",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_cell_26",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        436.1,
+        305.0,
+        534.0,
+        346.6
+      ],
+      "label": "Relationship of the guardian / appointee with the nominee",
+      "section": "Relationship of nominee",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "guardian_relation",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_cell_27",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        181.9,
+        346.6,
+        296.1,
+        374.5
+      ],
+      "label": "Mobile number of nominee",
+      "section": "(if nominee is minor) the nominee",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "nominee_mobile",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_cell_28",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        436.1,
+        346.6,
+        534.0,
+        374.5
+      ],
+      "label": "Mobile number of guardian / appointee",
+      "section": "(if nominee is minor) the nominee",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_cell_29",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        181.9,
+        374.5,
+        296.1,
+        402.9
+      ],
+      "label": "Email id of nominee",
+      "section": "nominee guardian / appointee",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "nominee_email",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_cell_30",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        436.1,
+        374.5,
+        534.0,
+        402.9
+      ],
+      "label": "Email id of guardian / appointee",
+      "section": "nominee guardian / appointee",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p2_cell_31",
+      "page": 2,
+      "slot_type": "table_cell",
+      "rect": [
+        184.0,
+        56.2,
+        304.5,
+        98.7
+      ],
+      "label": "Name of Agent/ Banking Correspondent’s (BC)",
+      "section": "For Office Use",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p2_cell_32",
+      "page": 2,
+      "slot_type": "table_cell",
+      "rect": [
+        403.8,
+        56.2,
+        532.2,
+        98.7
+      ],
+      "label": "Agency/BC Code No.",
+      "section": "For Office Use",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p2_cell_33",
+      "page": 2,
+      "slot_type": "table_cell",
+      "rect": [
+        184.0,
+        98.7,
+        304.5,
+        127.5
+      ],
+      "label": "Bank A/c details of Agent/BC",
+      "section": "Banking No.",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p2_cell_34",
+      "page": 2,
+      "slot_type": "table_cell",
+      "rect": [
+        403.8,
+        98.7,
+        532.2,
+        127.5
+      ],
+      "label": "Signature of Agent/BC",
+      "section": "Banking No.",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p2_line_35",
+      "page": 2,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        57.6,
+        222.2,
+        213.6,
+        237.0
+      ],
+      "label": "receipt of “Consent-cum-Declaration Form” from Shri / Ms. holding Bank",
+      "section": "We hereby acknowledge receipt of “Consent-cum-Declaration Form” from Shri / Ms.",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p2_line_36",
+      "page": 2,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        79.2,
+        236.0,
+        219.3,
+        250.8
+      ],
+      "label": "No",
+      "section": "………………………………… holding Bank /Post Office Account",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p2_line_37",
+      "page": 2,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        305.5,
+        263.7,
+        404.6,
+        278.5
+      ],
+      "label": "No",
+      "section": "/Post Office account to join the Pradhan Mantri Suraksha Bima Yojana with ----------------",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    }
+  ]
+}

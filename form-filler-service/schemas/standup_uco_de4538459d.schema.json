@@ -1,0 +1,1961 @@
+{
+  "form_name": "standup_uco.pdf",
+  "sha256_10": "de4538459d",
+  "page_count": 4,
+  "pages": [
+    {
+      "page": 0,
+      "width": 595.3,
+      "height": 841.9,
+      "is_scanned": false,
+      "ocr_rotation": 0,
+      "word_count": 194
+    },
+    {
+      "page": 1,
+      "width": 595.3,
+      "height": 841.9,
+      "is_scanned": false,
+      "ocr_rotation": 0,
+      "word_count": 236
+    },
+    {
+      "page": 2,
+      "width": 595.3,
+      "height": 841.9,
+      "is_scanned": false,
+      "ocr_rotation": 0,
+      "word_count": 279
+    },
+    {
+      "page": 3,
+      "width": 595.3,
+      "height": 841.9,
+      "is_scanned": false,
+      "ocr_rotation": 0,
+      "word_count": 397
+    }
+  ],
+  "slots": [
+    {
+      "slot_id": "p0_comb_1",
+      "page": 0,
+      "slot_type": "comb_grid",
+      "rect": [
+        424.6,
+        364.6,
+        552.6,
+        380.9
+      ],
+      "x_edges": [
+        424.6,
+        446.7,
+        466.2,
+        487.5,
+        508.8,
+        530.0,
+        552.6
+      ],
+      "cell_count": 6,
+      "label": "Address State PIN Code",
+      "section": "Enterprise",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "pincode",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cell_2",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        141.9,
+        267.8,
+        552.6,
+        300.0
+      ],
+      "label": "Name of the Enterprise",
+      "section": "Enterprise Name Application Sl. No. Name of the Branch Category",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cell_3",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        141.9,
+        326.5,
+        552.6,
+        364.6
+      ],
+      "label": "Current Business Address",
+      "section": "Enterprise",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "address",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cell_4",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        268.3,
+        364.6,
+        352.9,
+        380.9
+      ],
+      "label": "State",
+      "section": "Enterprise",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "state",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cell_5",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        141.9,
+        400.1,
+        268.3,
+        416.6
+      ],
+      "label": "Telephone No.",
+      "section": "Address",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "mobile",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cell_6",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        141.9,
+        416.6,
+        552.6,
+        432.9
+      ],
+      "label": "E-mail:",
+      "section": "Address",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "email",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cell_7",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        276.5,
+        432.9,
+        552.6,
+        449.3
+      ],
+      "label": "Existing",
+      "section": "Address",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cell_8",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        276.5,
+        449.3,
+        552.6,
+        465.7
+      ],
+      "label": "Proposed",
+      "section": "Address",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cell_9",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        276.5,
+        465.7,
+        304.6,
+        482.0
+      ],
+      "label": "Date of Commencement(DD/MM/YYYY)",
+      "section": "Address",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "dob",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cell_10",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        340.4,
+        482.0,
+        411.2,
+        498.4
+      ],
+      "label": "Yes",
+      "section": "Address",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cell_11",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        446.7,
+        482.0,
+        552.6,
+        498.4
+      ],
+      "label": "No",
+      "section": "Address",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cell_12",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        276.5,
+        498.4,
+        552.6,
+        526.5
+      ],
+      "label": "If Registered (Please mention:Registration no. And the Act under which registered )",
+      "section": "Address",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cell_13",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        276.5,
+        526.5,
+        552.6,
+        542.8
+      ],
+      "label": "Registered office Address",
+      "section": "Address",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "address",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cell_14",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        94.6,
+        684.8,
+        191.3,
+        701.4
+      ],
+      "label": "1.",
+      "section": "Birth (Male/ Address with Qualification in the line",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cell_15",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        94.6,
+        701.4,
+        191.3,
+        717.9
+      ],
+      "label": "2.",
+      "section": "Birth (Male/ Address with Qualification in the line",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cell_16",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        94.6,
+        774.5,
+        148.9,
+        791.0
+      ],
+      "label": "1.",
+      "section": "bank if any",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cell_17",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        94.6,
+        791.0,
+        148.9,
+        807.6
+      ],
+      "label": "2.",
+      "section": "bank if any",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_col_18",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        57.6,
+        223.0,
+        177.3,
+        237.5
+      ],
+      "label": "Enterprise Name",
+      "section": "A. For office Use:",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_col_19",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        177.3,
+        223.0,
+        304.6,
+        237.5
+      ],
+      "label": "Application Sl. No.",
+      "section": "A. For office Use:",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_col_20",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        304.6,
+        223.0,
+        432.5,
+        237.5
+      ],
+      "label": "Name of the Branch",
+      "section": "A. For office Use:",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_col_21",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        191.3,
+        684.8,
+        241.1,
+        701.4
+      ],
+      "label": "Date of Birth",
+      "section": "Registered office Address",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "dob",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_col_22",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        241.1,
+        684.8,
+        312.1,
+        701.4
+      ],
+      "label": "Gender (Male/ Female/ Third- gender)",
+      "section": "Registered office Address",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "gender",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_col_23",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        312.1,
+        684.8,
+        404.1,
+        701.4
+      ],
+      "label": "Residential Address with Mobile No.",
+      "section": "Registered office Address",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "mobile",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_col_24",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        404.1,
+        684.8,
+        481.2,
+        701.4
+      ],
+      "label": "Academic Qualification",
+      "section": "Registered office Address",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "qualification",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_col_25",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        481.2,
+        684.8,
+        552.6,
+        701.4
+      ],
+      "label": "Experience in the line of activity (Years)",
+      "section": "Registered office Address",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_col_26",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        148.9,
+        774.5,
+        205.6,
+        791.0
+      ],
+      "label": "Id proof no.",
+      "section": "Birth (Male/ Address with Qualification in the line",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_col_27",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        205.6,
+        774.5,
+        268.3,
+        791.0
+      ],
+      "label": "Address proof",
+      "section": "Birth (Male/ Address with Qualification in the line",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "address",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_col_28",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        268.3,
+        774.5,
+        333.3,
+        791.0
+      ],
+      "label": "Address proof no.",
+      "section": "Birth (Male/ Address with Qualification in the line",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "address",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_col_29",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        333.3,
+        774.5,
+        418.3,
+        791.0
+      ],
+      "label": "PAN Card/DIN No.",
+      "section": "Birth (Male/ Address with Qualification in the line",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "pan",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_col_30",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        418.3,
+        774.5,
+        552.6,
+        791.0
+      ],
+      "label": "Relationship with the officials/ Director of the bank if any",
+      "section": "Birth (Male/ Address with Qualification in the line",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_box_31",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        191.3,
+        701.4,
+        241.1,
+        717.9
+      ],
+      "label": "gender)",
+      "section": "Birth (Male/ Address with Qualification in the line",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "gender",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_box_32",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        241.1,
+        701.4,
+        312.1,
+        717.9
+      ],
+      "label": "gender)",
+      "section": "Birth (Male/ Address with Qualification in the line",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "gender",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_box_33",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        333.3,
+        791.0,
+        418.3,
+        807.6
+      ],
+      "label": "bank if",
+      "section": "bank if any",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_box_34",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        418.3,
+        791.0,
+        552.6,
+        807.6
+      ],
+      "label": "bank if any",
+      "section": "bank if any",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_box_35",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        375.0,
+        400.1,
+        552.6,
+        416.6
+      ],
+      "label": "Mobile No. 91",
+      "section": "Address",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "mobile",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_cell_36",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        153.3,
+        260.6,
+        242.2,
+        274.8
+      ],
+      "label": "Savings Account",
+      "section": "Facilities Banking with Availed As on …… lodged classification",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_cell_37",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        305.0,
+        260.6,
+        389.9,
+        274.8
+      ],
+      "label": "N. A.",
+      "section": "Facilities Banking with Availed As on …… lodged classification",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_cell_38",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        453.8,
+        260.6,
+        553.0,
+        274.8
+      ],
+      "label": "N. A.",
+      "section": "Facilities Banking with Availed As on …… lodged classification",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_cell_39",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        153.3,
+        274.8,
+        242.2,
+        289.1
+      ],
+      "label": "Current Account",
+      "section": "Facilities Banking with Availed As on …… lodged classification",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_cell_40",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        305.0,
+        274.8,
+        389.9,
+        289.1
+      ],
+      "label": "N. A.",
+      "section": "Facilities Banking with Availed As on …… lodged classification",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_cell_41",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        453.8,
+        274.8,
+        553.0,
+        289.1
+      ],
+      "label": "N. A.",
+      "section": "Facilities Banking with Availed As on …… lodged classification",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_cell_42",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        153.3,
+        289.1,
+        242.2,
+        303.4
+      ],
+      "label": "Cash Credit",
+      "section": "Facilities Banking with Availed As on …… lodged classification",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_cell_43",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        153.3,
+        303.4,
+        242.2,
+        317.7
+      ],
+      "label": "Term Loan",
+      "section": "Facilities Banking with Availed As on …… lodged classification",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_cell_44",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        153.3,
+        317.7,
+        242.2,
+        332.0
+      ],
+      "label": "LC/BG",
+      "section": "Facilities Banking with Availed As on …… lodged classification",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_cell_45",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        389.9,
+        332.0,
+        553.0,
+        358.4
+      ],
+      "label": "If banking with this bank, customer ID to be given here:",
+      "section": "Facilities Banking with Availed As on …… lodged classification",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_cell_46",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        159.9,
+        473.3,
+        222.4,
+        489.9
+      ],
+      "label": "Cash Credit",
+      "section": "past and I/we am/are not indebted to any other Bank / Financial Institution other than tho",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_cell_47",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        159.9,
+        489.9,
+        222.4,
+        506.5
+      ],
+      "label": "Term Loan",
+      "section": "past and I/we am/are not indebted to any other Bank / Financial Institution other than tho",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_cell_48",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        159.9,
+        506.5,
+        222.4,
+        523.0
+      ],
+      "label": "LC/BG",
+      "section": "past and I/we am/are not indebted to any other Bank / Financial Institution other than tho",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_cell_49",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        159.9,
+        523.0,
+        222.4,
+        537.3
+      ],
+      "label": "Total",
+      "section": "past and I/we am/are not indebted to any other Bank / Financial Institution other than tho",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_cell_50",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        269.4,
+        749.2,
+        354.5,
+        763.6
+      ],
+      "label": "Total",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_cell_51",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        354.5,
+        770.9,
+        553.0,
+        787.3
+      ],
+      "label": "Repayment period with Moratorium period requested for",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_col_52",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        58.5,
+        138.9,
+        134.8,
+        157.8
+      ],
+      "label": "Names of Associate Concern",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_col_53",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        134.8,
+        138.9,
+        212.7,
+        157.8
+      ],
+      "label": "Address of Associate Concern",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "address",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_col_54",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        212.7,
+        138.9,
+        290.7,
+        157.8
+      ],
+      "label": "Presently Banking with",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_col_55",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        290.7,
+        138.9,
+        375.8,
+        157.8
+      ],
+      "label": "Nature of Association Concern",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_col_56",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        375.8,
+        138.9,
+        553.0,
+        157.8
+      ],
+      "label": "Extent of Interest as a Prop./Partner/ Director or Just Investor in Associate Concern",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_col_57",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        222.4,
+        473.3,
+        333.3,
+        489.9
+      ],
+      "label": "Purpose for which Required",
+      "section": "past and I/we am/are not indebted to any other Bank / Financial Institution other than tho",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_col_58",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        333.3,
+        473.3,
+        553.0,
+        489.9
+      ],
+      "label": "Details of Primary Security Offered (with approx. value to be mentioned)",
+      "section": "past and I/we am/are not indebted to any other Bank / Financial Institution other than tho",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_col_59",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        58.5,
+        628.4,
+        105.0,
+        643.7
+      ],
+      "label": "FY-",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_col_60",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        105.0,
+        628.4,
+        146.6,
+        643.7
+      ],
+      "label": "FY-",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_col_61",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        146.6,
+        628.4,
+        188.0,
+        643.7
+      ],
+      "label": "Sales",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_col_62",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        188.0,
+        628.4,
+        242.2,
+        643.7
+      ],
+      "label": "Working Cycle in Months",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_col_63",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        242.2,
+        628.4,
+        305.0,
+        643.7
+      ],
+      "label": "Inventory",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_col_64",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        305.0,
+        628.4,
+        360.3,
+        643.7
+      ],
+      "label": "Debtors",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_col_65",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        360.3,
+        628.4,
+        418.7,
+        643.7
+      ],
+      "label": "Creditors",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_col_66",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        418.7,
+        628.4,
+        491.5,
+        643.7
+      ],
+      "label": "Promoter’s Contribution",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_col_67",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        491.5,
+        628.4,
+        553.0,
+        643.7
+      ],
+      "label": "Limits",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_col_68",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        58.5,
+        720.6,
+        146.6,
+        734.9
+      ],
+      "label": "Type of machine / Equipment",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_col_69",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        146.6,
+        720.6,
+        212.7,
+        734.9
+      ],
+      "label": "Purpose for which required",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_col_70",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        212.7,
+        720.6,
+        269.4,
+        734.9
+      ],
+      "label": "Name of Supplier",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_col_71",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        269.4,
+        720.6,
+        354.5,
+        734.9
+      ],
+      "label": "Total Cost of Machine",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_col_72",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        354.5,
+        720.6,
+        460.9,
+        734.9
+      ],
+      "label": "Contribution being made by the promoters(Rs.)",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_col_73",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        460.9,
+        720.6,
+        553.0,
+        734.9
+      ],
+      "label": "Loan Required (Rs.)",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_box_74",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        242.2,
+        289.1,
+        305.0,
+        303.4
+      ],
+      "label": "N. A. N. A.",
+      "section": "Facilities Banking with Availed As on …… lodged classification",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_box_75",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        242.2,
+        303.4,
+        305.0,
+        317.7
+      ],
+      "label": "N. A.",
+      "section": "Facilities Banking with Availed As on …… lodged classification",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_box_76",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        389.9,
+        289.1,
+        453.8,
+        303.4
+      ],
+      "label": "N. A. N. A.",
+      "section": "Facilities Banking with Availed As on …… lodged classification",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_box_77",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        389.9,
+        303.4,
+        453.8,
+        317.7
+      ],
+      "label": "N. A.",
+      "section": "Facilities Banking with Availed As on …… lodged classification",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_box_78",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        146.6,
+        734.9,
+        212.7,
+        749.2
+      ],
+      "label": "required",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_box_79",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        305.0,
+        289.1,
+        389.9,
+        303.4
+      ],
+      "label": "N. A. N. A.",
+      "section": "Facilities Banking with Availed As on …… lodged classification",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_box_80",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        305.0,
+        303.4,
+        389.9,
+        317.7
+      ],
+      "label": "N. A.",
+      "section": "Facilities Banking with Availed As on …… lodged classification",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_box_81",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        269.4,
+        734.9,
+        354.5,
+        749.2
+      ],
+      "label": "promoters(Rs.)",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_box_82",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        58.5,
+        734.9,
+        146.6,
+        749.2
+      ],
+      "label": "/ Equipment required promoters(Rs.)",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_box_83",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        354.5,
+        734.9,
+        460.9,
+        749.2
+      ],
+      "label": "promoters(Rs.)",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_box_84",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        222.4,
+        489.9,
+        333.3,
+        506.5
+      ],
+      "label": "Required (with approx.",
+      "section": "past and I/we am/are not indebted to any other Bank / Financial Institution other than tho",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_box_85",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        333.3,
+        489.9,
+        553.0,
+        506.5
+      ],
+      "label": "(with approx. value to be mentioned)",
+      "section": "past and I/we am/are not indebted to any other Bank / Financial Institution other than tho",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_sub_86",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        377.2,
+        572.1,
+        553.0,
+        586.4
+      ],
+      "label": "Projected",
+      "section": "",
+      "preprinted": "Projected",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p2_cell_87",
+      "page": 2,
+      "slot_type": "table_cell",
+      "rect": [
+        150.9,
+        146.3,
+        243.3,
+        160.7
+      ],
+      "label": "Net Sales",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p2_cell_88",
+      "page": 2,
+      "slot_type": "table_cell",
+      "rect": [
+        150.9,
+        160.7,
+        243.3,
+        175.0
+      ],
+      "label": "Net Profit",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p2_cell_89",
+      "page": 2,
+      "slot_type": "table_cell",
+      "rect": [
+        150.9,
+        175.0,
+        243.3,
+        216.9
+      ],
+      "label": "Capital (Net Worth in case of Companies)",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p2_cell_90",
+      "page": 2,
+      "slot_type": "table_cell",
+      "rect": [
+        319.0,
+        329.8,
+        418.3,
+        346.1
+      ],
+      "label": "1. Registration under Shops and Establishment Act",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p2_cell_91",
+      "page": 2,
+      "slot_type": "table_cell",
+      "rect": [
+        319.0,
+        346.1,
+        418.3,
+        362.4
+      ],
+      "label": "2. Registration under MSME (Provisional /Final)",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p2_cell_92",
+      "page": 2,
+      "slot_type": "table_cell",
+      "rect": [
+        319.0,
+        362.4,
+        418.3,
+        378.9
+      ],
+      "label": "3. Drug License",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p2_cell_93",
+      "page": 2,
+      "slot_type": "table_cell",
+      "rect": [
+        319.0,
+        378.9,
+        418.3,
+        395.2
+      ],
+      "label": "4. Latest Sales Tax Return Filed",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p2_cell_94",
+      "page": 2,
+      "slot_type": "table_cell",
+      "rect": [
+        319.0,
+        395.2,
+        418.3,
+        411.6
+      ],
+      "label": "5.Latest Income Tax Returns Filed",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "income_or_turnover",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p2_cell_95",
+      "page": 2,
+      "slot_type": "table_cell",
+      "rect": [
+        319.0,
+        411.6,
+        418.3,
+        428.0
+      ],
+      "label": "6.Any other Statutory dues remaining outstanding",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p2_col_96",
+      "page": 2,
+      "slot_type": "table_cell",
+      "rect": [
+        243.3,
+        146.3,
+        335.7,
+        160.7
+      ],
+      "label": "Past Year-I (Actual)",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p2_col_97",
+      "page": 2,
+      "slot_type": "table_cell",
+      "rect": [
+        335.7,
+        146.3,
+        428.1,
+        160.7
+      ],
+      "label": "Present Year (Estimate)",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p2_col_98",
+      "page": 2,
+      "slot_type": "table_cell",
+      "rect": [
+        428.1,
+        146.3,
+        553.0,
+        160.7
+      ],
+      "label": "Next Year (Projection)",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p2_col_99",
+      "page": 2,
+      "slot_type": "table_cell",
+      "rect": [
+        418.3,
+        329.8,
+        553.0,
+        346.1
+      ],
+      "label": "Remarks (Any details in connection withthe relevant obligation to be given )",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p2_box_100",
+      "page": 2,
+      "slot_type": "table_cell",
+      "rect": [
+        243.3,
+        160.7,
+        335.7,
+        175.0
+      ],
+      "label": "(Actual) (Estimate)",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p2_box_101",
+      "page": 2,
+      "slot_type": "table_cell",
+      "rect": [
+        335.7,
+        160.7,
+        428.1,
+        175.0
+      ],
+      "label": "(Estimate)",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p2_box_102",
+      "page": 2,
+      "slot_type": "table_cell",
+      "rect": [
+        418.3,
+        346.1,
+        553.0,
+        362.4
+      ],
+      "label": "A. given )",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p2_box_103",
+      "page": 2,
+      "slot_type": "table_cell",
+      "rect": [
+        58.5,
+        118.2,
+        150.9,
+        146.3
+      ],
+      "label": "till the proposed year of repayment of loan)",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p2_sub_104",
+      "page": 2,
+      "slot_type": "table_cell",
+      "rect": [
+        171.8,
+        260.2,
+        319.0,
+        329.8
+      ],
+      "label": "Statutory Obligations",
+      "section": "",
+      "preprinted": "Statutory Obligations",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p2_line_105",
+      "page": 2,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        93.4,
+        758.4,
+        205.8,
+        773.2
+      ],
+      "label": "Date",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "today",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p2_line_106",
+      "page": 2,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        98.7,
+        786.1,
+        209.2,
+        800.9
+      ],
+      "label": "Place",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "district",
+      "skip": false,
+      "match_option": null
+    }
+  ]
+}

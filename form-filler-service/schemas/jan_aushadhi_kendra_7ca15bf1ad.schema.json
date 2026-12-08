@@ -1,0 +1,1126 @@
+{
+  "form_name": "jan_aushadhi_kendra.pdf",
+  "sha256_10": "7ca15bf1ad",
+  "page_count": 4,
+  "pages": [
+    {
+      "page": 0,
+      "width": 595.3,
+      "height": 841.9,
+      "is_scanned": false,
+      "ocr_rotation": 0,
+      "word_count": 167
+    },
+    {
+      "page": 1,
+      "width": 595.3,
+      "height": 841.9,
+      "is_scanned": false,
+      "ocr_rotation": 0,
+      "word_count": 236
+    },
+    {
+      "page": 2,
+      "width": 595.3,
+      "height": 841.9,
+      "is_scanned": false,
+      "ocr_rotation": 0,
+      "word_count": 142
+    },
+    {
+      "page": 3,
+      "width": 595.3,
+      "height": 841.9,
+      "is_scanned": false,
+      "ocr_rotation": 0,
+      "word_count": 262
+    }
+  ],
+  "slots": [
+    {
+      "slot_id": "p0_cb_1",
+      "page": 0,
+      "slot_type": "checkbox",
+      "rect": [
+        324.4,
+        567.2,
+        331.4,
+        574.3
+      ],
+      "label": "Government/ Agency",
+      "option_text": "Any Other (Please",
+      "section": "8. Type of Applicant",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cb_2",
+      "page": 0,
+      "slot_type": "checkbox",
+      "rect": [
+        323.1,
+        489.9,
+        330.2,
+        496.9
+      ],
+      "label": "Type of Applicant",
+      "option_text": "Individual entrepreneur",
+      "section": "5. PAN Card Number of Applicant/Owner*",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cb_3",
+      "page": 0,
+      "slot_type": "checkbox",
+      "rect": [
+        324.2,
+        503.8,
+        331.3,
+        510.8
+      ],
+      "label": "[Please Tick your type]",
+      "option_text": "Partnership",
+      "section": "8. Type of Applicant",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cb_4",
+      "page": 0,
+      "slot_type": "checkbox",
+      "rect": [
+        324.4,
+        541.9,
+        331.4,
+        549.0
+      ],
+      "label": "Charitable NGO/ Trust/",
+      "option_text": "Government/ Government",
+      "section": "8. Type of Applicant",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cb_5",
+      "page": 0,
+      "slot_type": "checkbox",
+      "rect": [
+        324.2,
+        530.2,
+        331.3,
+        537.3
+      ],
+      "label": "Partnership Charitable",
+      "option_text": "NGO/ Trust/ Society",
+      "section": "8. Type of Applicant",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cb_6",
+      "page": 0,
+      "slot_type": "checkbox",
+      "rect": [
+        324.2,
+        516.4,
+        331.3,
+        523.5
+      ],
+      "label": "Individual Partnership",
+      "option_text": "Charitable Institute/",
+      "section": "8. Type of Applicant",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cb_7",
+      "page": 0,
+      "slot_type": "checkbox",
+      "rect": [
+        324.2,
+        253.8,
+        332.8,
+        262.3
+      ],
+      "label": "Category of Applicant*",
+      "option_text": "Women Entrepreneur",
+      "section": "2. Applicant/ Owner Date of Birth*",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cb_8",
+      "page": 0,
+      "slot_type": "checkbox",
+      "rect": [
+        324.2,
+        266.5,
+        332.8,
+        275.0
+      ],
+      "label": "(Please mention your Category)",
+      "option_text": "Divyang [PWD]",
+      "section": "3. Category of Applicant* Women Entrepreneur",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cb_9",
+      "page": 0,
+      "slot_type": "checkbox",
+      "rect": [
+        324.2,
+        279.1,
+        332.8,
+        287.6
+      ],
+      "label": "Women Divyang",
+      "option_text": "SC",
+      "section": "3. Category of Applicant* Women Entrepreneur",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "caste_category",
+      "skip": false,
+      "match_option": "SC"
+    },
+    {
+      "slot_id": "p0_cb_10",
+      "page": 0,
+      "slot_type": "checkbox",
+      "rect": [
+        324.2,
+        291.8,
+        332.8,
+        300.3
+      ],
+      "label": "Divyang SC",
+      "option_text": "ST",
+      "section": "3. Category of Applicant* Women Entrepreneur",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "caste_category",
+      "skip": false,
+      "match_option": "ST"
+    },
+    {
+      "slot_id": "p0_cb_11",
+      "page": 0,
+      "slot_type": "checkbox",
+      "rect": [
+        324.2,
+        304.5,
+        332.8,
+        313.0
+      ],
+      "label": "SC ST",
+      "option_text": "Ex-Serviceman",
+      "section": "3. Category of Applicant* Women Entrepreneur",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cb_12",
+      "page": 0,
+      "slot_type": "checkbox",
+      "rect": [
+        324.2,
+        317.1,
+        332.8,
+        325.6
+      ],
+      "label": "ST Ex-Serviceman",
+      "option_text": "Aspirational Districts",
+      "section": "3. Category of Applicant* Women Entrepreneur",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cb_13",
+      "page": 0,
+      "slot_type": "checkbox",
+      "rect": [
+        324.2,
+        342.4,
+        332.8,
+        350.9
+      ],
+      "label": "Aspirational Aayog)",
+      "option_text": "Himalayan State",
+      "section": "3. Category of Applicant* Women Entrepreneur",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cb_14",
+      "page": 0,
+      "slot_type": "checkbox",
+      "rect": [
+        324.2,
+        367.7,
+        332.8,
+        376.2
+      ],
+      "label": "Himalayan Island Territories",
+      "option_text": "North-Eastern State",
+      "section": "3. Category of Applicant* Women Entrepreneur",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cb_15",
+      "page": 0,
+      "slot_type": "checkbox",
+      "rect": [
+        324.2,
+        355.0,
+        332.8,
+        363.5
+      ],
+      "label": "Aayog) Himalayan",
+      "option_text": "Island Territories",
+      "section": "3. Category of Applicant* Women Entrepreneur",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cb_16",
+      "page": 0,
+      "slot_type": "checkbox",
+      "rect": [
+        324.2,
+        380.3,
+        332.8,
+        388.8
+      ],
+      "label": "Island Territories North-Eastern",
+      "option_text": "Others",
+      "section": "3. Category of Applicant* Women Entrepreneur",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cell_17",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        319.1,
+        182.9,
+        538.3,
+        214.8
+      ],
+      "label": "Name of the Applicant/ Owner* [in capital Letter]",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "applicant_name",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cell_18",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        319.1,
+        214.8,
+        538.3,
+        250.1
+      ],
+      "label": "Applicant/ Owner Date of Birth* [DD/MM/YYYY]",
+      "section": "1. Name of the Applicant/ Owner*",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "dob",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cell_19",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        319.1,
+        398.9,
+        538.3,
+        428.3
+      ],
+      "label": "Aadhar Card Number of Applicant/ Owner* (Individual / Proprietor)",
+      "section": "3. Category of Applicant* Women Entrepreneur",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "aadhaar_spaced",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cell_20",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        319.1,
+        428.3,
+        538.3,
+        442.4
+      ],
+      "label": "PAN Card Number of Applicant/Owner*",
+      "section": "4. Aadhar Card Number of Applicant/ Owner*",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "pan",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cell_21",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        319.1,
+        442.4,
+        538.3,
+        455.6
+      ],
+      "label": "GST Number, if applicable",
+      "section": "5. PAN Card Number of Applicant/Owner*",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cell_22",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        319.1,
+        455.6,
+        538.3,
+        481.4
+      ],
+      "label": "Gender (in case of Individual/Proprietor)* Please Mention [ Male / Female / Others]",
+      "section": "5. PAN Card Number of Applicant/Owner*",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "gender",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cell_23",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        319.1,
+        605.5,
+        538.3,
+        628.8
+      ],
+      "label": "Registration Number of Organization",
+      "section": "8. Type of Applicant",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cell_24",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        319.1,
+        628.8,
+        538.3,
+        650.1
+      ],
+      "label": "Date of Incorporation",
+      "section": "8. Type of Applicant",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "today",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cell_25",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        319.1,
+        650.1,
+        538.3,
+        671.7
+      ],
+      "label": "Darpan ID* [Only for NGOs]",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cell_26",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        319.1,
+        671.7,
+        538.3,
+        697.5
+      ],
+      "label": "Name of the Pharmacist* Please Mention [Self / Employed]",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cell_27",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        319.1,
+        697.5,
+        538.3,
+        718.8
+      ],
+      "label": "Registration Number of Pharmacist*",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cell_28",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        319.1,
+        718.8,
+        538.3,
+        733.2
+      ],
+      "label": "Name of Contact Person*",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cell_29",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        319.1,
+        733.2,
+        538.3,
+        747.8
+      ],
+      "label": "Designation",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_sub_30",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        28.4,
+        795.6,
+        567.0,
+        813.6
+      ],
+      "label": "Page | 6",
+      "section": "",
+      "preprinted": "Page | 6",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_31",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        460.7,
+        111.8,
+        538.7,
+        126.6
+      ],
+      "label": "Mantri Bhartiya Janaushadhi Kendra” at",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_32",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        56.6,
+        139.4,
+        536.6,
+        154.2
+      ],
+      "label": "opening of “Pradhan Mantri Bhartiya Janaushadhi Kendra” at",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_33",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        469.3,
+        560.8,
+        529.7,
+        574.6
+      ],
+      "label": "Any Other (Please specify)",
+      "section": "8. Type of Applicant",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_34",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        340.4,
+        579.7,
+        521.9,
+        593.4
+      ],
+      "label": "Any Other (Please specify)",
+      "section": "8. Type of Applicant",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_cell_35",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        318.9,
+        56.9,
+        538.4,
+        101.5
+      ],
+      "label": "Aadhar Link Mobile No of Applicant/Owner* [It is applicable only for Individual/Proprietor]",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "aadhaar_spaced",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_cell_36",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        318.9,
+        101.5,
+        538.4,
+        121.1
+      ],
+      "label": "Alternate Mobile No / Land Line No* (if any)",
+      "section": "Applicant/Owner* [It is applicable only for",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "mobile",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_cell_37",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        318.9,
+        121.1,
+        538.4,
+        142.2
+      ],
+      "label": "Email id* [in capital Letter]",
+      "section": "Applicant/Owner* [It is applicable only for",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "email",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_cell_38",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        318.9,
+        142.2,
+        538.4,
+        168.9
+      ],
+      "label": "Proposed location for opening of Pradhan Mantri Bhartiya Janaushadhi Kendra",
+      "section": "Applicant/Owner* [It is applicable only for",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_cell_39",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        318.9,
+        168.9,
+        538.4,
+        190.9
+      ],
+      "label": "Address Line 1*",
+      "section": "Applicant/Owner* [It is applicable only for",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "address",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_cell_40",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        318.9,
+        190.9,
+        538.4,
+        210.4
+      ],
+      "label": "Address Line 2",
+      "section": "Address Line 1*",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "address",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_cell_41",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        318.9,
+        210.4,
+        538.4,
+        242.5
+      ],
+      "label": "Category of Area* Please Mention your Area [Rural / Urban]",
+      "section": "Address Line 2",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "caste_category",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_cell_42",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        318.9,
+        242.5,
+        538.4,
+        274.8
+      ],
+      "label": "Block/ Taluka/Mandal* [If Please Mention]",
+      "section": "Address Line 2",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "block",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_cell_43",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        318.9,
+        274.8,
+        538.4,
+        302.6
+      ],
+      "label": "Ward No / Panchayat / Village * [if yes, please Mention]",
+      "section": "Address Line 2",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "village_or_district",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_cell_44",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        318.9,
+        302.6,
+        538.4,
+        322.0
+      ],
+      "label": "State",
+      "section": "Address Line 2",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "state",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_cell_45",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        318.9,
+        322.0,
+        538.4,
+        341.4
+      ],
+      "label": "District",
+      "section": "Address Line 2",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "district",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_cell_46",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        318.9,
+        341.4,
+        538.4,
+        361.0
+      ],
+      "label": "Pin Code",
+      "section": "Address Line 2",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "pincode",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_cell_47",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        318.9,
+        361.0,
+        538.4,
+        412.0
+      ],
+      "label": "Applicant / Owner Bank details* [In case of Individual/proprietor, Account Number should be linked with Aadhar and it is mandatory]",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "aadhaar_spaced",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_cell_48",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        318.9,
+        437.8,
+        538.4,
+        457.4
+      ],
+      "label": "Full Name of the Bank",
+      "section": "[Please Tick your bank Type] Current Account",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_cell_49",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        318.9,
+        457.4,
+        538.4,
+        476.8
+      ],
+      "label": "Bank Account Number*",
+      "section": "Full Name of the Bank",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_cell_50",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        318.9,
+        476.8,
+        538.4,
+        496.3
+      ],
+      "label": "IFSC Code*",
+      "section": "Bank Account Number*",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "bank_ifsc",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_sub_51",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        28.4,
+        795.6,
+        567.0,
+        813.6
+      ],
+      "label": "Page | 7",
+      "section": "",
+      "preprinted": "Page | 7",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_line_52",
+      "page": 1,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        353.6,
+        712.2,
+        408.5,
+        725.9
+      ],
+      "label": "any PMBJK in 1 KM distance of (Y/N)",
+      "section": "Virtual Bank Account Number –",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_line_53",
+      "page": 1,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        324.4,
+        737.5,
+        522.5,
+        751.2
+      ],
+      "label": "If yes, please share the details of PMBJK",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_line_54",
+      "page": 1,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        56.9,
+        347.0,
+        99.0,
+        359.5
+      ],
+      "label": "District",
+      "section": "Address Line 2",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "district",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p3_cell_55",
+      "page": 3,
+      "slot_type": "table_cell",
+      "rect": [
+        220.1,
+        518.0,
+        319.3,
+        697.9
+      ],
+      "label": "Self-Undertaking of PMBJP Kendra for availing one-time special incentive on opening of PMBJK under the category of woman entrepreneur/ divyaang/ SC/ ST/ ex-serviceman/ Aspirational District (notified by NITI Aayog)/ Himalayan/ Island Territories/ North - Eastern States",
+      "section": "7. Declaration for GST Declaration for Declaration for Declaration for GST",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "district",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p3_col_56",
+      "page": 3,
+      "slot_type": "table_cell",
+      "rect": [
+        319.3,
+        518.0,
+        425.5,
+        697.9
+      ],
+      "label": "Undertaking of distance policy as per guideline",
+      "section": "7. Declaration for GST Declaration for Declaration for Declaration for GST",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "aadhaar_spaced",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p3_col_57",
+      "page": 3,
+      "slot_type": "table_cell",
+      "rect": [
+        425.5,
+        518.0,
+        552.9,
+        697.9
+      ],
+      "label": "Undertaking of distance policy as per guideline",
+      "section": "7. Declaration for GST Declaration for Declaration for Declaration for GST",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "aadhaar_spaced",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p3_box_58",
+      "page": 3,
+      "slot_type": "table_cell",
+      "rect": [
+        42.5,
+        82.8,
+        80.7,
+        99.4
+      ],
+      "label": "Self-attested documents required to be attached with Application.",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p3_sub_59",
+      "page": 3,
+      "slot_type": "table_cell",
+      "rect": [
+        28.4,
+        795.6,
+        567.0,
+        813.6
+      ],
+      "label": "Page | 9",
+      "section": "",
+      "preprinted": "Page | 9",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    }
+  ]
+}

@@ -27,7 +27,9 @@
       {
         "field": "member.occupation",
         "operator": "in",
-        "value": ["sportsperson"]
+        "value": [
+          "sportsperson"
+        ]
       },
       {
         "field": "household.total_annual_income",
@@ -36,7 +38,9 @@
       }
     ],
     "soft_rules": [],
-    "exclusions": ["government_employee"]
+    "exclusions": [
+      "government_employee"
+    ]
   },
   "conditions": [
     "Strictly for meritorious sportspersons who represented India or won medals at National/International level",
@@ -69,9 +73,17 @@
     "process": "Submit online application on DBT-Sports portal with NSF/SAI certificate verification and income certificate",
     "process_hi": "DBT-Sports पोर्टल पर खेल प्रमाण पत्र और आय प्रमाण पत्र के साथ ऑनलाइन आवेदन करें"
   },
-  "stacks_with": ["HEALTH-001", "SOCIAL-001"],
-  "conflicts_with": ["PENSION-001", "PENSION-002", "PENSION-003"],
+  "stacks_with": [
+    "HEALTH-001",
+    "SOCIAL-001"
+  ],
+  "conflicts_with": [
+    "PENSION-001",
+    "PENSION-002",
+    "PENSION-003"
+  ],
   "prerequisites": [],
   "source_url": "https://yas.gov.in",
-  "last_updated": "2026-12-06"
+  "last_updated": "2026-12-06",
+  "official_pdf": "pdunwfs_sports_welfare.pdf"
 }

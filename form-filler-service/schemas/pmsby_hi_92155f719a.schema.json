@@ -1,0 +1,675 @@
+{
+  "form_name": "pmsby_hi.pdf",
+  "sha256_10": "92155f719a",
+  "page_count": 4,
+  "pages": [
+    {
+      "page": 0,
+      "width": 595.0,
+      "height": 841.0,
+      "is_scanned": false,
+      "ocr_rotation": 0,
+      "word_count": 399
+    },
+    {
+      "page": 1,
+      "width": 612.0,
+      "height": 792.0,
+      "is_scanned": false,
+      "ocr_rotation": 0,
+      "word_count": 148
+    },
+    {
+      "page": 2,
+      "width": 612.0,
+      "height": 792.0,
+      "is_scanned": false,
+      "ocr_rotation": 0,
+      "word_count": 221
+    },
+    {
+      "page": 3,
+      "width": 612.0,
+      "height": 792.0,
+      "is_scanned": false,
+      "ocr_rotation": 0,
+      "word_count": 48
+    }
+  ],
+  "slots": [
+    {
+      "slot_id": "p0_line_1",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        525.1,
+        46.5,
+        561.1,
+        59.0
+      ],
+      "label": "बैंक/पोस्ट ऑफिस का नाम",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "applicant_name",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_cell_2",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        229.6,
+        158.5,
+        339.7,
+        193.1
+      ],
+      "label": "खार्ाधारक का नाम**",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "applicant_name",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_cell_3",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        467.1,
+        158.5,
+        562.1,
+        193.1
+      ],
+      "label": "वपर्ा/ पनर् का नाम* *",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "father_spouse_name",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_cell_4",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        229.6,
+        193.1,
+        339.7,
+        227.8
+      ],
+      "label": "खार्ाधारक का पर्ा",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "address",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_cell_5",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        467.1,
+        193.1,
+        562.1,
+        227.8
+      ],
+      "label": "शहर/ नगर/ िाम का नाम",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "village_or_district",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_cell_6",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        229.6,
+        227.8,
+        339.7,
+        255.2
+      ],
+      "label": "जजले का नाम",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "district",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_cell_7",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        467.1,
+        227.8,
+        562.1,
+        255.2
+      ],
+      "label": "राज्य का नाम",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "state",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_cell_8",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        229.6,
+        255.2,
+        339.7,
+        289.7
+      ],
+      "label": "वपन कोड",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "pincode",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_cell_9",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        467.1,
+        255.2,
+        562.1,
+        289.7
+      ],
+      "label": "खार्ाधारक का मोबाइल नंबर",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "mobile",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_cell_10",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        229.6,
+        289.7,
+        339.7,
+        340.8
+      ],
+      "label": "बैंक/डाकर्र खार्ा संख्या **",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "bank_account_no",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_cell_11",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        467.1,
+        289.7,
+        562.1,
+        340.8
+      ],
+      "label": "बैंक शाखा की आईएफ़एससी संख्या **",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "bank_ifsc",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_cell_12",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        229.6,
+        340.8,
+        339.7,
+        375.8
+      ],
+      "label": "जमा फकए गए केवाईसी प्रपत्र का नाम",
+      "section": "बैंक/डाकर्र खार्ा संख्या बैंक शाखा की",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "kyc_doc_name",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_cell_13",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        467.1,
+        340.8,
+        562.1,
+        375.8
+      ],
+      "label": "केवाईसी आईडी नंबर",
+      "section": "बैंक/डाकर्र खार्ा संख्या बैंक शाखा की",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "kyc_doc_number",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_cell_14",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        229.6,
+        375.8,
+        339.7,
+        410.1
+      ],
+      "label": "पैन नंबर, यदद उपलब्ध हो**",
+      "section": "बैंक/डाकर्र खार्ा संख्या बैंक शाखा की",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "pan",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_cell_15",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        467.1,
+        375.8,
+        562.1,
+        410.1
+      ],
+      "label": "आधार नंबर, यदद उपलब्ध हो**",
+      "section": "बैंक/डाकर्र खार्ा संख्या बैंक शाखा की",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "aadhaar_spaced",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_cell_16",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        229.6,
+        410.1,
+        339.7,
+        436.0
+      ],
+      "label": "जन्मनर्धथ**",
+      "section": "बैंक/डाकर्र खार्ा संख्या बैंक शाखा की",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "dob",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_cell_17",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        467.1,
+        410.1,
+        562.1,
+        436.0
+      ],
+      "label": "ई-मेल आईडी **",
+      "section": "बैंक/डाकर्र खार्ा संख्या बैंक शाखा की",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "email",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_cell_18",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        229.6,
+        436.0,
+        339.7,
+        470.3
+      ],
+      "label": "तया फकसी अशतर्र्ा से िलसर् हैं?",
+      "section": "बैंक/डाकर्र खार्ा संख्या बैंक शाखा की",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "disability_yes_no",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_cell_19",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        467.1,
+        436.0,
+        562.1,
+        470.3
+      ],
+      "label": "यदद हाूँ,र्ो वववरण दें",
+      "section": "बैंक/डाकर्र खार्ा संख्या बैंक शाखा की",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_cell_20",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        229.6,
+        470.3,
+        339.7,
+        532.5
+      ],
+      "label": "नालमनी का नाम एवं पर्ा",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "nominee_address",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_cell_21",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        467.1,
+        470.3,
+        562.1,
+        497.7
+      ],
+      "label": "नालमनी की जन्मनर्धथ",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "nominee_dob",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_cell_22",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        467.1,
+        497.7,
+        562.1,
+        532.5
+      ],
+      "label": "खार्ाधारक से नालमनी का संबंध",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "nominee_relation",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_cell_23",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        229.6,
+        532.5,
+        339.7,
+        587.0
+      ],
+      "label": "संरक्षक/ननयुतर् व्यजतर् का नाम एवं पर्ा (यदद नालमर्ी अवयस्क है)",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "guardian_name",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_cell_24",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        467.1,
+        532.5,
+        562.1,
+        587.0
+      ],
+      "label": "संरक्षक/ननयुतर् व्यजतर् का नालमर्ी से संबंध",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "guardian_relation",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_cell_25",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        229.6,
+        587.0,
+        339.7,
+        621.9
+      ],
+      "label": "नालमर्ी का मोबाइल नंबर",
+      "section": "संरक्षक/ननयुतर् व्यजतर् संरक्षक/ननयुतर्",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "mobile",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_cell_26",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        467.1,
+        587.0,
+        562.1,
+        621.9
+      ],
+      "label": "संरक्षक/ननयुतर् व्यजतर् का मोबाइल नंबर",
+      "section": "संरक्षक/ननयुतर् व्यजतर् संरक्षक/ननयुतर्",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_cell_27",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        229.6,
+        621.9,
+        339.7,
+        656.6
+      ],
+      "label": "नालमर्ी की ई-मेल आईडी",
+      "section": "नालमर्ी का मोबाइल नंबर संरक्षक/ननयुतर् व्यजतर् का",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "email",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_cell_28",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        467.1,
+        621.9,
+        562.1,
+        656.6
+      ],
+      "label": "संरक्षक/ननयुतर् व्यजतर्की ई-मेल आईडी",
+      "section": "नालमर्ी का मोबाइल नंबर संरक्षक/ननयुतर् व्यजतर् का",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p2_cell_29",
+      "page": 2,
+      "slot_type": "table_cell",
+      "rect": [
+        229.1,
+        521.0,
+        345.3,
+        562.5
+      ],
+      "label": "अलभकर्ाा/बैंक प्रनर्ननधध (बीसी)का नाम",
+      "section": "बैंक / पोस्ट ऑफिस की शाखा के नाम और कोड सदहर्",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "applicant_name",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p2_cell_30",
+      "page": 2,
+      "slot_type": "table_cell",
+      "rect": [
+        441.2,
+        521.0,
+        564.2,
+        562.5
+      ],
+      "label": "एजेंसी/बीसी कोड नंबर",
+      "section": "बैंक / पोस्ट ऑफिस की शाखा के नाम और कोड सदहर्",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p2_cell_31",
+      "page": 2,
+      "slot_type": "table_cell",
+      "rect": [
+        229.1,
+        562.5,
+        345.3,
+        591.2
+      ],
+      "label": "एजेंट/बीसी का बैंक खार्ा वववरण",
+      "section": "अलभकर्ाा/बैंक प्रनर्ननधध एजेंसी/बीसी कोड",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p2_cell_32",
+      "page": 2,
+      "slot_type": "table_cell",
+      "rect": [
+        441.2,
+        562.5,
+        564.2,
+        591.2
+      ],
+      "label": "एजेंट/बीसी के हस्र्ाक्षर",
+      "section": "अलभकर्ाा/बैंक प्रनर्ननधध एजेंसी/बीसी कोड",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p2_line_33",
+      "page": 2,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        215.4,
+        660.2,
+        357.9,
+        678.4
+      ],
+      "label": "हम एर्दद्दवारा श्री / सुश्री",
+      "section": "एजेंट/बीसी का बैंक खार्ा एजेंट/बीसी के",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p2_line_34",
+      "page": 2,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        415.4,
+        660.2,
+        506.6,
+        678.4
+      ],
+      "label": "सुश्री आधार नंबर",
+      "section": "एजेंट/बीसी का बैंक खार्ा एजेंट/बीसी के",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "aadhaar_spaced",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p3_line_35",
+      "page": 3,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        285.8,
+        69.0,
+        388.4,
+        87.2
+      ],
+      "label": "________________________बीमाकर्ाा",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    }
+  ]
+}

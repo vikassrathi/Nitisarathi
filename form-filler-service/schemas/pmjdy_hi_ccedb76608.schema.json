@@ -1,0 +1,343 @@
+{
+  "form_name": "pmjdy_hi.pdf",
+  "sha256_10": "ccedb76608",
+  "page_count": 1,
+  "pages": [
+    {
+      "page": 0,
+      "width": 492.0,
+      "height": 738.0,
+      "is_scanned": true,
+      "ocr_rotation": 0,
+      "word_count": 366
+    }
+  ],
+  "slots": [
+    {
+      "slot_id": "p0_cell_1",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        133.7,
+        95.2,
+        469.8,
+        107.8
+      ],
+      "label": "शाखा का नाम",
+      "section": "बैंक का नाम (सिस्टम द्वारा खींची",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "bank_branch",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cell_2",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        133.7,
+        107.8,
+        469.8,
+        122.9
+      ],
+      "label": "गांव शहर",
+      "section": "बैंक का नाम (सिस्टम द्वारा खींची",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "village_or_district",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cell_3",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        133.7,
+        122.9,
+        469.8,
+        145.6
+      ],
+      "label": "उपजिला ब्लाक का नाम",
+      "section": "बैंक का नाम (सिस्टम द्वारा खींची",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "block",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cell_4",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        133.7,
+        145.6,
+        469.8,
+        158.2
+      ],
+      "label": "[राज्य",
+      "section": "बैंक का नाम (सिस्टम द्वारा खींची",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "state",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cell_5",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        133.7,
+        158.2,
+        469.8,
+        173.7
+      ],
+      "label": "एसएस कोड /वाड न.",
+      "section": "बैंक का नाम (सिस्टम द्वारा खींची",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cell_6",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        133.7,
+        173.7,
+        242.8,
+        195.2
+      ],
+      "label": "कोड शहर कोड ग्राम (0 की जनगणना के अनुसार)",
+      "section": "बैंक का नाम (सिस्टम द्वारा खींची",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cell_7",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        355.1,
+        173.7,
+        469.8,
+        195.2
+      ],
+      "label": "शहर का नाम की के जनगणना अनुसार)",
+      "section": "बैंक का नाम (सिस्टम द्वारा खींची",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "village_or_district",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cell_8",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        111.2,
+        234.2,
+        224.4,
+        244.4
+      ],
+      "label": "वैवाहिक स्थिति",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "marital_status",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cell_9",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        111.2,
+        244.4,
+        469.8,
+        269.0
+      ],
+      "label": "पिता का नाम/ पति पत्नी का नाम",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "father_spouse_name",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cell_10",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        111.2,
+        269.0,
+        469.8,
+        281.6
+      ],
+      "label": "[पता",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "address",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cell_11",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        111.2,
+        281.6,
+        469.8,
+        294.2
+      ],
+      "label": "पिन कोड",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "pincode",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cell_12",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        111.2,
+        294.2,
+        258.0,
+        321.7
+      ],
+      "label": "axons मोबाइल एवं",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "mobile",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cell_13",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        111.2,
+        331.2,
+        469.8,
+        356.0
+      ],
+      "label": "मनरेगा कार्ड जॉब सं.",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cell_14",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        111.2,
+        356.0,
+        469.8,
+        380.8
+      ],
+      "label": "पेशा व्यवसाय",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "occupation",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cell_15",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        111.2,
+        380.8,
+        469.8,
+        393.2
+      ],
+      "label": "वार्षिक आय",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "income_or_turnover",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cell_16",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        111.2,
+        393.2,
+        469.8,
+        405.8
+      ],
+      "label": "आश्रितों की संख्या",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_17",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        188.0,
+        204.2,
+        252.0,
+        216.7
+      ],
+      "label": "fw नाम श्री श्रीमती सुश्री",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "applicant_name",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_18",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        258.8,
+        204.2,
+        322.8,
+        216.7
+      ],
+      "label": "fw नाम श्री श्रीमती सुश्री",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "applicant_name",
+      "skip": false,
+      "match_option": null
+    }
+  ]
+}

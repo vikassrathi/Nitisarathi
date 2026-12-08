@@ -1,0 +1,272 @@
+{
+  "form_name": "aicte_pragati.pdf",
+  "sha256_10": "a7c567dff6",
+  "page_count": 2,
+  "pages": [
+    {
+      "page": 0,
+      "width": 612.0,
+      "height": 792.0,
+      "is_scanned": false,
+      "ocr_rotation": 0,
+      "word_count": 163
+    },
+    {
+      "page": 1,
+      "width": 612.0,
+      "height": 792.0,
+      "is_scanned": false,
+      "ocr_rotation": 0,
+      "word_count": 167
+    }
+  ],
+  "slots": [
+    {
+      "slot_id": "p0_line_1",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        131.6,
+        176.1,
+        498.9,
+        190.9
+      ],
+      "label": "Kumari",
+      "section": "Declaration by Parent for Pragati Scheme",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_2",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        129.5,
+        196.9,
+        381.8,
+        211.7
+      ],
+      "label": "admitted in",
+      "section": "Declaration by Parent for Pragati Scheme",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_3",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        72.0,
+        238.4,
+        351.0,
+        253.2
+      ],
+      "label": "-202 through centralized counseling (CSC/ TBJEE/ TITLEE) in",
+      "section": "Declaration by Parent for Pragati Scheme",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_4",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        125.2,
+        259.1,
+        161.0,
+        273.9
+      ],
+      "label": "have",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_5",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        72.0,
+        279.7,
+        468.0,
+        294.4
+      ],
+      "label": "have……………daughters and my First / second daughter, namely",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_6",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        101.2,
+        444.7,
+        217.8,
+        459.5
+      ],
+      "label": "Date",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "today",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_7",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        106.3,
+        465.5,
+        215.0,
+        480.2
+      ],
+      "label": "Place",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "district",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_line_8",
+      "page": 1,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        193.7,
+        176.1,
+        512.1,
+        190.9
+      ],
+      "label": "Kumari",
+      "section": "Declaration by Parent for Saksham Scheme",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_line_9",
+      "page": 1,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        152.0,
+        196.9,
+        404.3,
+        211.7
+      ],
+      "label": "is admitted in",
+      "section": "Declaration by Parent for Saksham Scheme",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_line_10",
+      "page": 1,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        72.0,
+        238.4,
+        351.0,
+        253.2
+      ],
+      "label": "-202 through centralized counseling (CSC/ TBJEE/ TITLEE) in",
+      "section": "Declaration by Parent for Saksham Scheme",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_line_11",
+      "page": 1,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        328.2,
+        259.1,
+        540.1,
+        273.9
+      ],
+      "label": "namely",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_line_12",
+      "page": 1,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        101.2,
+        424.0,
+        217.8,
+        438.7
+      ],
+      "label": "Date",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "today",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_line_13",
+      "page": 1,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        106.3,
+        444.7,
+        215.0,
+        459.5
+      ],
+      "label": "Place",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "district",
+      "skip": false,
+      "match_option": null
+    }
+  ]
+}

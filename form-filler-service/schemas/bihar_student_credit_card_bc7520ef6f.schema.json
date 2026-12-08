@@ -1,0 +1,244 @@
+{
+  "form_name": "bihar_student_credit_card.pdf",
+  "sha256_10": "bc7520ef6f",
+  "page_count": 8,
+  "pages": [
+    {
+      "page": 0,
+      "width": 595.0,
+      "height": 842.0,
+      "is_scanned": false,
+      "ocr_rotation": 0,
+      "word_count": 255
+    },
+    {
+      "page": 1,
+      "width": 595.0,
+      "height": 842.0,
+      "is_scanned": false,
+      "ocr_rotation": 0,
+      "word_count": 379
+    },
+    {
+      "page": 2,
+      "width": 595.0,
+      "height": 842.0,
+      "is_scanned": false,
+      "ocr_rotation": 0,
+      "word_count": 272
+    },
+    {
+      "page": 3,
+      "width": 595.0,
+      "height": 842.0,
+      "is_scanned": false,
+      "ocr_rotation": 0,
+      "word_count": 274
+    },
+    {
+      "page": 4,
+      "width": 595.0,
+      "height": 842.0,
+      "is_scanned": false,
+      "ocr_rotation": 0,
+      "word_count": 273
+    },
+    {
+      "page": 5,
+      "width": 595.0,
+      "height": 842.0,
+      "is_scanned": false,
+      "ocr_rotation": 0,
+      "word_count": 332
+    },
+    {
+      "page": 6,
+      "width": 595.0,
+      "height": 842.0,
+      "is_scanned": false,
+      "ocr_rotation": 0,
+      "word_count": 795
+    },
+    {
+      "page": 7,
+      "width": 595.0,
+      "height": 842.0,
+      "is_scanned": false,
+      "ocr_rotation": 0,
+      "word_count": 580
+    }
+  ],
+  "slots": [
+    {
+      "slot_id": "p1_line_1",
+      "page": 1,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        277.7,
+        186.0,
+        398.0,
+        198.5
+      ],
+      "label": "Mobile ¼eks-½",
+      "section": "8. E mail address",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "mobile",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_line_2",
+      "page": 1,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        293.9,
+        218.0,
+        398.0,
+        230.5
+      ],
+      "label": "office ¼dk;kZy;½",
+      "section": "11. Telephone Number (Personal & Residence) Mobile ¼eks-½ Mobile ¼eks-½",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_line_3",
+      "page": 1,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        450.0,
+        186.0,
+        589.1,
+        198.5
+      ],
+      "label": "¼eks-½ Mobile",
+      "section": "8. E mail address",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "mobile",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_line_4",
+      "page": 1,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        464.9,
+        218.0,
+        589.1,
+        230.5
+      ],
+      "label": "office ¼dk;kZy;½",
+      "section": "11. Telephone Number (Personal & Residence) Mobile ¼eks-½ Mobile ¼eks-½",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p6_line_5",
+      "page": 6,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        70.0,
+        696.6,
+        144.4,
+        708.1
+      ],
+      "label": "Place",
+      "section": "Signature of the student Signature of the CO-Applicant",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p6_line_6",
+      "page": 6,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        449.5,
+        695.6,
+        549.8,
+        707.1
+      ],
+      "label": "Place",
+      "section": "Signature of the student Signature of the CO-Applicant",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p6_line_7",
+      "page": 6,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        445.0,
+        706.6,
+        553.5,
+        718.1
+      ],
+      "label": "Date",
+      "section": "Signature of the student Signature of the CO-Applicant",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p6_line_8",
+      "page": 6,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        66.5,
+        710.6,
+        133.9,
+        722.1
+      ],
+      "label": "Date",
+      "section": "Signature of the student Signature of the CO-Applicant",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p7_line_9",
+      "page": 7,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        45.7,
+        143.6,
+        113.1,
+        155.1
+      ],
+      "label": "Date",
+      "section": "(Date related to CIF Creation) No, 1 for Yes) Personal (father/spouse)",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "today",
+      "skip": false,
+      "match_option": null
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "form_name": "majhi_ladki_bahin_mh.pdf",
+  "sha256_10": "f2fe548dec",
+  "page_count": 2,
+  "pages": [
+    {
+      "page": 0,
+      "width": 595.3,
+      "height": 841.9,
+      "is_scanned": false,
+      "ocr_rotation": 0,
+      "word_count": 276
+    },
+    {
+      "page": 1,
+      "width": 595.3,
+      "height": 841.9,
+      "is_scanned": false,
+      "ocr_rotation": 0,
+      "word_count": 319
+    }
+  ],
+  "slots": []
+}

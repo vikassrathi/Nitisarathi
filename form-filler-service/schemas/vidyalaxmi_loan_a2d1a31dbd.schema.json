@@ -1,0 +1,1124 @@
+{
+  "form_name": "vidyalaxmi_loan.pdf",
+  "sha256_10": "a2d1a31dbd",
+  "page_count": 2,
+  "pages": [
+    {
+      "page": 0,
+      "width": 595.6,
+      "height": 842.0,
+      "is_scanned": false,
+      "ocr_rotation": 0,
+      "word_count": 185
+    },
+    {
+      "page": 1,
+      "width": 595.6,
+      "height": 842.0,
+      "is_scanned": false,
+      "ocr_rotation": 0,
+      "word_count": 276
+    }
+  ],
+  "slots": [
+    {
+      "slot_id": "p0_cell_1",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        201.6,
+        238.7,
+        314.0,
+        251.3
+      ],
+      "label": "Name",
+      "section": "Student Parent/Husband",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "applicant_name",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cell_2",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        201.6,
+        251.3,
+        314.0,
+        264.2
+      ],
+      "label": "Father’s /Husband’s Name",
+      "section": "Student Parent/Husband",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "father_spouse_name",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cell_3",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        201.6,
+        264.2,
+        314.0,
+        276.8
+      ],
+      "label": "Date of Birth",
+      "section": "Father’s /Husband’s Name",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "dob",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cell_4",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        314.0,
+        326.5,
+        431.0,
+        342.2
+      ],
+      "label": "Single / Married",
+      "section": "Father’s /Husband’s Name",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cell_5",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        201.6,
+        342.2,
+        314.0,
+        367.4
+      ],
+      "label": "Educational Qualification with % marks",
+      "section": "Father’s /Husband’s Name",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "qualification",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cell_6",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        201.6,
+        367.4,
+        314.0,
+        380.0
+      ],
+      "label": "Occupation",
+      "section": "Father’s /Husband’s Name",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "occupation",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cell_7",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        201.6,
+        380.0,
+        314.0,
+        392.6
+      ],
+      "label": "Income from all sources",
+      "section": "Father’s /Husband’s Name",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "income_or_turnover",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cell_8",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        201.6,
+        392.6,
+        314.0,
+        405.4
+      ],
+      "label": "PAN No.*",
+      "section": "Father’s /Husband’s Name",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "pan",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cell_9",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        201.6,
+        405.4,
+        314.0,
+        418.1
+      ],
+      "label": "Aadhar No.*",
+      "section": "Father’s /Husband’s Name",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "aadhaar_spaced",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cell_10",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        201.6,
+        418.1,
+        314.0,
+        456.4
+      ],
+      "label": "Address",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "address",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cell_11",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        201.6,
+        456.4,
+        314.0,
+        469.3
+      ],
+      "label": "Contact No.",
+      "section": "Address",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cell_12",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        201.6,
+        469.3,
+        314.0,
+        482.1
+      ],
+      "label": "e-mail ID",
+      "section": "Address",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "email",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cell_13",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        206.8,
+        482.1,
+        547.9,
+        493.9
+      ],
+      "label": "Present Banker details:",
+      "section": "Address",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cell_14",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        201.6,
+        493.9,
+        314.0,
+        507.4
+      ],
+      "label": "Bank Branch",
+      "section": "Present Banker details:",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "bank_branch",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cell_15",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        201.6,
+        507.4,
+        314.0,
+        520.1
+      ],
+      "label": "SB / OD A/c. No.",
+      "section": "Bank Branch",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cell_16",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        201.6,
+        520.1,
+        314.0,
+        545.3
+      ],
+      "label": "Direct/Indirect liability details",
+      "section": "Bank Branch",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cell_17",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        331.0,
+        554.8,
+        547.9,
+        592.1
+      ],
+      "label": "2. Whether related to Chairman /Directors / employee of our Bank or any other Banks. If yes, details of relationship",
+      "section": "Bank Branch",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cell_18",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        185.3,
+        622.5,
+        547.9,
+        635.6
+      ],
+      "label": "Name of the Institution",
+      "section": "of our Bank or any other Banks. If yes, details of",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cell_19",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        185.3,
+        635.6,
+        305.3,
+        649.7
+      ],
+      "label": "Name of the course",
+      "section": "of our Bank or any other Banks. If yes, details of",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cell_20",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        425.7,
+        635.6,
+        547.9,
+        649.7
+      ],
+      "label": "Duration of the course",
+      "section": "of our Bank or any other Banks. If yes, details of",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cell_21",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        185.3,
+        649.7,
+        305.3,
+        667.3
+      ],
+      "label": "Date of commencement",
+      "section": "of our Bank or any other Banks. If yes, details of",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cell_22",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        425.7,
+        649.7,
+        547.9,
+        667.3
+      ],
+      "label": "Date of completion",
+      "section": "of our Bank or any other Banks. If yes, details of",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cell_23",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        185.3,
+        709.9,
+        250.0,
+        722.6
+      ],
+      "label": "Tuition fees",
+      "section": "of our Bank or any other Banks. If yes, details of",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cell_24",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        185.3,
+        722.6,
+        250.0,
+        735.4
+      ],
+      "label": "Exam Fees",
+      "section": "of our Bank or any other Banks. If yes, details of",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cell_25",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        185.3,
+        735.4,
+        250.0,
+        748.1
+      ],
+      "label": "Books Stationery",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cell_26",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        185.3,
+        748.1,
+        250.0,
+        760.9
+      ],
+      "label": "Equipment / Computer",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cell_27",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        185.3,
+        760.9,
+        250.0,
+        773.5
+      ],
+      "label": "Hostel expenses",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cell_28",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        185.3,
+        773.5,
+        250.0,
+        786.2
+      ],
+      "label": "Sundries / Travel",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cell_29",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        185.3,
+        786.2,
+        250.0,
+        799.1
+      ],
+      "label": "Total",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cell_30",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        185.3,
+        799.1,
+        250.0,
+        811.8
+      ],
+      "label": "Own source/Scholarship",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cell_31",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        185.3,
+        811.8,
+        250.0,
+        825.0
+      ],
+      "label": "Loan required",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_col_32",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        314.0,
+        238.7,
+        431.0,
+        251.3
+      ],
+      "label": "Parent/Husband",
+      "section": "Applicant Parent Co-obligant/Guarantor",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "father_spouse_name",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_col_33",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        431.0,
+        238.7,
+        547.9,
+        251.3
+      ],
+      "label": "Guarantor/Co- obligant",
+      "section": "Applicant Parent Co-obligant/Guarantor",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_col_34",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        314.0,
+        342.2,
+        431.0,
+        367.4
+      ],
+      "label": "Male/Female/Third- gender",
+      "section": "Father’s /Husband’s Name",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "gender",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_col_35",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        431.0,
+        342.2,
+        547.9,
+        367.4
+      ],
+      "label": "Male/Female/Third- gender",
+      "section": "Father’s /Husband’s Name",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "gender",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_col_36",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        250.0,
+        709.9,
+        314.0,
+        722.6
+      ],
+      "label": "2nd year",
+      "section": "of our Bank or any other Banks. If yes, details of",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_col_37",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        314.0,
+        709.9,
+        377.1,
+        722.6
+      ],
+      "label": "3rd year",
+      "section": "of our Bank or any other Banks. If yes, details of",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_col_38",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        377.1,
+        709.9,
+        436.5,
+        722.6
+      ],
+      "label": "4th year",
+      "section": "of our Bank or any other Banks. If yes, details of",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_col_39",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        440.2,
+        709.9,
+        507.9,
+        722.6
+      ],
+      "label": "5th year",
+      "section": "of our Bank or any other Banks. If yes, details of",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_col_40",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        507.9,
+        709.9,
+        552.3,
+        722.6
+      ],
+      "label": "Total",
+      "section": "of our Bank or any other Banks. If yes, details of",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_box_41",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        507.9,
+        722.6,
+        552.3,
+        735.4
+      ],
+      "label": "year Total",
+      "section": "of our Bank or any other Banks. If yes, details of",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_box_42",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        377.1,
+        722.6,
+        436.5,
+        735.4
+      ],
+      "label": "year 4th year 5th year",
+      "section": "of our Bank or any other Banks. If yes, details of",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_box_43",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        314.0,
+        722.6,
+        377.1,
+        735.4
+      ],
+      "label": "year 3rd year 4th year",
+      "section": "of our Bank or any other Banks. If yes, details of",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_box_44",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        250.0,
+        722.6,
+        314.0,
+        735.4
+      ],
+      "label": "year 2nd year 3rd year",
+      "section": "of our Bank or any other Banks. If yes, details of",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_box_45",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        440.2,
+        722.6,
+        507.9,
+        735.4
+      ],
+      "label": "year 5th year Total",
+      "section": "of our Bank or any other Banks. If yes, details of",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_box_46",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        431.0,
+        251.3,
+        547.9,
+        264.2
+      ],
+      "label": "Parent/Husband obligant",
+      "section": "Student Parent/Husband",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "father_spouse_name",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_box_47",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        314.0,
+        251.3,
+        431.0,
+        264.2
+      ],
+      "label": "Parent/Husband obligant",
+      "section": "Student Parent/Husband",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "father_spouse_name",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_box_48",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        49.6,
+        213.4,
+        201.6,
+        238.7
+      ],
+      "label": "Applicant Parent Co-obligant/Guarantor 1.",
+      "section": "Applicant Parent Co-obligant/Guarantor",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "applicant_name",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_box_49",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        461.2,
+        111.8,
+        534.8,
+        180.1
+      ],
+      "label": "FORM",
+      "section": "UCO BANK",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_box_50",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        358.5,
+        111.8,
+        436.5,
+        180.1
+      ],
+      "label": "APPLICATION FORM",
+      "section": "UCO BANK",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_box_51",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        250.0,
+        111.8,
+        331.0,
+        180.1
+      ],
+      "label": "Branch",
+      "section": "UCO BANK",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "bank_branch",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_52",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        42.6,
+        130.9,
+        155.7,
+        145.8
+      ],
+      "label": "The Manager UCO Bank Branch",
+      "section": "UCO Bank",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "bank_branch",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_cell_53",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        205.8,
+        27.5,
+        557.6,
+        94.2
+      ],
+      "label": "5. Details of securities offered (for loans above Rs.4.00 lakhs)",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_col_54",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        49.6,
+        606.2,
+        120.6,
+        667.1
+      ],
+      "label": "Nature of limit",
+      "section": "For office use",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_col_55",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        120.6,
+        606.2,
+        177.3,
+        667.1
+      ],
+      "label": "Amount (Rs.)",
+      "section": "For office use",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_col_56",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        177.3,
+        606.2,
+        233.6,
+        667.1
+      ],
+      "label": "Margin (Rs.)",
+      "section": "For office use",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_col_57",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        233.6,
+        606.2,
+        299.2,
+        667.1
+      ],
+      "label": "Rate of Interest*",
+      "section": "For office use",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_col_58",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        299.2,
+        606.2,
+        368.9,
+        667.1
+      ],
+      "label": "Repayment conditions",
+      "section": "For office use",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_col_59",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        368.9,
+        606.2,
+        470.7,
+        667.1
+      ],
+      "label": "Details of security including Personal Guarantee/Co- obligation.",
+      "section": "For office use",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_col_60",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        470.7,
+        606.2,
+        557.6,
+        667.1
+      ],
+      "label": "Whether eligible under CSIS Scheme / Padhopardesh scheme (Yes/No)",
+      "section": "For office use",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_sub_61",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        237.6,
+        145.7,
+        557.6,
+        176.9
+      ],
+      "label": "No. of installments: Amount Rs. p.m.",
+      "section": "",
+      "preprinted": "No. of installments: Amount Rs. p.m.",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    }
+  ]
+}

@@ -12,7 +12,7 @@
   "provider_type": "government",
   "sectors": [],
   "income_tier_tags": [],
-  "official_pdf": null,
+  "official_pdf": "kanya_sumangala_up.pdf",
   "benefit": {
     "type": "one_time_cash",
     "amount": 25000,

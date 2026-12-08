@@ -6,12 +6,26 @@
 # (in-memory data, templated text, browser voice). See .env.example.
 
 services:
+  form-filler:
+    build: ./form-filler-service
+    env_file:
+      - path: .env
+        required: false
+    volumes:
+      - ./form-filler-service/schemas:/app/schemas
+    ports:
+      - "8001:8001"
+    restart: unless-stopped
+
   backend:
     build: ./nitisarathi-benefits-advisor
+    depends_on:
+      - form-filler
     env_file:
       - path: .env
         required: false
     environment:
+      FORM_FILLER_SERVICE_URL: ${FORM_FILLER_SERVICE_URL:-http://form-filler:8001}
       LOCAL_STT_MODEL: ${LOCAL_STT_MODEL:-small}
       LOCAL_STT_PRELOAD: ${LOCAL_STT_PRELOAD:-false}
     volumes:

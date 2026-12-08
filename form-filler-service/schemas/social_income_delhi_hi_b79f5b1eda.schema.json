@@ -1,0 +1,207 @@
+{
+  "form_name": "social_income_delhi_hi.pdf",
+  "sha256_10": "b79f5b1eda",
+  "page_count": 1,
+  "pages": [
+    {
+      "page": 0,
+      "width": 595.0,
+      "height": 842.0,
+      "is_scanned": true,
+      "ocr_rotation": 0,
+      "word_count": 125
+    }
+  ],
+  "slots": [
+    {
+      "slot_id": "p0_line_1",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        277.6,
+        86.0,
+        315.6,
+        98.5
+      ],
+      "label": "समाज",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_2",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        211.2,
+        161.2,
+        248.0,
+        173.7
+      ],
+      "label": "पेंशन पेंशन",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_3",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        300.4,
+        161.2,
+        352.4,
+        173.7
+      ],
+      "label": "पेंशन",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_4",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        173.6,
+        276.6,
+        210.8,
+        289.1
+      ],
+      "label": "सरकार मेरे खिलाफ कानूनी",
+      "section": "नगर निगम इकाइयों, नई दिल्‍ली नगर पालिका या अन्य) से कोई आर्थिक सहायता या सरकारी पेंशन नहीं",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_5",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        359.6,
+        370.0,
+        498.8,
+        382.5
+      ],
+      "label": "आवेदक/ संरक्षक* का नाम",
+      "section": "आवेदक/ संरक्षक+ का हस्ताक्षर/ अंगूठे का निशान",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_6",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        359.6,
+        422.6,
+        539.6,
+        435.1
+      ],
+      "label": "पति/ पिता का नाम",
+      "section": "आवेदक/ संरक्षक* का नाम",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "father_spouse_name",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_7",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        270.8,
+        454.8,
+        518.0,
+        467.3
+      ],
+      "label": "पता",
+      "section": "आवेदक/ संरक्षक* का नाम",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "address",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_8",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        318.0,
+        487.4,
+        506.0,
+        499.9
+      ],
+      "label": "मोबाईल न.",
+      "section": "आवेदक/ संरक्षक* का नाम",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "mobile",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_9",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        287.2,
+        520.0,
+        539.6,
+        532.5
+      ],
+      "label": "आधार न.",
+      "section": "आवेदक/ संरक्षक* का नाम",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "aadhaar_spaced",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_10",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        316.4,
+        552.8,
+        449.2,
+        565.3
+      ],
+      "label": "तिथि",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "today",
+      "skip": false,
+      "match_option": null
+    }
+  ]
+}

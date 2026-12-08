@@ -1,0 +1,472 @@
+{
+  "form_name": "pmjdy_en.pdf",
+  "sha256_10": "1867a9e691",
+  "page_count": 1,
+  "pages": [
+    {
+      "page": 0,
+      "width": 612.0,
+      "height": 792.0,
+      "is_scanned": true,
+      "ocr_rotation": 0,
+      "word_count": 338
+    }
+  ],
+  "slots": [
+    {
+      "slot_id": "p0_cell_1",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        168.0,
+        109.6,
+        586.9,
+        122.8
+      ],
+      "label": "Name of the Branch",
+      "section": "Name of Bank (To system captured or obtain through latest",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "bank_branch",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cell_2",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        168.0,
+        122.8,
+        586.9,
+        136.0
+      ],
+      "label": "Village Town",
+      "section": "Name of Bank (To system captured or obtain through latest",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "village_or_district",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cell_3",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        168.0,
+        136.0,
+        586.9,
+        149.2
+      ],
+      "label": "Sub District Block Name",
+      "section": "Name of Bank (To system captured or obtain through latest",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "block",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cell_4",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        168.0,
+        149.2,
+        586.9,
+        162.4
+      ],
+      "label": "District",
+      "section": "Name of Bank (To system captured or obtain through latest",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "district",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cell_5",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        168.0,
+        162.4,
+        586.9,
+        175.6
+      ],
+      "label": "State",
+      "section": "Name of Bank (To system captured or obtain through latest",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "state",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cell_6",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        168.0,
+        175.6,
+        586.9,
+        188.8
+      ],
+      "label": "SSA Code Ward No.",
+      "section": "Name of Bank (To system captured or obtain through latest",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cell_7",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        168.0,
+        188.8,
+        305.2,
+        213.4
+      ],
+      "label": "Village Code Town Code [as per census",
+      "section": "Name of Bank (To system captured or obtain through latest",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cell_8",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        141.8,
+        262.8,
+        586.9,
+        287.2
+      ],
+      "label": "Name of Father Spouse",
+      "section": "Applicant Details:",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "father_spouse_name",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cell_9",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        141.8,
+        287.2,
+        586.9,
+        300.0
+      ],
+      "label": "Address",
+      "section": "Name of Father",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "address",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cell_10",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        141.8,
+        300.0,
+        586.9,
+        312.4
+      ],
+      "label": "Pin Code",
+      "section": "Address",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "pincode",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cell_11",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        141.8,
+        312.4,
+        324.4,
+        336.8
+      ],
+      "label": "Telephone & Mobile No.",
+      "section": "Address",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "mobile",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cell_12",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        141.8,
+        336.8,
+        324.4,
+        349.2
+      ],
+      "label": "Aadhaar/ EID No.",
+      "section": "Address",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cell_13",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        141.8,
+        349.2,
+        586.9,
+        374.0
+      ],
+      "label": "MNREGA JOB CARD NO",
+      "section": "Address",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cell_14",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        141.8,
+        374.0,
+        586.9,
+        398.4
+      ],
+      "label": "Occupation Profession",
+      "section": "Address",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "occupation",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cell_15",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        141.8,
+        398.4,
+        586.9,
+        410.8
+      ],
+      "label": "Annual Income",
+      "section": "Address",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "income_or_turnover",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cell_16",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        141.8,
+        410.8,
+        586.9,
+        423.4
+      ],
+      "label": "No. of Dependents",
+      "section": "Address",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_col_17",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        22.0,
+        705.2,
+        176.4,
+        717.8
+      ],
+      "label": "Name of Relationship Nominee",
+      "section": "Date: Signature LTI of Applicant",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_col_18",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        176.4,
+        705.2,
+        238.8,
+        717.8
+      ],
+      "label": "Age",
+      "section": "Date: Signature LTI of Applicant",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_col_19",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        238.8,
+        705.2,
+        333.4,
+        717.8
+      ],
+      "label": "Date of Birth in case of minor",
+      "section": "Date: Signature LTI of Applicant",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_col_20",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        333.4,
+        705.2,
+        586.9,
+        717.8
+      ],
+      "label": "Person authorised in to receive the amount case of deposit on behalf of the nominee in the event of /minor(s) death. my",
+      "section": "Date: Signature LTI of Applicant",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_21",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        46.4,
+        82.0,
+        138.0,
+        94.5
+      ],
+      "label": "No.",
+      "section": "Name of Bank (To system captured or obtain through latest",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_22",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        167.6,
+        82.0,
+        216.4,
+        94.5
+      ],
+      "label": "No. Date:",
+      "section": "Name of Bank (To system captured or obtain through latest",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "today",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_23",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        238.0,
+        223.4,
+        311.6,
+        235.9
+      ],
+      "label": "Full Name Mr/Mrs./Ms.",
+      "section": "Applicant Details:",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_24",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        338.4,
+        223.4,
+        418.4,
+        235.9
+      ],
+      "label": "Mr/Mrs./Ms.",
+      "section": "Applicant Details:",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_25",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        439.2,
+        223.4,
+        494.4,
+        235.9
+      ],
+      "label": "७",
+      "section": "Applicant Details:",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    }
+  ]
+}

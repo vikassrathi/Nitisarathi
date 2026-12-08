@@ -17,6 +17,7 @@ from utils.pdf_filler import (
     build_session_bundle_pdf,
     build_session_forms_zip,
     generate_scheme_pdf,
+    get_scheme_missing_fields,
     list_official_pdfs,
 )
 from utils.scheme_store import get_scheme_store
@@ -90,6 +91,23 @@ async def download_scheme_pdf(
         media_type="application/pdf",
         headers={"Content-Disposition": f'attachment; filename="{fname}"'},
     )
+
+
+@router.get("/{scheme_id}/missing-fields")
+async def get_scheme_form_missing_fields(
+    scheme_id: str,
+    session_id: Optional[str] = Query(None, description="Optional session_id to evaluate provided fields"),
+):
+    """Detect fields on the actual official PDF that are missing from the user's current profile."""
+    scheme = get_scheme_store().get_scheme_by_id(scheme_id)
+    if not scheme:
+        raise HTTPException(status_code=404, detail="Scheme not found")
+    profile = None
+    if session_id:
+        session = SessionStore().get_session(session_id)
+        if session:
+            profile = session.get("profile")
+    return get_scheme_missing_fields(scheme, profile=profile)
 
 
 @router.get("/session/{session_id}/bundle")

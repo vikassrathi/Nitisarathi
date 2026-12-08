@@ -27,11 +27,15 @@
       {
         "field": "member.occupation",
         "operator": "in",
-        "value": ["fisherman"]
+        "value": [
+          "fisherman"
+        ]
       }
     ],
     "soft_rules": [],
-    "exclusions": ["bank_defaulter"]
+    "exclusions": [
+      "bank_defaulter"
+    ]
   },
   "conditions": [
     "Rs 2 lakh is a working-capital bank loan (not a free cash grant) with 2% interest subvention + 3% prompt repayment incentive",
@@ -64,9 +68,14 @@
     "process": "Apply for Fisheries KCC at nearest bank via District Fisheries Officer verification; register on NFDB/PMMSY portal for insurance",
     "process_hi": "जिला मत्स्य अधिकारी सत्यापन के साथ नजदीकी बैंक में मत्स्य KCC के लिए आवेदन करें"
   },
-  "stacks_with": ["SOCIAL-004", "SOCIAL-005", "HEALTH-001"],
+  "stacks_with": [
+    "SOCIAL-004",
+    "SOCIAL-005",
+    "HEALTH-001"
+  ],
   "conflicts_with": [],
   "prerequisites": [],
   "source_url": "https://dof.gov.in/pmmsy",
-  "last_updated": "2026-12-06"
+  "last_updated": "2026-12-06",
+  "official_pdf": "kcc_pmkisan.pdf"
 }

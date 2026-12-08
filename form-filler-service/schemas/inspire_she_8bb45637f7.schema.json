@@ -1,0 +1,112 @@
+{
+  "form_name": "inspire_she.pdf",
+  "sha256_10": "8bb45637f7",
+  "page_count": 1,
+  "pages": [
+    {
+      "page": 0,
+      "width": 595.0,
+      "height": 842.5,
+      "is_scanned": false,
+      "ocr_rotation": 0,
+      "word_count": 146
+    }
+  ],
+  "slots": [
+    {
+      "slot_id": "p0_line_1",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        176.3,
+        195.6,
+        427.4,
+        209.4
+      ],
+      "label": "Ms./Mr",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_2",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        41.5,
+        221.1,
+        383.7,
+        235.0
+      ],
+      "label": "It is certified that Ms./Mr.…………………………………………………………………………son/daughter of",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_3",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        64.8,
+        321.4,
+        142.5,
+        335.8
+      ],
+      "label": "since",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_4",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        232.1,
+        660.4,
+        452.1,
+        674.7
+      ],
+      "label": "Name of the College",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_5",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        234.3,
+        687.5,
+        451.0,
+        701.8
+      ],
+      "label": "Name of the University/Institute",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    }
+  ]
+}

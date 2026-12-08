@@ -1,0 +1,205 @@
+{
+  "form_name": "kanya_sumangala_up.pdf",
+  "sha256_10": "7f4d349906",
+  "page_count": 6,
+  "pages": [
+    {
+      "page": 0,
+      "width": 596.0,
+      "height": 842.0,
+      "is_scanned": true,
+      "ocr_rotation": 0,
+      "word_count": 217
+    },
+    {
+      "page": 1,
+      "width": 596.0,
+      "height": 842.0,
+      "is_scanned": true,
+      "ocr_rotation": 0,
+      "word_count": 277
+    },
+    {
+      "page": 2,
+      "width": 596.0,
+      "height": 842.0,
+      "is_scanned": true,
+      "ocr_rotation": 0,
+      "word_count": 289
+    },
+    {
+      "page": 3,
+      "width": 596.0,
+      "height": 842.0,
+      "is_scanned": true,
+      "ocr_rotation": 0,
+      "word_count": 290
+    },
+    {
+      "page": 4,
+      "width": 596.0,
+      "height": 842.0,
+      "is_scanned": true,
+      "ocr_rotation": 0,
+      "word_count": 293
+    },
+    {
+      "page": 5,
+      "width": 596.0,
+      "height": 842.0,
+      "is_scanned": true,
+      "ocr_rotation": 0,
+      "word_count": 96
+    }
+  ],
+  "slots": [
+    {
+      "slot_id": "p0_line_1",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        427.1,
+        563.4,
+        462.0,
+        574.5
+      ],
+      "label": "कौड",
+      "section": "गैस कनेक्शन बुक, विद्युत बिल, जलकर रसौंद, गृहकर waite, ठेलीफोन बिल या बैंक eee में से कोई",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_line_2",
+      "page": 1,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        246.8,
+        433.0,
+        311.2,
+        445.5
+      ],
+      "label": "भी प्रमाण पत्र",
+      "section": "खाता बैंक का नाम... बैंक",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p2_cell_3",
+      "page": 2,
+      "slot_type": "table_cell",
+      "rect": [
+        474.2,
+        440.2,
+        510.8,
+        452.6
+      ],
+      "label": "a ह शा",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p2_cell_4",
+      "page": 2,
+      "slot_type": "table_cell",
+      "rect": [
+        474.2,
+        452.6,
+        510.8,
+        466.2
+      ],
+      "label": "a ‘ag",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p2_cell_5",
+      "page": 2,
+      "slot_type": "table_cell",
+      "rect": [
+        420.2,
+        466.2,
+        474.2,
+        507.4
+      ],
+      "label": "जन्म वर्ष भीतर बीएसी0जी0 ae पोलियो ster fIPY परीएसीएबी0 8 माह पर वायरस",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p2_box_6",
+      "page": 2,
+      "slot_type": "table_cell",
+      "rect": [
+        420.2,
+        507.4,
+        474.2,
+        579.4
+      ],
+      "label": "Tre पर (दूसरी खुराक के 4 पोलियो wer वायरस fIPV परीगसीएवीए",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p3_line_7",
+      "page": 3,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        295.8,
+        328.2,
+        349.7,
+        341.3
+      ],
+      "label": "हो)",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p3_line_8",
+      "page": 3,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        232.7,
+        487.8,
+        262.0,
+        495.7
+      ],
+      "label": "We",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    }
+  ]
+}

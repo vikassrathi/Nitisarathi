@@ -1,0 +1,233 @@
+{
+  "form_name": "pdunwfs_sports_welfare.pdf",
+  "sha256_10": "d3c29caa0c",
+  "page_count": 1,
+  "pages": [
+    {
+      "page": 0,
+      "width": 595.3,
+      "height": 841.9,
+      "is_scanned": false,
+      "ocr_rotation": 0,
+      "word_count": 318
+    }
+  ],
+  "slots": [
+    {
+      "slot_id": "p0_cell_1",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        418.3,
+        191.3,
+        545.8,
+        206.8
+      ],
+      "label": "Name of the Sportsperson",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cell_2",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        418.3,
+        206.8,
+        545.8,
+        222.1
+      ],
+      "label": "Sports Discipline",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cell_3",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        418.3,
+        222.1,
+        545.8,
+        252.6
+      ],
+      "label": "Date of Birth of the Sportsperson as verified from the official records",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "dob",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cell_4",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        418.3,
+        252.6,
+        545.8,
+        283.0
+      ],
+      "label": "Category under which the financial assistance has been sought by the sportsperson as per scheme.",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "caste_category",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cell_5",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        418.3,
+        283.0,
+        545.8,
+        313.3
+      ],
+      "label": "Is the sportsperson Retired or Active? If retired, indicate the Month and Year of retirement from active sports.",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cell_6",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        418.3,
+        313.3,
+        545.8,
+        376.1
+      ],
+      "label": "Is the sportsperson/family living in indigent circumstances as per definition given under clause 2 (c) of the scheme? If YES, please give justification and provide verified documentary proof like Income certificate issued/verified by the Competent Authority.",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "income_or_turnover",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cell_7",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        418.3,
+        376.1,
+        545.8,
+        406.7
+      ],
+      "label": "Achievement(s) of the Sportsperson as per attached certificates",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cell_8",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        418.3,
+        467.3,
+        545.8,
+        512.6
+      ],
+      "label": "In case assistance has been sought under 4(i)(c)/4(i)(d)/4(i)(g), please provide details of the medical treatment/injury along with documentary proof.",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cell_9",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        418.3,
+        512.6,
+        545.8,
+        528.1
+      ],
+      "label": "Category of competition: Senior/Junior/Sub-Junior",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "caste_category",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cell_10",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        418.3,
+        528.1,
+        545.8,
+        573.5
+      ],
+      "label": "Details of assistance received in kind or cash from any other source/scheme for the same purpose, if any. If required, details from the concerned NSF or other department may also be sought.",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "scheme_name",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cell_11",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        418.3,
+        679.1,
+        545.8,
+        694.6
+      ],
+      "label": "Additional comments, if any",
+      "section": "14. Is the sportsperson/applicant recommended for financial YES/NO",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_sub_12",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        215.4,
+        145.9,
+        418.3,
+        191.3
+      ],
+      "label": "Verification Parameters",
+      "section": "",
+      "preprinted": "Verification Parameters",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    }
+  ]
+}

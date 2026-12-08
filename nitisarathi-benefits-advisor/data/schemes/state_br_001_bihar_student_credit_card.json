@@ -12,7 +12,7 @@
   "provider_type": "government",
   "sectors": [],
   "income_tier_tags": [],
-  "official_pdf": null,
+  "official_pdf": "bihar_student_credit_card.pdf",
   "benefit": {
     "type": "loan",
     "amount": 400000,

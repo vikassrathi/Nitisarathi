@@ -1,0 +1,1165 @@
+{
+  "form_name": "sitaram_jindal_scholarship.pdf",
+  "sha256_10": "b19607035e",
+  "page_count": 4,
+  "pages": [
+    {
+      "page": 0,
+      "width": 595.4,
+      "height": 841.7,
+      "is_scanned": false,
+      "ocr_rotation": 0,
+      "word_count": 439
+    },
+    {
+      "page": 1,
+      "width": 595.4,
+      "height": 841.7,
+      "is_scanned": false,
+      "ocr_rotation": 0,
+      "word_count": 643
+    },
+    {
+      "page": 2,
+      "width": 595.4,
+      "height": 841.7,
+      "is_scanned": false,
+      "ocr_rotation": 0,
+      "word_count": 209
+    },
+    {
+      "page": 3,
+      "width": 595.4,
+      "height": 841.7,
+      "is_scanned": false,
+      "ocr_rotation": 0,
+      "word_count": 216
+    }
+  ],
+  "slots": [
+    {
+      "slot_id": "p0_cb_1",
+      "page": 0,
+      "slot_type": "checkbox",
+      "rect": [
+        311.5,
+        615.7,
+        324.9,
+        631.3
+      ],
+      "label": "amount required",
+      "option_text": "Rs…………………………………",
+      "section": "b) Address with the name of the state : b)",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cb_2",
+      "page": 0,
+      "slot_type": "checkbox",
+      "rect": [
+        311.5,
+        534.2,
+        324.9,
+        550.7
+      ],
+      "label": "per year",
+      "option_text": "Rs.",
+      "section": "b) Address with the name of the state : b)",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cell_3",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        216.7,
+        153.7,
+        466.2,
+        178.6
+      ],
+      "label": "Name in Full (CAPITAL LETTERS) (as per SSLC/HSC mark sheet)",
+      "section": "(The applicant should enclose documents mentioned under Important Instructions) Seal / Sel",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cell_4",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        324.9,
+        736.9,
+        575.2,
+        754.1
+      ],
+      "label": "Date :",
+      "section": "(Signature of Parent / Guardian) (Signature of the Student)",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_col_5",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        28.9,
+        683.3,
+        56.4,
+        710.2
+      ],
+      "label": "15)",
+      "section": "b) Address with the name of the state : b)",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_box_6",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        324.9,
+        194.5,
+        575.2,
+        219.4
+      ],
+      "label": "4) Father’s/ Guardian’s name :",
+      "section": "(The applicant should enclose documents mentioned under Important Instructions) Seal / Sel",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "guardian_name",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_box_7",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        324.9,
+        283.0,
+        575.2,
+        308.1
+      ],
+      "label": "6) Are you physically handicapped or Widow / Ward of :",
+      "section": "5) Address for communication :",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_box_8",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        324.9,
+        219.4,
+        575.2,
+        283.0
+      ],
+      "label": "Tel. No Landline (with STD Code) :",
+      "section": "4) Father’s/ Guardian’s name :",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "land_acres",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_sub_9",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        303.7,
+        178.6,
+        466.2,
+        194.5
+      ],
+      "label": "Nationality :",
+      "section": "(The applicant should enclose documents mentioned under Important Instructions) Seal / Sel",
+      "preprinted": "Nationality :",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_sub_10",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        184.6,
+        615.7,
+        311.5,
+        631.3
+      ],
+      "label": "Scholarship amount required",
+      "section": "b) Address with the name of the state : b)",
+      "preprinted": "Scholarship amount required",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_sub_11",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        448.2,
+        534.2,
+        575.2,
+        550.7
+      ],
+      "label": "Rs. p.a.",
+      "section": "b) Address with the name of the state : b)",
+      "preprinted": "Rs. p.a.",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_sub_12",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        142.5,
+        534.2,
+        311.5,
+        550.7
+      ],
+      "label": "Total fees per year",
+      "section": "b) Address with the name of the state : b)",
+      "preprinted": "Total fees per year",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_sub_13",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        440.5,
+        710.2,
+        575.2,
+        736.9
+      ],
+      "label": "(Signature of the Student)",
+      "section": ": Branch Address",
+      "preprinted": "(Signature of the Student)",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_sub_14",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        428.3,
+        550.7,
+        575.2,
+        578.6
+      ],
+      "label": "Yes/ No Ref/ File No.",
+      "section": "b) Address with the name of the state : b)",
+      "preprinted": "Yes/ No Ref/ File No.",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_sub_15",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        169.2,
+        710.2,
+        324.9,
+        736.9
+      ],
+      "label": "(Signature of Parent / Guardian)",
+      "section": ": Branch Address",
+      "preprinted": "(Signature of Parent / Guardian)",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_sub_16",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        343.6,
+        345.3,
+        575.2,
+        382.4
+      ],
+      "label": "a) b) c)",
+      "section": "7) a) Occupation of Parent / Guardian – :",
+      "preprinted": "a) b) c)",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_sub_17",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        439.7,
+        308.1,
+        575.2,
+        345.3
+      ],
+      "label": "Rs. per year",
+      "section": "5) Address for communication :",
+      "preprinted": "Rs. per year",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_sub_18",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        359.0,
+        448.3,
+        575.2,
+        534.2
+      ],
+      "label": "a) b) State: c) d)",
+      "section": "7) a) Occupation of Parent / Guardian – :",
+      "preprinted": "a) b) State: c) d)",
+      "rotate": 0,
+      "profile_key": "state",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_19",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        339.9,
+        393.9,
+        373.6,
+        405.3
+      ],
+      "label": "b)",
+      "section": "7) a) Occupation of Parent / Guardian – :",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_20",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        343.5,
+        615.0,
+        429.3,
+        626.4
+      ],
+      "label": "Rs",
+      "section": "b) Address with the name of the state : b)",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_line_21",
+      "page": 1,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        219.6,
+        24.4,
+        269.4,
+        36.9
+      ],
+      "label": "Total No. of Students Strength in the College:",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_line_22",
+      "page": 1,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        154.4,
+        75.6,
+        214.6,
+        87.0
+      ],
+      "label": "Rs",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_line_23",
+      "page": 1,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        229.3,
+        100.1,
+        343.8,
+        111.5
+      ],
+      "label": "4) Our school/ institute/college is affiliated to",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_line_24",
+      "page": 1,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        283.5,
+        112.2,
+        323.3,
+        123.6
+      ],
+      "label": "year",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p2_line_25",
+      "page": 2,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        127.8,
+        91.8,
+        293.2,
+        104.4
+      ],
+      "label": "Mr./Ms",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p2_line_26",
+      "page": 2,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        309.2,
+        132.1,
+        355.2,
+        144.7
+      ],
+      "label": "MSc / MCA / MBA / MSc(Ag) / MVSc / M.Lib(Sc.) /",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p2_line_27",
+      "page": 2,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        253.1,
+        165.7,
+        301.5,
+        178.3
+      ],
+      "label": "Rs",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p2_line_28",
+      "page": 2,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        202.7,
+        185.8,
+        254.0,
+        198.3
+      ],
+      "label": "Rs",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p2_line_29",
+      "page": 2,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        376.0,
+        185.8,
+        424.5,
+        198.3
+      ],
+      "label": "Rs",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p2_line_30",
+      "page": 2,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        167.5,
+        454.4,
+        412.5,
+        465.8
+      ],
+      "label": "This is to certify that Mr. / Ms.",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p2_line_31",
+      "page": 2,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        127.4,
+        478.8,
+        166.0,
+        490.3
+      ],
+      "label": "M.Pharma/",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p2_line_32",
+      "page": 2,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        41.4,
+        491.1,
+        177.4,
+        502.5
+      ],
+      "label": "Merit quota / Management quota and studying in",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p2_line_33",
+      "page": 2,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        274.6,
+        515.4,
+        378.8,
+        526.9
+      ],
+      "label": "student has paid the annual fee of (including all fees)",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p2_line_34",
+      "page": 2,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        143.8,
+        539.8,
+        205.4,
+        551.3
+      ],
+      "label": "Rs",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p3_line_35",
+      "page": 3,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        222.8,
+        178.4,
+        332.4,
+        189.9
+      ],
+      "label": "Ms./Mr , a student of Name),",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p3_line_36",
+      "page": 3,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        448.4,
+        178.4,
+        515.5,
+        189.9
+      ],
+      "label": "Ms./Mr……..…………………………………… , a student of",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p3_line_37",
+      "page": 3,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        41.4,
+        190.7,
+        147.1,
+        202.1
+      ],
+      "label": "that Ms./Mr……..…………………………………… , a student of (class) in Name), son of ………………………………………………………………………………………………………………………(Home",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p3_line_38",
+      "page": 3,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        388.5,
+        190.7,
+        489.1,
+        202.1
+      ],
+      "label": "Mr./Mrs",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p3_line_39",
+      "page": 3,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        41.4,
+        202.9,
+        345.5,
+        214.4
+      ],
+      "label": "son of daughter of Mr./Mrs………………………………………… an inhabitant of",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p3_line_40",
+      "page": 3,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        41.4,
+        215.1,
+        109.1,
+        226.6
+      ],
+      "label": "of ………………………………………………………………………………………………………………………(Home address) has been staying in this",
+      "section": "………………………………………………………………………………………………………………………(Home address) has been staying in this",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "address",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p3_line_41",
+      "page": 3,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        232.6,
+        215.1,
+        292.9,
+        226.6
+      ],
+      "label": "………………………………Girls/Boys Hostel from",
+      "section": "………………………………………………………………………………………………………………………(Home address) has been staying in this",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p3_line_42",
+      "page": 3,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        108.1,
+        227.3,
+        150.4,
+        238.8
+      ],
+      "label": "Rs",
+      "section": "………………………………………………………………………………………………………………………(Home address) has been staying in this",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p3_line_43",
+      "page": 3,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        214.7,
+        227.3,
+        331.5,
+        238.8
+      ],
+      "label": "(Rupees",
+      "section": "………………………………………………………………………………………………………………………(Home address) has been staying in this",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p3_line_44",
+      "page": 3,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        415.9,
+        251.8,
+        454.8,
+        263.2
+      ],
+      "label": "is",
+      "section": "………………………………………………………………………………………………………………………(Home address) has been staying in this",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p3_line_45",
+      "page": 3,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        319.9,
+        325.0,
+        421.3,
+        336.4
+      ],
+      "label": "Name",
+      "section": "………………………………………………………………………………………………………………………(Home address) has been staying in this",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "applicant_name",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p3_line_46",
+      "page": 3,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        471.8,
+        325.0,
+        519.5,
+        336.4
+      ],
+      "label": "Name Phone No",
+      "section": "………………………………………………………………………………………………………………………(Home address) has been staying in this",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "mobile",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p3_line_47",
+      "page": 3,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        328.1,
+        337.2,
+        420.3,
+        348.7
+      ],
+      "label": "Address",
+      "section": "………………………………………………………………………………………………………………………(Home address) has been staying in this",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "address",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p3_line_48",
+      "page": 3,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        473.7,
+        337.2,
+        522.6,
+        348.7
+      ],
+      "label": "Email-id",
+      "section": "………………………………………………………………………………………………………………………(Home address) has been staying in this",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "email",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p3_line_49",
+      "page": 3,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        10.8,
+        373.8,
+        548.0,
+        385.3
+      ],
+      "label": "of the college (with seal of the college)",
+      "section": "Address …………………………………. Email-id:………………………",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p3_line_50",
+      "page": 3,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        157.8,
+        448.2,
+        285.3,
+        459.7
+      ],
+      "label": "Ms./Mr",
+      "section": "Address …………………………………. Email-id:………………………",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p3_line_51",
+      "page": 3,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        367.2,
+        448.2,
+        549.8,
+        459.7
+      ],
+      "label": "Ms./Mr……..…………………………………………..son of/daughter of , (College Name)",
+      "section": "Address …………………………………. Email-id:………………………",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p3_line_52",
+      "page": 3,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        90.4,
+        460.5,
+        138.7,
+        471.9
+      ],
+      "label": "a student of",
+      "section": "Address …………………………………. Email-id:………………………",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p3_line_53",
+      "page": 3,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        216.1,
+        460.5,
+        449.1,
+        471.9
+      ],
+      "label": "a student of (Class) studying in (College Name) (DD/MM/YYYY).",
+      "section": "Address …………………………………. Email-id:………………………",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "dob",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p3_line_54",
+      "page": 3,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        264.0,
+        472.7,
+        319.1,
+        484.2
+      ],
+      "label": "been staying in my house/PG accommodation from",
+      "section": "Address …………………………………. Email-id:………………………",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p3_line_55",
+      "page": 3,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        470.9,
+        472.7,
+        515.7,
+        484.2
+      ],
+      "label": "Rs",
+      "section": "Address …………………………………. Email-id:………………………",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p3_line_56",
+      "page": 3,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        116.3,
+        509.3,
+        233.8,
+        520.8
+      ],
+      "label": "to",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p3_line_57",
+      "page": 3,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        326.7,
+        600.9,
+        428.2,
+        612.4
+      ],
+      "label": "Name",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "applicant_name",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p3_line_58",
+      "page": 3,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        478.7,
+        600.9,
+        533.1,
+        612.4
+      ],
+      "label": "Name Phone No",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "mobile",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p3_line_59",
+      "page": 3,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        334.9,
+        613.2,
+        427.1,
+        624.6
+      ],
+      "label": "Address",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "address",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p3_line_60",
+      "page": 3,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        477.9,
+        613.2,
+        534.4,
+        624.6
+      ],
+      "label": "Email-id",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "email",
+      "skip": false,
+      "match_option": null
+    }
+  ]
+}

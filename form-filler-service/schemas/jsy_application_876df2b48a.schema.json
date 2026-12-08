@@ -1,0 +1,636 @@
+{
+  "form_name": "jsy_application.pdf",
+  "sha256_10": "876df2b48a",
+  "page_count": 2,
+  "pages": [
+    {
+      "page": 0,
+      "width": 595.3,
+      "height": 841.9,
+      "is_scanned": false,
+      "ocr_rotation": 0,
+      "word_count": 408
+    },
+    {
+      "page": 1,
+      "width": 595.3,
+      "height": 841.9,
+      "is_scanned": false,
+      "ocr_rotation": 0,
+      "word_count": 209
+    }
+  ],
+  "slots": [
+    {
+      "slot_id": "p0_comb_1",
+      "page": 0,
+      "slot_type": "comb_grid",
+      "rect": [
+        242.4,
+        93.2,
+        392.9,
+        106.3
+      ],
+      "x_edges": [
+        242.4,
+        259.1,
+        276.4,
+        294.8,
+        311.0,
+        328.1,
+        345.2,
+        362.5,
+        376.8,
+        392.9
+      ],
+      "cell_count": 9,
+      "label": "Pregnant Mother Tracking Card No.",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "mother_name",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_comb_2",
+      "page": 0,
+      "slot_type": "comb_grid",
+      "rect": [
+        397.5,
+        93.2,
+        488.9,
+        106.3
+      ],
+      "x_edges": [
+        397.5,
+        409.9,
+        426.8,
+        443.2,
+        459.9,
+        476.8,
+        488.9
+      ],
+      "cell_count": 6,
+      "label": "Pregnant Mother Tracking Card No.",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "mother_name",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_comb_3",
+      "page": 0,
+      "slot_type": "comb_grid",
+      "rect": [
+        246.2,
+        222.1,
+        392.9,
+        236.0
+      ],
+      "x_edges": [
+        246.2,
+        259.1,
+        276.4,
+        294.8,
+        311.0,
+        328.1,
+        345.2,
+        362.5,
+        381.6,
+        392.9
+      ],
+      "cell_count": 9,
+      "label": "3. Applicant's Address :",
+      "section": "2. Husband's Name :",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "address",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_comb_4",
+      "page": 0,
+      "slot_type": "comb_grid",
+      "rect": [
+        397.5,
+        222.1,
+        551.6,
+        236.0
+      ],
+      "x_edges": [
+        397.5,
+        409.9,
+        430.8,
+        447.6,
+        463.8,
+        481.6,
+        498.1,
+        515.4,
+        533.2,
+        551.6
+      ],
+      "cell_count": 9,
+      "label": "3. Applicant's Address :",
+      "section": "2. Husband's Name :",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "address",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_comb_5",
+      "page": 0,
+      "slot_type": "comb_grid",
+      "rect": [
+        246.2,
+        236.0,
+        392.9,
+        250.6
+      ],
+      "x_edges": [
+        246.2,
+        259.1,
+        276.4,
+        294.8,
+        311.0,
+        328.1,
+        345.2,
+        362.5,
+        381.6,
+        392.9
+      ],
+      "cell_count": 9,
+      "label": "",
+      "section": "3. Applicant's Address :",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_comb_6",
+      "page": 0,
+      "slot_type": "comb_grid",
+      "rect": [
+        397.5,
+        236.0,
+        551.6,
+        250.6
+      ],
+      "x_edges": [
+        397.5,
+        409.9,
+        430.8,
+        447.6,
+        463.8,
+        481.6,
+        498.1,
+        515.4,
+        533.2,
+        551.6
+      ],
+      "cell_count": 9,
+      "label": "",
+      "section": "3. Applicant's Address :",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_comb_7",
+      "page": 0,
+      "slot_type": "comb_grid",
+      "rect": [
+        246.2,
+        250.6,
+        392.9,
+        265.2
+      ],
+      "x_edges": [
+        246.2,
+        259.1,
+        276.4,
+        294.8,
+        311.0,
+        328.1,
+        345.2,
+        362.5,
+        381.6,
+        392.9
+      ],
+      "cell_count": 9,
+      "label": "",
+      "section": "3. Applicant's Address :",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_comb_8",
+      "page": 0,
+      "slot_type": "comb_grid",
+      "rect": [
+        397.5,
+        250.6,
+        551.6,
+        265.2
+      ],
+      "x_edges": [
+        397.5,
+        409.9,
+        430.8,
+        447.6,
+        463.8,
+        481.6,
+        498.1,
+        515.4,
+        533.2,
+        551.6
+      ],
+      "cell_count": 9,
+      "label": "",
+      "section": "3. Applicant's Address :",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_comb_9",
+      "page": 0,
+      "slot_type": "comb_grid",
+      "rect": [
+        413.0,
+        376.8,
+        543.7,
+        390.1
+      ],
+      "x_edges": [
+        413.0,
+        426.8,
+        443.2,
+        459.9,
+        476.8,
+        488.9,
+        498.1,
+        509.9,
+        526.8,
+        543.7
+      ],
+      "cell_count": 9,
+      "label": "available) BPL Card No. (Copy to be enclosed)",
+      "section": "4. Husband's Occupation: 4.1. Daily Wager / self employed / vagabond / rag-picker / small",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cb_10",
+      "page": 0,
+      "slot_type": "checkbox",
+      "rect": [
+        301.0,
+        594.4,
+        311.0,
+        607.4
+      ],
+      "label": "Date of Delivery",
+      "option_text": "(Discharge Slip Medical",
+      "section": "Verified by ANM/AWW/ASHA etc. Signature / TI of the Applicant",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cb_11",
+      "page": 0,
+      "slot_type": "checkbox",
+      "rect": [
+        317.1,
+        594.4,
+        328.1,
+        607.4
+      ],
+      "label": "of Delivery",
+      "option_text": "(Discharge Slip to Medical Officer",
+      "section": "Verified by ANM/AWW/ASHA etc. Signature / TI of the Applicant",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cb_12",
+      "page": 0,
+      "slot_type": "checkbox",
+      "rect": [
+        263.1,
+        594.4,
+        276.4,
+        607.4
+      ],
+      "label": "13. Date of Delivery",
+      "option_text": "(Discharge",
+      "section": "Verified by ANM/AWW/ASHA etc. Signature / TI of the Applicant",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cb_13",
+      "page": 0,
+      "slot_type": "checkbox",
+      "rect": [
+        280.1,
+        594.4,
+        294.8,
+        607.4
+      ],
+      "label": "Date of Delivery",
+      "option_text": "(Discharge Medical",
+      "section": "Verified by ANM/AWW/ASHA etc. Signature / TI of the Applicant",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cb_14",
+      "page": 0,
+      "slot_type": "checkbox",
+      "rect": [
+        493.7,
+        93.2,
+        509.9,
+        106.3
+      ],
+      "label": "",
+      "option_text": "",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cb_15",
+      "page": 0,
+      "slot_type": "checkbox",
+      "rect": [
+        246.2,
+        594.4,
+        263.1,
+        607.4
+      ],
+      "label": "13. Date of Delivery",
+      "option_text": "(Discharge",
+      "section": "Verified by ANM/AWW/ASHA etc. Signature / TI of the Applicant",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cb_16",
+      "page": 0,
+      "slot_type": "checkbox",
+      "rect": [
+        509.9,
+        93.2,
+        526.8,
+        106.3
+      ],
+      "label": "",
+      "option_text": "",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cb_17",
+      "page": 0,
+      "slot_type": "checkbox",
+      "rect": [
+        526.8,
+        93.2,
+        543.7,
+        106.3
+      ],
+      "label": "",
+      "option_text": "",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cb_18",
+      "page": 0,
+      "slot_type": "checkbox",
+      "rect": [
+        328.1,
+        594.4,
+        345.2,
+        607.4
+      ],
+      "label": "Delivery",
+      "option_text": "(Discharge Slip to be enclosed Medical Officer",
+      "section": "Verified by ANM/AWW/ASHA etc. Signature / TI of the Applicant",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cell_19",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        246.2,
+        142.8,
+        551.6,
+        161.0
+      ],
+      "label": "A. P H C / C H C Name :",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cell_20",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        246.2,
+        161.0,
+        551.6,
+        177.7
+      ],
+      "label": "B. Sub-Centre Name :",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cell_21",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        246.2,
+        177.7,
+        551.6,
+        207.3
+      ],
+      "label": "1. Applicant's Name : (Pregnant Women)",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "applicant_name",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cell_22",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        246.2,
+        207.3,
+        551.6,
+        222.1
+      ],
+      "label": "2. Husband's Name :",
+      "section": "1. Applicant's Name :",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "father_spouse_name",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_box_23",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        362.5,
+        376.8,
+        409.9,
+        390.1
+      ],
+      "label": "specify and enclose If Yes, BPL Card No.",
+      "section": "4. Husband's Occupation: 4.1. Daily Wager / self employed / vagabond / rag-picker / small",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_sub_24",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        213.5,
+        127.6,
+        551.6,
+        142.8
+      ],
+      "label": "PART I - IDENTIFICATION",
+      "section": "",
+      "preprinted": "PART I - IDENTIFICATION",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_sub_25",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        179.0,
+        541.0,
+        551.6,
+        556.3
+      ],
+      "label": "PART II - DELIVERY",
+      "section": "Verified by ANM/AWW/ASHA etc. Signature / TI of the Applicant",
+      "preprinted": "PART II - DELIVERY",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_26",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        155.1,
+        730.2,
+        246.8,
+        743.9
+      ],
+      "label": "Rs",
+      "section": "PART III - SUMMARY (For sanctioning by the Medical Officer / Authorised Officer)",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_line_27",
+      "page": 1,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        119.7,
+        627.6,
+        340.5,
+        642.0
+      ],
+      "label": "I,",
+      "section": "(Xerox copy of First Page of Bank Pass",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    }
+  ]
+}

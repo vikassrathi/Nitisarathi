@@ -1,0 +1,190 @@
+{
+  "form_name": "vahli_dikri_gj.pdf",
+  "sha256_10": "43dc16e668",
+  "page_count": 2,
+  "pages": [
+    {
+      "page": 0,
+      "width": 612.0,
+      "height": 792.0,
+      "is_scanned": true,
+      "ocr_rotation": 0,
+      "word_count": 158
+    },
+    {
+      "page": 1,
+      "width": 612.0,
+      "height": 792.0,
+      "is_scanned": true,
+      "ocr_rotation": 0,
+      "word_count": 132
+    }
+  ],
+  "slots": [
+    {
+      "slot_id": "p0_col_1",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        212.1,
+        725.6,
+        554.4,
+        774.0
+      ],
+      "label": "|. ati गंजर IFSC छे5",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "bank_ifsc",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_2",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        216.4,
+        385.8,
+        274.5,
+        389.7
+      ],
+      "label": "लालार्थी Gz वर्ष ;",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_3",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        159.6,
+        459.4,
+        189.1,
+        463.3
+      ],
+      "label": "Wee WMA",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_4",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        236.4,
+        107.6,
+        356.8,
+        120.1
+      ],
+      "label": "“(हाधी fEsA",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_cell_5",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        392.4,
+        79.6,
+        477.6,
+        99.2
+      ],
+      "label": "¥v",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_col_6",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        72.0,
+        99.2,
+        303.1,
+        124.4
+      ],
+      "label": "pam साथैगुं mi",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_col_7",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        303.1,
+        99.2,
+        392.4,
+        124.4
+      ],
+      "label": "सजश्यास",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_col_8",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        392.4,
+        99.2,
+        477.6,
+        124.4
+      ],
+      "label": "अल तारीण",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_col_9",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        477.6,
+        99.2,
+        552.4,
+        124.4
+      ],
+      "label": "जि 2",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    }
+  ]
+}

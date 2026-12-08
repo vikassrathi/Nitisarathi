@@ -12,7 +12,7 @@
   "provider_type": "government",
   "sectors": [],
   "income_tier_tags": [],
-  "official_pdf": null,
+  "official_pdf": "vahli_dikri_gj.pdf",
   "benefit": {
     "type": "one_time_cash",
     "amount": 110000,

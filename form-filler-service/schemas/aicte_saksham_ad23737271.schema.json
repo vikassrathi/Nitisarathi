@@ -1,0 +1,359 @@
+{
+  "form_name": "aicte_saksham.pdf",
+  "sha256_10": "ad23737271",
+  "page_count": 1,
+  "pages": [
+    {
+      "page": 0,
+      "width": 612.0,
+      "height": 792.0,
+      "is_scanned": false,
+      "ocr_rotation": 0,
+      "word_count": 149
+    }
+  ],
+  "slots": [
+    {
+      "slot_id": "p0_line_1",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        178.0,
+        162.4,
+        282.3,
+        174.9
+      ],
+      "label": "Son/ Ward of Shri (Name of the Father), Date",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "father_spouse_name",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_2",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        467.3,
+        162.4,
+        538.7,
+        174.9
+      ],
+      "label": "(Name of the Father), Date of Birth",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "father_spouse_name",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_3",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        179.0,
+        185.5,
+        294.5,
+        198.1
+      ],
+      "label": "bonafide student of (Name of the Institution). He/",
+      "section": "Son/ Ward of Shri ___________________ (Name of the Father), Date of Birth _____________ is",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_4",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        221.1,
+        208.6,
+        330.9,
+        221.1
+      ],
+      "label": "and his/ her Application ID is",
+      "section": "Son/ Ward of Shri ___________________ (Name of the Father), Date of Birth _____________ is",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_5",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        267.8,
+        266.8,
+        410.7,
+        279.3
+      ],
+      "label": "He/ She is bearing Roll No.",
+      "section": "Son/ Ward of Shri ___________________ (Name of the Father), Date of Birth _____________ is",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_6",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        87.8,
+        289.8,
+        241.7,
+        302.4
+      ],
+      "label": "is bearing Roll No. and is currently studying (Name of the Branch) in",
+      "section": "Son/ Ward of Shri ___________________ (Name of the Father), Date of Birth _____________ is",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "bank_branch",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_7",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        266.9,
+        371.2,
+        393.2,
+        383.7
+      ],
+      "label": "As per records, his/ her domicile state is",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "state",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_8",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        215.2,
+        138.5,
+        396.0,
+        151.0
+      ],
+      "label": "This is to certify that Ms/ Mr (Name of the Student), Daughter/",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_9",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        106.4,
+        430.7,
+        192.1,
+        443.2
+      ],
+      "label": "Place:",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "district",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_10",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        103.2,
+        461.4,
+        189.0,
+        473.9
+      ],
+      "label": "Date:",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "today",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_11",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        402.5,
+        494.7,
+        574.3,
+        507.2
+      ],
+      "label": "Name :",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "applicant_name",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_12",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        402.5,
+        510.6,
+        574.3,
+        523.1
+      ],
+      "label": "Designation :",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_13",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        402.5,
+        532.2,
+        574.3,
+        544.7
+      ],
+      "label": "AICTE PID :",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_14",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        402.5,
+        553.8,
+        574.3,
+        566.3
+      ],
+      "label": "Address :",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "address",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_15",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        402.5,
+        596.9,
+        574.3,
+        609.4
+      ],
+      "label": "Office Phone No. :",
+      "section": "Address :",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "mobile",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_16",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        402.5,
+        618.5,
+        574.3,
+        631.0
+      ],
+      "label": "MobileNo. :",
+      "section": "Office Phone No. :",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "mobile",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_17",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        402.5,
+        641.3,
+        574.3,
+        653.8
+      ],
+      "label": "EmailID: :",
+      "section": "Office Phone No. :",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "email",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_18",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        402.6,
+        576.6,
+        570.6,
+        589.1
+      ],
+      "label": ":",
+      "section": "Address :",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    }
+  ]
+}

@@ -452,6 +452,12 @@ def _extract_fill_values(profile: Optional[Dict[str, Any]]) -> Dict[str, Any]:
         "nominee_name": _clean_val((spouse or {}).get("name") or (members[1].get("name") if len(members) > 1 else "")),
         "nominee_relation": _clean_val((members[1].get("relationship") if len(members) > 1 else "")).title(),
         "nominee_age": str(int(members[1]["age"])) if len(members) > 1 and members[1].get("age") else "",
+        "nominee_dob": _parse_or_derive_dob(
+            (spouse or (members[1] if len(members) > 1 else {})).get("dob"),
+            (spouse or (members[1] if len(members) > 1 else {})).get("age"),
+            (_clean_val((spouse or (members[1] if len(members) > 1 else {})).get("name")) or name) + "|nominee|" + state,
+        )[3] if (spouse or len(members) > 1) else "",
+        "insurer_name": _clean_val(hh.get("insurer_name")),
         "land_acres": land_str,
         "farmer_category": farmer_cat,
         "ration_card": _clean_val(hh.get("ration_card_no")) or ration,
@@ -1058,14 +1064,15 @@ def _fill_pmegp_form(doc: pymupdf.Document, v: Dict[str, Any], _scheme: Optional
 
 def _fill_pmsby_form(doc: pymupdf.Document, v: Dict[str, Any], _scheme: Optional[Dict[str, Any]]) -> None:
     pg0 = doc[0]
-    _draw_text_pt(pg0, 70, 189, v["bank_name"] or "State Bank of India", 8.5, max_width=140)
+    if v.get("insurer_name"):
+        _draw_text_pt(pg0, 70, 189, v["insurer_name"], 8.5, max_width=140)
     _draw_text_pt(pg0, 62, 449, v["bank_name"] or "State Bank of India", 8.2, max_width=140)
     if len(doc) > 1:
         pg1 = doc[1]
-        _draw_in_box(pg1, (174, 12, 295, 38), v["applicant_name"], 7.8)
-        _draw_in_box(pg1, (434, 12, 534, 38), v["father_spouse_name"], 7.8)
-        _draw_in_box(pg1, (174, 38, 295, 67), v["address"], 7.2)
-        _draw_in_box(pg1, (434, 38, 534, 67), v["village_or_district"], 7.8)
+        _draw_in_box(pg1, (174, 12, 295, 38), v["applicant_name"], 7.5)
+        _draw_in_box(pg1, (434, 12, 534, 38), v["father_spouse_name"], 7.5)
+        _draw_in_box(pg1, (174, 38, 295, 67), v["address"], 6.8)
+        _draw_in_box(pg1, (434, 38, 534, 67), v["village_or_district"], 7.5)
         _draw_in_box(pg1, (174, 67, 295, 86), v["district"], 7.8)
         _draw_in_box(pg1, (434, 67, 534, 86), v["state"], 7.8)
         _draw_in_box(pg1, (174, 86, 295, 110), v["pincode"], 8.0)
@@ -1073,14 +1080,14 @@ def _fill_pmsby_form(doc: pymupdf.Document, v: Dict[str, Any], _scheme: Optional
         _draw_in_box(pg1, (174, 110, 295, 137), v["bank_account_no"], 7.8)
         _draw_in_box(pg1, (434, 110, 534, 137), v["bank_ifsc"], 7.8)
         _draw_in_box(pg1, (174, 137, 295, 164), "Aadhaar Card", 7.8)
-        _draw_in_box(pg1, (434, 137, 534, 164), v["aadhaar_spaced"], 7.8)
+        _draw_in_box(pg1, (434, 137, 534, 164), v["aadhaar_spaced"], 7.5)
         _draw_in_box(pg1, (174, 164, 295, 195), v["pan"], 7.8)
-        _draw_in_box(pg1, (434, 164, 534, 195), v["aadhaar_spaced"], 7.8)
+        _draw_in_box(pg1, (434, 164, 534, 195), v["aadhaar_spaced"], 7.5)
         _draw_in_box(pg1, (174, 195, 295, 220), v["dob"], 8.0)
-        _draw_in_box(pg1, (434, 195, 534, 220), v["email"], 7.5)
+        _draw_in_box(pg1, (434, 195, 534, 220), v["email"], 7.2)
         _draw_in_box(pg1, (174, 220, 295, 249), v["disability_yes_no"], 7.8)
-        _draw_in_box(pg1, (174, 249, 295, 304), f"{v['nominee_name']}\n{v['district_state']}", 7.5)
-        _draw_in_box(pg1, (434, 249, 534, 276), v["dob"], 7.5)
+        _draw_in_box(pg1, (174, 249, 295, 304), f"{v['nominee_name']}\n{v['district_state']}", 7.2)
+        _draw_in_box(pg1, (434, 249, 534, 276), v.get("nominee_dob") or "", 7.5)
         _draw_in_box(pg1, (434, 276, 534, 304), v["nominee_relation"], 7.8)
         _draw_in_box(pg1, (174, 346, 295, 373), v["mobile"], 7.8)
         _draw_text_pt(pg1, 212, 438, "Aadhaar Card", 8.0, max_width=70)
@@ -1090,14 +1097,15 @@ def _fill_pmsby_form(doc: pymupdf.Document, v: Dict[str, Any], _scheme: Optional
 def _fill_pmjjby_form(doc: pymupdf.Document, v: Dict[str, Any], _scheme: Optional[Dict[str, Any]]) -> None:
     # PMJJBY Page 1 omits the Disability row and starts table at y=46..397
     pg0 = doc[0]
-    _draw_text_pt(pg0, 70, 196, v["bank_name"] or "State Bank of India", 8.5, max_width=140)
+    if v.get("insurer_name"):
+        _draw_text_pt(pg0, 70, 196, v["insurer_name"], 8.5, max_width=140)
     _draw_text_pt(pg0, 62, 475, v["bank_name"] or "State Bank of India", 8.2, max_width=140)
     if len(doc) > 1:
         pg1 = doc[1]
-        _draw_in_box(pg1, (174, 46, 295, 74), v["applicant_name"], 7.8)
-        _draw_in_box(pg1, (434, 46, 534, 74), v["father_spouse_name"], 7.8)
-        _draw_in_box(pg1, (174, 74, 295, 103), v["address"], 7.2)
-        _draw_in_box(pg1, (434, 74, 534, 103), v["village_or_district"], 7.8)
+        _draw_in_box(pg1, (174, 46, 295, 74), v["applicant_name"], 7.5)
+        _draw_in_box(pg1, (434, 46, 534, 74), v["father_spouse_name"], 7.5)
+        _draw_in_box(pg1, (174, 74, 295, 103), v["address"], 6.8)
+        _draw_in_box(pg1, (434, 74, 534, 103), v["village_or_district"], 7.5)
         _draw_in_box(pg1, (174, 103, 295, 122), v["district"], 7.8)
         _draw_in_box(pg1, (434, 103, 534, 122), v["state"], 7.8)
         _draw_in_box(pg1, (174, 122, 295, 146), v["pincode"], 8.0)
@@ -1105,13 +1113,13 @@ def _fill_pmjjby_form(doc: pymupdf.Document, v: Dict[str, Any], _scheme: Optiona
         _draw_in_box(pg1, (174, 146, 295, 173), v["bank_account_no"], 7.8)
         _draw_in_box(pg1, (434, 146, 534, 173), v["bank_ifsc"], 7.8)
         _draw_in_box(pg1, (174, 173, 295, 201), "Aadhaar Card", 7.8)
-        _draw_in_box(pg1, (434, 173, 534, 201), v["aadhaar_spaced"], 7.8)
+        _draw_in_box(pg1, (434, 173, 534, 201), v["aadhaar_spaced"], 7.5)
         _draw_in_box(pg1, (174, 201, 295, 229), v["pan"], 7.8)
-        _draw_in_box(pg1, (434, 201, 534, 229), v["aadhaar_spaced"], 7.8)
+        _draw_in_box(pg1, (434, 201, 534, 229), v["aadhaar_spaced"], 7.5)
         _draw_in_box(pg1, (174, 229, 295, 255), v["dob"], 8.0)
-        _draw_in_box(pg1, (434, 229, 534, 255), v["email"], 7.5)
-        _draw_in_box(pg1, (174, 255, 295, 298), f"{v['nominee_name']}\n{v['district_state']}", 7.5)
-        _draw_in_box(pg1, (434, 255, 534, 270), v["dob"], 7.0)
+        _draw_in_box(pg1, (434, 229, 534, 255), v["email"], 7.2)
+        _draw_in_box(pg1, (174, 255, 295, 298), f"{v['nominee_name']}\n{v['district_state']}", 7.2)
+        _draw_in_box(pg1, (434, 255, 534, 270), v.get("nominee_dob") or "", 7.0)
         _draw_in_box(pg1, (434, 270, 534, 298), v["nominee_relation"], 7.8)
         _draw_in_box(pg1, (174, 340, 295, 368), v["mobile"], 7.8)
         _draw_text_pt(pg1, 212, 420, "Aadhaar Card", 8.0, max_width=70)
@@ -1382,8 +1390,37 @@ def generate_scheme_pdf(
     values = _extract_fill_values(profile)
     official_name = _resolve_official_pdf(scheme, profile)
     if official_name:
-        return _annotate_official_pdf(OFFICIAL_FORMS_DIR / official_name, values, scheme=scheme)
+        pdf_path = OFFICIAL_FORMS_DIR / official_name
+        from utils.form_service_client import fill_via_form_service
+
+        svc_bytes = fill_via_form_service(pdf_path, profile=profile, scheme=scheme)
+        if svc_bytes:
+            return svc_bytes
+        return _annotate_official_pdf(pdf_path, values, scheme=scheme)
     return _build_portal_summary_pdf(scheme, values, reasons=reasons)
+
+
+def get_scheme_missing_fields(
+    scheme: Dict[str, Any],
+    profile: Optional[Dict[str, Any]] = None,
+) -> Dict[str, Any]:
+    """Return missing/present citizen profile fields for a scheme's official PDF."""
+    official_name = _resolve_official_pdf(scheme, profile)
+    if not official_name:
+        return {"has_official_pdf": False, "missing_fields": [], "missing_count": 0, "present_fields": []}
+    pdf_path = OFFICIAL_FORMS_DIR / official_name
+    from utils.form_service_client import missing_fields_via_form_service
+
+    report = missing_fields_via_form_service(pdf_path, profile=profile, scheme=scheme)
+    if report is None:
+        return {
+            "has_official_pdf": True,
+            "form_name": official_name,
+            "missing_fields": [],
+            "missing_count": 0,
+            "present_fields": [],
+        }
+    return {"has_official_pdf": True, **report}
 
 
 def generate_bundle_pdf(
@@ -1462,10 +1499,10 @@ def build_session_forms_zip(
             official_name = _resolve_official_pdf(merged_item, profile)
             if not official_name:
                 continue
-            pdf_bytes = _annotate_official_pdf(
-                OFFICIAL_FORMS_DIR / official_name,
-                _extract_fill_values(profile),
-                scheme=merged_item,
+            pdf_bytes = generate_scheme_pdf(
+                merged_item,
+                profile=profile,
+                reasons=merged_item.get("reasons"),
             )
             fname = _scheme_pdf_filename(merged_item, used_names)
             zf.writestr(fname, pdf_bytes)

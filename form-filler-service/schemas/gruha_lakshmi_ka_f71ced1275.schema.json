@@ -1,0 +1,282 @@
+{
+  "form_name": "gruha_lakshmi_ka.pdf",
+  "sha256_10": "f71ced1275",
+  "page_count": 2,
+  "pages": [
+    {
+      "page": 0,
+      "width": 612.0,
+      "height": 792.0,
+      "is_scanned": false,
+      "ocr_rotation": 0,
+      "word_count": 297
+    },
+    {
+      "page": 1,
+      "width": 612.0,
+      "height": 792.0,
+      "is_scanned": false,
+      "ocr_rotation": 0,
+      "word_count": 382
+    }
+  ],
+  "slots": [
+    {
+      "slot_id": "p0_cb_1",
+      "page": 0,
+      "slot_type": "checkbox",
+      "rect": [
+        543.7,
+        518.7,
+        554.9,
+        529.9
+      ],
+      "label": "",
+      "option_text": "",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cb_2",
+      "page": 0,
+      "slot_type": "checkbox",
+      "rect": [
+        349.0,
+        518.7,
+        360.2,
+        529.9
+      ],
+      "label": "",
+      "option_text": "",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cb_3",
+      "page": 0,
+      "slot_type": "checkbox",
+      "rect": [
+        477.9,
+        518.7,
+        489.1,
+        529.9
+      ],
+      "label": "",
+      "option_text": "",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cb_4",
+      "page": 0,
+      "slot_type": "checkbox",
+      "rect": [
+        411.8,
+        518.7,
+        424.5,
+        529.9
+      ],
+      "label": "",
+      "option_text": "",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cell_5",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        254.3,
+        126.8,
+        453.8,
+        268.4
+      ],
+      "label": "ª« ¹º »º ª¼½ ¾ ¿ qn ²± À Á ³ ´±µ ¶«·¸",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cell_6",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        305.0,
+        360.1,
+        581.2,
+        396.1
+      ],
+      "label": "N OP P QR SP YZ 0 % ëì : JT 5672 V T U J V T W 734",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cell_7",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        305.0,
+        396.1,
+        581.2,
+        451.6
+      ],
+      "label": "îï ð ? R ñA B C N OP P QR SP ò ìóô õ ö á ÷>G ø 9ç 88 69 J 34I V T U J V T W 734 8 3ù T I8T 7 7 69",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cell_8",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        305.0,
+        451.6,
+        581.2,
+        476.1
+      ],
+      "label": "&?P Þ)ß U6I2 9J 5 7",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cell_9",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        305.0,
+        476.1,
+        581.2,
+        514.0
+      ],
+      "label": "&?P YZ 0 % ëì U6I2 9JkI : JT 5672",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cell_10",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        305.0,
+        553.4,
+        581.2,
+        600.9
+      ],
+      "label": "% &'()* + , - . /0 1 234 5672 8 9 8 :;;438 9",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_box_11",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        56.7,
+        514.0,
+        305.0,
+        553.4
+      ],
+      "label": "V T U J V T W 734",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_sub_12",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        331.6,
+        600.9,
+        581.2,
+        632.6
+      ],
+      "label": "=>?@)A B C D EF>G H 867 9 I 2 984 I J",
+      "section": "",
+      "preprinted": "=>?@)A B C D EF>G H 867 9 I 2 984 I J",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_sub_13",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        390.8,
+        268.4,
+        581.2,
+        360.1
+      ],
+      "label": "ã ä få æ 46çè éFf H3I 38 è",
+      "section": "",
+      "preprinted": "ã ä få æ 46çè éFf H3I 38 è",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_line_14",
+      "page": 1,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        263.6,
+        59.9,
+        353.4,
+        72.4
+      ],
+      "label": "e fB g Mhi",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    }
+  ]
+}

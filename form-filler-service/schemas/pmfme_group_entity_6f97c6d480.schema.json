@@ -1,0 +1,3115 @@
+{
+  "form_name": "pmfme_group_entity.pdf",
+  "sha256_10": "6f97c6d480",
+  "page_count": 12,
+  "pages": [
+    {
+      "page": 0,
+      "width": 841.9,
+      "height": 595.3,
+      "is_scanned": false,
+      "ocr_rotation": 0,
+      "word_count": 78
+    },
+    {
+      "page": 1,
+      "width": 841.9,
+      "height": 595.3,
+      "is_scanned": false,
+      "ocr_rotation": 0,
+      "word_count": 119
+    },
+    {
+      "page": 2,
+      "width": 841.9,
+      "height": 595.3,
+      "is_scanned": false,
+      "ocr_rotation": 0,
+      "word_count": 65
+    },
+    {
+      "page": 3,
+      "width": 841.9,
+      "height": 595.3,
+      "is_scanned": false,
+      "ocr_rotation": 0,
+      "word_count": 103
+    },
+    {
+      "page": 4,
+      "width": 841.9,
+      "height": 595.3,
+      "is_scanned": false,
+      "ocr_rotation": 0,
+      "word_count": 85
+    },
+    {
+      "page": 5,
+      "width": 841.9,
+      "height": 595.3,
+      "is_scanned": false,
+      "ocr_rotation": 0,
+      "word_count": 123
+    },
+    {
+      "page": 6,
+      "width": 841.9,
+      "height": 595.3,
+      "is_scanned": false,
+      "ocr_rotation": 0,
+      "word_count": 64
+    },
+    {
+      "page": 7,
+      "width": 841.9,
+      "height": 595.3,
+      "is_scanned": false,
+      "ocr_rotation": 0,
+      "word_count": 57
+    },
+    {
+      "page": 8,
+      "width": 841.9,
+      "height": 595.3,
+      "is_scanned": false,
+      "ocr_rotation": 0,
+      "word_count": 20
+    },
+    {
+      "page": 9,
+      "width": 841.9,
+      "height": 595.3,
+      "is_scanned": false,
+      "ocr_rotation": 0,
+      "word_count": 85
+    },
+    {
+      "page": 10,
+      "width": 841.9,
+      "height": 595.3,
+      "is_scanned": false,
+      "ocr_rotation": 0,
+      "word_count": 78
+    },
+    {
+      "page": 11,
+      "width": 841.9,
+      "height": 595.3,
+      "is_scanned": false,
+      "ocr_rotation": 0,
+      "word_count": 4
+    }
+  ],
+  "slots": [
+    {
+      "slot_id": "p0_box_1",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        479.4,
+        470.6,
+        552.4,
+        500.2
+      ],
+      "label": "FSSAI Lic No (Optional)",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_box_2",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        479.4,
+        346.6,
+        552.4,
+        384.7
+      ],
+      "label": "GSTIN Number (Optional)",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_box_3",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        479.4,
+        384.7,
+        552.4,
+        423.2
+      ],
+      "label": "PAN Number (Optional)",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "pan",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_box_4",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        479.4,
+        423.2,
+        552.4,
+        470.6
+      ],
+      "label": "Udhyog Aadhar/Udyam No (Optional)",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "aadhaar_spaced",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_box_5",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        206.2,
+        346.6,
+        341.3,
+        384.7
+      ],
+      "label": "(Mandatory)",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_box_6",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        206.2,
+        384.7,
+        341.3,
+        423.2
+      ],
+      "label": "Date (Mandatory)",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "today",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_box_7",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        206.2,
+        423.2,
+        341.3,
+        470.6
+      ],
+      "label": "(Optional)",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_box_8",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        90.7,
+        206.4,
+        479.4,
+        235.9
+      ],
+      "label": "Pvt Ltd, Ltd, Partnership, Proprietorship, LLP, FPO/FPC,Cooperative society",
+      "section": "DETAILS ABOUT THE APPLICANT",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_box_9",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        90.7,
+        129.4,
+        625.3,
+        158.9
+      ],
+      "label": "1 Name of the Entity (Mandatory)",
+      "section": "DETAILS ABOUT THE APPLICANT",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_box_10",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        90.7,
+        271.4,
+        625.3,
+        301.0
+      ],
+      "label": "3 Website of the Entity (If available)(Optional)",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_sub_11",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        405.5,
+        40.7,
+        661.9,
+        58.4
+      ],
+      "label": "DATA INPUT SHEET",
+      "section": "",
+      "preprinted": "DATA INPUT SHEET",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_col_12",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        90.7,
+        188.1,
+        142.3,
+        217.6
+      ],
+      "label": "Full Name",
+      "section": "(CEO/ Executive Director / Director / Chief Financial Officer, Managing Partner and Other ",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "applicant_name",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_col_13",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        142.3,
+        188.1,
+        206.2,
+        217.6
+      ],
+      "label": "Designation",
+      "section": "(CEO/ Executive Director / Director / Chief Financial Officer, Managing Partner and Other ",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_col_14",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        206.2,
+        188.1,
+        276.4,
+        217.6
+      ],
+      "label": "Date of Birth",
+      "section": "(CEO/ Executive Director / Director / Chief Financial Officer, Managing Partner and Other ",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "dob",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_col_15",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        276.4,
+        188.1,
+        341.3,
+        217.6
+      ],
+      "label": "PAN Card",
+      "section": "(CEO/ Executive Director / Director / Chief Financial Officer, Managing Partner and Other ",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "pan",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_col_16",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        341.3,
+        188.1,
+        419.4,
+        217.6
+      ],
+      "label": "Gender (Mention Male/ Female/Transgender )",
+      "section": "(CEO/ Executive Director / Director / Chief Financial Officer, Managing Partner and Other ",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "gender",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_col_17",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        419.4,
+        188.1,
+        479.5,
+        217.6
+      ],
+      "label": "Social Category (Mention SC/ST/OBC)",
+      "section": "(CEO/ Executive Director / Director / Chief Financial Officer, Managing Partner and Other ",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "caste_category",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_col_18",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        479.5,
+        188.1,
+        516.0,
+        217.6
+      ],
+      "label": "Email Address",
+      "section": "(CEO/ Executive Director / Director / Chief Financial Officer, Managing Partner and Other ",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "email",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_col_19",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        90.7,
+        339.4,
+        142.3,
+        368.9
+      ],
+      "label": "Sl. No.",
+      "section": "(CEO/ Executive Director / Director / Chief Financial Officer/Managing Partner and Other P",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_col_20",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        142.3,
+        339.4,
+        276.4,
+        368.9
+      ],
+      "label": "Name Designation / Nature of Association in the Borrowing Agency",
+      "section": "(CEO/ Executive Director / Director / Chief Financial Officer/Managing Partner and Other P",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_col_21",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        276.4,
+        339.4,
+        341.3,
+        368.9
+      ],
+      "label": "Mobile No. & Landline with STD",
+      "section": "(CEO/ Executive Director / Director / Chief Financial Officer/Managing Partner and Other P",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "mobile",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_col_22",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        341.3,
+        339.4,
+        419.4,
+        368.9
+      ],
+      "label": "Email ID",
+      "section": "(CEO/ Executive Director / Director / Chief Financial Officer/Managing Partner and Other P",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "email",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_col_23",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        90.7,
+        516.5,
+        142.3,
+        545.9
+      ],
+      "label": "Sl. No.",
+      "section": "7 Details of the shareholding pattern of the Applicant / Borrower (Mandatory)",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_col_24",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        142.3,
+        516.5,
+        206.2,
+        545.9
+      ],
+      "label": "Name",
+      "section": "7 Details of the shareholding pattern of the Applicant / Borrower (Mandatory)",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "applicant_name",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_col_25",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        206.2,
+        516.5,
+        276.4,
+        545.9
+      ],
+      "label": "% Shareholding in the company/ firm",
+      "section": "7 Details of the shareholding pattern of the Applicant / Borrower (Mandatory)",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "enterprise_or_name",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_col_26",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        276.4,
+        516.5,
+        341.3,
+        545.9
+      ],
+      "label": "Total Equity proposed",
+      "section": "7 Details of the shareholding pattern of the Applicant / Borrower (Mandatory)",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_col_27",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        341.3,
+        516.5,
+        419.4,
+        545.9
+      ],
+      "label": "Equity capital issued",
+      "section": "7 Details of the shareholding pattern of the Applicant / Borrower (Mandatory)",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_line_28",
+      "page": 1,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        90.7,
+        83.6,
+        516.0,
+        96.1
+      ],
+      "label": "Partner and Other Partners, Proprietor, President and Secretary",
+      "section": "(CEO/ Executive Director / Director / Chief Financial Officer, Managing Partner and Other ",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_line_29",
+      "page": 1,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        90.7,
+        174.2,
+        516.0,
+        186.7
+      ],
+      "label": "SC/ST/OBC) )",
+      "section": "Female/Transgender Address",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_line_30",
+      "page": 1,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        90.7,
+        291.6,
+        419.4,
+        304.1
+      ],
+      "label": "/ Chief Financial Officer/Managing Partner and Other Partners/Proprietor/President",
+      "section": "Female/Transgender Address",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_line_31",
+      "page": 1,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        295.6,
+        325.5,
+        419.4,
+        338.0
+      ],
+      "label": "Association in the Borrowing Agency STD",
+      "section": "(CEO/ Executive Director / Director / Chief Financial Officer/Managing Partner and Other P",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_line_32",
+      "page": 1,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        366.4,
+        419.9,
+        419.4,
+        432.4
+      ],
+      "label": "shareholding pattern of the Applicant / Borrower (Mandatory)",
+      "section": "(CEO/ Executive Director / Director / Chief Financial Officer/Managing Partner and Other P",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "applicant_name",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p2_box_33",
+      "page": 2,
+      "slot_type": "table_cell",
+      "rect": [
+        479.4,
+        436.1,
+        515.9,
+        479.0
+      ],
+      "label": "to Food Processing Industry, please select 'Yes', or else select 'No')",
+      "section": "Bank Name",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p2_box_34",
+      "page": 2,
+      "slot_type": "table_cell",
+      "rect": [
+        341.3,
+        111.4,
+        419.3,
+        140.9
+      ],
+      "label": "Share Capital",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p2_box_35",
+      "page": 2,
+      "slot_type": "table_cell",
+      "rect": [
+        341.3,
+        140.9,
+        419.3,
+        170.4
+      ],
+      "label": "Reserves (Excluding Depreciation + Revaluation Reserve + Bad Debts)",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p2_box_36",
+      "page": 2,
+      "slot_type": "table_cell",
+      "rect": [
+        341.3,
+        170.4,
+        419.3,
+        199.9
+      ],
+      "label": "Accumulated Profit/Loss",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p2_box_37",
+      "page": 2,
+      "slot_type": "table_cell",
+      "rect": [
+        341.3,
+        199.9,
+        419.3,
+        229.4
+      ],
+      "label": "Total",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p2_box_38",
+      "page": 2,
+      "slot_type": "table_cell",
+      "rect": [
+        276.4,
+        288.5,
+        419.3,
+        318.0
+      ],
+      "label": "Bank Name",
+      "section": "9 Bank Details of the Entity (Mandatory)",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "bank_name",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p2_box_39",
+      "page": 2,
+      "slot_type": "table_cell",
+      "rect": [
+        276.4,
+        318.0,
+        419.3,
+        347.5
+      ],
+      "label": "Account no",
+      "section": "Bank Name",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "bank_account_no",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p2_box_40",
+      "page": 2,
+      "slot_type": "table_cell",
+      "rect": [
+        276.4,
+        347.5,
+        419.3,
+        377.0
+      ],
+      "label": "IFSC Code",
+      "section": "Bank Name",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "bank_ifsc",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p2_line_41",
+      "page": 2,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        91.3,
+        494.6,
+        625.9,
+        507.1
+      ],
+      "label": "11",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p3_cell_42",
+      "page": 3,
+      "slot_type": "table_cell",
+      "rect": [
+        142.4,
+        319.4,
+        206.3,
+        368.6
+      ],
+      "label": "Registered Office",
+      "section": "Infrastructur please select the Street Address Taluk/Block District City State Pincode",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p3_cell_43",
+      "page": 3,
+      "slot_type": "table_cell",
+      "rect": [
+        142.4,
+        368.6,
+        206.3,
+        417.8
+      ],
+      "label": "Administrativ e Offcie",
+      "section": "Office",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p3_cell_44",
+      "page": 3,
+      "slot_type": "table_cell",
+      "rect": [
+        142.4,
+        417.8,
+        206.3,
+        467.0
+      ],
+      "label": "Godown/War ehouse",
+      "section": "Office",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p3_cell_45",
+      "page": 3,
+      "slot_type": "table_cell",
+      "rect": [
+        142.4,
+        467.0,
+        206.3,
+        516.2
+      ],
+      "label": "Trading Unit/Agri Input Shop",
+      "section": "Office",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p3_cell_46",
+      "page": 3,
+      "slot_type": "table_cell",
+      "rect": [
+        142.4,
+        516.2,
+        206.3,
+        565.3
+      ],
+      "label": "Manufacturin g Unit",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p3_col_47",
+      "page": 3,
+      "slot_type": "table_cell",
+      "rect": [
+        206.3,
+        319.4,
+        276.5,
+        368.6
+      ],
+      "label": "Street Address",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "street",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p3_col_48",
+      "page": 3,
+      "slot_type": "table_cell",
+      "rect": [
+        276.5,
+        319.4,
+        341.5,
+        368.6
+      ],
+      "label": "Taluk/Block",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "block",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p3_col_49",
+      "page": 3,
+      "slot_type": "table_cell",
+      "rect": [
+        341.5,
+        319.4,
+        419.5,
+        368.6
+      ],
+      "label": "District",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "district",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p3_col_50",
+      "page": 3,
+      "slot_type": "table_cell",
+      "rect": [
+        419.5,
+        319.4,
+        479.6,
+        368.6
+      ],
+      "label": "City",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "village_or_district",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p3_col_51",
+      "page": 3,
+      "slot_type": "table_cell",
+      "rect": [
+        479.6,
+        319.4,
+        516.0,
+        368.6
+      ],
+      "label": "State",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "state",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p3_col_52",
+      "page": 3,
+      "slot_type": "table_cell",
+      "rect": [
+        516.0,
+        319.4,
+        552.5,
+        368.6
+      ],
+      "label": "Pincode",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "pincode",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p3_box_53",
+      "page": 3,
+      "slot_type": "table_cell",
+      "rect": [
+        479.6,
+        161.9,
+        516.0,
+        191.4
+      ],
+      "label": "please mention",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p3_box_54",
+      "page": 3,
+      "slot_type": "table_cell",
+      "rect": [
+        479.6,
+        126.0,
+        516.0,
+        161.9
+      ],
+      "label": "enter a value: Yes or No)",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p3_box_55",
+      "page": 3,
+      "slot_type": "table_cell",
+      "rect": [
+        479.6,
+        52.4,
+        552.5,
+        126.0
+      ],
+      "label": "Food products - Manufacturing, farm Produce - Trading, Farm Input - Distribution,",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p3_line_56",
+      "page": 3,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        90.8,
+        206.9,
+        552.6,
+        219.4
+      ],
+      "label": "14",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p3_line_57",
+      "page": 3,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        142.9,
+        354.6,
+        551.9,
+        367.1
+      ],
+      "label": "Registered Office",
+      "section": "Office",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p3_line_58",
+      "page": 3,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        142.9,
+        403.8,
+        551.9,
+        416.3
+      ],
+      "label": "Administrativ Offcie",
+      "section": "Office",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p3_line_59",
+      "page": 3,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        142.9,
+        453.0,
+        551.9,
+        465.5
+      ],
+      "label": "Godown/War ehouse",
+      "section": "Office",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p3_line_60",
+      "page": 3,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        142.9,
+        502.2,
+        551.9,
+        514.7
+      ],
+      "label": "Input Shop",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p3_line_61",
+      "page": 3,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        91.4,
+        551.3,
+        553.1,
+        563.8
+      ],
+      "label": "Manufacturin g Unit",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p4_cell_62",
+      "page": 4,
+      "slot_type": "table_cell",
+      "rect": [
+        276.4,
+        289.9,
+        341.3,
+        319.4
+      ],
+      "label": "Total",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p4_col_63",
+      "page": 4,
+      "slot_type": "table_cell",
+      "rect": [
+        341.3,
+        289.9,
+        419.3,
+        319.4
+      ],
+      "label": "PAST YEAR-I (Actual)",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p4_col_64",
+      "page": 4,
+      "slot_type": "table_cell",
+      "rect": [
+        419.3,
+        289.9,
+        479.4,
+        319.4
+      ],
+      "label": "PRESENT YEAR (Estimate)",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p4_col_65",
+      "page": 4,
+      "slot_type": "table_cell",
+      "rect": [
+        276.4,
+        378.6,
+        341.3,
+        408.0
+      ],
+      "label": "PAST YEAR-II (Actual)",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p4_col_66",
+      "page": 4,
+      "slot_type": "table_cell",
+      "rect": [
+        341.3,
+        378.6,
+        419.3,
+        408.0
+      ],
+      "label": "PAST YEAR-I (Actual)",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p4_col_67",
+      "page": 4,
+      "slot_type": "table_cell",
+      "rect": [
+        419.3,
+        378.6,
+        479.4,
+        408.0
+      ],
+      "label": "PRESENT YEAR (Estimate)",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p4_col_68",
+      "page": 4,
+      "slot_type": "table_cell",
+      "rect": [
+        276.4,
+        471.6,
+        341.3,
+        501.1
+      ],
+      "label": "PAST YEAR-II (Actual)",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p4_col_69",
+      "page": 4,
+      "slot_type": "table_cell",
+      "rect": [
+        341.3,
+        471.6,
+        419.3,
+        501.1
+      ],
+      "label": "PAST YEAR-I (Actual)",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p4_col_70",
+      "page": 4,
+      "slot_type": "table_cell",
+      "rect": [
+        419.3,
+        471.6,
+        479.4,
+        501.1
+      ],
+      "label": "PRESENT YEAR (Estimate)",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p4_box_71",
+      "page": 4,
+      "slot_type": "table_cell",
+      "rect": [
+        479.4,
+        52.3,
+        515.9,
+        89.2
+      ],
+      "label": "Number of Experience (In Years) in producing/manufacturing/trading the product (Mandatory)",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p4_box_72",
+      "page": 4,
+      "slot_type": "table_cell",
+      "rect": [
+        206.2,
+        143.8,
+        419.3,
+        173.3
+      ],
+      "label": "In Quantity",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p4_box_73",
+      "page": 4,
+      "slot_type": "table_cell",
+      "rect": [
+        206.2,
+        173.3,
+        419.3,
+        202.8
+      ],
+      "label": "In Amount",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p4_line_74",
+      "page": 4,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        90.7,
+        246.4,
+        479.5,
+        258.9
+      ],
+      "label": "- Last 3 Years 17 (In INR) (Mandatory)",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p4_line_75",
+      "page": 4,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        276.4,
+        335.0,
+        479.5,
+        347.5
+      ],
+      "label": "(Actual)",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p5_cell_76",
+      "page": 5,
+      "slot_type": "table_cell",
+      "rect": [
+        142.3,
+        156.1,
+        206.2,
+        185.7
+      ],
+      "label": "1",
+      "section": "Sr. No. BANK / FI Name Loan Amount EMI Amount Payment of Date (DD- Balance",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p5_cell_77",
+      "page": 5,
+      "slot_type": "table_cell",
+      "rect": [
+        142.3,
+        185.7,
+        206.2,
+        215.2
+      ],
+      "label": "2",
+      "section": "Sr. No. BANK / FI Name Loan Amount EMI Amount Payment of Date (DD- Balance",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p5_cell_78",
+      "page": 5,
+      "slot_type": "table_cell",
+      "rect": [
+        142.3,
+        215.2,
+        206.2,
+        244.7
+      ],
+      "label": "3",
+      "section": "Sr. No. BANK / FI Name Loan Amount EMI Amount Payment of Date (DD- Balance",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p5_cell_79",
+      "page": 5,
+      "slot_type": "table_cell",
+      "rect": [
+        276.4,
+        244.7,
+        341.3,
+        274.2
+      ],
+      "label": "Total",
+      "section": "Sr. No. BANK / FI Name Loan Amount EMI Amount Payment of Date (DD- Balance",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p5_col_80",
+      "page": 5,
+      "slot_type": "table_cell",
+      "rect": [
+        206.2,
+        156.1,
+        276.4,
+        185.7
+      ],
+      "label": "Loan Type",
+      "section": "20 Existing Bank Loan Details (Mandatory)",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p5_col_81",
+      "page": 5,
+      "slot_type": "table_cell",
+      "rect": [
+        276.4,
+        156.1,
+        341.3,
+        185.7
+      ],
+      "label": "Loan Amount",
+      "section": "20 Existing Bank Loan Details (Mandatory)",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p5_col_82",
+      "page": 5,
+      "slot_type": "table_cell",
+      "rect": [
+        341.3,
+        156.1,
+        419.3,
+        185.7
+      ],
+      "label": "EMI Amount",
+      "section": "20 Existing Bank Loan Details (Mandatory)",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p5_col_83",
+      "page": 5,
+      "slot_type": "table_cell",
+      "rect": [
+        419.3,
+        156.1,
+        479.4,
+        185.7
+      ],
+      "label": "Max Delayed Payment of Dues",
+      "section": "20 Existing Bank Loan Details (Mandatory)",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p5_col_84",
+      "page": 5,
+      "slot_type": "table_cell",
+      "rect": [
+        479.4,
+        156.1,
+        515.9,
+        185.7
+      ],
+      "label": "1st EMI Date (DD- MM-YY)",
+      "section": "20 Existing Bank Loan Details (Mandatory)",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "today",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p5_col_85",
+      "page": 5,
+      "slot_type": "table_cell",
+      "rect": [
+        515.9,
+        156.1,
+        552.4,
+        185.7
+      ],
+      "label": "Tenure (Months)",
+      "section": "20 Existing Bank Loan Details (Mandatory)",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p5_col_86",
+      "page": 5,
+      "slot_type": "table_cell",
+      "rect": [
+        552.4,
+        156.1,
+        588.8,
+        185.7
+      ],
+      "label": "No. EMI Served",
+      "section": "20 Existing Bank Loan Details (Mandatory)",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p5_col_87",
+      "page": 5,
+      "slot_type": "table_cell",
+      "rect": [
+        588.8,
+        156.1,
+        625.4,
+        185.7
+      ],
+      "label": "No. of Balance EMI",
+      "section": "20 Existing Bank Loan Details (Mandatory)",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p5_col_88",
+      "page": 5,
+      "slot_type": "table_cell",
+      "rect": [
+        625.4,
+        156.1,
+        661.8,
+        185.7
+      ],
+      "label": "Loan Status (Active /Closed)",
+      "section": "20 Existing Bank Loan Details (Mandatory)",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p5_box_89",
+      "page": 5,
+      "slot_type": "table_cell",
+      "rect": [
+        479.4,
+        413.3,
+        515.9,
+        457.1
+      ],
+      "label": "to Food Processing Industry, please enter 'Yes' or else select 'No')",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p5_box_90",
+      "page": 5,
+      "slot_type": "table_cell",
+      "rect": [
+        479.4,
+        362.8,
+        588.8,
+        395.5
+      ],
+      "label": "Common Infrastructure to be funded under the scheme (Mandatory)",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "scheme_name",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p5_box_91",
+      "page": 5,
+      "slot_type": "table_cell",
+      "rect": [
+        479.4,
+        474.8,
+        552.4,
+        544.0
+      ],
+      "label": "Food products - Manufacturing, Farm Produce - Trading, Farm Input - Distribution,",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p6_cell_92",
+      "page": 6,
+      "slot_type": "table_cell",
+      "rect": [
+        206.2,
+        167.9,
+        661.8,
+        197.5
+      ],
+      "label": "Street:",
+      "section": "Address of the proposed manufacturing/trading of the unit (Mandatory)",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "street",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p6_cell_93",
+      "page": 6,
+      "slot_type": "table_cell",
+      "rect": [
+        206.2,
+        226.9,
+        661.8,
+        256.5
+      ],
+      "label": "Taluk/Block:",
+      "section": "Address of the proposed manufacturing/trading of the unit (Mandatory)",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "block",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p6_cell_94",
+      "page": 6,
+      "slot_type": "table_cell",
+      "rect": [
+        206.2,
+        256.5,
+        661.8,
+        286.0
+      ],
+      "label": "District:",
+      "section": "Address of the proposed manufacturing/trading of the unit (Mandatory)",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "district",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p6_cell_95",
+      "page": 6,
+      "slot_type": "table_cell",
+      "rect": [
+        206.2,
+        286.0,
+        419.3,
+        315.6
+      ],
+      "label": "City:",
+      "section": "Address of the proposed manufacturing/trading of the unit (Mandatory)",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "village_or_district",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p6_cell_96",
+      "page": 6,
+      "slot_type": "table_cell",
+      "rect": [
+        479.4,
+        286.0,
+        661.8,
+        315.6
+      ],
+      "label": "Pin:",
+      "section": "Address of the proposed manufacturing/trading of the unit (Mandatory)",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "pincode",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p6_cell_97",
+      "page": 6,
+      "slot_type": "table_cell",
+      "rect": [
+        206.2,
+        315.6,
+        419.3,
+        345.1
+      ],
+      "label": "State:",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "state",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p6_box_98",
+      "page": 6,
+      "slot_type": "table_cell",
+      "rect": [
+        479.4,
+        52.3,
+        515.9,
+        100.7
+      ],
+      "label": "enter a value: Yes or No)",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p6_box_99",
+      "page": 6,
+      "slot_type": "table_cell",
+      "rect": [
+        206.2,
+        531.4,
+        276.4,
+        560.9
+      ],
+      "label": "In Quantity",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p6_box_100",
+      "page": 6,
+      "slot_type": "table_cell",
+      "rect": [
+        206.2,
+        442.8,
+        341.3,
+        472.3
+      ],
+      "label": "Rent/Leased Amount (Yearly)",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p6_box_101",
+      "page": 6,
+      "slot_type": "table_cell",
+      "rect": [
+        419.3,
+        315.6,
+        661.8,
+        345.1
+      ],
+      "label": "Pin:",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "pincode",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p6_box_102",
+      "page": 6,
+      "slot_type": "table_cell",
+      "rect": [
+        206.2,
+        374.5,
+        341.3,
+        442.8
+      ],
+      "label": "26 Property (Mention (Optional) Owned, Rented,",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p6_box_103",
+      "page": 6,
+      "slot_type": "table_cell",
+      "rect": [
+        90.7,
+        197.5,
+        661.8,
+        226.9
+      ],
+      "label": "Street:",
+      "section": "Address of the proposed manufacturing/trading of the unit (Mandatory)",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "street",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p7_col_104",
+      "page": 7,
+      "slot_type": "table_cell",
+      "rect": [
+        90.7,
+        199.6,
+        142.3,
+        229.1
+      ],
+      "label": "S.No.",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p7_col_105",
+      "page": 7,
+      "slot_type": "table_cell",
+      "rect": [
+        142.3,
+        199.6,
+        206.2,
+        229.1
+      ],
+      "label": "Machinery Name",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p7_col_106",
+      "page": 7,
+      "slot_type": "table_cell",
+      "rect": [
+        206.2,
+        199.6,
+        276.4,
+        229.1
+      ],
+      "label": "Rate (Amount)",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p7_col_107",
+      "page": 7,
+      "slot_type": "table_cell",
+      "rect": [
+        276.4,
+        199.6,
+        341.4,
+        229.1
+      ],
+      "label": "Quantity",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p7_box_108",
+      "page": 7,
+      "slot_type": "table_cell",
+      "rect": [
+        206.2,
+        22.9,
+        276.4,
+        52.4
+      ],
+      "label": "In Amount",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p7_box_109",
+      "page": 7,
+      "slot_type": "table_cell",
+      "rect": [
+        276.4,
+        458.2,
+        419.3,
+        487.7
+      ],
+      "label": "(In terms of Percentage)",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p7_box_110",
+      "page": 7,
+      "slot_type": "table_cell",
+      "rect": [
+        276.4,
+        360.6,
+        419.3,
+        399.1
+      ],
+      "label": "30 Proposed (In INR) Net Profit in a year (Optional)",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p7_box_111",
+      "page": 7,
+      "slot_type": "table_cell",
+      "rect": [
+        276.4,
+        487.7,
+        419.3,
+        528.8
+      ],
+      "label": "(In INR)",
+      "section": "Personal Contribution",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p7_box_112",
+      "page": 7,
+      "slot_type": "table_cell",
+      "rect": [
+        276.4,
+        288.1,
+        419.3,
+        331.1
+      ],
+      "label": "29 Proposed Revenue in a year (In INR) (Mandatory)",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p7_line_113",
+      "page": 7,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        217.7,
+        97.4,
+        341.4,
+        109.9
+      ],
+      "label": "(Upload the photocopy) (Optional)",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p8_cell_114",
+      "page": 8,
+      "slot_type": "table_cell",
+      "rect": [
+        206.2,
+        81.8,
+        419.3,
+        199.7
+      ],
+      "label": "Brief writeup regarding the purpose of the proposed common infrastructure (Mandatory)",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p8_box_115",
+      "page": 8,
+      "slot_type": "table_cell",
+      "rect": [
+        276.4,
+        22.8,
+        419.3,
+        52.3
+      ],
+      "label": "32 Number of Workers to be Employed? (Mandatory)",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p9_cell_116",
+      "page": 9,
+      "slot_type": "table_cell",
+      "rect": [
+        297.6,
+        128.6,
+        680.5,
+        156.3
+      ],
+      "label": "Details of the promoting organisation (Optional)",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p9_cell_117",
+      "page": 9,
+      "slot_type": "table_cell",
+      "rect": [
+        167.9,
+        156.3,
+        680.5,
+        195.5
+      ],
+      "label": "Address",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "address",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p9_cell_118",
+      "page": 9,
+      "slot_type": "table_cell",
+      "rect": [
+        167.9,
+        195.5,
+        297.6,
+        234.8
+      ],
+      "label": "Contact Person Name",
+      "section": "Address",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p9_cell_119",
+      "page": 9,
+      "slot_type": "table_cell",
+      "rect": [
+        397.9,
+        195.5,
+        468.7,
+        234.8
+      ],
+      "label": "Mobile No",
+      "section": "Address",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "mobile",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p9_cell_120",
+      "page": 9,
+      "slot_type": "table_cell",
+      "rect": [
+        521.8,
+        195.5,
+        680.5,
+        234.8
+      ],
+      "label": "Email Ids",
+      "section": "Address",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "email",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p9_cell_121",
+      "page": 9,
+      "slot_type": "table_cell",
+      "rect": [
+        167.9,
+        307.8,
+        297.6,
+        346.9
+      ],
+      "label": "Male",
+      "section": "Address",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p9_cell_122",
+      "page": 9,
+      "slot_type": "table_cell",
+      "rect": [
+        167.9,
+        346.9,
+        297.6,
+        386.2
+      ],
+      "label": "Female",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p9_cell_123",
+      "page": 9,
+      "slot_type": "table_cell",
+      "rect": [
+        167.9,
+        386.2,
+        297.6,
+        425.4
+      ],
+      "label": "Transgender",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "gender",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p9_cell_124",
+      "page": 9,
+      "slot_type": "table_cell",
+      "rect": [
+        167.9,
+        425.4,
+        297.6,
+        464.8
+      ],
+      "label": "Total",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p9_cell_125",
+      "page": 9,
+      "slot_type": "table_cell",
+      "rect": [
+        167.9,
+        527.5,
+        297.6,
+        566.8
+      ],
+      "label": "No of Farmers",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p9_col_126",
+      "page": 9,
+      "slot_type": "table_cell",
+      "rect": [
+        297.6,
+        307.8,
+        397.9,
+        346.9
+      ],
+      "label": "SC",
+      "section": "Address",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p9_col_127",
+      "page": 9,
+      "slot_type": "table_cell",
+      "rect": [
+        397.9,
+        307.8,
+        468.7,
+        346.9
+      ],
+      "label": "ST",
+      "section": "Address",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p9_col_128",
+      "page": 9,
+      "slot_type": "table_cell",
+      "rect": [
+        468.7,
+        307.8,
+        521.8,
+        346.9
+      ],
+      "label": "OBC",
+      "section": "Address",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p9_col_129",
+      "page": 9,
+      "slot_type": "table_cell",
+      "rect": [
+        297.6,
+        527.5,
+        397.9,
+        566.8
+      ],
+      "label": "Big Farmer (more than 2 hectares)",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p9_box_130",
+      "page": 9,
+      "slot_type": "table_cell",
+      "rect": [
+        397.9,
+        69.9,
+        468.7,
+        105.2
+      ],
+      "label": "Gradation Class A, Class of FPO B, Class (Opitional) C, Class D",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p9_line_131",
+      "page": 9,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        237.2,
+        244.2,
+        521.8,
+        256.7
+      ],
+      "label": "Number of FPO Members (Mandatory)",
+      "section": "Address",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "applicant_name",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p9_line_132",
+      "page": 9,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        142.5,
+        293.8,
+        521.8,
+        306.3
+      ],
+      "label": "Bottom)",
+      "section": "Address",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p9_line_133",
+      "page": 9,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        75.2,
+        474.2,
+        398.0,
+        486.7
+      ],
+      "label": "(less (more",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p10_cell_134",
+      "page": 10,
+      "slot_type": "table_cell",
+      "rect": [
+        167.9,
+        186.1,
+        297.6,
+        209.6
+      ],
+      "label": "Male",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p10_cell_135",
+      "page": 10,
+      "slot_type": "table_cell",
+      "rect": [
+        167.9,
+        209.6,
+        297.6,
+        233.2
+      ],
+      "label": "Female",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p10_cell_136",
+      "page": 10,
+      "slot_type": "table_cell",
+      "rect": [
+        167.9,
+        233.2,
+        297.6,
+        256.7
+      ],
+      "label": "Transgender",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "gender",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p10_cell_137",
+      "page": 10,
+      "slot_type": "table_cell",
+      "rect": [
+        167.9,
+        256.7,
+        297.6,
+        280.3
+      ],
+      "label": "Total",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p10_cell_138",
+      "page": 10,
+      "slot_type": "table_cell",
+      "rect": [
+        167.9,
+        413.9,
+        297.6,
+        426.1
+      ],
+      "label": "1",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p10_cell_139",
+      "page": 10,
+      "slot_type": "table_cell",
+      "rect": [
+        167.9,
+        426.1,
+        297.6,
+        438.5
+      ],
+      "label": "2",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p10_cell_140",
+      "page": 10,
+      "slot_type": "table_cell",
+      "rect": [
+        167.9,
+        438.5,
+        297.6,
+        450.8
+      ],
+      "label": "3",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p10_cell_141",
+      "page": 10,
+      "slot_type": "table_cell",
+      "rect": [
+        167.9,
+        450.8,
+        297.6,
+        463.2
+      ],
+      "label": "4",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p10_cell_142",
+      "page": 10,
+      "slot_type": "table_cell",
+      "rect": [
+        167.9,
+        463.2,
+        297.6,
+        475.6
+      ],
+      "label": "5",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p10_cell_143",
+      "page": 10,
+      "slot_type": "table_cell",
+      "rect": [
+        167.9,
+        475.6,
+        297.6,
+        487.9
+      ],
+      "label": "6",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p10_cell_144",
+      "page": 10,
+      "slot_type": "table_cell",
+      "rect": [
+        167.9,
+        487.9,
+        297.6,
+        500.3
+      ],
+      "label": "7",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p10_cell_145",
+      "page": 10,
+      "slot_type": "table_cell",
+      "rect": [
+        167.9,
+        500.3,
+        297.6,
+        512.6
+      ],
+      "label": "8",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p10_cell_146",
+      "page": 10,
+      "slot_type": "table_cell",
+      "rect": [
+        167.9,
+        512.6,
+        297.6,
+        525.0
+      ],
+      "label": "9",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p10_cell_147",
+      "page": 10,
+      "slot_type": "table_cell",
+      "rect": [
+        167.9,
+        525.0,
+        297.6,
+        537.4
+      ],
+      "label": "10",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p10_cell_148",
+      "page": 10,
+      "slot_type": "table_cell",
+      "rect": [
+        167.9,
+        537.4,
+        297.6,
+        549.7
+      ],
+      "label": "11",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p10_cell_149",
+      "page": 10,
+      "slot_type": "table_cell",
+      "rect": [
+        167.9,
+        549.7,
+        297.6,
+        562.1
+      ],
+      "label": "12",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p10_col_150",
+      "page": 10,
+      "slot_type": "table_cell",
+      "rect": [
+        297.6,
+        186.1,
+        397.9,
+        209.6
+      ],
+      "label": "SC",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p10_col_151",
+      "page": 10,
+      "slot_type": "table_cell",
+      "rect": [
+        397.9,
+        186.1,
+        468.7,
+        209.6
+      ],
+      "label": "ST",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p10_col_152",
+      "page": 10,
+      "slot_type": "table_cell",
+      "rect": [
+        468.7,
+        186.1,
+        521.8,
+        209.6
+      ],
+      "label": "OBC",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p10_col_153",
+      "page": 10,
+      "slot_type": "table_cell",
+      "rect": [
+        297.6,
+        413.9,
+        397.9,
+        426.1
+      ],
+      "label": "Date of Birth",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "dob",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p10_col_154",
+      "page": 10,
+      "slot_type": "table_cell",
+      "rect": [
+        397.9,
+        413.9,
+        468.7,
+        426.1
+      ],
+      "label": "Social Category (Mention SC/ST/OBC)",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "caste_category",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p10_col_155",
+      "page": 10,
+      "slot_type": "table_cell",
+      "rect": [
+        468.7,
+        413.9,
+        521.8,
+        426.1
+      ],
+      "label": "Phone Number",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "mobile",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p10_box_156",
+      "page": 10,
+      "slot_type": "table_cell",
+      "rect": [
+        468.7,
+        426.1,
+        521.8,
+        438.5
+      ],
+      "label": "SC/ST/OBC)",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p10_box_157",
+      "page": 10,
+      "slot_type": "table_cell",
+      "rect": [
+        397.9,
+        426.1,
+        468.7,
+        438.5
+      ],
+      "label": "SC/ST/OBC)",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p10_box_158",
+      "page": 10,
+      "slot_type": "table_cell",
+      "rect": [
+        297.6,
+        426.1,
+        397.9,
+        438.5
+      ],
+      "label": "SC/ST/OBC)",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p10_line_159",
+      "page": 10,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        75.2,
+        125.1,
+        521.8,
+        137.6
+      ],
+      "label": "Number of Cooperative Society Members (Mandatory)",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "applicant_name",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p10_line_160",
+      "page": 10,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        142.5,
+        172.2,
+        521.8,
+        184.7
+      ],
+      "label": "Bottom)",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p10_line_161",
+      "page": 10,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        234.9,
+        349.7,
+        521.8,
+        362.2
+      ],
+      "label": "Details of SHG Members (Mandatory)",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "applicant_name",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p10_line_162",
+      "page": 10,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        459.4,
+        399.9,
+        521.8,
+        412.4
+      ],
+      "label": "SC/ST/OBC)",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p11_cell_163",
+      "page": 11,
+      "slot_type": "table_cell",
+      "rect": [
+        167.9,
+        22.8,
+        297.6,
+        35.2
+      ],
+      "label": "13",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p11_cell_164",
+      "page": 11,
+      "slot_type": "table_cell",
+      "rect": [
+        167.9,
+        35.2,
+        297.6,
+        47.5
+      ],
+      "label": "14",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p11_cell_165",
+      "page": 11,
+      "slot_type": "table_cell",
+      "rect": [
+        167.9,
+        47.5,
+        297.6,
+        59.9
+      ],
+      "label": "15",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p11_cell_166",
+      "page": 11,
+      "slot_type": "table_cell",
+      "rect": [
+        167.9,
+        59.9,
+        297.6,
+        72.9
+      ],
+      "label": "Summary",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    }
+  ]
+}

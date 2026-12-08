@@ -1,0 +1,732 @@
+{
+  "form_name": "ration_rj.pdf",
+  "sha256_10": "2c24bd9fd3",
+  "page_count": 2,
+  "pages": [
+    {
+      "page": 0,
+      "width": 612.0,
+      "height": 843.0,
+      "is_scanned": true,
+      "ocr_rotation": 90,
+      "word_count": 316
+    },
+    {
+      "page": 1,
+      "width": 612.0,
+      "height": 843.0,
+      "is_scanned": true,
+      "ocr_rotation": 90,
+      "word_count": 340
+    }
+  ],
+  "slots": [
+    {
+      "slot_id": "p0_cell_1",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        162.4,
+        433.4,
+        179.7,
+        493.2
+      ],
+      "label": "fare ee",
+      "section": "महत्वपूर्ण सूचना कार्यालय उपयोग हेतु",
+      "preprinted": "",
+      "rotate": 90,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cell_2",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        371.5,
+        216.2,
+        391.5,
+        274.9
+      ],
+      "label": "ne i aa",
+      "section": "",
+      "preprinted": "",
+      "rotate": 90,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cell_3",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        371.5,
+        78.8,
+        391.5,
+        169.0
+      ],
+      "label": "tag",
+      "section": "",
+      "preprinted": "",
+      "rotate": 90,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cell_4",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        432.5,
+        78.8,
+        454.2,
+        169.0
+      ],
+      "label": "3 ia",
+      "section": "",
+      "preprinted": "",
+      "rotate": 90,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cell_5",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        454.2,
+        78.8,
+        473.5,
+        169.0
+      ],
+      "label": "zn re! i",
+      "section": "",
+      "preprinted": "",
+      "rotate": 90,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_col_6",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        371.5,
+        418.2,
+        432.5,
+        537.8
+      ],
+      "label": "पिता नाम* का",
+      "section": "",
+      "preprinted": "",
+      "rotate": 90,
+      "profile_key": "father_spouse_name",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_col_7",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        371.5,
+        313.9,
+        391.5,
+        418.2
+      ],
+      "label": "जीवन साथी का नाम (केवल सदस्य सदस्य हेत्",
+      "section": "",
+      "preprinted": "",
+      "rotate": 90,
+      "profile_key": "father_spouse_name",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_col_8",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        412.0,
+        661.0,
+        432.5,
+        785.6
+      ],
+      "label": "गाता es ही a - ॥ 5, «७० के",
+      "section": "",
+      "preprinted": "",
+      "rotate": 90,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_col_9",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        412.0,
+        313.9,
+        432.5,
+        418.2
+      ],
+      "label": "मम ee 20 १ nf i iva -",
+      "section": "",
+      "preprinted": "",
+      "rotate": 90,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_col_10",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        494.0,
+        313.9,
+        514.6,
+        418.2
+      ],
+      "label": "eee erica",
+      "section": "",
+      "preprinted": "",
+      "rotate": 90,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_col_11",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        514.6,
+        313.9,
+        534.5,
+        418.2
+      ],
+      "label": "Rake as. है पक ey oe",
+      "section": "",
+      "preprinted": "",
+      "rotate": 90,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_col_12",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        514.6,
+        274.9,
+        534.5,
+        313.9
+      ],
+      "label": "ae elas Sir",
+      "section": "",
+      "preprinted": "",
+      "rotate": 90,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_box_13",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        162.4,
+        313.9,
+        179.7,
+        350.4
+      ],
+      "label": "ग्रामीण क्षेत्र हेतु लागू) art आस्था राशन",
+      "section": "महत्वपूर्ण सूचना कार्यालय उपयोग हेतु",
+      "preprinted": "",
+      "rotate": 90,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_box_14",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        162.4,
+        392.4,
+        179.7,
+        433.4
+      ],
+      "label": "(केवल ग्रामीण क्षेत्र बीपीएल अन्त्योदय art",
+      "section": "महत्वपूर्ण सूचना कार्यालय उपयोग हेतु",
+      "preprinted": "",
+      "rotate": 90,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_box_15",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        162.4,
+        350.4,
+        179.7,
+        392.4
+      ],
+      "label": "(केवल ग्रामीण क्षेत्र हेतु लागू) अन्त्योदय art आस्था",
+      "section": "महत्वपूर्ण सूचना कार्यालय उपयोग हेतु",
+      "preprinted": "",
+      "rotate": 90,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_16",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        31.2,
+        585.0,
+        43.7,
+        800.2
+      ],
+      "label": "रुपया",
+      "section": "",
+      "preprinted": "",
+      "rotate": 90,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_17",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        55.8,
+        444.6,
+        68.3,
+        483.8
+      ],
+      "label": "प्रयोग 4 तथा नहीं अनुलग्नक किया जा के सकता पैरा? है। के",
+      "section": "महत्वपूर्ण सूचना कार्यालय उपयोग हेतु",
+      "preprinted": "",
+      "rotate": 90,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_18",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        68.8,
+        20.2,
+        81.3,
+        156.2
+      ],
+      "label": "नया राशन कार्ड सं.",
+      "section": "महत्वपूर्ण सूचना कार्यालय उपयोग हेतु",
+      "preprinted": "",
+      "rotate": 90,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_19",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        103.8,
+        689.8,
+        116.3,
+        730.6
+      ],
+      "label": "पंचायत",
+      "section": "महत्वपूर्ण सूचना कार्यालय उपयोग हेतु",
+      "preprinted": "",
+      "rotate": 90,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_20",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        237.6,
+        487.8,
+        250.1,
+        559.0
+      ],
+      "label": "(लैण्डमार्क कॉलोनी",
+      "section": "",
+      "preprinted": "",
+      "rotate": 90,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_21",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        275.8,
+        116.6,
+        288.3,
+        338.2
+      ],
+      "label": "मोबाइल नं.",
+      "section": "",
+      "preprinted": "",
+      "rotate": 90,
+      "profile_key": "mobile",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_22",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        327.8,
+        189.4,
+        340.3,
+        469.0
+      ],
+      "label": "पृष्ठ पर पते के साथ देवें)",
+      "section": "",
+      "preprinted": "",
+      "rotate": 90,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_23",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        358.6,
+        21.8,
+        371.1,
+        118.6
+      ],
+      "label": "सदस्य 6 7 9",
+      "section": "",
+      "preprinted": "",
+      "rotate": 90,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_24",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        377.4,
+        523.8,
+        389.9,
+        626.2
+      ],
+      "label": "- ॥ 5, «७० के गाता es ही a",
+      "section": "",
+      "preprinted": "",
+      "rotate": 90,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_25",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        399.4,
+        22.2,
+        411.9,
+        96.8
+      ],
+      "label": "A oye atoll १ nf i iva -",
+      "section": "",
+      "preprinted": "",
+      "rotate": 90,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_26",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        419.6,
+        22.2,
+        432.1,
+        77.2
+      ],
+      "label": "toe al i cs a ois ‘aor i",
+      "section": "",
+      "preprinted": "",
+      "rotate": 90,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_27",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        478.8,
+        578.2,
+        491.3,
+        716.6
+      ],
+      "label": "6 6",
+      "section": "",
+      "preprinted": "",
+      "rotate": 90,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_28",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        481.2,
+        22.6,
+        493.7,
+        77.2
+      ],
+      "label": "Sir i ee a. a fe ee a",
+      "section": "",
+      "preprinted": "",
+      "rotate": 90,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_29",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        501.8,
+        22.6,
+        514.3,
+        77.2
+      ],
+      "label": "Pea 5] ae a ser) oe ह ety",
+      "section": "",
+      "preprinted": "",
+      "rotate": 90,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_30",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        519.2,
+        536.2,
+        531.7,
+        783.4
+      ],
+      "label": "i",
+      "section": "",
+      "preprinted": "",
+      "rotate": 90,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_31",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        521.8,
+        22.6,
+        534.3,
+        118.6
+      ],
+      "label": "रण ५ की है| eR ला बी",
+      "section": "",
+      "preprinted": "",
+      "rotate": 90,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_line_32",
+      "page": 1,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        215.0,
+        638.6,
+        218.1,
+        679.8
+      ],
+      "label": "यह मकान जिसमें श्री /सुश्री श्रीमती",
+      "section": "बैंक: शाखा: बैंक खाता सं.",
+      "preprinted": "",
+      "rotate": 90,
+      "profile_key": "house_no",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_line_33",
+      "page": 1,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        58.6,
+        129.8,
+        71.1,
+        377.8
+      ],
+      "label": "HP[] 0॥#शा[]",
+      "section": "3. गैस कनेक्शन, आय बैंक खाते से सम्बन्धित सूचना",
+      "preprinted": "",
+      "rotate": 90,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_line_34",
+      "page": 1,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        84.0,
+        670.6,
+        96.5,
+        715.8
+      ],
+      "label": "(BR की) STE",
+      "section": "3. गैस कनेक्शन, आय बैंक खाते से सम्बन्धित सूचना",
+      "preprinted": "",
+      "rotate": 90,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_line_35",
+      "page": 1,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        116.8,
+        75.0,
+        129.3,
+        387.8
+      ],
+      "label": "बैंक सं. खाता",
+      "section": "बैंक: शाखा: बैंक खाता सं.",
+      "preprinted": "",
+      "rotate": 90,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_line_36",
+      "page": 1,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        178.2,
+        673.0,
+        190.7,
+        715.8
+      ],
+      "label": "4. आवास की में",
+      "section": "बैंक: शाखा: बैंक खाता सं.",
+      "preprinted": "",
+      "rotate": 90,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_line_37",
+      "page": 1,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        351.0,
+        70.2,
+        363.5,
+        391.4
+      ],
+      "label": "हेतु",
+      "section": "",
+      "preprinted": "",
+      "rotate": 90,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_line_38",
+      "page": 1,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        390.8,
+        50.2,
+        403.3,
+        303.0
+      ],
+      "label": "अंकित सभी कालम पूर्ण रूप से भरे हुए",
+      "section": "कार्यालय उपयोग हेतु",
+      "preprinted": "",
+      "rotate": 90,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    }
+  ]
+}

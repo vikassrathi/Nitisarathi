@@ -1,0 +1,1337 @@
+{
+  "form_name": "pmay_beneficiary.pdf",
+  "sha256_10": "0bd2d9de22",
+  "page_count": 4,
+  "pages": [
+    {
+      "page": 0,
+      "width": 612.0,
+      "height": 792.0,
+      "is_scanned": false,
+      "ocr_rotation": 0,
+      "word_count": 174
+    },
+    {
+      "page": 1,
+      "width": 612.0,
+      "height": 792.0,
+      "is_scanned": false,
+      "ocr_rotation": 0,
+      "word_count": 76
+    },
+    {
+      "page": 2,
+      "width": 612.0,
+      "height": 792.0,
+      "is_scanned": false,
+      "ocr_rotation": 0,
+      "word_count": 214
+    },
+    {
+      "page": 3,
+      "width": 612.0,
+      "height": 792.0,
+      "is_scanned": false,
+      "ocr_rotation": 0,
+      "word_count": 258
+    }
+  ],
+  "slots": [
+    {
+      "slot_id": "p0_col_1",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        88.0,
+        566.7,
+        188.7,
+        580.7
+      ],
+      "label": "Relationship to Head of the Family",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_col_2",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        188.7,
+        566.7,
+        243.6,
+        580.7
+      ],
+      "label": "Gender",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "gender",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_col_3",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        243.6,
+        566.7,
+        286.0,
+        580.7
+      ],
+      "label": "Age",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "age",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_col_4",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        286.0,
+        566.7,
+        523.4,
+        580.7
+      ],
+      "label": "Aadhaar card /Voter ID Card/Any other unique identification number or a certificate of house ownership from Revenue Authority of beneficiary’s native district",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "aadhaar_spaced",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_box_5",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        88.0,
+        580.7,
+        188.7,
+        594.7
+      ],
+      "label": "district",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "district",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_box_6",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        394.7,
+        281.6,
+        530.1,
+        295.6
+      ],
+      "label": "ii. Name of the Slum",
+      "section": "5. Present Address and Contact Details",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_box_7",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        394.7,
+        345.6,
+        530.1,
+        360.3
+      ],
+      "label": "i. House/Flat/Door No.",
+      "section": "5. Present Address and Contact Details",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_box_8",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        394.7,
+        316.4,
+        530.1,
+        331.4
+      ],
+      "label": "iv. Mobile No.",
+      "section": "5. Present Address and Contact Details",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "mobile",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_box_9",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        394.7,
+        376.4,
+        530.1,
+        391.4
+      ],
+      "label": "iv. District, State",
+      "section": "6. Permanent Address",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "district",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_box_10",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        394.7,
+        261.9,
+        530.1,
+        277.5
+      ],
+      "label": "5. Present Address and Contact Details",
+      "section": "3. Father’s name",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "address",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_box_11",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        394.7,
+        241.7,
+        530.1,
+        257.4
+      ],
+      "label": "4. Age of head of the family",
+      "section": "3. Father’s name",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "age",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_box_12",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        394.7,
+        360.3,
+        530.1,
+        376.4
+      ],
+      "label": "ii. Name of the Street",
+      "section": "6. Permanent Address",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "street",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_box_13",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        394.7,
+        299.6,
+        530.1,
+        316.4
+      ],
+      "label": "iii. City",
+      "section": "5. Present Address and Contact Details",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "village_or_district",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_box_14",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        394.7,
+        717.9,
+        530.1,
+        734.8
+      ],
+      "label": "11. Whether Person with Disability (Yes/No)",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "disability_yes_no",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_box_15",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        394.7,
+        414.1,
+        530.1,
+        431.1
+      ],
+      "label": "7. Aadhaar Card Number, if not available",
+      "section": "6. Permanent Address",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "aadhaar_spaced",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_box_16",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        394.7,
+        164.1,
+        530.1,
+        183.8
+      ],
+      "label": "1. Name of head of the family",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "applicant_name",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_box_17",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        394.7,
+        217.2,
+        530.1,
+        236.9
+      ],
+      "label": "3. Father’s name",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "father_spouse_name",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_box_18",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        394.7,
+        646.3,
+        530.1,
+        666.0
+      ],
+      "label": "[Hindu-01, Muslim-02, Christian-03, Sikh-04, Jainism-05,",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_box_19",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        394.7,
+        684.5,
+        530.1,
+        704.2
+      ],
+      "label": "[General-01, SC-02, ST-03, OBC-04]",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_box_20",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        394.7,
+        190.8,
+        530.1,
+        210.6
+      ],
+      "label": "2. Sex [Male: 01, Female: 02, Transgender:03]",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "gender",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_box_21",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        286.0,
+        580.7,
+        523.4,
+        594.7
+      ],
+      "label": "district",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "district",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_box_22",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        395.7,
+        147.3,
+        531.6,
+        164.2
+      ],
+      "label": "13. Whether the family owns any house",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_box_23",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        395.7,
+        203.6,
+        531.6,
+        220.5
+      ],
+      "label": "b. If yes, then extent of land in Sq.mtrs",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "land_acres",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_box_24",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        395.7,
+        242.2,
+        531.6,
+        259.1
+      ],
+      "label": "14. Ownership details of existing house",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_box_25",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        395.7,
+        96.0,
+        531.6,
+        113.0
+      ],
+      "label": "12. Marital Status[Married-01, Unmarried-02,",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "marital_status",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_box_26",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        395.7,
+        176.9,
+        531.6,
+        193.9
+      ],
+      "label": "a. If yes, then location details (Locality/ City/ State)",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "village_or_district",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_box_27",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        395.7,
+        276.1,
+        531.6,
+        293.1
+      ],
+      "label": "15. Average monthly income of household (in Rs.)",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "income_or_turnover",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_box_28",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        363.4,
+        413.5,
+        531.6,
+        430.4
+      ],
+      "label": "of above information",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_box_29",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        363.4,
+        383.4,
+        531.6,
+        400.3
+      ],
+      "label": "Signature/Thumb Impression of Head of Household",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p2_col_30",
+      "page": 2,
+      "slot_type": "table_cell",
+      "rect": [
+        88.0,
+        558.1,
+        188.7,
+        569.6
+      ],
+      "label": "Relationship to Head of the Family",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p2_col_31",
+      "page": 2,
+      "slot_type": "table_cell",
+      "rect": [
+        188.7,
+        558.1,
+        243.6,
+        569.6
+      ],
+      "label": "Gender",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "gender",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p2_col_32",
+      "page": 2,
+      "slot_type": "table_cell",
+      "rect": [
+        243.6,
+        558.1,
+        286.0,
+        569.6
+      ],
+      "label": "Age",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "age",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p2_col_33",
+      "page": 2,
+      "slot_type": "table_cell",
+      "rect": [
+        286.0,
+        558.1,
+        523.4,
+        569.6
+      ],
+      "label": "Aadhaar card /Voter ID Card/Any other unique identification number or a certificate of house ownership from Revenue Authority of beneficiary’s native district",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "aadhaar_spaced",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p2_box_34",
+      "page": 2,
+      "slot_type": "table_cell",
+      "rect": [
+        88.0,
+        569.6,
+        188.7,
+        581.2
+      ],
+      "label": "native district",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "district",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p2_box_35",
+      "page": 2,
+      "slot_type": "table_cell",
+      "rect": [
+        395.9,
+        246.6,
+        531.4,
+        257.5
+      ],
+      "label": "i. House/Flat/Door No.",
+      "section": "6. Permanent Address",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p2_box_36",
+      "page": 2,
+      "slot_type": "table_cell",
+      "rect": [
+        395.9,
+        261.3,
+        531.4,
+        272.4
+      ],
+      "label": "ii. Name of the Street",
+      "section": "6. Permanent Address",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "street",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p2_box_37",
+      "page": 2,
+      "slot_type": "table_cell",
+      "rect": [
+        395.9,
+        276.7,
+        531.4,
+        287.9
+      ],
+      "label": "iv.District, State",
+      "section": "6. Permanent Address",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "district",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p2_box_38",
+      "page": 2,
+      "slot_type": "table_cell",
+      "rect": [
+        395.9,
+        719.5,
+        531.4,
+        731.6
+      ],
+      "label": "c. IFSC Code of Bank",
+      "section": "b. Name of the Bank & Branch",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "bank_ifsc",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p2_box_39",
+      "page": 2,
+      "slot_type": "table_cell",
+      "rect": [
+        395.9,
+        186.9,
+        531.4,
+        200.1
+      ],
+      "label": "ii. Name of the Street",
+      "section": "5. Present Address",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "street",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p2_box_40",
+      "page": 2,
+      "slot_type": "table_cell",
+      "rect": [
+        395.9,
+        221.5,
+        531.4,
+        234.9
+      ],
+      "label": "iv. Mobile No.",
+      "section": "5. Present Address",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "mobile",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p2_box_41",
+      "page": 2,
+      "slot_type": "table_cell",
+      "rect": [
+        395.9,
+        204.6,
+        531.4,
+        218.1
+      ],
+      "label": "iii. City",
+      "section": "5. Present Address",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "village_or_district",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p2_box_42",
+      "page": 2,
+      "slot_type": "table_cell",
+      "rect": [
+        395.9,
+        705.9,
+        531.4,
+        719.5
+      ],
+      "label": "b. Name of the Bank & Branch",
+      "section": "14. Bank Details",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "bank_branch",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p2_box_43",
+      "page": 2,
+      "slot_type": "table_cell",
+      "rect": [
+        395.9,
+        691.7,
+        531.4,
+        705.9
+      ],
+      "label": "a. Bank account number",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p2_box_44",
+      "page": 2,
+      "slot_type": "table_cell",
+      "rect": [
+        395.9,
+        146.1,
+        531.4,
+        161.5
+      ],
+      "label": "4. Age of head of the family",
+      "section": "3. Father’s name",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "age",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p2_box_45",
+      "page": 2,
+      "slot_type": "table_cell",
+      "rect": [
+        395.9,
+        166.9,
+        531.4,
+        182.5
+      ],
+      "label": "5. Present Address",
+      "section": "3. Father’s name",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "address",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p2_box_46",
+      "page": 2,
+      "slot_type": "table_cell",
+      "rect": [
+        395.9,
+        356.6,
+        531.4,
+        373.5
+      ],
+      "label": "[Pucca (CC & Stone Slab)-01, Semi-Pucca",
+      "section": "6. Permanent Address",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p2_box_47",
+      "page": 2,
+      "slot_type": "table_cell",
+      "rect": [
+        395.9,
+        412.0,
+        531.4,
+        428.9
+      ],
+      "label": "9. Number of rooms in the dwelling unit excluding",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p2_box_48",
+      "page": 2,
+      "slot_type": "table_cell",
+      "rect": [
+        395.9,
+        445.5,
+        531.4,
+        462.4
+      ],
+      "label": "10. Aadhaar Card Number, if not available",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "aadhaar_spaced",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p2_box_49",
+      "page": 2,
+      "slot_type": "table_cell",
+      "rect": [
+        395.9,
+        313.8,
+        531.4,
+        330.8
+      ],
+      "label": "[Own – 01, Rent – 02, Otherwise – 03]",
+      "section": "6. Permanent Address",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p2_box_50",
+      "page": 2,
+      "slot_type": "table_cell",
+      "rect": [
+        395.9,
+        647.9,
+        531.4,
+        667.5
+      ],
+      "label": "[General-01, SC-02, ST-03, OBC-04]",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p2_box_51",
+      "page": 2,
+      "slot_type": "table_cell",
+      "rect": [
+        395.9,
+        115.5,
+        531.4,
+        135.2
+      ],
+      "label": "3. Father’s name",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "father_spouse_name",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p2_box_52",
+      "page": 2,
+      "slot_type": "table_cell",
+      "rect": [
+        395.9,
+        58.8,
+        531.4,
+        78.5
+      ],
+      "label": "1. Name of head of the family",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "applicant_name",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p2_box_53",
+      "page": 2,
+      "slot_type": "table_cell",
+      "rect": [
+        395.9,
+        85.9,
+        531.4,
+        105.7
+      ],
+      "label": "2. Sex [Male: 01, Female: 02, Transgender:03]",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "gender",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p2_box_54",
+      "page": 2,
+      "slot_type": "table_cell",
+      "rect": [
+        395.9,
+        616.9,
+        531.4,
+        636.7
+      ],
+      "label": "[Hindu-01, Muslim-02, Christian-03, Sikh-04, Jainism-05,",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p2_box_55",
+      "page": 2,
+      "slot_type": "table_cell",
+      "rect": [
+        286.0,
+        569.6,
+        523.4,
+        581.2
+      ],
+      "label": "native district",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "district",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p3_box_56",
+      "page": 3,
+      "slot_type": "table_cell",
+      "rect": [
+        445.6,
+        377.4,
+        532.2,
+        388.4
+      ],
+      "label": "a. If yes, Provide BPL Card No",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p3_box_57",
+      "page": 3,
+      "slot_type": "table_cell",
+      "rect": [
+        472.5,
+        204.8,
+        532.2,
+        221.7
+      ],
+      "label": "Whether the family owns any house",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p3_box_58",
+      "page": 3,
+      "slot_type": "table_cell",
+      "rect": [
+        445.6,
+        363.4,
+        532.2,
+        377.4
+      ],
+      "label": "Does the family have a BPL Card (Yes / No)",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p3_box_59",
+      "page": 3,
+      "slot_type": "table_cell",
+      "rect": [
+        445.6,
+        294.3,
+        532.2,
+        311.2
+      ],
+      "label": "Employment Status",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p3_box_60",
+      "page": 3,
+      "slot_type": "table_cell",
+      "rect": [
+        445.6,
+        403.3,
+        532.2,
+        420.2
+      ],
+      "label": "Housing requirement of family",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p3_box_61",
+      "page": 3,
+      "slot_type": "table_cell",
+      "rect": [
+        445.6,
+        444.3,
+        532.2,
+        461.2
+      ],
+      "label": "In case of enhancement, please specify enhancement",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p3_box_62",
+      "page": 3,
+      "slot_type": "table_cell",
+      "rect": [
+        445.6,
+        506.4,
+        532.2,
+        523.3
+      ],
+      "label": "Credit linked subsidy - 01",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p3_box_63",
+      "page": 3,
+      "slot_type": "table_cell",
+      "rect": [
+        445.6,
+        63.8,
+        532.2,
+        80.7
+      ],
+      "label": "Number of Years of Stay in this Town/City",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "village_or_district",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p3_box_64",
+      "page": 3,
+      "slot_type": "table_cell",
+      "rect": [
+        445.6,
+        335.9,
+        532.2,
+        352.8
+      ],
+      "label": "Average monthly income of household (in Rs.)",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "income_or_turnover",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p3_box_65",
+      "page": 3,
+      "slot_type": "table_cell",
+      "rect": [
+        425.9,
+        546.5,
+        532.2,
+        563.5
+      ],
+      "label": "26. Abridged Houselist TIN (from SECC)",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p3_box_66",
+      "page": 3,
+      "slot_type": "table_cell",
+      "rect": [
+        397.1,
+        102.3,
+        532.2,
+        119.2
+      ],
+      "label": "16. Size of existing dwelling unit (Carpet area in square",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p3_box_67",
+      "page": 3,
+      "slot_type": "table_cell",
+      "rect": [
+        397.1,
+        134.5,
+        532.2,
+        151.4
+      ],
+      "label": "17. Whether Person with Disability (Yes/No)",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "disability_yes_no",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p3_box_68",
+      "page": 3,
+      "slot_type": "table_cell",
+      "rect": [
+        397.1,
+        164.6,
+        532.2,
+        181.5
+      ],
+      "label": "Single woman/Widow-03]",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p3_box_69",
+      "page": 3,
+      "slot_type": "table_cell",
+      "rect": [
+        376.9,
+        601.0,
+        532.2,
+        618.0
+      ],
+      "label": "Signature/Thumb Impression of Head of Household",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p3_box_70",
+      "page": 3,
+      "slot_type": "table_cell",
+      "rect": [
+        363.0,
+        689.9,
+        532.2,
+        706.8
+      ],
+      "label": "of above information",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p3_box_71",
+      "page": 3,
+      "slot_type": "table_cell",
+      "rect": [
+        341.8,
+        259.4,
+        532.2,
+        276.3
+      ],
+      "label": "b. If yes, then extent of land in Sq.mtrs",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "land_acres",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p3_box_72",
+      "page": 3,
+      "slot_type": "table_cell",
+      "rect": [
+        341.8,
+        236.9,
+        532.2,
+        253.9
+      ],
+      "label": "a. If yes, then location details",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    }
+  ]
+}

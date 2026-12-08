@@ -1,0 +1,957 @@
+{
+  "form_name": "pmuy_kyc_hi.pdf",
+  "sha256_10": "29fea87f57",
+  "page_count": 2,
+  "pages": [
+    {
+      "page": 0,
+      "width": 589.0,
+      "height": 816.0,
+      "is_scanned": true,
+      "ocr_rotation": 0,
+      "word_count": 629
+    },
+    {
+      "page": 1,
+      "width": 589.0,
+      "height": 816.0,
+      "is_scanned": true,
+      "ocr_rotation": 0,
+      "word_count": 690
+    }
+  ],
+  "slots": [
+    {
+      "slot_id": "p0_cb_1",
+      "page": 0,
+      "slot_type": "checkbox",
+      "rect": [
+        554.4,
+        282.0,
+        567.8,
+        291.6
+      ],
+      "label": "क्षेत्र/डकघर का नाम",
+      "option_text": "",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cb_2",
+      "page": 0,
+      "slot_type": "checkbox",
+      "rect": [
+        540.0,
+        282.0,
+        554.4,
+        291.6
+      ],
+      "label": "क्षेत्र/डकघर का नाम",
+      "option_text": "",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cb_3",
+      "page": 0,
+      "slot_type": "checkbox",
+      "rect": [
+        554.4,
+        269.6,
+        567.8,
+        282.0
+      ],
+      "label": "(पहचान चिन्ह)",
+      "option_text": "",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cb_4",
+      "page": 0,
+      "slot_type": "checkbox",
+      "rect": [
+        554.4,
+        329.6,
+        567.8,
+        342.0
+      ],
+      "label": "",
+      "option_text": "",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cb_5",
+      "page": 0,
+      "slot_type": "checkbox",
+      "rect": [
+        554.4,
+        342.0,
+        567.8,
+        354.8
+      ],
+      "label": "",
+      "option_text": "",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cb_6",
+      "page": 0,
+      "slot_type": "checkbox",
+      "rect": [
+        554.4,
+        256.5,
+        567.8,
+        269.6
+      ],
+      "label": "मंजिल संख्या ee es वि ee लि शी",
+      "option_text": "",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cb_7",
+      "page": 0,
+      "slot_type": "checkbox",
+      "rect": [
+        540.0,
+        269.6,
+        554.4,
+        282.0
+      ],
+      "label": "(पहचान चिन्ह)",
+      "option_text": "",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cb_8",
+      "page": 0,
+      "slot_type": "checkbox",
+      "rect": [
+        540.0,
+        329.6,
+        554.4,
+        342.0
+      ],
+      "label": "",
+      "option_text": "",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cb_9",
+      "page": 0,
+      "slot_type": "checkbox",
+      "rect": [
+        554.4,
+        306.5,
+        567.8,
+        319.9
+      ],
+      "label": "LT ee ee",
+      "option_text": "",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cb_10",
+      "page": 0,
+      "slot_type": "checkbox",
+      "rect": [
+        540.0,
+        342.0,
+        554.4,
+        354.8
+      ],
+      "label": "",
+      "option_text": "",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cb_11",
+      "page": 0,
+      "slot_type": "checkbox",
+      "rect": [
+        540.0,
+        256.5,
+        554.4,
+        269.6
+      ],
+      "label": "मंजिल संख्या ee es वि ee लि शी",
+      "option_text": "",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cb_12",
+      "page": 0,
+      "slot_type": "checkbox",
+      "rect": [
+        554.4,
+        608.8,
+        567.8,
+        623.0
+      ],
+      "label": "[|]",
+      "option_text": "",
+      "section": "बैंक खाते के",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cb_13",
+      "page": 0,
+      "slot_type": "checkbox",
+      "rect": [
+        540.0,
+        306.5,
+        554.4,
+        319.9
+      ],
+      "label": "LT ee ee",
+      "option_text": "",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cb_14",
+      "page": 0,
+      "slot_type": "checkbox",
+      "rect": [
+        554.4,
+        585.2,
+        567.8,
+        600.0
+      ],
+      "label": "",
+      "option_text": "",
+      "section": "बैंक खाते के",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cb_15",
+      "page": 0,
+      "slot_type": "checkbox",
+      "rect": [
+        540.0,
+        608.8,
+        554.4,
+        623.0
+      ],
+      "label": "[|]",
+      "option_text": "",
+      "section": "बैंक खाते के",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cb_16",
+      "page": 0,
+      "slot_type": "checkbox",
+      "rect": [
+        554.4,
+        241.2,
+        567.8,
+        256.5
+      ],
+      "label": "मोबाइल नंबर शी मी वी",
+      "option_text": "",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cb_17",
+      "page": 0,
+      "slot_type": "checkbox",
+      "rect": [
+        540.0,
+        585.2,
+        554.4,
+        600.0
+      ],
+      "label": "",
+      "option_text": "",
+      "section": "बैंक खाते के",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cb_18",
+      "page": 0,
+      "slot_type": "checkbox",
+      "rect": [
+        540.0,
+        241.2,
+        554.4,
+        256.5
+      ],
+      "label": "देखें मोबाइल नंबर शी मी वी",
+      "option_text": "",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cb_19",
+      "page": 0,
+      "slot_type": "checkbox",
+      "rect": [
+        554.4,
+        513.8,
+        567.8,
+        533.2
+      ],
+      "label": "",
+      "option_text": "",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cb_20",
+      "page": 0,
+      "slot_type": "checkbox",
+      "rect": [
+        540.0,
+        513.8,
+        554.4,
+        533.2
+      ],
+      "label": "",
+      "option_text": "",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cell_21",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        437.0,
+        269.6,
+        540.0,
+        282.0
+      ],
+      "label": "ड्मारत/कॉलोनी (पहचान चिन्ह)",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cell_22",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        437.0,
+        291.6,
+        567.8,
+        306.5
+      ],
+      "label": "कोड शहर नगर",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cell_23",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        437.0,
+        342.0,
+        540.0,
+        354.8
+      ],
+      "label": "राज्य... [",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "state",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cell_24",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        437.0,
+        513.8,
+        540.0,
+        533.2
+      ],
+      "label": "जारी कार्ड राज्य सरकार द्वारा राशन |संख्या/दस्तावेज़ का सीरियल नंबर",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "state",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cell_25",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        437.0,
+        563.6,
+        540.0,
+        585.2
+      ],
+      "label": "बैंक खाते के अनुसार नाम",
+      "section": "(HRA सरकार से एलपीजी सन्सिडी प्राप्त करने के ्िए बैंक खाता विवरण आवश्यक हैं",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "applicant_name",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cell_26",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        437.0,
+        608.8,
+        540.0,
+        623.0
+      ],
+      "label": "बैंक संख्या [|] 5 खाता",
+      "section": "बैंक खाते के",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cell_27",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        540.0,
+        623.0,
+        567.8,
+        634.4
+      ],
+      "label": "हा ) ल्ाभार्थी द्वारा हस्ताक्षरित वचन घोषणा केवाईसी के साथ सं्ग्न",
+      "section": "5 बैंक खाता संख्या [|]",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cell_28",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        540.0,
+        634.4,
+        567.8,
+        646.0
+      ],
+      "label": "8) प्रवासी घोषणा (परिशिष्ट (केवल प्रवासी परिवारों के लिए _हा नहीं ।) लागू)",
+      "section": "5 बैंक खाता संख्या [|]",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_col_29",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        437.0,
+        329.6,
+        540.0,
+        342.0
+      ],
+      "label": "ee ee",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_30",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        93.8,
+        337.8,
+        122.0,
+        354.5
+      ],
+      "label": "राज्य",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "state",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_31",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        446.4,
+        17.6,
+        487.2,
+        30.1
+      ],
+      "label": "&",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_32",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        494.8,
+        45.4,
+        530.0,
+        57.9
+      ],
+      "label": "&",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_33",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        478.8,
+        75.4,
+        568.4,
+        87.9
+      ],
+      "label": "संख्या.:",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_34",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        29.2,
+        100.6,
+        112.8,
+        113.1
+      ],
+      "label": "आवेदन (आईओसी/बीपीसी/एचपीसी) प्रधान मंत्री उज्ज्वला योजना",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "scheme_name",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_35",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        340.8,
+        122.2,
+        437.2,
+        134.7
+      ],
+      "label": ": [हाँ im नहीं बल!",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_36",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        93.2,
+        201.8,
+        325.2,
+        214.3
+      ],
+      "label": "[आधार संख्या",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "aadhaar_spaced",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_37",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        449.6,
+        201.8,
+        568.4,
+        214.3
+      ],
+      "label": "की प्रति संलग्न करें)",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_comb_38",
+      "page": 1,
+      "slot_type": "comb_grid",
+      "rect": [
+        198.8,
+        699.2,
+        299.4,
+        713.4
+      ],
+      "x_edges": [
+        198.8,
+        209.6,
+        219.9,
+        229.6,
+        245.6,
+        256.6,
+        267.2,
+        278.0,
+        289.1,
+        299.4
+      ],
+      "cell_count": 9,
+      "label": "एसवीक्रमांकः [TT",
+      "section": "",
+      "preprinted": "|[[[[[[[[[[[[[|]|",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_comb_39",
+      "page": 1,
+      "slot_type": "comb_grid",
+      "rect": [
+        198.8,
+        783.4,
+        383.6,
+        795.0
+      ],
+      "x_edges": [
+        198.8,
+        209.6,
+        219.9,
+        229.6,
+        245.6,
+        256.6,
+        267.2,
+        278.0,
+        289.1,
+        299.4,
+        320.8,
+        337.4,
+        351.8,
+        362.2,
+        383.6
+      ],
+      "cell_count": 14,
+      "label": "फॉर्म संख्या Tt",
+      "section": "",
+      "preprinted": "ttt",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_line_40",
+      "page": 1,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        42.8,
+        140.8,
+        164.0,
+        153.3
+      ],
+      "label": "#",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_line_41",
+      "page": 1,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        196.4,
+        140.8,
+        238.0,
+        153.3
+      ],
+      "label": "# AY पत्नी",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "father_spouse_name",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_line_42",
+      "page": 1,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        388.4,
+        140.8,
+        546.8,
+        153.3
+      ],
+      "label": "AY पत्नी (पिला/ पति का नाम ) आयु वर्ष, निवासी",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "father_spouse_name",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_line_43",
+      "page": 1,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        75.2,
+        629.0,
+        148.0,
+        641.5
+      ],
+      "label": "स्थान",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "district",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_line_44",
+      "page": 1,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        375.2,
+        629.0,
+        502.8,
+        641.5
+      ],
+      "label": "नाम",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "applicant_name",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_line_45",
+      "page": 1,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        109.6,
+        685.2,
+        300.0,
+        697.7
+      ],
+      "label": "कर ली है और उसे सही है। पाया",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_line_46",
+      "page": 1,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        286.0,
+        755.4,
+        324.0,
+        767.9
+      ],
+      "label": "पर्ची",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_line_47",
+      "page": 1,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        51.6,
+        761.8,
+        276.4,
+        774.3
+      ],
+      "label": "(नाम).",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "applicant_name",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_line_48",
+      "page": 1,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        456.8,
+        761.8,
+        558.4,
+        774.3
+      ],
+      "label": "से पीएमयूवाईं का आवेदन प्राप्त हुआ स्थान",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "district",
+      "skip": false,
+      "match_option": null
+    }
+  ]
+}

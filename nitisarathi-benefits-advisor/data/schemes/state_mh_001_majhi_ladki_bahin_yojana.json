@@ -12,7 +12,7 @@
   "provider_type": "government",
   "sectors": [],
   "income_tier_tags": [],
-  "official_pdf": null,
+  "official_pdf": "majhi_ladki_bahin_mh.pdf",
   "benefit": {
     "type": "recurring_cash",
     "amount": 18000,

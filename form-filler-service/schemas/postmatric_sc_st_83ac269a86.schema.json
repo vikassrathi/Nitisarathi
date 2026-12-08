@@ -1,0 +1,1346 @@
+{
+  "form_name": "postmatric_sc_st.pdf",
+  "sha256_10": "83ac269a86",
+  "page_count": 2,
+  "pages": [
+    {
+      "page": 0,
+      "width": 612.0,
+      "height": 1008.0,
+      "is_scanned": false,
+      "ocr_rotation": 0,
+      "word_count": 330
+    },
+    {
+      "page": 1,
+      "width": 612.0,
+      "height": 1008.0,
+      "is_scanned": false,
+      "ocr_rotation": 0,
+      "word_count": 475
+    }
+  ],
+  "slots": [
+    {
+      "slot_id": "p0_cell_1",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        184.9,
+        628.8,
+        333.1,
+        649.4
+      ],
+      "label": "Tuition Fee",
+      "section": "14. Particulars of non-refundable compulsory fees payable by the applicants:",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cell_2",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        184.9,
+        649.4,
+        333.1,
+        670.1
+      ],
+      "label": "Session Charges",
+      "section": "14. Particulars of non-refundable compulsory fees payable by the applicants:",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cell_3",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        184.9,
+        670.1,
+        333.1,
+        696.1
+      ],
+      "label": "Examination fee: Charged by a) Institute b) University",
+      "section": "14. Particulars of non-refundable compulsory fees payable by the applicants:",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cell_4",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        184.9,
+        716.9,
+        333.1,
+        737.5
+      ],
+      "label": "Games Fee",
+      "section": "14. Particulars of non-refundable compulsory fees payable by the applicants:",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cell_5",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        184.9,
+        737.5,
+        333.1,
+        758.2
+      ],
+      "label": "Library Fee",
+      "section": "14. Particulars of non-refundable compulsory fees payable by the applicants:",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cell_6",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        184.9,
+        758.2,
+        333.1,
+        778.8
+      ],
+      "label": "Total :",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_col_7",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        333.1,
+        628.8,
+        481.7,
+        649.4
+      ],
+      "label": "Amount actually payable (Rs.)",
+      "section": "14. Particulars of non-refundable compulsory fees payable by the applicants:",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_col_8",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        481.7,
+        628.8,
+        574.7,
+        649.4
+      ],
+      "label": "Remarks",
+      "section": "14. Particulars of non-refundable compulsory fees payable by the applicants:",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_box_9",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        184.9,
+        696.1,
+        333.1,
+        716.9
+      ],
+      "label": "b) University",
+      "section": "14. Particulars of non-refundable compulsory fees payable by the applicants:",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_10",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        228.8,
+        116.3,
+        470.1,
+        128.9
+      ],
+      "label": "1. Full Name of Applicant: Mr./Mrs./Miss",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "applicant_name",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_11",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        173.0,
+        143.1,
+        384.4,
+        155.6
+      ],
+      "label": "2. Name of Father/Husband:",
+      "section": "1. Full Name of Applicant: Mr./Mrs./Miss ____________________________________________",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "father_spouse_name",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_12",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        418.3,
+        143.1,
+        467.7,
+        155.6
+      ],
+      "label": "_______________________________________2. Sex:",
+      "section": "1. Full Name of Applicant: Mr./Mrs./Miss ____________________________________________",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "gender",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_13",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        116.6,
+        163.2,
+        248.3,
+        175.8
+      ],
+      "label": "3. Date of Birth:",
+      "section": "2. Name of Father/Husband: _______________________________________2. Sex: _________ signat",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "dob",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_14",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        328.9,
+        163.2,
+        471.6,
+        175.8
+      ],
+      "label": "4. Marital status:",
+      "section": "2. Name of Father/Husband: _______________________________________2. Sex: _________ signat",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "marital_status",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_15",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        108.6,
+        183.4,
+        179.9,
+        195.9
+      ],
+      "label": "6. Nationality:",
+      "section": "2. Name of Father/Husband: _______________________________________2. Sex: _________ signat",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_16",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        242.0,
+        183.4,
+        307.7,
+        195.9
+      ],
+      "label": "6. Nationality: 7. Religion:",
+      "section": "2. Name of Father/Husband: _______________________________________2. Sex: _________ signat",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_17",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        402.0,
+        183.4,
+        478.8,
+        195.9
+      ],
+      "label": "7. Religion: 5. Tele No. (if any):",
+      "section": "2. Name of Father/Husband: _______________________________________2. Sex: _________ signat",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_18",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        153.3,
+        203.6,
+        246.7,
+        216.1
+      ],
+      "label": "8. a) Caste: (SC/ST/OBC)",
+      "section": "2. Name of Father/Husband: _______________________________________2. Sex: _________ signat",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "caste_category",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_19",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        315.6,
+        203.6,
+        469.2,
+        216.1
+      ],
+      "label": "(SC/ST/OBC) b) Sub-Caste:",
+      "section": "2. Name of Father/Husband: _______________________________________2. Sex: _________ signat",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "caste_category",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_20",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        255.7,
+        223.7,
+        475.4,
+        236.3
+      ],
+      "label": "belongs",
+      "section": "2. Name of Father/Husband: _______________________________________2. Sex: _________ signat",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_21",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        159.2,
+        243.9,
+        351.0,
+        256.4
+      ],
+      "label": "b) Permanent Address:",
+      "section": "9. a) State to which applicant actually belongs:_________________________________________",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "address",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_22",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        374.4,
+        243.9,
+        544.4,
+        256.4
+      ],
+      "label": "P.O.",
+      "section": "9. a) State to which applicant actually belongs:_________________________________________",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_23",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        72.8,
+        263.9,
+        188.0,
+        276.5
+      ],
+      "label": "P.S.",
+      "section": "b) Permanent Address: ___________________________________ P.O. ___________________________",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_24",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        213.0,
+        263.9,
+        349.9,
+        276.5
+      ],
+      "label": "P.S. Dist.",
+      "section": "b) Permanent Address: ___________________________________ P.O. ___________________________",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_25",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        378.0,
+        263.9,
+        542.6,
+        276.5
+      ],
+      "label": "Dist. State",
+      "section": "b) Permanent Address: ___________________________________ P.O. ___________________________",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "state",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_26",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        137.8,
+        304.2,
+        543.0,
+        316.8
+      ],
+      "label": "If yes, give details:",
+      "section": "b) Permanent Address: ___________________________________ P.O. ___________________________",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_27",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        103.3,
+        344.6,
+        284.3,
+        357.1
+      ],
+      "label": "a) Name:",
+      "section": "11. Particulars regarding Father/Mother/Husband/ Guardian who supports in applicant’s stud",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_28",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        115.8,
+        364.7,
+        543.3,
+        377.3
+      ],
+      "label": "employer)",
+      "section": "11. Particulars regarding Father/Mother/Husband/ Guardian who supports in applicant’s stud",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_29",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        109.0,
+        384.9,
+        541.9,
+        397.4
+      ],
+      "label": "c) Address:",
+      "section": "employer) ______________________________________________________________________________",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "address",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_30",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        184.7,
+        404.9,
+        346.7,
+        417.5
+      ],
+      "label": "12. Bank Details: a) Bank Name b) Branch:____________________________ d)",
+      "section": "c) Address: ______________________________________________________________________________",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "bank_name",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_31",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        400.8,
+        404.9,
+        551.0,
+        417.5
+      ],
+      "label": "Branch",
+      "section": "c) Address: ______________________________________________________________________________",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "bank_branch",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_32",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        107.5,
+        425.1,
+        222.7,
+        437.6
+      ],
+      "label": "c) S.B A/C No.",
+      "section": "12. Bank Details: a) Bank Name :______________________________ b) Branch:_________________",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "bank_account_no",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_33",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        288.8,
+        425.1,
+        387.4,
+        437.6
+      ],
+      "label": "A/C No. d) IFSC Code:",
+      "section": "12. Bank Details: a) Bank Name :______________________________ b) Branch:_________________",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "bank_ifsc",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_34",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        456.0,
+        425.1,
+        549.4,
+        437.6
+      ],
+      "label": "IFSC Code: e) MICR Code:",
+      "section": "12. Bank Details: a) Bank Name :______________________________ b) Branch:_________________",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "bank_ifsc",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_35",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        56.5,
+        465.4,
+        566.3,
+        477.9
+      ],
+      "label": "Address of Institution (mentioning State / UT ):",
+      "section": "13. Course Details: a) Name & Address of Institution (mentioning State / UT ):",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "state",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_36",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        54.0,
+        485.6,
+        536.2,
+        498.1
+      ],
+      "label": "b)",
+      "section": "13. Course Details: a) Name & Address of Institution (mentioning State / UT ):",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_37",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        178.3,
+        505.7,
+        545.5,
+        518.3
+      ],
+      "label": "b) Class & Course of Study:",
+      "section": "13. Course Details: a) Name & Address of Institution (mentioning State / UT ):",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_38",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        155.4,
+        545.9,
+        292.5,
+        558.5
+      ],
+      "label": "e) Duration of Course:",
+      "section": "13. Course Details: a) Name & Address of Institution (mentioning State / UT ):",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_39",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        450.7,
+        545.9,
+        554.9,
+        558.5
+      ],
+      "label": "f) Actual date of joining the class:",
+      "section": "13. Course Details: a) Name & Address of Institution (mentioning State / UT ):",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "today",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_40",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        213.2,
+        566.1,
+        361.3,
+        578.6
+      ],
+      "label": "g) Tentative date of end of session:",
+      "section": "13. Course Details: a) Name & Address of Institution (mentioning State / UT ):",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "today",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_41",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        512.6,
+        797.7,
+        573.1,
+        810.2
+      ],
+      "label": "year YES / NO. If yes, the amount received Rs.",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_42",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        401.5,
+        817.8,
+        571.5,
+        830.4
+      ],
+      "label": "Course? If yes, give details of Institute & Course:",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_43",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        452.5,
+        838.0,
+        573.2,
+        850.5
+      ],
+      "label": "Scholarship or any other Stipend/Scholarship :",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_44",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        54.0,
+        858.2,
+        574.7,
+        870.7
+      ],
+      "label": "Merit/National Loan Scholarship or any other Stipend/Scholarship :",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_45",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        262.2,
+        878.3,
+        574.8,
+        890.9
+      ],
+      "label": "Annual Gross Family Income from all sources:",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "income_or_turnover",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_line_46",
+      "page": 1,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        390.2,
+        54.6,
+        560.2,
+        67.2
+      ],
+      "label": "by Hotellers only): a) Name & Address of Hostel:",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "address",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_line_47",
+      "page": 1,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        54.0,
+        74.8,
+        558.2,
+        87.3
+      ],
+      "label": "Hotellers only): a) Name & Address of Hostel:",
+      "section": "19. Hostel Details (to be filled by Hotellers only): a) Name & Address of Hostel: ________",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "address",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_line_48",
+      "page": 1,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        220.6,
+        95.0,
+        308.5,
+        107.5
+      ],
+      "label": "c) Date of joining in current Session:",
+      "section": "19. Hostel Details (to be filled by Hotellers only): a) Name & Address of Hostel: ________",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "today",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_line_49",
+      "page": 1,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        399.3,
+        95.0,
+        552.7,
+        107.5
+      ],
+      "label": "Session: d) Charge payable:",
+      "section": "19. Hostel Details (to be filled by Hotellers only): a) Name & Address of Hostel: ________",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_line_50",
+      "page": 1,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        65.2,
+        182.2,
+        169.3,
+        194.7
+      ],
+      "label": "Place:",
+      "section": "19. Hostel Details (to be filled by Hotellers only): a) Name & Address of Hostel: ________",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "district",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_line_51",
+      "page": 1,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        372.8,
+        182.2,
+        575.6,
+        194.7
+      ],
+      "label": "Dated Signature of the Applicant:",
+      "section": "19. Hostel Details (to be filled by Hotellers only): a) Name & Address of Hostel: ________",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_line_52",
+      "page": 1,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        108.8,
+        235.8,
+        333.5,
+        248.4
+      ],
+      "label": "affiliated to the",
+      "section": "The statements made by the applicant in Sl. No. 13 to 17 are correct to the best of my kno",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_line_53",
+      "page": 1,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        182.1,
+        256.0,
+        338.6,
+        268.5
+      ],
+      "label": "of India / State Government of",
+      "section": "The statements made by the applicant in Sl. No. 13 to 17 are correct to the best of my kno",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_line_54",
+      "page": 1,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        36.0,
+        276.2,
+        239.0,
+        288.7
+      ],
+      "label": "of Minimum qualification for admission to the course",
+      "section": "The statements made by the applicant in Sl. No. 13 to 17 are correct to the best of my kno",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_line_55",
+      "page": 1,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        291.2,
+        276.2,
+        428.4,
+        288.7
+      ],
+      "label": "is a pass in",
+      "section": "The statements made by the applicant in Sl. No. 13 to 17 are correct to the best of my kno",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_line_56",
+      "page": 1,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        340.3,
+        336.6,
+        556.8,
+        349.2
+      ],
+      "label": "Name (in Block Letter) :",
+      "section": "The statements made by the applicant in Sl. No. 13 to 17 are correct to the best of my kno",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_line_57",
+      "page": 1,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        273.6,
+        397.0,
+        399.7,
+        409.5
+      ],
+      "label": "State:",
+      "section": "Address: ---------------------------------------------------------------------------------",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "state",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_line_58",
+      "page": 1,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        448.5,
+        397.0,
+        558.3,
+        409.5
+      ],
+      "label": "State: PIN Code:",
+      "section": "Address: ---------------------------------------------------------------------------------",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "pincode",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_line_59",
+      "page": 1,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        85.7,
+        526.2,
+        212.3,
+        538.8
+      ],
+      "label": "Place",
+      "section": "Member of Zilla Parishad / Savapati of Panchayat Samity or a Government Officer. The issui",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "district",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_line_60",
+      "page": 1,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        284.4,
+        526.2,
+        552.9,
+        538.8
+      ],
+      "label": "Place:________________________ Signature:",
+      "section": "Member of Zilla Parishad / Savapati of Panchayat Samity or a Government Officer. The issui",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_line_61",
+      "page": 1,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        80.8,
+        546.4,
+        212.4,
+        558.9
+      ],
+      "label": "Date: Name (in Block Letters):",
+      "section": "Member of Zilla Parishad / Savapati of Panchayat Samity or a Government Officer. The issui",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "block",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_line_62",
+      "page": 1,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        345.8,
+        546.4,
+        559.6,
+        558.9
+      ],
+      "label": "Name (in Block Letters):",
+      "section": "Member of Zilla Parishad / Savapati of Panchayat Samity or a Government Officer. The issui",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "block",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_line_63",
+      "page": 1,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        294.7,
+        566.4,
+        557.8,
+        579.0
+      ],
+      "label": "Designation:",
+      "section": "Member of Zilla Parishad / Savapati of Panchayat Samity or a Government Officer. The issui",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_line_64",
+      "page": 1,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        294.8,
+        586.6,
+        557.9,
+        599.1
+      ],
+      "label": "SEAL Full address:",
+      "section": "Member of Zilla Parishad / Savapati of Panchayat Samity or a Government Officer. The issui",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "address",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_line_65",
+      "page": 1,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        476.0,
+        702.3,
+        539.1,
+        714.8
+      ],
+      "label": "Rs",
+      "section": "(To be given by the parents/ guardians when the candidate is not employed)",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_line_66",
+      "page": 1,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        54.0,
+        722.4,
+        222.0,
+        735.0
+      ],
+      "label": "in respect of my family is Rs.____________ (Rupees",
+      "section": "(To be given by the parents/ guardians when the candidate is not employed)",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_line_67",
+      "page": 1,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        378.0,
+        776.1,
+        580.9,
+        788.6
+      ],
+      "label": "Scholarship paid to the said Scholarship holder",
+      "section": "I further undertake that in the event of the particulars given in the declaration being fo",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_line_68",
+      "page": 1,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        85.5,
+        823.1,
+        201.2,
+        835.7
+      ],
+      "label": "Place",
+      "section": "I further undertake that in the event of the particulars given in the declaration being fo",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "district",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_line_69",
+      "page": 1,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        381.0,
+        823.1,
+        570.5,
+        835.7
+      ],
+      "label": "Place:______________________ Signature in full",
+      "section": "I further undertake that in the event of the particulars given in the declaration being fo",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_line_70",
+      "page": 1,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        80.8,
+        843.3,
+        193.4,
+        855.8
+      ],
+      "label": "Date",
+      "section": "I further undertake that in the event of the particulars given in the declaration being fo",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "today",
+      "skip": false,
+      "match_option": null
+    }
+  ]
+}
