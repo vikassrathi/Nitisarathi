@@ -9,6 +9,7 @@
       "height": 841.9,
       "is_scanned": false,
       "ocr_rotation": 0,
+      "tess_lang": "hin+eng",
       "word_count": 167
     },
     {
@@ -17,6 +18,7 @@
       "height": 841.9,
       "is_scanned": false,
       "ocr_rotation": 0,
+      "tess_lang": "hin+eng",
       "word_count": 236
     },
     {
@@ -25,6 +27,7 @@
       "height": 841.9,
       "is_scanned": false,
       "ocr_rotation": 0,
+      "tess_lang": "hin+eng",
       "word_count": 142
     },
     {
@@ -33,6 +36,7 @@
       "height": 841.9,
       "is_scanned": false,
       "ocr_rotation": 0,
+      "tess_lang": "hin+eng",
       "word_count": 262
     }
   ],
@@ -346,7 +350,7 @@
       "page": 0,
       "slot_type": "table_cell",
       "rect": [
-        319.1,
+        360.9,
         182.9,
         538.3,
         214.8
@@ -581,8 +585,8 @@
       "slot_type": "table_cell",
       "rect": [
         28.4,
-        795.6,
-        567.0,
+        747.8,
+        497.5,
         813.6
       ],
       "label": "Page | 6",
@@ -661,7 +665,7 @@
         521.9,
         593.4
       ],
-      "label": "Any Other (Please specify)",
+      "label": "Agency Any Other (Please specify)",
       "section": "8. Type of Applicant",
       "preprinted": "",
       "rotate": 0,
@@ -908,7 +912,7 @@
       "page": 1,
       "slot_type": "table_cell",
       "rect": [
-        318.9,
+        410.2,
         437.8,
         538.4,
         457.4
@@ -917,7 +921,7 @@
       "section": "[Please Tick your bank Type] Current Account",
       "preprinted": "",
       "rotate": 0,
-      "profile_key": null,
+      "profile_key": "bank_name",
       "skip": false,
       "match_option": null
     },
@@ -963,8 +967,8 @@
       "slot_type": "table_cell",
       "rect": [
         28.4,
-        795.6,
-        567.0,
+        765.7,
+        497.5,
         813.6
       ],
       "label": "Page | 7",
@@ -995,49 +999,11 @@
       "match_option": null
     },
     {
-      "slot_id": "p1_line_53",
-      "page": 1,
-      "slot_type": "underline",
-      "is_dot_blank": false,
-      "rect": [
-        324.4,
-        737.5,
-        522.5,
-        751.2
-      ],
-      "label": "If yes, please share the details of PMBJK",
-      "section": "",
-      "preprinted": "",
-      "rotate": 0,
-      "profile_key": null,
-      "skip": false,
-      "match_option": null
-    },
-    {
-      "slot_id": "p1_line_54",
-      "page": 1,
-      "slot_type": "underline",
-      "is_dot_blank": false,
-      "rect": [
-        56.9,
-        347.0,
-        99.0,
-        359.5
-      ],
-      "label": "District",
-      "section": "Address Line 2",
-      "preprinted": "",
-      "rotate": 0,
-      "profile_key": "district",
-      "skip": false,
-      "match_option": null
-    },
-    {
-      "slot_id": "p3_cell_55",
+      "slot_id": "p3_cell_53",
       "page": 3,
       "slot_type": "table_cell",
       "rect": [
-        220.1,
+        292.4,
         518.0,
         319.3,
         697.9
@@ -1051,11 +1017,11 @@
       "match_option": null
     },
     {
-      "slot_id": "p3_col_56",
+      "slot_id": "p3_col_54",
       "page": 3,
       "slot_type": "table_cell",
       "rect": [
-        319.3,
+        391.6,
         518.0,
         425.5,
         697.9
@@ -1069,7 +1035,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p3_col_57",
+      "slot_id": "p3_col_55",
       "page": 3,
       "slot_type": "table_cell",
       "rect": [
@@ -1087,7 +1053,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p3_box_58",
+      "slot_id": "p3_box_56",
       "page": 3,
       "slot_type": "table_cell",
       "rect": [
@@ -1105,13 +1071,13 @@
       "match_option": null
     },
     {
-      "slot_id": "p3_sub_59",
+      "slot_id": "p3_sub_57",
       "page": 3,
       "slot_type": "table_cell",
       "rect": [
-        28.4,
-        795.6,
-        567.0,
+        118.7,
+        697.9,
+        497.5,
         813.6
       ],
       "label": "Page | 9",

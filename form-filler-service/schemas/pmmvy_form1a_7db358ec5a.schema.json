@@ -1,0 +1,1332 @@
+{
+  "form_name": "pmmvy_form1a.pdf",
+  "sha256_10": "7db358ec5a",
+  "page_count": 7,
+  "pages": [
+    {
+      "page": 0,
+      "width": 595.3,
+      "height": 841.9,
+      "is_scanned": false,
+      "ocr_rotation": 0,
+      "tess_lang": "hin+eng",
+      "word_count": 413
+    },
+    {
+      "page": 1,
+      "width": 595.3,
+      "height": 841.9,
+      "is_scanned": false,
+      "ocr_rotation": 0,
+      "tess_lang": "hin+eng",
+      "word_count": 526
+    },
+    {
+      "page": 2,
+      "width": 595.3,
+      "height": 841.9,
+      "is_scanned": false,
+      "ocr_rotation": 0,
+      "tess_lang": "hin+eng",
+      "word_count": 745
+    },
+    {
+      "page": 3,
+      "width": 595.3,
+      "height": 841.9,
+      "is_scanned": false,
+      "ocr_rotation": 0,
+      "tess_lang": "hin+eng",
+      "word_count": 785
+    },
+    {
+      "page": 4,
+      "width": 595.3,
+      "height": 841.9,
+      "is_scanned": false,
+      "ocr_rotation": 0,
+      "tess_lang": "hin+eng",
+      "word_count": 308
+    },
+    {
+      "page": 5,
+      "width": 595.3,
+      "height": 841.9,
+      "is_scanned": false,
+      "ocr_rotation": 0,
+      "tess_lang": "hin+eng",
+      "word_count": 237
+    },
+    {
+      "page": 6,
+      "width": 595.3,
+      "height": 841.9,
+      "is_scanned": false,
+      "ocr_rotation": 0,
+      "tess_lang": "hin+eng",
+      "word_count": 45
+    }
+  ],
+  "slots": [
+    {
+      "slot_id": "p0_line_1",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        150.3,
+        383.2,
+        226.9,
+        394.7
+      ],
+      "label": "(आधार काडŊ के अनुसार)*",
+      "section": "ii. Name of Beneficiary (as in Aadhaar Card) लाभाथŎ का नाम ii. Name of Husband (as in Aadh",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "aadhaar_spaced",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_2",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        385.0,
+        383.2,
+        484.3,
+        394.7
+      ],
+      "label": "काडŊ के अनुसार)*",
+      "section": "ii. Name of Beneficiary (as in Aadhaar Card) लाभाथŎ का नाम ii. Name of Husband (as in Aadh",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_3",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        95.4,
+        486.0,
+        226.9,
+        497.6
+      ],
+      "label": "(ईआईडी)",
+      "section": "(Enclose copy of Aadhaar Card/ आधार काडŊ की कॉपी जमा (Enclose copy of Husband’s Aadhaar Ca",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_4",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        357.8,
+        486.6,
+        484.3,
+        498.2
+      ],
+      "label": "(ईआईडी)",
+      "section": "(Enclose copy of Aadhaar Card/ आधार काडŊ की कॉपी जमा (Enclose copy of Husband’s Aadhaar Ca",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_5",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        197.7,
+        732.6,
+        297.5,
+        745.1
+      ],
+      "label": "f. Driving License/ डŌ ाइिवंग लाइसŐस",
+      "section": "a. Bank or Post Office photo passbook/ बœक या डाकघर a. Bank or Post Office photo passbook/",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_6",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        460.4,
+        732.6,
+        559.8,
+        745.1
+      ],
+      "label": "f. Driving License/ डŌ ाइिवंग लाइसŐस",
+      "section": "a. Bank or Post Office photo passbook/ बœक या डाकघर a. Bank or Post Office photo passbook/",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_sub_7",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        173.7,
+        484.0,
+        297.7,
+        508.8
+      ],
+      "label": "District (िजला)",
+      "section": "Village/Town/City (गांव / क˜ा / शहर) Post Office (डाक-घर)",
+      "preprinted": "District (िजला)",
+      "rotate": 0,
+      "profile_key": "district",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_sub_8",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        173.7,
+        508.8,
+        297.7,
+        533.6
+      ],
+      "label": "State/UT (राǛ / कŐ ū शािसत Ůदेश)",
+      "section": "Village/Town/City (गांव / क˜ा / शहर) Post Office (डाक-घर)",
+      "preprinted": "State/UT (राǛ / कŐ ū शािसत Ůदेश)",
+      "rotate": 0,
+      "profile_key": "state",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_sub_9",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        394.5,
+        484.0,
+        560.0,
+        508.8
+      ],
+      "label": "Sub-District (उप िजला)",
+      "section": "Village/Town/City (गांव / क˜ा / शहर) Post Office (डाक-घर)",
+      "preprinted": "Sub-District (उप िजला)",
+      "rotate": 0,
+      "profile_key": "block",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_sub_10",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        391.6,
+        508.8,
+        560.0,
+        533.6
+      ],
+      "label": "PIN CODE (िपन कोड)",
+      "section": "Village/Town/City (गांव / क˜ा / शहर) Post Office (डाक-घर)",
+      "preprinted": "PIN CODE (िपन कोड)",
+      "rotate": 0,
+      "profile_key": "pincode",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_sub_11",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        188.0,
+        434.4,
+        297.7,
+        459.4
+      ],
+      "label": "Landmark (̾ थान िचɎ)",
+      "section": "3. Address (Present Residence Address / पता (वतŊमान िनवास का पता)*",
+      "preprinted": "Landmark (̾ थान िचɎ)",
+      "rotate": 0,
+      "profile_key": "land_acres",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_line_12",
+      "page": 1,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        162.0,
+        545.8,
+        362.1,
+        557.3
+      ],
+      "label": "4. Mobile No / मोबाइल नंबर * :",
+      "section": "Village/Town/City (गांव / क˜ा / शहर) Post Office (डाक-घर)",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "mobile",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_line_13",
+      "page": 1,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        348.5,
+        595.8,
+        428.5,
+        607.4
+      ],
+      "label": "Period (LMP) Date / मािसक धमŊ की अंितम तारीख * :",
+      "section": "Village/Town/City (गांव / क˜ा / शहर) Post Office (डाक-घर)",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "today",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_line_14",
+      "page": 1,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        390.2,
+        714.3,
+        474.1,
+        725.8
+      ],
+      "label": "हœ, उस गभाŊव̾ था से पहले जीिवत बǄे की संƥा बताएं)* :",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_line_15",
+      "page": 1,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        117.0,
+        740.1,
+        237.2,
+        751.6
+      ],
+      "label": "9. Category/ŵेणी *:",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "caste_category",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_line_16",
+      "page": 1,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        35.3,
+        363.8,
+        297.5,
+        376.3
+      ],
+      "label": "Union Territory Administration/ राǛ सरकार या कŐ ū",
+      "section": "लेटरहेड पर राजपिũत अिधकारी Ȫारा जारी फोटो के साथ पहचान Gazetted Officer on official letter",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_line_17",
+      "page": 1,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        519.2,
+        363.8,
+        559.8,
+        376.3
+      ],
+      "label": "शािसत Ůदेश Ůशासन Ȫारा िनिदŊʼ कोई अɊ दˑावेज",
+      "section": "लेटरहेड पर राजपिũत अिधकारी Ȫारा जारी फोटो के साथ पहचान Gazetted Officer on official letter",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p2_line_18",
+      "page": 2,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        359.4,
+        74.3,
+        544.7,
+        85.8
+      ],
+      "label": "P.O. Account (बœक / पोː ऑिफस खाते मŐ छपा नाम िलखŐ):",
+      "section": "10. Details of Bank / Post Office Account (enclose copy of page of Pass Book showing name,",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p2_line_19",
+      "page": 2,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        316.4,
+        92.7,
+        546.8,
+        104.2
+      ],
+      "label": "Number (खाता संƥा):",
+      "section": "i. Name as in Bank / P.O. Account (बœक / पोː ऑिफस खाते मŐ छपा नाम िलखŐ): _________________",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "bank_account_no",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p2_line_20",
+      "page": 2,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        347.0,
+        111.0,
+        545.7,
+        122.6
+      ],
+      "label": "I.P.P.B Branch Name (बœक का नाम/ I.P.P.B शाखा का नाम)",
+      "section": "i. Name as in Bank / P.O. Account (बœक / पोː ऑिफस खाते मŐ छपा नाम िलखŐ): _________________",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "bank_branch",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p2_line_21",
+      "page": 2,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        507.5,
+        127.1,
+        542.6,
+        138.6
+      ],
+      "label": "(अगर खाता बœक मŐ है):",
+      "section": "iii. Bank Name/ I.P.P.B Branch Name (बœक का नाम/ I.P.P.B शाखा का नाम) :___________________",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p2_line_22",
+      "page": 2,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        371.1,
+        145.5,
+        541.4,
+        157.0
+      ],
+      "label": "Bank Account) आईएफएससी कोड(अगर खाता बœक मŐ है):",
+      "section": "iv. Branch Name (in case of Bank Account) शाखा का नाम (अगर खाता बœक मŐ है): _______",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "bank_ifsc",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p2_line_23",
+      "page": 2,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        507.5,
+        162.7,
+        542.6,
+        174.3
+      ],
+      "label": "खाता पोː ऑिफस मŐ है) :",
+      "section": "v. IFSC Code (in case of a Bank Account) आईएफएससी कोड(अगर खाता बœक मŐ है): _______________",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p2_line_24",
+      "page": 2,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        509.8,
+        181.1,
+        544.8,
+        192.6
+      ],
+      "label": "(अगर खाता पोː ऑिफस मŐ है) :",
+      "section": "vi. Address of P.O.(in case of P.O) पोː ऑिफस का पता (अगर खाता पोː ऑिफस मŐ है) : _______",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p2_line_25",
+      "page": 2,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        184.3,
+        91.1,
+        316.4,
+        103.6
+      ],
+      "label": "ii. Account Number (खाता संƥा):",
+      "section": "i. Name as in Bank / P.O. Account (बœक / पोː ऑिफस खाते मŐ छपा नाम िलखŐ): _________________",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "bank_account_no",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p2_line_26",
+      "page": 2,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        360.0,
+        125.5,
+        507.5,
+        138.0
+      ],
+      "label": "case of Bank Account) शाखा का नाम (अगर खाता बœक मŐ है):",
+      "section": "iii. Bank Name/ I.P.P.B Branch Name (बœक का नाम/ I.P.P.B शाखा का नाम) :___________________",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "bank_branch",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p2_line_27",
+      "page": 2,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        383.8,
+        161.1,
+        507.5,
+        173.6
+      ],
+      "label": "P.O) पोː ऑिफस का पता (अगर खाता पोː ऑिफस मŐ है) :",
+      "section": "v. IFSC Code (in case of a Bank Account) आईएफएससी कोड(अगर खाता बœक मŐ है): _______________",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "address",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p2_line_28",
+      "page": 2,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        412.8,
+        179.5,
+        509.8,
+        192.0
+      ],
+      "label": ":",
+      "section": "vi. Address of P.O.(in case of P.O) पोː ऑिफस का पता (अगर खाता पोː ऑिफस मŐ है) : _______",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p3_line_29",
+      "page": 3,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        163.4,
+        146.5,
+        203.5,
+        158.1
+      ],
+      "label": "g. (Name of Husband, as mentioned _______________________(पित",
+      "section": "e. The bank account details provided by me are for my personal unshared bank account only",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "father_spouse_name",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p3_line_30",
+      "page": 3,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        192.4,
+        277.9,
+        557.4,
+        289.5
+      ],
+      "label": "Impression of beneficiary िनशान)",
+      "section": "g. ________ (Name of Husband, as mentioned in the form) is my Husband and if this pregnanc",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "applicant_name",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p3_line_31",
+      "page": 3,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        70.8,
+        657.7,
+        226.0,
+        669.3
+      ],
+      "label": "c. (Name of Wife, as mentioned in",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p3_line_32",
+      "page": 3,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        70.8,
+        144.9,
+        163.4,
+        157.4
+      ],
+      "label": "g. (Name of Husband, as",
+      "section": "e. The bank account details provided by me are for my personal unshared bank account only",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "father_spouse_name",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p4_cell_33",
+      "page": 4,
+      "slot_type": "table_cell",
+      "rect": [
+        425.3,
+        509.4,
+        559.9,
+        537.4
+      ],
+      "label": "Aadhaar Card of beneficiary/ लाभाथŎ का आधार काडŊ",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p4_cell_34",
+      "page": 4,
+      "slot_type": "table_cell",
+      "rect": [
+        425.3,
+        537.4,
+        559.9,
+        565.1
+      ],
+      "label": "लाभाथŎ का पहचान पũ Identity Card of beneficiary /",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p4_cell_35",
+      "page": 4,
+      "slot_type": "table_cell",
+      "rect": [
+        425.3,
+        565.1,
+        559.9,
+        593.8
+      ],
+      "label": "Aadhaar Card of Husband/ पित का आधार काडŊ",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p4_cell_36",
+      "page": 4,
+      "slot_type": "table_cell",
+      "rect": [
+        425.3,
+        593.8,
+        559.9,
+        629.6
+      ],
+      "label": "Identity Card of Husband (in case Aadhaar not available) / पित का पहचान पũ (आधार उपलɩ न होने की İ̾ थित मŐ)",
+      "section": "3 Aadhaar Card of Husband/ पित का आधार काडŊ",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p4_cell_37",
+      "page": 4,
+      "slot_type": "table_cell",
+      "rect": [
+        425.3,
+        629.6,
+        559.9,
+        664.6
+      ],
+      "label": "Aadhaar Enrolment slip of beneficiary (in case Aadhaar not available) / लाभाथŎ की आधार नामांकन पचŎ (यिद आधार उपलɩ नहीं है)",
+      "section": "4 Identity Card of Husband (in case Aadhaar not available) / पित का पहचान पũ (आधार",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p4_cell_38",
+      "page": 4,
+      "slot_type": "table_cell",
+      "rect": [
+        425.3,
+        664.6,
+        559.9,
+        700.7
+      ],
+      "label": "Aadhaar Enrolment slip of Husband (in case Aadhaar not available/ पित की आधार नामांकन पचŎ (यिद आधार उपलɩ नहीं है)",
+      "section": "4 Identity Card of Husband (in case Aadhaar not available) / पित का पहचान पũ (आधार",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p4_cell_39",
+      "page": 4,
+      "slot_type": "table_cell",
+      "rect": [
+        425.3,
+        700.7,
+        559.9,
+        721.7
+      ],
+      "label": "MCP Card/ एमसीपी काडŊ",
+      "section": "6 Aadhaar Enrolment slip of Husband (in case Aadhaar not available/ पित की आधार नामांकन",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p4_cell_40",
+      "page": 4,
+      "slot_type": "table_cell",
+      "rect": [
+        425.3,
+        721.7,
+        559.9,
+        748.1
+      ],
+      "label": "नाम, खाता संƥा Page of Pass Book showing name, account number and bank name/ और बœक का नाम िदखाते Šए पास बुक का पृʿ",
+      "section": "6 Aadhaar Enrolment slip of Husband (in case Aadhaar not available/ पित की आधार नामांकन",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p4_line_41",
+      "page": 4,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        213.6,
+        62.8,
+        555.2,
+        74.3
+      ],
+      "label": "beneficiaries’ husband िनशान)",
+      "section": "Signature/Thumb Impression of beneficiaries’ husband",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p4_line_42",
+      "page": 4,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        259.5,
+        109.9,
+        465.0,
+        121.5
+      ],
+      "label": "Health ID of beneficiary/ लाभाथŎ की ˢा˖ आईडी:",
+      "section": "Signature/Thumb Impression of beneficiaries’ husband",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p4_line_43",
+      "page": 4,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        292.4,
+        192.6,
+        556.9,
+        204.2
+      ],
+      "label": "(आंगनवाड़ी कŐ ū का नाम/ˢीकृत ˢा˖ सुिवधा का नाम) :",
+      "section": "Signature/Thumb Impression of beneficiaries’ husband",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p4_line_44",
+      "page": 4,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        252.9,
+        216.9,
+        555.2,
+        228.4
+      ],
+      "label": "Anganwadi Centre Code (आंगनवाड़ी कŐ ū कोड) *:",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p4_line_45",
+      "page": 4,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        216.2,
+        241.1,
+        553.1,
+        252.6
+      ],
+      "label": "Village/Town Name (गांव/नगर का नाम) :",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "village_or_district",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p4_line_46",
+      "page": 4,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        166.0,
+        265.3,
+        552.6,
+        276.9
+      ],
+      "label": "Village Code (Ťाम कोड) *:",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p4_line_47",
+      "page": 4,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        224.0,
+        300.7,
+        551.1,
+        312.3
+      ],
+      "label": "आंगनवाड़ी कायŊकताŊ/आशा/एएनएम का नाम *:",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "applicant_name",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p4_line_48",
+      "page": 4,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        217.9,
+        324.9,
+        550.0,
+        336.4
+      ],
+      "label": "Post Office Name (डाकघर का नाम) :",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p4_line_49",
+      "page": 4,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        141.4,
+        349.0,
+        547.7,
+        360.5
+      ],
+      "label": "Project (पįरयोजना) :",
+      "section": "Post Office Name (डाकघर का नाम) : ________________________________________________________",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p4_line_50",
+      "page": 4,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        127.6,
+        373.2,
+        548.9,
+        384.8
+      ],
+      "label": "District (िजला) *:",
+      "section": "Post Office Name (डाकघर का नाम) : ________________________________________________________",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p4_line_51",
+      "page": 4,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        182.3,
+        397.3,
+        549.1,
+        408.9
+      ],
+      "label": "State/UT (राǛ/संघ राǛ Ɨेũ) *:",
+      "section": "Post Office Name (डाकघर का नाम) : ________________________________________________________",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p5_line_52",
+      "page": 5,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        111.2,
+        143.4,
+        556.0,
+        155.0
+      ],
+      "label": "Signature/हˑाƗर",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p5_line_53",
+      "page": 5,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        76.0,
+        232.9,
+        221.3,
+        244.5
+      ],
+      "label": "मœ, ŵीमती,",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p5_line_54",
+      "page": 5,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        113.8,
+        298.0,
+        556.0,
+        309.5
+      ],
+      "label": "Signature/ हˑाƗर",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p5_line_55",
+      "page": 5,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        216.2,
+        396.3,
+        553.1,
+        407.8
+      ],
+      "label": "Village/Town Name (गांव/नगर का नाम) :",
+      "section": "Acknowledgement to be given to the beneficiary (by Anganwadi Worker / ASHA /ANM)*",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "village_or_district",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p5_line_56",
+      "page": 5,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        252.9,
+        419.3,
+        555.2,
+        430.8
+      ],
+      "label": "Anganwadi Centre Code (आंगनवाड़ी कŐ ū कोड) *:",
+      "section": "Acknowledgement to be given to the beneficiary (by Anganwadi Worker / ASHA /ANM)*",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p5_line_57",
+      "page": 5,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        166.0,
+        442.2,
+        552.6,
+        453.8
+      ],
+      "label": "Village Code (Ťाम कोड) *:",
+      "section": "Acknowledgement to be given to the beneficiary (by Anganwadi Worker / ASHA /ANM)*",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p5_line_58",
+      "page": 5,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        224.0,
+        478.9,
+        551.1,
+        490.5
+      ],
+      "label": "आंगनवाड़ी कायŊकताŊ/आशा/एएनएम का नाम *:",
+      "section": "Acknowledgement to be given to the beneficiary (by Anganwadi Worker / ASHA /ANM)*",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "applicant_name",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p5_line_59",
+      "page": 5,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        217.9,
+        503.1,
+        550.0,
+        514.6
+      ],
+      "label": "Post Office Name (डाकघर का नाम) :",
+      "section": "Acknowledgement to be given to the beneficiary (by Anganwadi Worker / ASHA /ANM)*",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p5_line_60",
+      "page": 5,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        179.4,
+        526.0,
+        546.2,
+        537.5
+      ],
+      "label": "Sector Name (सेƃर का नाम) :",
+      "section": "Post Office Name (डाकघर का नाम) : ________________________________________________________",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p5_line_61",
+      "page": 5,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        297.2,
+        549.0,
+        550.0,
+        560.6
+      ],
+      "label": "Project/Health Block Name (पįरयोजना/ˢा˖ ɰॉक का नाम) :",
+      "section": "Post Office Name (डाकघर का नाम) : ________________________________________________________",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p5_line_62",
+      "page": 5,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        127.6,
+        570.6,
+        548.9,
+        582.2
+      ],
+      "label": "District (िजला) *:",
+      "section": "Post Office Name (डाकघर का नाम) : ________________________________________________________",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p5_line_63",
+      "page": 5,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        182.3,
+        593.7,
+        549.1,
+        605.2
+      ],
+      "label": "State/UT (राǛ/संघ राǛ Ɨेũ) *:",
+      "section": "Post Office Name (डाकघर का नाम) : ________________________________________________________",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p5_line_64",
+      "page": 5,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        85.0,
+        638.7,
+        210.2,
+        650.2
+      ],
+      "label": "checklist on",
+      "section": "Post Office Name (डाकघर का नाम) : ________________________________________________________",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p5_line_65",
+      "page": 5,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        68.9,
+        664.3,
+        253.8,
+        675.9
+      ],
+      "label": "*",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p5_line_66",
+      "page": 5,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        286.5,
+        662.8,
+        420.0,
+        676.2
+      ],
+      "label": "*______________________________________ (नाम) ने",
+      "section": "Post Office Name (डाकघर का नाम) : ________________________________________________________",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p5_line_67",
+      "page": 5,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        111.2,
+        730.8,
+        556.0,
+        742.4
+      ],
+      "label": "Signature/हˑाƗर",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    }
+  ]
+}

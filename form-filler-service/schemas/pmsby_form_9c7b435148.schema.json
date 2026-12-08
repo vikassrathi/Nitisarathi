@@ -9,6 +9,7 @@
       "height": 792.0,
       "is_scanned": false,
       "ocr_rotation": 0,
+      "tess_lang": "hin+eng",
       "word_count": 391
     },
     {
@@ -17,6 +18,7 @@
       "height": 792.0,
       "is_scanned": false,
       "ocr_rotation": 0,
+      "tess_lang": "hin+eng",
       "word_count": 301
     },
     {
@@ -25,6 +27,7 @@
       "height": 792.0,
       "is_scanned": false,
       "ocr_rotation": 0,
+      "tess_lang": "hin+eng",
       "word_count": 101
     }
   ],
@@ -35,8 +38,8 @@
       "slot_type": "underline",
       "is_dot_blank": true,
       "rect": [
-        57.6,
-        178.3,
+        65.6,
+        183.8,
         105.6,
         193.1
       ],
@@ -54,8 +57,8 @@
       "slot_type": "underline",
       "is_dot_blank": true,
       "rect": [
-        111.8,
-        192.1,
+        201.4,
+        197.6,
         255.9,
         206.9
       ],
@@ -74,7 +77,7 @@
       "is_dot_blank": true,
       "rect": [
         298.1,
-        438.7,
+        444.1,
         340.1,
         453.4
       ],
@@ -573,7 +576,26 @@
       "match_option": null
     },
     {
-      "slot_id": "p2_cell_31",
+      "slot_id": "p1_line_31",
+      "page": 1,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        215.9,
+        426.9,
+        286.1,
+        441.7
+      ],
+      "label": "I hereby enclose a copy of my",
+      "section": "Email id of nominee",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "nominee_name",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p2_cell_32",
       "page": 2,
       "slot_type": "table_cell",
       "rect": [
@@ -591,7 +613,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p2_cell_32",
+      "slot_id": "p2_cell_33",
       "page": 2,
       "slot_type": "table_cell",
       "rect": [
@@ -609,7 +631,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p2_cell_33",
+      "slot_id": "p2_cell_34",
       "page": 2,
       "slot_type": "table_cell",
       "rect": [
@@ -627,7 +649,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p2_cell_34",
+      "slot_id": "p2_cell_35",
       "page": 2,
       "slot_type": "table_cell",
       "rect": [
@@ -645,17 +667,17 @@
       "match_option": null
     },
     {
-      "slot_id": "p2_line_35",
+      "slot_id": "p2_line_36",
       "page": 2,
       "slot_type": "underline",
       "is_dot_blank": true,
       "rect": [
-        57.6,
-        222.2,
+        121.0,
+        227.7,
         213.6,
         237.0
       ],
-      "label": "receipt of “Consent-cum-Declaration Form” from Shri / Ms. holding Bank",
+      "label": "hereby acknowledge receipt of holding Bank",
       "section": "We hereby acknowledge receipt of “Consent-cum-Declaration Form” from Shri / Ms.",
       "preprinted": "",
       "rotate": 0,
@@ -664,12 +686,12 @@
       "match_option": null
     },
     {
-      "slot_id": "p2_line_36",
+      "slot_id": "p2_line_37",
       "page": 2,
       "slot_type": "underline",
       "is_dot_blank": true,
       "rect": [
-        79.2,
+        83.2,
         236.0,
         219.3,
         250.8
@@ -683,22 +705,22 @@
       "match_option": null
     },
     {
-      "slot_id": "p2_line_37",
+      "slot_id": "p2_line_38",
       "page": 2,
       "slot_type": "underline",
       "is_dot_blank": true,
       "rect": [
-        305.5,
-        263.7,
-        404.6,
-        278.5
+        464.0,
+        255.3,
+        502.6,
+        264.7
       ],
-      "label": "No",
-      "section": "/Post Office account to join the Pradhan Mantri Suraksha Bima Yojana with ----------------",
+      "label": "Mantri Suraksha Bima Yojana with (Name",
+      "section": "No………………………………. consenting and authorizing auto-debit from the specified Bank",
       "preprinted": "",
       "rotate": 0,
       "profile_key": null,
-      "skip": true,
+      "skip": false,
       "match_option": null
     }
   ]

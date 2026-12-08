@@ -1,0 +1,113 @@
+{
+  "form_name": "pmuy_decl_en.pdf",
+  "sha256_10": "a2a346d9d4",
+  "page_count": 1,
+  "pages": [
+    {
+      "page": 0,
+      "width": 595.0,
+      "height": 842.0,
+      "is_scanned": true,
+      "ocr_rotation": 0,
+      "tess_lang": "hin+eng",
+      "word_count": 565
+    }
+  ],
+  "slots": [
+    {
+      "slot_id": "p0_line_1",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        331.6,
+        102.4,
+        384.0,
+        114.9
+      ],
+      "label": "son/daughter/wife of",
+      "section": "Declaration",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_2",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        287.2,
+        277.4,
+        338.4,
+        289.9
+      ],
+      "label": "number",
+      "section": "wife, unmarried. children and dependent parents living together in a dwelling unit having ",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_3",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        80.0,
+        684.8,
+        152.4,
+        697.3
+      ],
+      "label": "Date",
+      "section": "hereby declare that whatever has been stated above is true to the best of my correct and",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "today",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_4",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        81.6,
+        711.8,
+        142.4,
+        724.3
+      ],
+      "label": "Place Name",
+      "section": "Date Signature of person giving the Declaration",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_5",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        261.2,
+        714.0,
+        415.6,
+        726.5
+      ],
+      "label": ":",
+      "section": "Date Signature of person giving the Declaration",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    }
+  ]
+}

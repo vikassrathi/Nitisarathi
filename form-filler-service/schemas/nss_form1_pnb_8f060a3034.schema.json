@@ -9,6 +9,7 @@
       "height": 841.9,
       "is_scanned": false,
       "ocr_rotation": 0,
+      "tess_lang": "hin+eng",
       "word_count": 131
     },
     {
@@ -17,6 +18,7 @@
       "height": 841.9,
       "is_scanned": false,
       "ocr_rotation": 0,
+      "tess_lang": "hin+eng",
       "word_count": 317
     },
     {
@@ -25,6 +27,7 @@
       "height": 841.9,
       "is_scanned": false,
       "ocr_rotation": 0,
+      "tess_lang": "hin+eng",
       "word_count": 174
     }
   ],
@@ -35,12 +38,12 @@
       "slot_type": "underline",
       "is_dot_blank": true,
       "rect": [
-        72.0,
+        200.3,
         152.2,
         281.3,
         166.0
       ],
-      "label": "To The Postmaster/Manager",
+      "label": "Postmaster/Manager",
       "section": "",
       "preprinted": "",
       "rotate": 0,
@@ -75,7 +78,7 @@
       "rect": [
         78.0,
         253.5,
-        163.4,
+        159.9,
         267.3
       ],
       "label": "I",
@@ -92,64 +95,7 @@
       "slot_type": "underline",
       "is_dot_blank": true,
       "rect": [
-        357.8,
-        266.0,
-        431.2,
-        279.8
-      ],
-      "label": "Rs In words",
-      "section": "I ………………………..(account holder/guardian) hereby apply for opening of an account",
-      "preprinted": "",
-      "rotate": 0,
-      "profile_key": null,
-      "skip": false,
-      "match_option": null
-    },
-    {
-      "slot_id": "p0_line_5",
-      "page": 0,
-      "slot_type": "underline",
-      "is_dot_blank": true,
-      "rect": [
-        72.0,
-        278.7,
-        299.6,
-        292.5
-      ],
-      "label": "Fund Scheme. I tender herewith Rs……………......./(Rs In words",
-      "section": "I ………………………..(account holder/guardian) hereby apply for opening of an account",
-      "preprinted": "",
-      "rotate": 0,
-      "profile_key": "scheme_name",
-      "skip": false,
-      "match_option": null
-    },
-    {
-      "slot_id": "p0_line_6",
-      "page": 0,
-      "slot_type": "underline",
-      "is_dot_blank": true,
-      "rect": [
-        434.7,
-        278.7,
-        505.4,
-        292.5
-      ],
-      "label": "No",
-      "section": "I ………………………..(account holder/guardian) hereby apply for opening of an account",
-      "preprinted": "",
-      "rotate": 0,
-      "profile_key": null,
-      "skip": true,
-      "match_option": null
-    },
-    {
-      "slot_id": "p0_line_7",
-      "page": 0,
-      "slot_type": "underline",
-      "is_dot_blank": true,
-      "rect": [
-        96.4,
+        100.4,
         291.4,
         139.0,
         305.2
@@ -163,7 +109,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_line_8",
+      "slot_id": "p0_line_5",
       "page": 0,
       "slot_type": "underline",
       "is_dot_blank": true,
@@ -182,7 +128,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_line_9",
+      "slot_id": "p0_line_6",
       "page": 0,
       "slot_type": "underline",
       "is_dot_blank": true,
@@ -201,14 +147,14 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_line_10",
+      "slot_id": "p0_line_7",
       "page": 0,
       "slot_type": "underline",
       "is_dot_blank": true,
       "rect": [
-        181.5,
+        266.8,
         343.0,
-        329.5,
+        326.0,
         356.8
       ],
       "label": "Birth / MM / YYYY ) words)…………………………........................",
@@ -220,14 +166,14 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_line_11",
+      "slot_id": "p0_line_8",
       "page": 0,
       "slot_type": "underline",
       "is_dot_blank": true,
       "rect": [
-        156.4,
+        185.5,
         355.5,
-        340.6,
+        326.0,
         369.3
       ],
       "label": "words)",
@@ -239,7 +185,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_line_12",
+      "slot_id": "p0_line_9",
       "page": 0,
       "slot_type": "underline",
       "is_dot_blank": true,
@@ -258,7 +204,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_line_13",
+      "slot_id": "p0_line_10",
       "page": 0,
       "slot_type": "underline",
       "is_dot_blank": true,
@@ -277,33 +223,14 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_line_14",
+      "slot_id": "p0_line_11",
       "page": 0,
       "slot_type": "underline",
       "is_dot_blank": true,
       "rect": [
-        181.5,
-        427.0,
-        313.8,
-        440.9
-      ],
-      "label": "Birth / MM / YYYY ) words)……………………………………………",
-      "section": "Father /mother’s name or the guardian …………………………………………………",
-      "preprinted": "",
-      "rotate": 0,
-      "profile_key": null,
-      "skip": false,
-      "match_option": null
-    },
-    {
-      "slot_id": "p0_line_15",
-      "page": 0,
-      "slot_type": "underline",
-      "is_dot_blank": true,
-      "rect": [
-        181.3,
+        185.5,
         439.5,
-        344.2,
+        310.3,
         453.3
       ],
       "label": "words)",
@@ -315,7 +242,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_line_16",
+      "slot_id": "p0_line_12",
       "page": 0,
       "slot_type": "underline",
       "is_dot_blank": true,
@@ -334,7 +261,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_line_17",
+      "slot_id": "p0_line_13",
       "page": 0,
       "slot_type": "underline",
       "is_dot_blank": true,
@@ -353,7 +280,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_line_18",
+      "slot_id": "p0_line_14",
       "page": 0,
       "slot_type": "underline",
       "is_dot_blank": true,
@@ -372,7 +299,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_line_19",
+      "slot_id": "p0_line_15",
       "page": 0,
       "slot_type": "underline",
       "is_dot_blank": true,
@@ -391,12 +318,12 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_line_20",
+      "slot_id": "p0_line_16",
       "page": 0,
       "slot_type": "underline",
       "is_dot_blank": true,
       "rect": [
-        219.0,
+        223.0,
         647.9,
         332.8,
         661.7
@@ -410,12 +337,12 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_line_21",
+      "slot_id": "p0_line_17",
       "page": 0,
       "slot_type": "underline",
       "is_dot_blank": true,
       "rect": [
-        200.7,
+        204.7,
         670.5,
         335.2,
         684.3
@@ -429,12 +356,12 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_line_22",
+      "slot_id": "p0_line_18",
       "page": 0,
       "slot_type": "underline",
       "is_dot_blank": true,
       "rect": [
-        161.4,
+        165.4,
         693.3,
         335.2,
         707.1
@@ -448,7 +375,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p1_line_23",
+      "slot_id": "p1_line_19",
       "page": 1,
       "slot_type": "underline",
       "is_dot_blank": true,
@@ -467,7 +394,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p1_line_24",
+      "slot_id": "p1_line_20",
       "page": 1,
       "slot_type": "underline",
       "is_dot_blank": true,
@@ -486,12 +413,12 @@
       "match_option": null
     },
     {
-      "slot_id": "p1_line_25",
+      "slot_id": "p1_line_21",
       "page": 1,
       "slot_type": "underline",
       "is_dot_blank": true,
       "rect": [
-        267.7,
+        271.7,
         197.8,
         523.0,
         211.6
@@ -505,12 +432,12 @@
       "match_option": null
     },
     {
-      "slot_id": "p1_line_26",
+      "slot_id": "p1_line_22",
       "page": 1,
       "slot_type": "underline",
       "is_dot_blank": true,
       "rect": [
-        296.3,
+        300.3,
         223.0,
         522.6,
         236.8
@@ -524,14 +451,14 @@
       "match_option": null
     },
     {
-      "slot_id": "p1_line_27",
+      "slot_id": "p1_line_23",
       "page": 1,
       "slot_type": "underline",
       "is_dot_blank": true,
       "rect": [
         295.1,
         249.2,
-        475.7,
+        472.2,
         263.0
       ],
       "label": "9. (*) Name of Guardian (Natural/Legal)",
@@ -543,17 +470,17 @@
       "match_option": null
     },
     {
-      "slot_id": "p1_line_28",
+      "slot_id": "p1_line_24",
       "page": 1,
       "slot_type": "underline",
       "is_dot_blank": true,
       "rect": [
-        324.1,
+        443.0,
         300.8,
         522.4,
         314.6
       ],
-      "label": "attached 1. Proof of identification",
+      "label": "identification",
       "section": "9. (*) Name of Guardian (Natural/Legal) ………………………………………………(In",
       "preprinted": "",
       "rotate": 0,
@@ -562,31 +489,31 @@
       "match_option": null
     },
     {
-      "slot_id": "p1_line_29",
+      "slot_id": "p1_line_25",
       "page": 1,
       "slot_type": "underline",
       "is_dot_blank": true,
       "rect": [
-        324.1,
+        408.9,
         326.0,
         522.4,
         339.8
       ],
-      "label": "2. Address proof",
+      "label": "proof",
       "section": "2. Address proof",
       "preprinted": "",
       "rotate": 0,
-      "profile_key": "address",
+      "profile_key": null,
       "skip": false,
       "match_option": null
     },
     {
-      "slot_id": "p1_line_30",
+      "slot_id": "p1_line_26",
       "page": 1,
       "slot_type": "underline",
       "is_dot_blank": true,
       "rect": [
-        100.6,
+        104.6,
         491.4,
         206.4,
         505.2
@@ -600,12 +527,12 @@
       "match_option": null
     },
     {
-      "slot_id": "p1_line_31",
+      "slot_id": "p1_line_27",
       "page": 1,
       "slot_type": "underline",
       "is_dot_blank": true,
       "rect": [
-        247.0,
+        251.0,
         491.4,
         367.0,
         505.2
@@ -619,12 +546,12 @@
       "match_option": null
     },
     {
-      "slot_id": "p1_line_32",
+      "slot_id": "p1_line_28",
       "page": 1,
       "slot_type": "underline",
       "is_dot_blank": true,
       "rect": [
-        410.8,
+        414.8,
         491.4,
         515.6,
         505.2
@@ -638,12 +565,12 @@
       "match_option": null
     },
     {
-      "slot_id": "p1_line_33",
+      "slot_id": "p1_line_29",
       "page": 1,
       "slot_type": "underline",
       "is_dot_blank": true,
       "rect": [
-        123.2,
+        127.2,
         513.9,
         521.4,
         527.8
@@ -657,12 +584,12 @@
       "match_option": null
     },
     {
-      "slot_id": "p1_line_34",
+      "slot_id": "p1_line_30",
       "page": 1,
       "slot_type": "underline",
       "is_dot_blank": true,
       "rect": [
-        453.1,
+        457.1,
         735.8,
         523.6,
         749.6
@@ -676,7 +603,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p2_cell_35",
+      "slot_id": "p2_cell_31",
       "page": 2,
       "slot_type": "table_cell",
       "rect": [
@@ -694,7 +621,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p2_cell_36",
+      "slot_id": "p2_cell_32",
       "page": 2,
       "slot_type": "table_cell",
       "rect": [
@@ -712,7 +639,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p2_cell_37",
+      "slot_id": "p2_cell_33",
       "page": 2,
       "slot_type": "table_cell",
       "rect": [
@@ -730,7 +657,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p2_cell_38",
+      "slot_id": "p2_cell_34",
       "page": 2,
       "slot_type": "table_cell",
       "rect": [
@@ -748,7 +675,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p2_col_39",
+      "slot_id": "p2_col_35",
       "page": 2,
       "slot_type": "table_cell",
       "rect": [
@@ -766,7 +693,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p2_col_40",
+      "slot_id": "p2_col_36",
       "page": 2,
       "slot_type": "table_cell",
       "rect": [
@@ -784,7 +711,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p2_col_41",
+      "slot_id": "p2_col_37",
       "page": 2,
       "slot_type": "table_cell",
       "rect": [
@@ -802,7 +729,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p2_col_42",
+      "slot_id": "p2_col_38",
       "page": 2,
       "slot_type": "table_cell",
       "rect": [
@@ -820,7 +747,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p2_col_43",
+      "slot_id": "p2_col_39",
       "page": 2,
       "slot_type": "table_cell",
       "rect": [
@@ -838,14 +765,14 @@
       "match_option": null
     },
     {
-      "slot_id": "p2_line_44",
+      "slot_id": "p2_line_40",
       "page": 2,
       "slot_type": "underline",
       "is_dot_blank": true,
       "rect": [
-        105.0,
+        109.0,
         93.1,
-        262.4,
+        258.9,
         106.9
       ],
       "label": "I",
@@ -857,14 +784,14 @@
       "match_option": null
     },
     {
-      "slot_id": "p2_line_45",
+      "slot_id": "p2_line_41",
       "page": 2,
       "slot_type": "underline",
       "is_dot_blank": true,
       "rect": [
-        254.0,
+        258.0,
         331.3,
-        369.1,
+        365.6,
         345.1
       ],
       "label": "No.(s)",
@@ -876,13 +803,13 @@
       "match_option": null
     },
     {
-      "slot_id": "p2_line_46",
+      "slot_id": "p2_line_42",
       "page": 2,
       "slot_type": "underline",
       "is_dot_blank": true,
       "rect": [
-        254.9,
-        345.9,
+        442.1,
+        349.6,
         521.5,
         359.7
       ],
@@ -895,12 +822,12 @@
       "match_option": null
     },
     {
-      "slot_id": "p2_line_47",
+      "slot_id": "p2_line_43",
       "page": 2,
       "slot_type": "underline",
       "is_dot_blank": true,
       "rect": [
-        147.0,
+        258.9,
         360.3,
         522.1,
         374.1
@@ -914,12 +841,12 @@
       "match_option": null
     },
     {
-      "slot_id": "p2_line_48",
+      "slot_id": "p2_line_44",
       "page": 2,
       "slot_type": "underline",
       "is_dot_blank": true,
       "rect": [
-        143.2,
+        151.0,
         375.0,
         519.6,
         388.8
@@ -933,14 +860,14 @@
       "match_option": null
     },
     {
-      "slot_id": "p2_line_49",
+      "slot_id": "p2_line_45",
       "page": 2,
       "slot_type": "underline",
       "is_dot_blank": true,
       "rect": [
-        72.0,
+        147.2,
         389.4,
-        317.0,
+        313.5,
         403.2
       ],
       "label": "S/o,D/o,W/o…………………………………………………………………………........................... Address…………………………………………………………………………………………………",
@@ -952,12 +879,12 @@
       "match_option": null
     },
     {
-      "slot_id": "p2_line_50",
+      "slot_id": "p2_line_46",
       "page": 2,
       "slot_type": "underline",
       "is_dot_blank": true,
       "rect": [
-        208.4,
+        212.4,
         428.2,
         340.4,
         442.1
@@ -971,12 +898,12 @@
       "match_option": null
     },
     {
-      "slot_id": "p2_line_51",
+      "slot_id": "p2_line_47",
       "page": 2,
       "slot_type": "underline",
       "is_dot_blank": true,
       "rect": [
-        177.8,
+        181.8,
         451.1,
         348.4,
         464.9
@@ -990,12 +917,12 @@
       "match_option": null
     },
     {
-      "slot_id": "p2_line_52",
+      "slot_id": "p2_line_48",
       "page": 2,
       "slot_type": "underline",
       "is_dot_blank": true,
       "rect": [
-        208.4,
+        212.4,
         473.6,
         340.4,
         487.4
@@ -1009,12 +936,12 @@
       "match_option": null
     },
     {
-      "slot_id": "p2_line_53",
+      "slot_id": "p2_line_49",
       "page": 2,
       "slot_type": "underline",
       "is_dot_blank": true,
       "rect": [
-        177.8,
+        181.8,
         496.2,
         348.6,
         510.0
@@ -1028,12 +955,12 @@
       "match_option": null
     },
     {
-      "slot_id": "p2_line_54",
+      "slot_id": "p2_line_50",
       "page": 2,
       "slot_type": "underline",
       "is_dot_blank": true,
       "rect": [
-        304.8,
+        308.8,
         636.2,
         436.7,
         650.0
@@ -1047,31 +974,12 @@
       "match_option": null
     },
     {
-      "slot_id": "p2_line_55",
+      "slot_id": "p2_line_51",
       "page": 2,
       "slot_type": "underline",
       "is_dot_blank": true,
       "rect": [
-        89.8,
-        648.9,
-        178.5,
-        662.7
-      ],
-      "label": "on",
-      "section": "For use of Post Office/Bank",
-      "preprinted": "",
-      "rotate": 0,
-      "profile_key": null,
-      "skip": false,
-      "match_option": null
-    },
-    {
-      "slot_id": "p2_line_56",
-      "page": 2,
-      "slot_type": "underline",
-      "is_dot_blank": true,
-      "rect": [
-        303.4,
+        308.8,
         648.9,
         464.5,
         662.7
@@ -1085,33 +993,14 @@
       "match_option": null
     },
     {
-      "slot_id": "p2_line_57",
+      "slot_id": "p2_line_52",
       "page": 2,
       "slot_type": "underline",
       "is_dot_blank": false,
       "rect": [
-        133.1,
+        327.4,
         661.4,
-        290.7,
-        675.2
-      ],
-      "label": "No",
-      "section": "For use of Post Office/Bank",
-      "preprinted": "",
-      "rotate": 0,
-      "profile_key": null,
-      "skip": true,
-      "match_option": null
-    },
-    {
-      "slot_id": "p2_line_58",
-      "page": 2,
-      "slot_type": "underline",
-      "is_dot_blank": false,
-      "rect": [
-        323.4,
-        661.4,
-        501.7,
+        464.1,
         675.2
       ],
       "label": "dated",
@@ -1123,12 +1012,12 @@
       "match_option": null
     },
     {
-      "slot_id": "p2_line_59",
+      "slot_id": "p2_line_53",
       "page": 2,
       "slot_type": "underline",
       "is_dot_blank": true,
       "rect": [
-        240.2,
+        244.2,
         684.2,
         364.1,
         698.0
@@ -1139,25 +1028,6 @@
       "rotate": 0,
       "profile_key": null,
       "skip": false,
-      "match_option": null
-    },
-    {
-      "slot_id": "p2_line_60",
-      "page": 2,
-      "slot_type": "underline",
-      "is_dot_blank": true,
-      "rect": [
-        114.1,
-        696.6,
-        263.2,
-        710.4
-      ],
-      "label": "No",
-      "section": "For use of Post Office/Bank",
-      "preprinted": "",
-      "rotate": 0,
-      "profile_key": null,
-      "skip": true,
       "match_option": null
     }
   ]

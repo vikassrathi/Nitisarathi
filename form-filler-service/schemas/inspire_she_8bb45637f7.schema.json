@@ -9,6 +9,7 @@
       "height": 842.5,
       "is_scanned": false,
       "ocr_rotation": 0,
+      "tess_lang": "hin+eng",
       "word_count": 146
     }
   ],
@@ -19,16 +20,16 @@
       "slot_type": "underline",
       "is_dot_blank": true,
       "rect": [
-        176.3,
+        180.3,
         195.6,
-        427.4,
+        423.9,
         209.4
       ],
       "label": "Ms./Mr",
       "section": "",
       "preprinted": "",
       "rotate": 0,
-      "profile_key": null,
+      "profile_key": "applicant_name",
       "skip": false,
       "match_option": null
     },
@@ -40,14 +41,14 @@
       "rect": [
         41.5,
         221.1,
-        383.7,
+        380.2,
         235.0
       ],
       "label": "It is certified that Ms./Mr.…………………………………………………………………………son/daughter of",
       "section": "",
       "preprinted": "",
       "rotate": 0,
-      "profile_key": null,
+      "profile_key": "applicant_name",
       "skip": false,
       "match_option": null
     },
@@ -85,7 +86,7 @@
       "section": "",
       "preprinted": "",
       "rotate": 0,
-      "profile_key": null,
+      "profile_key": "institution",
       "skip": false,
       "match_option": null
     },
@@ -104,7 +105,7 @@
       "section": "",
       "preprinted": "",
       "rotate": 0,
-      "profile_key": null,
+      "profile_key": "institution",
       "skip": false,
       "match_option": null
     }

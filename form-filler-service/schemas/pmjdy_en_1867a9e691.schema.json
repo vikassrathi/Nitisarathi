@@ -9,6 +9,7 @@
       "height": 792.0,
       "is_scanned": true,
       "ocr_rotation": 0,
+      "tess_lang": "hin+eng",
       "word_count": 338
     }
   ],
@@ -379,25 +380,6 @@
       "slot_type": "underline",
       "is_dot_blank": false,
       "rect": [
-        46.4,
-        82.0,
-        138.0,
-        94.5
-      ],
-      "label": "No.",
-      "section": "Name of Bank (To system captured or obtain through latest",
-      "preprinted": "",
-      "rotate": 0,
-      "profile_key": null,
-      "skip": true,
-      "match_option": null
-    },
-    {
-      "slot_id": "p0_line_22",
-      "page": 0,
-      "slot_type": "underline",
-      "is_dot_blank": false,
-      "rect": [
         167.6,
         82.0,
         216.4,
@@ -412,7 +394,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_line_23",
+      "slot_id": "p0_line_22",
       "page": 0,
       "slot_type": "underline",
       "is_dot_blank": false,
@@ -431,7 +413,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_line_24",
+      "slot_id": "p0_line_23",
       "page": 0,
       "slot_type": "underline",
       "is_dot_blank": false,
@@ -450,7 +432,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_line_25",
+      "slot_id": "p0_line_24",
       "page": 0,
       "slot_type": "underline",
       "is_dot_blank": false,

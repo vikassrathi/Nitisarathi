@@ -18,6 +18,11 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
     libglib2.0-0 \
     tesseract-ocr \
     tesseract-ocr-hin \
+    tesseract-ocr-mar \
+    tesseract-ocr-guj \
+    tesseract-ocr-kan \
+    tesseract-ocr-tam \
+    tesseract-ocr-ben \
     tesseract-ocr-eng \
     && rm -rf /var/lib/apt/lists/*
 WORKDIR /app

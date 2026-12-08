@@ -9,6 +9,7 @@
       "height": 792.0,
       "is_scanned": false,
       "ocr_rotation": 0,
+      "tess_lang": "hin+eng",
       "word_count": 165
     },
     {
@@ -17,6 +18,7 @@
       "height": 792.0,
       "is_scanned": false,
       "ocr_rotation": 0,
+      "tess_lang": "hin+eng",
       "word_count": 119
     },
     {
@@ -25,6 +27,7 @@
       "height": 792.0,
       "is_scanned": false,
       "ocr_rotation": 0,
+      "tess_lang": "hin+eng",
       "word_count": 63
     }
   ],
@@ -34,7 +37,7 @@
       "page": 0,
       "slot_type": "table_cell",
       "rect": [
-        306.0,
+        387.5,
         481.8,
         539.8,
         513.3
@@ -52,7 +55,7 @@
       "page": 0,
       "slot_type": "table_cell",
       "rect": [
-        306.0,
+        436.9,
         229.6,
         539.8,
         261.1
@@ -106,7 +109,7 @@
       "page": 0,
       "slot_type": "table_cell",
       "rect": [
-        306.0,
+        421.6,
         103.5,
         539.8,
         135.0
@@ -232,7 +235,7 @@
       "page": 0,
       "slot_type": "table_cell",
       "rect": [
-        422.6,
+        421.6,
         135.0,
         539.8,
         166.5
@@ -250,7 +253,7 @@
       "page": 0,
       "slot_type": "table_cell",
       "rect": [
-        445.6,
+        444.6,
         607.9,
         539.8,
         639.4
@@ -268,7 +271,7 @@
       "page": 0,
       "slot_type": "table_cell",
       "rect": [
-        416.1,
+        420.4,
         166.5,
         539.8,
         198.1
@@ -286,7 +289,7 @@
       "page": 0,
       "slot_type": "table_cell",
       "rect": [
-        414.9,
+        413.9,
         670.9,
         539.8,
         702.5
@@ -305,16 +308,16 @@
       "slot_type": "underline",
       "is_dot_blank": false,
       "rect": [
-        72.5,
-        121.0,
+        215.0,
+        152.5,
         306.0,
-        133.5
+        165.0
       ],
-      "label": "Aadhaar ID Number / ஆதார் அட் டை எண்",
+      "label": "Farmer Type / விவசாயி வைக",
       "section": "",
       "preprinted": "",
       "rotate": 0,
-      "profile_key": "aadhaar_spaced",
+      "profile_key": null,
       "skip": false,
       "match_option": null
     },
@@ -324,12 +327,12 @@
       "slot_type": "underline",
       "is_dot_blank": false,
       "rect": [
-        72.5,
-        152.5,
+        265.2,
+        184.1,
         306.0,
-        165.0
+        196.6
       ],
-      "label": "tptrhap / ,ju Farmer Type / விவசாயி வைக",
+      "label": "Registered By / பதிவு ெசய்பபவரின் விவரம்",
       "section": "",
       "preprinted": "",
       "rotate": 0,
@@ -343,16 +346,16 @@
       "slot_type": "underline",
       "is_dot_blank": false,
       "rect": [
-        72.5,
-        184.1,
+        194.5,
+        215.6,
         306.0,
-        196.6
+        228.1
       ],
-      "label": "/ epWtdk; Registered By / பதிவு ெசய்பபவரின் விவரம்",
+      "label": "Department / பயிர் துைற",
       "section": "",
       "preprinted": "",
       "rotate": 0,
-      "profile_key": null,
+      "profile_key": "crop_name",
       "skip": false,
       "match_option": null
     },
@@ -362,26 +365,7 @@
       "slot_type": "underline",
       "is_dot_blank": false,
       "rect": [
-        72.5,
-        215.6,
-        306.0,
-        228.1
-      ],
-      "label": "Ntshz; / Njhl;lf;fiy Department / பயிர் துைற",
-      "section": "",
-      "preprinted": "",
-      "rotate": 0,
-      "profile_key": null,
-      "skip": false,
-      "match_option": null
-    },
-    {
-      "slot_id": "p0_line_20",
-      "page": 0,
-      "slot_type": "underline",
-      "is_dot_blank": false,
-      "rect": [
-        72.5,
+        261.6,
         247.1,
         306.0,
         259.6
@@ -395,17 +379,17 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_line_21",
+      "slot_id": "p0_line_20",
       "page": 0,
       "slot_type": "underline",
       "is_dot_blank": false,
       "rect": [
-        72.5,
+        218.3,
         278.6,
         306.0,
         291.1
       ],
-      "label": "Fj;jif / ,uz;Lk; Land Ownership / நில உரிைம",
+      "label": "Land Ownership / நில உரிைம",
       "section": "",
       "preprinted": "",
       "rotate": 0,
@@ -414,12 +398,12 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_line_22",
+      "slot_id": "p0_line_21",
       "page": 0,
       "slot_type": "underline",
       "is_dot_blank": false,
       "rect": [
-        72.5,
+        164.1,
         310.2,
         306.0,
         322.7
@@ -433,12 +417,12 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_line_23",
+      "slot_id": "p0_line_22",
       "page": 0,
       "slot_type": "underline",
       "is_dot_blank": false,
       "rect": [
-        72.5,
+        157.0,
         341.7,
         306.0,
         354.2
@@ -452,12 +436,12 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_line_24",
+      "slot_id": "p0_line_23",
       "page": 0,
       "slot_type": "underline",
       "is_dot_blank": false,
       "rect": [
-        72.5,
+        155.9,
         373.2,
         306.0,
         385.7
@@ -471,12 +455,12 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_line_25",
+      "slot_id": "p0_line_24",
       "page": 0,
       "slot_type": "underline",
       "is_dot_blank": false,
       "rect": [
-        72.5,
+        222.4,
         404.7,
         306.0,
         417.2
@@ -490,12 +474,12 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_line_26",
+      "slot_id": "p0_line_25",
       "page": 0,
       "slot_type": "underline",
       "is_dot_blank": false,
       "rect": [
-        72.5,
+        220.9,
         436.3,
         306.0,
         448.8
@@ -509,12 +493,12 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_line_27",
+      "slot_id": "p0_line_26",
       "page": 0,
       "slot_type": "underline",
       "is_dot_blank": false,
       "rect": [
-        72.5,
+        163.9,
         467.8,
         306.0,
         480.3
@@ -528,36 +512,17 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_line_28",
+      "slot_id": "p0_line_27",
       "page": 0,
       "slot_type": "underline",
       "is_dot_blank": false,
       "rect": [
-        151.6,
-        499.3,
-        306.0,
-        511.8
-      ],
-      "label": "/ கணவர்ெபயர்",
-      "section": "",
-      "preprinted": "",
-      "rotate": 0,
-      "profile_key": null,
-      "skip": false,
-      "match_option": null
-    },
-    {
-      "slot_id": "p0_line_29",
-      "page": 0,
-      "slot_type": "underline",
-      "is_dot_blank": false,
-      "rect": [
-        72.5,
+        204.5,
         530.8,
         306.0,
         543.3
       ],
-      "label": "/ கணவர்ெபயர் v];.rp/v];.b/,ju Social Status / சமூகப்பி ரிவு",
+      "label": "Social Status / சமூகப்பி ரிவு",
       "section": "",
       "preprinted": "",
       "rotate": 0,
@@ -566,26 +531,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_line_30",
-      "page": 0,
-      "slot_type": "underline",
-      "is_dot_blank": false,
-      "rect": [
-        72.5,
-        562.4,
-        306.0,
-        574.9
-      ],
-      "label": "Ration Card Number / குடும்பப அட் டை எண்",
-      "section": "",
-      "preprinted": "",
-      "rotate": 0,
-      "profile_key": "ration_card",
-      "skip": false,
-      "match_option": null
-    },
-    {
-      "slot_id": "p0_line_31",
+      "slot_id": "p0_line_28",
       "page": 0,
       "slot_type": "underline",
       "is_dot_blank": false,
@@ -604,17 +550,17 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_line_32",
+      "slot_id": "p0_line_29",
       "page": 0,
       "slot_type": "underline",
       "is_dot_blank": false,
       "rect": [
-        72.5,
+        187.4,
         625.4,
         306.0,
         637.9
       ],
-      "label": "Ntshz;/ Njhl;lf;fiy/fUk;G Crop Type / பயிர் வைக",
+      "label": "Crop Type / பயிர் வைக",
       "section": "",
       "preprinted": "",
       "rotate": 0,
@@ -623,12 +569,12 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_line_33",
+      "slot_id": "p0_line_30",
       "page": 0,
       "slot_type": "underline",
       "is_dot_blank": false,
       "rect": [
-        72.5,
+        242.8,
         656.9,
         306.0,
         669.4
@@ -642,11 +588,11 @@
       "match_option": null
     },
     {
-      "slot_id": "p1_cell_34",
+      "slot_id": "p1_cell_31",
       "page": 1,
       "slot_type": "table_cell",
       "rect": [
-        118.0,
+        275.2,
         565.4,
         306.0,
         577.0
@@ -660,11 +606,11 @@
       "match_option": null
     },
     {
-      "slot_id": "p1_col_35",
+      "slot_id": "p1_col_32",
       "page": 1,
       "slot_type": "table_cell",
       "rect": [
-        306.0,
+        363.5,
         513.6,
         539.8,
         545.1
@@ -678,25 +624,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p1_box_36",
-      "page": 1,
-      "slot_type": "table_cell",
-      "rect": [
-        72.5,
-        596.9,
-        539.8,
-        608.2
-      ],
-      "label": "DETAILS FOR \"OTHER INTERVENTION & TRENCH CUTTING\" SUBSIDY",
-      "section": "",
-      "preprinted": "",
-      "rotate": 0,
-      "profile_key": null,
-      "skip": false,
-      "match_option": null
-    },
-    {
-      "slot_id": "p1_box_37",
+      "slot_id": "p1_box_34",
       "page": 1,
       "slot_type": "table_cell",
       "rect": [
@@ -714,7 +642,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p1_box_38",
+      "slot_id": "p1_box_35",
       "page": 1,
       "slot_type": "table_cell",
       "rect": [
@@ -732,7 +660,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p1_box_39",
+      "slot_id": "p1_box_36",
       "page": 1,
       "slot_type": "table_cell",
       "rect": [
@@ -750,7 +678,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p1_box_40",
+      "slot_id": "p1_box_37",
       "page": 1,
       "slot_type": "table_cell",
       "rect": [
@@ -768,7 +696,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p1_box_41",
+      "slot_id": "p1_box_38",
       "page": 1,
       "slot_type": "table_cell",
       "rect": [
@@ -786,7 +714,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p1_box_42",
+      "slot_id": "p1_box_39",
       "page": 1,
       "slot_type": "table_cell",
       "rect": [
@@ -804,11 +732,11 @@
       "match_option": null
     },
     {
-      "slot_id": "p1_box_43",
+      "slot_id": "p1_box_40",
       "page": 1,
       "slot_type": "table_cell",
       "rect": [
-        306.0,
+        423.4,
         450.6,
         539.8,
         482.1
@@ -822,7 +750,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p1_box_44",
+      "slot_id": "p1_box_41",
       "page": 1,
       "slot_type": "table_cell",
       "rect": [
@@ -840,7 +768,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p1_box_45",
+      "slot_id": "p1_box_42",
       "page": 1,
       "slot_type": "table_cell",
       "rect": [
@@ -858,7 +786,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p1_box_46",
+      "slot_id": "p1_box_43",
       "page": 1,
       "slot_type": "table_cell",
       "rect": [
@@ -876,7 +804,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p1_box_47",
+      "slot_id": "p1_box_44",
       "page": 1,
       "slot_type": "table_cell",
       "rect": [
@@ -894,7 +822,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p1_box_48",
+      "slot_id": "p1_box_45",
       "page": 1,
       "slot_type": "table_cell",
       "rect": [
@@ -912,7 +840,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p1_box_49",
+      "slot_id": "p1_box_46",
       "page": 1,
       "slot_type": "table_cell",
       "rect": [
@@ -930,7 +858,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p1_box_50",
+      "slot_id": "p1_box_47",
       "page": 1,
       "slot_type": "table_cell",
       "rect": [
@@ -948,7 +876,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p1_box_51",
+      "slot_id": "p1_box_48",
       "page": 1,
       "slot_type": "table_cell",
       "rect": [
@@ -966,7 +894,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p1_box_52",
+      "slot_id": "p1_box_49",
       "page": 1,
       "slot_type": "table_cell",
       "rect": [
@@ -984,11 +912,11 @@
       "match_option": null
     },
     {
-      "slot_id": "p1_sub_53",
+      "slot_id": "p1_sub_50",
       "page": 1,
       "slot_type": "table_cell",
       "rect": [
-        364.5,
+        363.5,
         545.1,
         539.8,
         577.0
@@ -1002,12 +930,12 @@
       "match_option": null
     },
     {
-      "slot_id": "p1_line_54",
+      "slot_id": "p1_line_51",
       "page": 1,
       "slot_type": "underline",
       "is_dot_blank": false,
       "rect": [
-        72.5,
+        214.5,
         89.8,
         306.0,
         102.3
@@ -1021,31 +949,12 @@
       "match_option": null
     },
     {
-      "slot_id": "p1_line_55",
+      "slot_id": "p1_line_52",
       "page": 1,
       "slot_type": "underline",
       "is_dot_blank": false,
       "rect": [
-        72.5,
-        121.3,
-        306.0,
-        133.8
-      ],
-      "label": "Sub Division Number / துைண பிரிவு எண்",
-      "section": "",
-      "preprinted": "",
-      "rotate": 0,
-      "profile_key": null,
-      "skip": false,
-      "match_option": null
-    },
-    {
-      "slot_id": "p1_line_56",
-      "page": 1,
-      "slot_type": "underline",
-      "is_dot_blank": false,
-      "rect": [
-        72.5,
+        263.1,
         152.8,
         306.0,
         165.3
@@ -1059,31 +968,12 @@
       "match_option": null
     },
     {
-      "slot_id": "p1_line_57",
+      "slot_id": "p1_line_53",
       "page": 1,
       "slot_type": "underline",
       "is_dot_blank": false,
       "rect": [
-        72.5,
-        184.4,
-        306.0,
-        196.9
-      ],
-      "label": "MI Area (Ha) / நுண்ணீ ர் பாசன பரப்பு",
-      "section": "",
-      "preprinted": "",
-      "rotate": 0,
-      "profile_key": null,
-      "skip": false,
-      "match_option": null
-    },
-    {
-      "slot_id": "p1_line_58",
-      "page": 1,
-      "slot_type": "underline",
-      "is_dot_blank": false,
-      "rect": [
-        72.5,
+        241.6,
         215.9,
         306.0,
         228.4
@@ -1097,31 +987,12 @@
       "match_option": null
     },
     {
-      "slot_id": "p1_line_59",
+      "slot_id": "p1_line_54",
       "page": 1,
       "slot_type": "underline",
       "is_dot_blank": false,
       "rect": [
-        72.5,
-        247.4,
-        306.0,
-        259.9
-      ],
-      "label": "CROP DETAILS / பயிர் விவரங்ககள்",
-      "section": "",
-      "preprinted": "",
-      "rotate": 0,
-      "profile_key": "crop_name",
-      "skip": false,
-      "match_option": null
-    },
-    {
-      "slot_id": "p1_line_60",
-      "page": 1,
-      "slot_type": "underline",
-      "is_dot_blank": false,
-      "rect": [
-        72.5,
+        222.2,
         278.9,
         306.0,
         291.4
@@ -1135,7 +1006,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p1_line_61",
+      "slot_id": "p1_line_55",
       "page": 1,
       "slot_type": "underline",
       "is_dot_blank": false,
@@ -1154,17 +1025,17 @@
       "match_option": null
     },
     {
-      "slot_id": "p1_line_62",
+      "slot_id": "p1_line_56",
       "page": 1,
       "slot_type": "underline",
       "is_dot_blank": false,
       "rect": [
-        72.5,
+        223.1,
         342.0,
         306.0,
         354.5
       ],
-      "label": "ஊடுபயிர் Mi Crop / நுண்ணீ ர் பாசன பயிர்",
+      "label": "Mi Crop / நுண்ணீ ர் பாசன பயிர்",
       "section": "",
       "preprinted": "",
       "rotate": 0,
@@ -1173,12 +1044,12 @@
       "match_option": null
     },
     {
-      "slot_id": "p1_line_63",
+      "slot_id": "p1_line_57",
       "page": 1,
       "slot_type": "underline",
       "is_dot_blank": false,
       "rect": [
-        72.5,
+        233.7,
         373.5,
         306.0,
         386.0
@@ -1192,31 +1063,12 @@
       "match_option": null
     },
     {
-      "slot_id": "p1_line_64",
+      "slot_id": "p1_line_58",
       "page": 1,
       "slot_type": "underline",
       "is_dot_blank": false,
       "rect": [
-        72.5,
-        405.0,
-        306.0,
-        417.5
-      ],
-      "label": "Area Splitup (Ha) / நுண்ணீ ர் பாசன பரப்பு",
-      "section": "",
-      "preprinted": "",
-      "rotate": 0,
-      "profile_key": null,
-      "skip": false,
-      "match_option": null
-    },
-    {
-      "slot_id": "p1_line_65",
-      "page": 1,
-      "slot_type": "underline",
-      "is_dot_blank": false,
-      "rect": [
-        72.5,
+        241.6,
         436.6,
         306.0,
         449.1
@@ -1230,12 +1082,12 @@
       "match_option": null
     },
     {
-      "slot_id": "p1_line_66",
+      "slot_id": "p1_line_59",
       "page": 1,
       "slot_type": "underline",
       "is_dot_blank": false,
       "rect": [
-        72.5,
+        203.9,
         468.1,
         306.0,
         480.6
@@ -1249,17 +1101,17 @@
       "match_option": null
     },
     {
-      "slot_id": "p1_line_67",
+      "slot_id": "p1_line_60",
       "page": 1,
       "slot_type": "underline",
       "is_dot_blank": false,
       "rect": [
-        72.5,
+        158.7,
         499.6,
         306.0,
         512.1
       ],
-      "label": "Nkhl;lh/ Mapy; vd;[pd;/ Nryhh; Nkhl;lhh; Source of Power",
+      "label": "Source of Power",
       "section": "",
       "preprinted": "",
       "rotate": 0,
@@ -1268,12 +1120,12 @@
       "match_option": null
     },
     {
-      "slot_id": "p1_line_68",
+      "slot_id": "p1_line_61",
       "page": 1,
       "slot_type": "underline",
       "is_dot_blank": false,
       "rect": [
-        72.5,
+        211.4,
         531.1,
         306.0,
         543.6
@@ -1287,12 +1139,12 @@
       "match_option": null
     },
     {
-      "slot_id": "p1_line_69",
+      "slot_id": "p1_line_62",
       "page": 1,
       "slot_type": "underline",
       "is_dot_blank": false,
       "rect": [
-        72.5,
+        182.6,
         625.7,
         306.0,
         638.2
@@ -1306,12 +1158,12 @@
       "match_option": null
     },
     {
-      "slot_id": "p1_line_70",
+      "slot_id": "p1_line_63",
       "page": 1,
       "slot_type": "underline",
       "is_dot_blank": false,
       "rect": [
-        72.5,
+        159.2,
         657.2,
         306.0,
         669.7
@@ -1325,11 +1177,11 @@
       "match_option": null
     },
     {
-      "slot_id": "p2_box_71",
+      "slot_id": "p2_box_64",
       "page": 2,
       "slot_type": "table_cell",
       "rect": [
-        72.5,
+        215.9,
         155.6,
         306.0,
         166.8
@@ -1343,7 +1195,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p2_box_72",
+      "slot_id": "p2_box_65",
       "page": 2,
       "slot_type": "table_cell",
       "rect": [
@@ -1361,7 +1213,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p2_box_73",
+      "slot_id": "p2_box_66",
       "page": 2,
       "slot_type": "table_cell",
       "rect": [
@@ -1379,7 +1231,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p2_box_74",
+      "slot_id": "p2_box_67",
       "page": 2,
       "slot_type": "table_cell",
       "rect": [
@@ -1397,7 +1249,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p2_box_75",
+      "slot_id": "p2_box_68",
       "page": 2,
       "slot_type": "table_cell",
       "rect": [
@@ -1415,7 +1267,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p2_box_76",
+      "slot_id": "p2_box_69",
       "page": 2,
       "slot_type": "table_cell",
       "rect": [
@@ -1433,7 +1285,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p2_box_77",
+      "slot_id": "p2_box_70",
       "page": 2,
       "slot_type": "table_cell",
       "rect": [
@@ -1446,12 +1298,12 @@
       "section": "",
       "preprinted": "",
       "rotate": 0,
-      "profile_key": null,
+      "profile_key": "land_acres",
       "skip": false,
       "match_option": null
     },
     {
-      "slot_id": "p2_box_78",
+      "slot_id": "p2_box_71",
       "page": 2,
       "slot_type": "table_cell",
       "rect": [
@@ -1469,7 +1321,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p2_box_79",
+      "slot_id": "p2_box_72",
       "page": 2,
       "slot_type": "table_cell",
       "rect": [
@@ -1487,7 +1339,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p2_box_80",
+      "slot_id": "p2_box_73",
       "page": 2,
       "slot_type": "table_cell",
       "rect": [
@@ -1505,7 +1357,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p2_box_81",
+      "slot_id": "p2_box_74",
       "page": 2,
       "slot_type": "table_cell",
       "rect": [
@@ -1523,12 +1375,12 @@
       "match_option": null
     },
     {
-      "slot_id": "p2_line_82",
+      "slot_id": "p2_line_75",
       "page": 2,
       "slot_type": "underline",
       "is_dot_blank": false,
       "rect": [
-        72.5,
+        145.9,
         89.8,
         306.0,
         102.3
@@ -1542,12 +1394,12 @@
       "match_option": null
     },
     {
-      "slot_id": "p2_line_83",
+      "slot_id": "p2_line_76",
       "page": 2,
       "slot_type": "underline",
       "is_dot_blank": false,
       "rect": [
-        72.5,
+        127.0,
         121.3,
         306.0,
         133.8
@@ -1561,31 +1413,12 @@
       "match_option": null
     },
     {
-      "slot_id": "p2_line_84",
+      "slot_id": "p2_line_77",
       "page": 2,
       "slot_type": "underline",
       "is_dot_blank": false,
       "rect": [
-        72.5,
-        184.4,
-        306.0,
-        196.9
-      ],
-      "label": "DOCUMENT ATTACH / ஆவணங்ககைள இைணக்ககவும்",
-      "section": "",
-      "preprinted": "",
-      "rotate": 0,
-      "profile_key": null,
-      "skip": false,
-      "match_option": null
-    },
-    {
-      "slot_id": "p2_line_85",
-      "page": 2,
-      "slot_type": "underline",
-      "is_dot_blank": false,
-      "rect": [
-        72.5,
+        246.1,
         215.9,
         306.0,
         228.4
@@ -1599,50 +1432,12 @@
       "match_option": null
     },
     {
-      "slot_id": "p2_line_86",
+      "slot_id": "p2_line_78",
       "page": 2,
       "slot_type": "underline",
       "is_dot_blank": false,
       "rect": [
-        72.5,
-        247.4,
-        306.0,
-        259.9
-      ],
-      "label": "Aadhaar Card Copy / ஆதார் அட் டை நகல்",
-      "section": "",
-      "preprinted": "",
-      "rotate": 0,
-      "profile_key": "aadhaar_spaced",
-      "skip": false,
-      "match_option": null
-    },
-    {
-      "slot_id": "p2_line_87",
-      "page": 2,
-      "slot_type": "underline",
-      "is_dot_blank": false,
-      "rect": [
-        72.5,
-        278.9,
-        306.0,
-        291.4
-      ],
-      "label": "Ration Card Photo / குடும்பப அட் டை புைகப்பபடம்",
-      "section": "",
-      "preprinted": "",
-      "rotate": 0,
-      "profile_key": "ration_card",
-      "skip": false,
-      "match_option": null
-    },
-    {
-      "slot_id": "p2_line_88",
-      "page": 2,
-      "slot_type": "underline",
-      "is_dot_blank": false,
-      "rect": [
-        72.5,
+        198.4,
         310.5,
         306.0,
         323.0
@@ -1656,12 +1451,12 @@
       "match_option": null
     },
     {
-      "slot_id": "p2_line_89",
+      "slot_id": "p2_line_79",
       "page": 2,
       "slot_type": "underline",
       "is_dot_blank": false,
       "rect": [
-        72.5,
+        220.5,
         342.0,
         306.0,
         354.5
@@ -1675,12 +1470,12 @@
       "match_option": null
     },
     {
-      "slot_id": "p2_line_90",
+      "slot_id": "p2_line_80",
       "page": 2,
       "slot_type": "underline",
       "is_dot_blank": false,
       "rect": [
-        72.5,
+        245.9,
         373.5,
         306.0,
         386.0
@@ -1689,7 +1484,7 @@
       "section": "",
       "preprinted": "",
       "rotate": 0,
-      "profile_key": null,
+      "profile_key": "land_acres",
       "skip": false,
       "match_option": null
     }

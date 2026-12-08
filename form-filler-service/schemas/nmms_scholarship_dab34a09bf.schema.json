@@ -9,6 +9,7 @@
       "height": 1008.0,
       "is_scanned": true,
       "ocr_rotation": 0,
+      "tess_lang": "hin+eng",
       "word_count": 539
     },
     {
@@ -17,6 +18,7 @@
       "height": 1008.0,
       "is_scanned": true,
       "ocr_rotation": 0,
+      "tess_lang": "hin+eng",
       "word_count": 587
     }
   ],
@@ -28,7 +30,7 @@
       "rect": [
         197.4,
         224.4,
-        306.9,
+        290.5,
         238.8
       ],
       "x_edges": [
@@ -37,10 +39,9 @@
         231.4,
         249.9,
         268.1,
-        290.5,
-        306.9
+        290.5
       ],
-      "cell_count": 6,
+      "cell_count": 5,
       "label": "1 Lito] 1 6 [2]s| 2 5",
       "section": "Class 8 State Code Year Centre Code Serial No.(Office to fill) Date of birth",
       "preprinted": "",
@@ -56,7 +57,7 @@
       "rect": [
         297.4,
         264.4,
-        553.8,
+        498.8,
         278.0
       ],
       "x_edges": [
@@ -71,15 +72,12 @@
         444.0,
         462.0,
         480.4,
-        498.8,
-        517.2,
-        535.6,
-        553.8
+        498.8
       ],
-      "cell_count": 14,
+      "cell_count": 11,
       "label": "LIU ऋ_]] Date Month Year",
       "section": "Class 8 State Code Year Centre Code Serial No.(Office to fill) Date of birth",
-      "preprinted": "tt)",
+      "preprinted": "",
       "rotate": 0,
       "profile_key": "dob_digits",
       "skip": false,
@@ -87,78 +85,6 @@
     },
     {
       "slot_id": "p0_comb_3",
-      "page": 0,
-      "slot_type": "comb_grid",
-      "rect": [
-        297.4,
-        294.4,
-        553.8,
-        307.6
-      ],
-      "x_edges": [
-        297.4,
-        316.9,
-        333.8,
-        352.7,
-        370.4,
-        388.4,
-        407.0,
-        425.2,
-        444.0,
-        462.0,
-        480.4,
-        498.8,
-        517.2,
-        535.6,
-        553.8
-      ],
-      "cell_count": 14,
-      "label": "ETT",
-      "section": "2. Father’s name (Do not write Mr./Dr./Prof)",
-      "preprinted": "tt tet tt tT te TP TT",
-      "rotate": 0,
-      "profile_key": null,
-      "skip": false,
-      "match_option": null
-    },
-    {
-      "slot_id": "p0_comb_4",
-      "page": 0,
-      "slot_type": "comb_grid",
-      "rect": [
-        297.4,
-        325.0,
-        553.8,
-        338.4
-      ],
-      "x_edges": [
-        297.4,
-        316.9,
-        333.8,
-        352.7,
-        370.4,
-        388.4,
-        407.0,
-        425.2,
-        444.0,
-        462.0,
-        480.4,
-        498.8,
-        517.2,
-        535.6,
-        553.8
-      ],
-      "cell_count": 14,
-      "label": "tt tet tt tT te TP TT",
-      "section": "2. Father’s name (Do not write Mr./Dr./Prof)",
-      "preprinted": "ttt ttt",
-      "rotate": 0,
-      "profile_key": null,
-      "skip": false,
-      "match_option": null
-    },
-    {
-      "slot_id": "p0_comb_5",
       "page": 0,
       "slot_type": "comb_grid",
       "rect": [
@@ -194,105 +120,13 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_comb_6",
-      "page": 0,
-      "slot_type": "comb_grid",
-      "rect": [
-        297.4,
-        478.0,
-        553.8,
-        492.7
-      ],
-      "x_edges": [
-        297.4,
-        316.9,
-        333.8,
-        352.7,
-        370.4,
-        388.4,
-        407.0,
-        425.2,
-        444.0,
-        462.0,
-        480.4,
-        498.8,
-        517.2,
-        535.6,
-        553.8
-      ],
-      "cell_count": 14,
-      "label": "",
-      "section": "8 Postal address of the candidate for correspondence (Do not write father’s or your name)",
-      "preprinted": "tt ttt] tT Tt tt tt",
-      "rotate": 0,
-      "profile_key": null,
-      "skip": false,
-      "match_option": null
-    },
-    {
-      "slot_id": "p0_comb_7",
-      "page": 0,
-      "slot_type": "comb_grid",
-      "rect": [
-        297.4,
-        492.7,
-        407.0,
-        506.6
-      ],
-      "x_edges": [
-        297.4,
-        316.9,
-        333.8,
-        352.7,
-        370.4,
-        388.4,
-        407.0
-      ],
-      "cell_count": 6,
-      "label": "",
-      "section": "8 Postal address of the candidate for correspondence (Do not write father’s or your name)",
-      "preprinted": "ttt tt",
-      "rotate": 0,
-      "profile_key": null,
-      "skip": false,
-      "match_option": null
-    },
-    {
-      "slot_id": "p0_comb_8",
-      "page": 0,
-      "slot_type": "comb_grid",
-      "rect": [
-        444.0,
-        492.7,
-        553.8,
-        506.6
-      ],
-      "x_edges": [
-        444.0,
-        462.0,
-        480.4,
-        498.8,
-        517.2,
-        535.6,
-        553.8
-      ],
-      "cell_count": 6,
-      "label": "ttt tt",
-      "section": "8 Postal address of the candidate for correspondence (Do not write father’s or your name)",
-      "preprinted": "[ [ [ [",
-      "rotate": 0,
-      "profile_key": null,
-      "skip": false,
-      "match_option": null
-    },
-    {
-      "slot_id": "p0_comb_9",
+      "slot_id": "p0_comb_4",
       "page": 0,
       "slot_type": "comb_grid",
       "rect": [
         297.4,
         522.2,
-        553.8,
+        517.2,
         535.6
       ],
       "x_edges": [
@@ -308,57 +142,19 @@
         462.0,
         480.4,
         498.8,
-        517.2,
-        535.6,
-        553.8
+        517.2
       ],
-      "cell_count": 14,
+      "cell_count": 12,
       "label": "[ [ [ studying at Class 8 level",
       "section": "9 Name and address of the School/Institution in which studying at Class 8 level",
-      "preprinted": "ti",
+      "preprinted": "",
       "rotate": 0,
-      "profile_key": null,
+      "profile_key": "aadhaar",
       "skip": false,
       "match_option": null
     },
     {
-      "slot_id": "p0_comb_10",
-      "page": 0,
-      "slot_type": "comb_grid",
-      "rect": [
-        297.4,
-        540.4,
-        553.8,
-        553.8
-      ],
-      "x_edges": [
-        297.4,
-        316.9,
-        333.8,
-        352.7,
-        370.4,
-        388.4,
-        407.0,
-        425.2,
-        444.0,
-        462.0,
-        480.4,
-        498.8,
-        517.2,
-        535.6,
-        553.8
-      ],
-      "cell_count": 14,
-      "label": "studying at Class 8 level ti",
-      "section": "9 Name and address of the School/Institution in which studying at Class 8 level",
-      "preprinted": "tt tt tT)",
-      "rotate": 0,
-      "profile_key": null,
-      "skip": false,
-      "match_option": null
-    },
-    {
-      "slot_id": "p0_comb_11",
+      "slot_id": "p0_comb_5",
       "page": 0,
       "slot_type": "comb_grid",
       "rect": [
@@ -386,7 +182,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_comb_12",
+      "slot_id": "p0_comb_6",
       "page": 0,
       "slot_type": "comb_grid",
       "rect": [
@@ -414,7 +210,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_cb_13",
+      "slot_id": "p0_cb_7",
       "page": 0,
       "slot_type": "checkbox",
       "rect": [
@@ -433,7 +229,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_cb_14",
+      "slot_id": "p0_cb_8",
       "page": 0,
       "slot_type": "checkbox",
       "rect": [
@@ -452,7 +248,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_cb_15",
+      "slot_id": "p0_cb_9",
       "page": 0,
       "slot_type": "checkbox",
       "rect": [
@@ -471,7 +267,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_cb_16",
+      "slot_id": "p0_cb_10",
       "page": 0,
       "slot_type": "checkbox",
       "rect": [
@@ -490,7 +286,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_cb_17",
+      "slot_id": "p0_cb_11",
       "page": 0,
       "slot_type": "checkbox",
       "rect": [
@@ -509,7 +305,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_cb_18",
+      "slot_id": "p0_cb_12",
       "page": 0,
       "slot_type": "checkbox",
       "rect": [
@@ -528,7 +324,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_cb_19",
+      "slot_id": "p0_cb_13",
       "page": 0,
       "slot_type": "checkbox",
       "rect": [
@@ -547,7 +343,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_cb_20",
+      "slot_id": "p0_cb_14",
       "page": 0,
       "slot_type": "checkbox",
       "rect": [
@@ -566,7 +362,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_cb_21",
+      "slot_id": "p0_cb_15",
       "page": 0,
       "slot_type": "checkbox",
       "rect": [
@@ -585,7 +381,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_cb_22",
+      "slot_id": "p0_cb_16",
       "page": 0,
       "slot_type": "checkbox",
       "rect": [
@@ -604,7 +400,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_cb_23",
+      "slot_id": "p0_cb_17",
       "page": 0,
       "slot_type": "checkbox",
       "rect": [
@@ -623,7 +419,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_cb_24",
+      "slot_id": "p0_cb_18",
       "page": 0,
       "slot_type": "checkbox",
       "rect": [
@@ -642,7 +438,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_cb_25",
+      "slot_id": "p0_cb_19",
       "page": 0,
       "slot_type": "checkbox",
       "rect": [
@@ -661,7 +457,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_cb_26",
+      "slot_id": "p0_cb_20",
       "page": 0,
       "slot_type": "checkbox",
       "rect": [
@@ -680,7 +476,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_cb_27",
+      "slot_id": "p0_cb_21",
       "page": 0,
       "slot_type": "checkbox",
       "rect": [
@@ -699,7 +495,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_cb_28",
+      "slot_id": "p0_cb_22",
       "page": 0,
       "slot_type": "checkbox",
       "rect": [
@@ -718,7 +514,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_cb_29",
+      "slot_id": "p0_cb_23",
       "page": 0,
       "slot_type": "checkbox",
       "rect": [
@@ -737,7 +533,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_cb_30",
+      "slot_id": "p0_cb_24",
       "page": 0,
       "slot_type": "checkbox",
       "rect": [
@@ -756,7 +552,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_cb_31",
+      "slot_id": "p0_cb_25",
       "page": 0,
       "slot_type": "checkbox",
       "rect": [
@@ -775,7 +571,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_cb_32",
+      "slot_id": "p0_cb_26",
       "page": 0,
       "slot_type": "checkbox",
       "rect": [
@@ -794,7 +590,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_cb_33",
+      "slot_id": "p0_cb_27",
       "page": 0,
       "slot_type": "checkbox",
       "rect": [
@@ -813,7 +609,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_cb_34",
+      "slot_id": "p0_cb_28",
       "page": 0,
       "slot_type": "checkbox",
       "rect": [
@@ -832,7 +628,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_cb_35",
+      "slot_id": "p0_cb_29",
       "page": 0,
       "slot_type": "checkbox",
       "rect": [
@@ -851,7 +647,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_cb_36",
+      "slot_id": "p0_cb_30",
       "page": 0,
       "slot_type": "checkbox",
       "rect": [
@@ -870,7 +666,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_cb_37",
+      "slot_id": "p0_cb_31",
       "page": 0,
       "slot_type": "checkbox",
       "rect": [
@@ -889,7 +685,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_cb_38",
+      "slot_id": "p0_cb_32",
       "page": 0,
       "slot_type": "checkbox",
       "rect": [
@@ -908,7 +704,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_cb_39",
+      "slot_id": "p0_cb_33",
       "page": 0,
       "slot_type": "checkbox",
       "rect": [
@@ -927,7 +723,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_cb_40",
+      "slot_id": "p0_cb_34",
       "page": 0,
       "slot_type": "checkbox",
       "rect": [
@@ -946,7 +742,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_cb_41",
+      "slot_id": "p0_cb_35",
       "page": 0,
       "slot_type": "checkbox",
       "rect": [
@@ -965,7 +761,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_cb_42",
+      "slot_id": "p0_cb_36",
       "page": 0,
       "slot_type": "checkbox",
       "rect": [
@@ -984,7 +780,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_cb_43",
+      "slot_id": "p0_cb_37",
       "page": 0,
       "slot_type": "checkbox",
       "rect": [
@@ -1003,7 +799,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_cb_44",
+      "slot_id": "p0_cb_38",
       "page": 0,
       "slot_type": "checkbox",
       "rect": [
@@ -1022,7 +818,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_cb_45",
+      "slot_id": "p0_cb_39",
       "page": 0,
       "slot_type": "checkbox",
       "rect": [
@@ -1041,7 +837,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_cb_46",
+      "slot_id": "p0_cb_40",
       "page": 0,
       "slot_type": "checkbox",
       "rect": [
@@ -1060,7 +856,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_cb_47",
+      "slot_id": "p0_cb_41",
       "page": 0,
       "slot_type": "checkbox",
       "rect": [
@@ -1079,7 +875,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_cb_48",
+      "slot_id": "p0_cb_42",
       "page": 0,
       "slot_type": "checkbox",
       "rect": [
@@ -1098,7 +894,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_cb_49",
+      "slot_id": "p0_cb_43",
       "page": 0,
       "slot_type": "checkbox",
       "rect": [
@@ -1117,7 +913,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_cb_50",
+      "slot_id": "p0_cb_44",
       "page": 0,
       "slot_type": "checkbox",
       "rect": [
@@ -1136,7 +932,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_cb_51",
+      "slot_id": "p0_cb_45",
       "page": 0,
       "slot_type": "checkbox",
       "rect": [
@@ -1155,7 +951,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_cb_52",
+      "slot_id": "p0_cb_46",
       "page": 0,
       "slot_type": "checkbox",
       "rect": [
@@ -1174,7 +970,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_box_53",
+      "slot_id": "p0_box_47",
       "page": 0,
       "slot_type": "table_cell",
       "rect": [
@@ -1192,7 +988,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_box_54",
+      "slot_id": "p0_box_48",
       "page": 0,
       "slot_type": "table_cell",
       "rect": [
@@ -1210,7 +1006,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_box_55",
+      "slot_id": "p0_box_49",
       "page": 0,
       "slot_type": "table_cell",
       "rect": [
@@ -1228,7 +1024,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_box_56",
+      "slot_id": "p0_box_50",
       "page": 0,
       "slot_type": "table_cell",
       "rect": [
@@ -1246,7 +1042,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_box_57",
+      "slot_id": "p0_box_51",
       "page": 0,
       "slot_type": "table_cell",
       "rect": [
@@ -1264,7 +1060,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_box_58",
+      "slot_id": "p0_box_52",
       "page": 0,
       "slot_type": "table_cell",
       "rect": [
@@ -1282,29 +1078,11 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_box_59",
+      "slot_id": "p0_box_54",
       "page": 0,
       "slot_type": "table_cell",
       "rect": [
-        177.5,
-        785.4,
-        214.9,
-        798.8
-      ],
-      "label": "24. Mobile",
-      "section": "STD Code Phone 23. E-mail address",
-      "preprinted": "",
-      "rotate": 0,
-      "profile_key": "mobile",
-      "skip": false,
-      "match_option": null
-    },
-    {
-      "slot_id": "p0_box_60",
-      "page": 0,
-      "slot_type": "table_cell",
-      "rect": [
-        241.3,
+        254.4,
         294.4,
         297.4,
         307.6
@@ -1318,7 +1096,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_box_61",
+      "slot_id": "p0_box_55",
       "page": 0,
       "slot_type": "table_cell",
       "rect": [
@@ -1336,7 +1114,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_box_62",
+      "slot_id": "p0_box_56",
       "page": 0,
       "slot_type": "table_cell",
       "rect": [
@@ -1349,12 +1127,12 @@
       "section": "9 Name and address of the School/Institution in which studying at Class 8 level",
       "preprinted": "",
       "rotate": 0,
-      "profile_key": null,
+      "profile_key": "institution",
       "skip": false,
       "match_option": null
     },
     {
-      "slot_id": "p0_box_63",
+      "slot_id": "p0_box_57",
       "page": 0,
       "slot_type": "table_cell",
       "rect": [
@@ -1367,12 +1145,12 @@
       "section": "9 Name and address of the School/Institution in which studying at Class 8 level",
       "preprinted": "",
       "rotate": 0,
-      "profile_key": null,
+      "profile_key": "institution",
       "skip": false,
       "match_option": null
     },
     {
-      "slot_id": "p0_box_64",
+      "slot_id": "p0_box_58",
       "page": 0,
       "slot_type": "table_cell",
       "rect": [
@@ -1390,7 +1168,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_box_65",
+      "slot_id": "p0_box_59",
       "page": 0,
       "slot_type": "table_cell",
       "rect": [
@@ -1408,7 +1186,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_box_66",
+      "slot_id": "p0_box_60",
       "page": 0,
       "slot_type": "table_cell",
       "rect": [
@@ -1426,7 +1204,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_box_67",
+      "slot_id": "p0_box_61",
       "page": 0,
       "slot_type": "table_cell",
       "rect": [
@@ -1444,7 +1222,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_box_68",
+      "slot_id": "p0_box_62",
       "page": 0,
       "slot_type": "table_cell",
       "rect": [
@@ -1457,12 +1235,12 @@
       "section": "9 Name and address of the School/Institution in which studying at Class 8 level",
       "preprinted": "",
       "rotate": 0,
-      "profile_key": null,
+      "profile_key": "institution",
       "skip": false,
       "match_option": null
     },
     {
-      "slot_id": "p0_box_69",
+      "slot_id": "p0_box_63",
       "page": 0,
       "slot_type": "table_cell",
       "rect": [
@@ -1480,7 +1258,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_box_70",
+      "slot_id": "p0_box_64",
       "page": 0,
       "slot_type": "table_cell",
       "rect": [
@@ -1498,7 +1276,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_box_71",
+      "slot_id": "p0_box_65",
       "page": 0,
       "slot_type": "table_cell",
       "rect": [
@@ -1516,7 +1294,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_box_72",
+      "slot_id": "p0_box_66",
       "page": 0,
       "slot_type": "table_cell",
       "rect": [
@@ -1534,7 +1312,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_box_73",
+      "slot_id": "p0_box_67",
       "page": 0,
       "slot_type": "table_cell",
       "rect": [
@@ -1552,45 +1330,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_line_74",
-      "page": 0,
-      "slot_type": "underline",
-      "is_dot_blank": false,
-      "rect": [
-        475.2,
-        209.2,
-        540.4,
-        221.7
-      ],
-      "label": "Serial No.(Office to fill) Date of birth",
-      "section": "Name & Address of the agency conducting the NMMSS Examination: SCERT, endorsed by the Head",
-      "preprinted": "",
-      "rotate": 0,
-      "profile_key": "dob",
-      "skip": false,
-      "match_option": null
-    },
-    {
-      "slot_id": "p0_line_75",
-      "page": 0,
-      "slot_type": "underline",
-      "is_dot_blank": false,
-      "rect": [
-        334.4,
-        396.2,
-        474.8,
-        408.7
-      ],
-      "label": "belong to OBC Category (Please Refer details given on",
-      "section": "2. Father’s name (Do not write Mr./Dr./Prof)",
-      "preprinted": "",
-      "rotate": 0,
-      "profile_key": "caste_category",
-      "skip": false,
-      "match_option": null
-    },
-    {
-      "slot_id": "p0_line_76",
+      "slot_id": "p0_line_68",
       "page": 0,
       "slot_type": "underline",
       "is_dot_blank": false,
@@ -1609,26 +1349,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_line_77",
-      "page": 0,
-      "slot_type": "underline",
-      "is_dot_blank": false,
-      "rect": [
-        345.6,
-        673.8,
-        383.2,
-        686.3
-      ],
-      "label": "education [ Father’s Occupation [ Mother’s",
-      "section": "",
-      "preprinted": "",
-      "rotate": 0,
-      "profile_key": "father_spouse_name",
-      "skip": false,
-      "match_option": null
-    },
-    {
-      "slot_id": "p0_line_78",
+      "slot_id": "p0_line_69",
       "page": 0,
       "slot_type": "underline",
       "is_dot_blank": false,
@@ -1647,45 +1368,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_line_79",
-      "page": 0,
-      "slot_type": "underline",
-      "is_dot_blank": false,
-      "rect": [
-        398.0,
-        760.2,
-        551.6,
-        772.7
-      ],
-      "label": "TT) CTT TT TT]",
-      "section": "Father’s education Father’s Occupation Mother’s education Mother’s Occupation",
-      "preprinted": "",
-      "rotate": 0,
-      "profile_key": null,
-      "skip": false,
-      "match_option": null
-    },
-    {
-      "slot_id": "p0_line_80",
-      "page": 0,
-      "slot_type": "underline",
-      "is_dot_blank": false,
-      "rect": [
-        172.4,
-        771.4,
-        288.4,
-        783.9
-      ],
-      "label": "Code STD",
-      "section": "Father’s education Father’s Occupation Mother’s education Mother’s Occupation",
-      "preprinted": "",
-      "rotate": 0,
-      "profile_key": null,
-      "skip": false,
-      "match_option": null
-    },
-    {
-      "slot_id": "p1_cb_81",
+      "slot_id": "p1_cb_70",
       "page": 1,
       "slot_type": "checkbox",
       "rect": [
@@ -1704,7 +1387,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p1_cb_82",
+      "slot_id": "p1_cb_71",
       "page": 1,
       "slot_type": "checkbox",
       "rect": [
@@ -1723,7 +1406,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p1_cb_83",
+      "slot_id": "p1_cb_72",
       "page": 1,
       "slot_type": "checkbox",
       "rect": [
@@ -1742,7 +1425,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p1_cb_84",
+      "slot_id": "p1_cb_73",
       "page": 1,
       "slot_type": "checkbox",
       "rect": [
@@ -1761,7 +1444,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p1_cb_85",
+      "slot_id": "p1_cb_74",
       "page": 1,
       "slot_type": "checkbox",
       "rect": [
@@ -1780,7 +1463,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p1_cb_86",
+      "slot_id": "p1_cb_75",
       "page": 1,
       "slot_type": "checkbox",
       "rect": [
@@ -1799,7 +1482,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p1_cb_87",
+      "slot_id": "p1_cb_76",
       "page": 1,
       "slot_type": "checkbox",
       "rect": [
@@ -1818,7 +1501,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p1_cb_88",
+      "slot_id": "p1_cb_77",
       "page": 1,
       "slot_type": "checkbox",
       "rect": [
@@ -1837,7 +1520,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p1_cb_89",
+      "slot_id": "p1_cb_78",
       "page": 1,
       "slot_type": "checkbox",
       "rect": [
@@ -1856,7 +1539,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p1_cb_90",
+      "slot_id": "p1_cb_79",
       "page": 1,
       "slot_type": "checkbox",
       "rect": [
@@ -1875,7 +1558,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p1_cell_91",
+      "slot_id": "p1_cell_80",
       "page": 1,
       "slot_type": "table_cell",
       "rect": [
@@ -1893,7 +1576,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p1_cell_92",
+      "slot_id": "p1_cell_81",
       "page": 1,
       "slot_type": "table_cell",
       "rect": [
@@ -1911,7 +1594,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p1_cell_93",
+      "slot_id": "p1_cell_82",
       "page": 1,
       "slot_type": "table_cell",
       "rect": [
@@ -1929,7 +1612,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p1_cell_94",
+      "slot_id": "p1_cell_83",
       "page": 1,
       "slot_type": "table_cell",
       "rect": [
@@ -1947,7 +1630,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p1_cell_95",
+      "slot_id": "p1_cell_84",
       "page": 1,
       "slot_type": "table_cell",
       "rect": [
@@ -1965,25 +1648,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p1_cell_96",
-      "page": 1,
-      "slot_type": "table_cell",
-      "rect": [
-        307.2,
-        462.2,
-        341.0,
-        474.7
-      ],
-      "label": "Seconda",
-      "section": "Medium of Examination Education of Father or Mother Manipur",
-      "preprinted": "",
-      "rotate": 0,
-      "profile_key": null,
-      "skip": false,
-      "match_option": null
-    },
-    {
-      "slot_id": "p1_cell_97",
+      "slot_id": "p1_cell_86",
       "page": 1,
       "slot_type": "table_cell",
       "rect": [
@@ -2001,7 +1666,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p1_cell_98",
+      "slot_id": "p1_cell_87",
       "page": 1,
       "slot_type": "table_cell",
       "rect": [
@@ -2019,7 +1684,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p1_cell_99",
+      "slot_id": "p1_cell_88",
       "page": 1,
       "slot_type": "table_cell",
       "rect": [
@@ -2037,7 +1702,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p1_cell_100",
+      "slot_id": "p1_cell_89",
       "page": 1,
       "slot_type": "table_cell",
       "rect": [
@@ -2055,7 +1720,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p1_cell_101",
+      "slot_id": "p1_cell_90",
       "page": 1,
       "slot_type": "table_cell",
       "rect": [
@@ -2073,7 +1738,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p1_cell_102",
+      "slot_id": "p1_cell_91",
       "page": 1,
       "slot_type": "table_cell",
       "rect": [
@@ -2091,7 +1756,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p1_cell_103",
+      "slot_id": "p1_cell_92",
       "page": 1,
       "slot_type": "table_cell",
       "rect": [
@@ -2109,7 +1774,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p1_cell_104",
+      "slot_id": "p1_cell_93",
       "page": 1,
       "slot_type": "table_cell",
       "rect": [
@@ -2127,25 +1792,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p1_col_105",
-      "page": 1,
-      "slot_type": "table_cell",
-      "rect": [
-        409.0,
-        364.4,
-        455.2,
-        382.0
-      ],
-      "label": "[ Region ion",
-      "section": "Postal Address: do not try to write complete address in one line. Break it appropriately a",
-      "preprinted": "",
-      "rotate": 0,
-      "profile_key": null,
-      "skip": false,
-      "match_option": null
-    },
-    {
-      "slot_id": "p1_col_106",
+      "slot_id": "p1_col_95",
       "page": 1,
       "slot_type": "table_cell",
       "rect": [
@@ -2163,7 +1810,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p1_col_107",
+      "slot_id": "p1_col_96",
       "page": 1,
       "slot_type": "table_cell",
       "rect": [
@@ -2181,7 +1828,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p1_col_108",
+      "slot_id": "p1_col_97",
       "page": 1,
       "slot_type": "table_cell",
       "rect": [
@@ -2199,7 +1846,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p1_col_109",
+      "slot_id": "p1_col_98",
       "page": 1,
       "slot_type": "table_cell",
       "rect": [
@@ -2217,7 +1864,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p1_col_110",
+      "slot_id": "p1_col_99",
       "page": 1,
       "slot_type": "table_cell",
       "rect": [
@@ -2235,7 +1882,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p1_col_111",
+      "slot_id": "p1_col_100",
       "page": 1,
       "slot_type": "table_cell",
       "rect": [
@@ -2253,7 +1900,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p1_box_112",
+      "slot_id": "p1_box_101",
       "page": 1,
       "slot_type": "table_cell",
       "rect": [
@@ -2271,7 +1918,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p1_box_113",
+      "slot_id": "p1_box_102",
       "page": 1,
       "slot_type": "table_cell",
       "rect": [
@@ -2289,7 +1936,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p1_box_114",
+      "slot_id": "p1_box_103",
       "page": 1,
       "slot_type": "table_cell",
       "rect": [
@@ -2307,7 +1954,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p1_box_115",
+      "slot_id": "p1_box_104",
       "page": 1,
       "slot_type": "table_cell",
       "rect": [
@@ -2325,7 +1972,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p1_box_116",
+      "slot_id": "p1_box_105",
       "page": 1,
       "slot_type": "table_cell",
       "rect": [
@@ -2343,7 +1990,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p1_box_117",
+      "slot_id": "p1_box_106",
       "page": 1,
       "slot_type": "table_cell",
       "rect": [
@@ -2361,7 +2008,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p1_box_118",
+      "slot_id": "p1_box_107",
       "page": 1,
       "slot_type": "table_cell",
       "rect": [
@@ -2379,7 +2026,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p1_box_119",
+      "slot_id": "p1_box_108",
       "page": 1,
       "slot_type": "table_cell",
       "rect": [
@@ -2397,7 +2044,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p1_box_120",
+      "slot_id": "p1_box_109",
       "page": 1,
       "slot_type": "table_cell",
       "rect": [
@@ -2415,7 +2062,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p1_box_121",
+      "slot_id": "p1_box_110",
       "page": 1,
       "slot_type": "table_cell",
       "rect": [
@@ -2433,7 +2080,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p1_box_122",
+      "slot_id": "p1_box_111",
       "page": 1,
       "slot_type": "table_cell",
       "rect": [
@@ -2451,7 +2098,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p1_box_123",
+      "slot_id": "p1_box_112",
       "page": 1,
       "slot_type": "table_cell",
       "rect": [
@@ -2469,7 +2116,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p1_box_124",
+      "slot_id": "p1_box_113",
       "page": 1,
       "slot_type": "table_cell",
       "rect": [
@@ -2487,7 +2134,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p1_box_125",
+      "slot_id": "p1_box_114",
       "page": 1,
       "slot_type": "table_cell",
       "rect": [
@@ -2500,30 +2147,12 @@
       "section": "",
       "preprinted": "",
       "rotate": 0,
-      "profile_key": null,
+      "profile_key": "institution",
       "skip": false,
       "match_option": null
     },
     {
-      "slot_id": "p1_box_126",
-      "page": 1,
-      "slot_type": "table_cell",
-      "rect": [
-        409.0,
-        446.6,
-        455.2,
-        462.2
-      ],
-      "label": "Nagaland Sikkim",
-      "section": "Medium of Examination Education of Father or Mother Manipur",
-      "preprinted": "",
-      "rotate": 0,
-      "profile_key": "land_acres",
-      "skip": false,
-      "match_option": null
-    },
-    {
-      "slot_id": "p1_box_127",
+      "slot_id": "p1_box_116",
       "page": 1,
       "slot_type": "table_cell",
       "rect": [
@@ -2541,7 +2170,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p1_box_128",
+      "slot_id": "p1_box_117",
       "page": 1,
       "slot_type": "table_cell",
       "rect": [
@@ -2554,12 +2183,12 @@
       "section": "",
       "preprinted": "",
       "rotate": 0,
-      "profile_key": null,
+      "profile_key": "institution",
       "skip": false,
       "match_option": null
     },
     {
-      "slot_id": "p1_box_129",
+      "slot_id": "p1_box_118",
       "page": 1,
       "slot_type": "table_cell",
       "rect": [
@@ -2577,7 +2206,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p1_box_130",
+      "slot_id": "p1_box_119",
       "page": 1,
       "slot_type": "table_cell",
       "rect": [
@@ -2595,7 +2224,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p1_box_131",
+      "slot_id": "p1_box_120",
       "page": 1,
       "slot_type": "table_cell",
       "rect": [
@@ -2613,7 +2242,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p1_box_132",
+      "slot_id": "p1_box_121",
       "page": 1,
       "slot_type": "table_cell",
       "rect": [
@@ -2631,7 +2260,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p1_box_133",
+      "slot_id": "p1_box_122",
       "page": 1,
       "slot_type": "table_cell",
       "rect": [
@@ -2649,7 +2278,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p1_box_134",
+      "slot_id": "p1_box_123",
       "page": 1,
       "slot_type": "table_cell",
       "rect": [
@@ -2667,7 +2296,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p1_box_135",
+      "slot_id": "p1_box_124",
       "page": 1,
       "slot_type": "table_cell",
       "rect": [
@@ -2685,7 +2314,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p1_box_136",
+      "slot_id": "p1_box_125",
       "page": 1,
       "slot_type": "table_cell",
       "rect": [
@@ -2703,17 +2332,17 @@
       "match_option": null
     },
     {
-      "slot_id": "p1_line_137",
+      "slot_id": "p1_line_126",
       "page": 1,
       "slot_type": "underline",
       "is_dot_blank": false,
       "rect": [
-        209.6,
+        240.4,
         265.2,
         298.0,
         277.7
       ],
-      "label": "writing Name and Address.",
+      "label": "writing Name and Address. |? Pp",
       "section": "5. It is the responsibility of the candidate and the principal of the school to deposit th",
       "preprinted": "",
       "rotate": 0,
@@ -2722,17 +2351,17 @@
       "match_option": null
     },
     {
-      "slot_id": "p1_line_138",
+      "slot_id": "p1_line_127",
       "page": 1,
       "slot_type": "underline",
       "is_dot_blank": false,
       "rect": [
-        408.4,
+        445.6,
         318.2,
         582.8,
         330.7
       ],
-      "label": "I J? [A]?",
+      "label": "[ Region",
       "section": "Postal Address: do not try to write complete address in one line. Break it appropriately a",
       "preprinted": "",
       "rotate": 0,
@@ -2741,7 +2370,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p1_line_139",
+      "slot_id": "p1_line_128",
       "page": 1,
       "slot_type": "underline",
       "is_dot_blank": false,
@@ -2751,7 +2380,7 @@
         203.6,
         342.5
       ],
-      "label": "J? [A]? I",
+      "label": "line. Break it appropriately as shown below: I",
       "section": "Postal Address: do not try to write complete address in one line. Break it appropriately a",
       "preprinted": "",
       "rotate": 0,
@@ -2760,45 +2389,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p1_line_140",
-      "page": 1,
-      "slot_type": "underline",
-      "is_dot_blank": false,
-      "rect": [
-        239.2,
-        330.0,
-        350.4,
-        342.5
-      ],
-      "label": "J? [A]? I",
-      "section": "Postal Address: do not try to write complete address in one line. Break it appropriately a",
-      "preprinted": "",
-      "rotate": 0,
-      "profile_key": null,
-      "skip": false,
-      "match_option": null
-    },
-    {
-      "slot_id": "p1_line_141",
-      "page": 1,
-      "slot_type": "underline",
-      "is_dot_blank": false,
-      "rect": [
-        434.0,
-        352.0,
-        582.8,
-        364.5
-      ],
-      "label": "East",
-      "section": "Postal Address: do not try to write complete address in one line. Break it appropriately a",
-      "preprinted": "",
-      "rotate": 0,
-      "profile_key": null,
-      "skip": false,
-      "match_option": null
-    },
-    {
-      "slot_id": "p1_line_142",
+      "slot_id": "p1_line_129",
       "page": 1,
       "slot_type": "underline",
       "is_dot_blank": false,
@@ -2808,7 +2399,7 @@
         340.8,
         381.9
       ],
-      "label": "Cl E|N N A I PIN East Assam",
+      "label": "ll Cl E|N N A I PIN East",
       "section": "Postal Address: do not try to write complete address in one line. Break it appropriately a",
       "preprinted": "",
       "rotate": 0,
@@ -2817,45 +2408,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p1_line_143",
-      "page": 1,
-      "slot_type": "underline",
-      "is_dot_blank": false,
-      "rect": [
-        292.0,
-        392.8,
-        340.8,
-        405.3
-      ],
-      "label": "(Refer item (Refer item Nos & to to",
-      "section": "Medium of Examination Education of Father or Mother Manipur",
-      "preprinted": "",
-      "rotate": 0,
-      "profile_key": null,
-      "skip": false,
-      "match_option": null
-    },
-    {
-      "slot_id": "p1_line_144",
-      "page": 1,
-      "slot_type": "underline",
-      "is_dot_blank": false,
-      "rect": [
-        105.6,
-        415.2,
-        340.8,
-        427.7
-      ],
-      "label": "Examination",
-      "section": "Medium of Examination Education of Father or Mother Manipur",
-      "preprinted": "",
-      "rotate": 0,
-      "profile_key": null,
-      "skip": false,
-      "match_option": null
-    },
-    {
-      "slot_id": "p1_line_145",
+      "slot_id": "p1_line_130",
       "page": 1,
       "slot_type": "underline",
       "is_dot_blank": false,
@@ -2874,7 +2427,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p1_line_146",
+      "slot_id": "p1_line_131",
       "page": 1,
       "slot_type": "underline",
       "is_dot_blank": false,
@@ -2884,7 +2437,7 @@
         340.8,
         439.3
       ],
-      "label": "Assamese ll No Formal Education",
+      "label": "Examination Assamese ll No Formal Education",
       "section": "Medium of Examination Education of Father or Mother Manipur",
       "preprinted": "",
       "rotate": 0,
@@ -2893,12 +2446,12 @@
       "match_option": null
     },
     {
-      "slot_id": "p1_line_147",
+      "slot_id": "p1_line_132",
       "page": 1,
       "slot_type": "underline",
       "is_dot_blank": false,
       "rect": [
-        229.2,
+        257.2,
         509.2,
         340.8,
         521.7
@@ -2912,36 +2465,17 @@
       "match_option": null
     },
     {
-      "slot_id": "p1_line_148",
+      "slot_id": "p1_line_133",
       "page": 1,
       "slot_type": "underline",
       "is_dot_blank": false,
       "rect": [
-        266.4,
+        269.2,
         543.2,
         340.8,
         555.7
       ],
-      "label": "Medicaine, MCA,",
-      "section": "",
-      "preprinted": "",
-      "rotate": 0,
-      "profile_key": null,
-      "skip": false,
-      "match_option": null
-    },
-    {
-      "slot_id": "p1_line_149",
-      "page": 1,
-      "slot_type": "underline",
-      "is_dot_blank": false,
-      "rect": [
-        172.0,
-        590.4,
-        340.8,
-        602.9
-      ],
-      "label": "Urdu 23",
+      "label": "(Engineering, Law, Medicaine, MCA,",
       "section": "",
       "preprinted": "",
       "rotate": 0,

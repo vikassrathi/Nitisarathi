@@ -9,6 +9,7 @@
       "height": 842.0,
       "is_scanned": false,
       "ocr_rotation": 0,
+      "tess_lang": "hin+eng",
       "word_count": 185
     },
     {
@@ -17,6 +18,7 @@
       "height": 842.0,
       "is_scanned": false,
       "ocr_rotation": 0,
+      "tess_lang": "hin+eng",
       "word_count": 276
     }
   ],
@@ -107,7 +109,7 @@
       "section": "Father’s /Husband’s Name",
       "preprinted": "",
       "rotate": 0,
-      "profile_key": "qualification",
+      "profile_key": "course",
       "skip": false,
       "match_option": null
     },
@@ -872,7 +874,7 @@
       "page": 0,
       "slot_type": "table_cell",
       "rect": [
-        49.6,
+        89.2,
         213.4,
         201.6,
         238.7
@@ -945,12 +947,12 @@
       "slot_type": "underline",
       "is_dot_blank": true,
       "rect": [
-        42.6,
+        101.4,
         130.9,
         155.7,
         145.8
       ],
-      "label": "The Manager UCO Bank Branch",
+      "label": "Manager Bank Branch",
       "section": "UCO Bank",
       "preprinted": "",
       "rotate": 0,
@@ -1100,24 +1102,6 @@
       "rotate": 0,
       "profile_key": null,
       "skip": true,
-      "match_option": null
-    },
-    {
-      "slot_id": "p1_sub_61",
-      "page": 1,
-      "slot_type": "table_cell",
-      "rect": [
-        237.6,
-        145.7,
-        557.6,
-        176.9
-      ],
-      "label": "No. of installments: Amount Rs. p.m.",
-      "section": "",
-      "preprinted": "No. of installments: Amount Rs. p.m.",
-      "rotate": 0,
-      "profile_key": null,
-      "skip": false,
       "match_option": null
     }
   ]

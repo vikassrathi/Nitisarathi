@@ -7,17 +7,19 @@
       "page": 0,
       "width": 612.0,
       "height": 792.0,
-      "is_scanned": false,
+      "is_scanned": true,
       "ocr_rotation": 0,
-      "word_count": 297
+      "tess_lang": "kan+eng",
+      "word_count": 166
     },
     {
       "page": 1,
       "width": 612.0,
       "height": 792.0,
-      "is_scanned": false,
+      "is_scanned": true,
       "ocr_rotation": 0,
-      "word_count": 382
+      "tess_lang": "kan+eng",
+      "word_count": 306
     }
   ],
   "slots": [
@@ -31,9 +33,9 @@
         554.9,
         529.9
       ],
-      "label": "",
+      "label": "ಎಸ್‌.ಸಿ.[] ಎಸ್‌.ಟಿ.[] ಒಬಿಸಿ [ಇತರೆ",
       "option_text": "",
-      "section": "",
+      "section": "ಪತಿಯ 6AG)/Husband Name",
       "preprinted": "",
       "rotate": 0,
       "profile_key": null,
@@ -45,14 +47,14 @@
       "page": 0,
       "slot_type": "checkbox",
       "rect": [
-        349.0,
+        346.3,
         518.7,
-        360.2,
+        359.0,
         529.9
       ],
       "label": "",
-      "option_text": "",
-      "section": "",
+      "option_text": "ಎಸ್‌.ಟಿ.[] ಒಬಿಸಿ",
+      "section": "ಪತಿಯ 6AG)/Husband Name",
       "preprinted": "",
       "rotate": 0,
       "profile_key": null,
@@ -64,14 +66,14 @@
       "page": 0,
       "slot_type": "checkbox",
       "rect": [
-        477.9,
+        411.8,
         518.7,
-        489.1,
+        424.6,
         529.9
       ],
-      "label": "",
-      "option_text": "",
-      "section": "",
+      "label": "ಎಸ್‌.ಸಿ.[]",
+      "option_text": "ಒಬಿಸಿ [ಇತರೆ",
+      "section": "ಪತಿಯ 6AG)/Husband Name",
       "preprinted": "",
       "rotate": 0,
       "profile_key": null,
@@ -83,14 +85,14 @@
       "page": 0,
       "slot_type": "checkbox",
       "rect": [
-        411.8,
+        477.9,
         518.7,
-        424.5,
+        491.5,
         529.9
       ],
-      "label": "",
-      "option_text": "",
-      "section": "",
+      "label": "ಎಸ್‌.ಸಿ.[] ಎಸ್‌.ಟಿ.[]",
+      "option_text": "[ಇತರೆ []",
+      "section": "ಪತಿಯ 6AG)/Husband Name",
       "preprinted": "",
       "rotate": 0,
       "profile_key": null,
@@ -102,16 +104,16 @@
       "page": 0,
       "slot_type": "table_cell",
       "rect": [
-        254.3,
-        126.8,
-        453.8,
-        268.4
+        305.0,
+        360.1,
+        581.2,
+        396.1
       ],
-      "label": "ª« ¹º »º ª¼½ ¾ ¿ qn ²± À Á ³ ´±µ ¶«·¸",
-      "section": "",
+      "label": "ಮನೆಯ ಯಜಮಾನಿಯ ಸ೦ಖ್ಯೆ ಆಧಾರ್‌ Aadhaar Number of the Head of the Family",
+      "section": "Name of the Head of the Family and Address",
       "preprinted": "",
       "rotate": 0,
-      "profile_key": null,
+      "profile_key": "aadhaar_spaced",
       "skip": false,
       "match_option": null
     },
@@ -121,15 +123,15 @@
       "slot_type": "table_cell",
       "rect": [
         305.0,
-        360.1,
+        396.1,
         581.2,
-        396.1
+        451.6
       ],
-      "label": "N OP P QR SP YZ 0 % ëì : JT 5672 V T U J V T W 734",
-      "section": "",
+      "label": "ಹಣ ಪಾವತಿ ಮಾಡಬೇಕಾದ ಮನೆಯ ಯಜಮಾನಿಯ ಬ್ಯಾಲಕ್‌ ಖಾತೆ ವಿವರಗಳು/ Bank account details of the Head of the Family to receive the scheme amount",
+      "section": "Name of the Head of the Family and Address",
       "preprinted": "",
       "rotate": 0,
-      "profile_key": null,
+      "profile_key": "bank_account_no",
       "skip": false,
       "match_option": null
     },
@@ -139,15 +141,15 @@
       "slot_type": "table_cell",
       "rect": [
         305.0,
-        396.1,
+        451.6,
         581.2,
-        451.6
+        476.1
       ],
-      "label": "îï ð ? R ñA B C N OP P QR SP ò ìóô õ ö á ÷>G ø 9ç 88 69 J 34I V T U J V T W 734 8 3ù T I8T 7 7 69",
-      "section": "",
+      "label": "ಪತಿಯ 6AG)/Husband Name",
+      "section": "ಯಜಮಾನಿಯ ಬ್ಯಾಲಕ್‌ ಖಾತೆ ವಿವರಗಳು/ Bank",
       "preprinted": "",
       "rotate": 0,
-      "profile_key": null,
+      "profile_key": "father_spouse_name",
       "skip": false,
       "match_option": null
     },
@@ -157,15 +159,15 @@
       "slot_type": "table_cell",
       "rect": [
         305.0,
-        451.6,
+        476.1,
         581.2,
-        476.1
+        514.0
       ],
-      "label": "&?P Þ)ß U6I2 9J 5 7",
-      "section": "",
+      "label": "ಪತಿಯ ಆಧಾರ್‌ Aadhaar Number",
+      "section": "ಪತಿಯ 6AG)/Husband Name",
       "preprinted": "",
       "rotate": 0,
-      "profile_key": null,
+      "profile_key": "aadhaar_spaced",
       "skip": false,
       "match_option": null
     },
@@ -175,30 +177,50 @@
       "slot_type": "table_cell",
       "rect": [
         305.0,
-        476.1,
-        581.2,
-        514.0
-      ],
-      "label": "&?P YZ 0 % ëì U6I2 9JkI : JT 5672",
-      "section": "",
-      "preprinted": "",
-      "rotate": 0,
-      "profile_key": null,
-      "skip": false,
-      "match_option": null
-    },
-    {
-      "slot_id": "p0_cell_10",
-      "page": 0,
-      "slot_type": "table_cell",
-      "rect": [
-        305.0,
         553.4,
         581.2,
-        600.9
+        600.8
       ],
-      "label": "% &'()* + , - . /0 1 234 5672 8 9 8 :;;438 9",
-      "section": "",
+      "label": "ಸಂಪರ್ಕಿಸಲು ಮೊಬೈಲ್‌ ನ೦ಬರ್‌/ Mobile Number to contact Applicant",
+      "section": "ಪತಿಯ 6AG)/Husband Name",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "mobile",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_10",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        463.6,
+        631.8,
+        570.0,
+        648.1
+      ],
+      "label": "a) ಮನೆಯ ಯಜಮಾನಿಯ related to the Head of the Family:",
+      "section": "to contact Applicant",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "applicant_name",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_11",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        342.0,
+        693.8,
+        570.0,
+        705.3
+      ],
+      "label": "0) documents:",
+      "section": "to contact Applicant",
       "preprinted": "",
       "rotate": 0,
       "profile_key": null,
@@ -206,57 +228,41 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_box_11",
-      "page": 0,
-      "slot_type": "table_cell",
+      "slot_id": "p1_line_12",
+      "page": 1,
+      "slot_type": "underline",
+      "is_dot_blank": false,
       "rect": [
-        56.7,
-        514.0,
-        305.0,
-        553.4
+        57.2,
+        417.0,
+        239.2,
+        429.5
       ],
-      "label": "V T U J V T W 734",
-      "section": "",
+      "label": "I",
+      "section": "ತ... Signature of the Applicant/ LTM of Applicant",
       "preprinted": "",
       "rotate": 0,
       "profile_key": null,
-      "skip": false,
+      "skip": true,
       "match_option": null
     },
     {
-      "slot_id": "p0_sub_12",
-      "page": 0,
-      "slot_type": "table_cell",
+      "slot_id": "p1_line_13",
+      "page": 1,
+      "slot_type": "underline",
+      "is_dot_blank": false,
       "rect": [
-        331.6,
-        600.9,
-        581.2,
-        632.6
+        279.2,
+        417.0,
+        521.2,
+        429.5
       ],
-      "label": "=>?@)A B C D EF>G H 867 9 I 2 984 I J",
-      "section": "",
-      "preprinted": "=>?@)A B C D EF>G H 867 9 I 2 984 I J",
+      "label": "W/D/O",
+      "section": "ತ... Signature of the Applicant/ LTM of Applicant",
+      "preprinted": "",
       "rotate": 0,
       "profile_key": null,
-      "skip": false,
-      "match_option": null
-    },
-    {
-      "slot_id": "p0_sub_13",
-      "page": 0,
-      "slot_type": "table_cell",
-      "rect": [
-        390.8,
-        268.4,
-        581.2,
-        360.1
-      ],
-      "label": "ã ä få æ 46çè éFf H3I 38 è",
-      "section": "",
-      "preprinted": "ã ä få æ 46çè éFf H3I 38 è",
-      "rotate": 0,
-      "profile_key": null,
-      "skip": false,
+      "skip": true,
       "match_option": null
     },
     {
@@ -265,17 +271,36 @@
       "slot_type": "underline",
       "is_dot_blank": false,
       "rect": [
-        263.6,
-        59.9,
-        353.4,
-        72.4
+        228.8,
+        601.6,
+        301.2,
+        614.1
       ],
-      "label": "e fB g Mhi",
-      "section": "",
+      "label": "ನಾನು",
+      "section": "(Signature/Thumb impression of Head of the (Signature/Thumb impression of the husband)",
       "preprinted": "",
       "rotate": 0,
       "profile_key": null,
-      "skip": false,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_line_15",
+      "page": 1,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        95.6,
+        616.4,
+        207.6,
+        628.9
+      ],
+      "label": "ನನ್ನ ಆಧಾರ್‌ ಮಾಹಿತಿ",
+      "section": "(Signature/Thumb impression of Head of the (Signature/Thumb impression of the husband)",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
       "match_option": null
     }
   ]

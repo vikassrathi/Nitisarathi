@@ -9,88 +9,13 @@
       "height": 842.0,
       "is_scanned": true,
       "ocr_rotation": 0,
-      "word_count": 125
+      "tess_lang": "hin+mar+eng",
+      "word_count": 126
     }
   ],
   "slots": [
     {
       "slot_id": "p0_line_1",
-      "page": 0,
-      "slot_type": "underline",
-      "is_dot_blank": false,
-      "rect": [
-        277.6,
-        86.0,
-        315.6,
-        98.5
-      ],
-      "label": "समाज",
-      "section": "",
-      "preprinted": "",
-      "rotate": 0,
-      "profile_key": null,
-      "skip": false,
-      "match_option": null
-    },
-    {
-      "slot_id": "p0_line_2",
-      "page": 0,
-      "slot_type": "underline",
-      "is_dot_blank": false,
-      "rect": [
-        211.2,
-        161.2,
-        248.0,
-        173.7
-      ],
-      "label": "पेंशन पेंशन",
-      "section": "",
-      "preprinted": "",
-      "rotate": 0,
-      "profile_key": null,
-      "skip": false,
-      "match_option": null
-    },
-    {
-      "slot_id": "p0_line_3",
-      "page": 0,
-      "slot_type": "underline",
-      "is_dot_blank": false,
-      "rect": [
-        300.4,
-        161.2,
-        352.4,
-        173.7
-      ],
-      "label": "पेंशन",
-      "section": "",
-      "preprinted": "",
-      "rotate": 0,
-      "profile_key": null,
-      "skip": false,
-      "match_option": null
-    },
-    {
-      "slot_id": "p0_line_4",
-      "page": 0,
-      "slot_type": "underline",
-      "is_dot_blank": false,
-      "rect": [
-        173.6,
-        276.6,
-        210.8,
-        289.1
-      ],
-      "label": "सरकार मेरे खिलाफ कानूनी",
-      "section": "नगर निगम इकाइयों, नई दिल्‍ली नगर पालिका या अन्य) से कोई आर्थिक सहायता या सरकारी पेंशन नहीं",
-      "preprinted": "",
-      "rotate": 0,
-      "profile_key": null,
-      "skip": false,
-      "match_option": null
-    },
-    {
-      "slot_id": "p0_line_5",
       "page": 0,
       "slot_type": "underline",
       "is_dot_blank": false,
@@ -101,7 +26,7 @@
         382.5
       ],
       "label": "आवेदक/ संरक्षक* का नाम",
-      "section": "आवेदक/ संरक्षक+ का हस्ताक्षर/ अंगूठे का निशान",
+      "section": "आवेदक/ संरक्षक* का हस्ताक्षर/ अंगूठे निशान",
       "preprinted": "",
       "rotate": 0,
       "profile_key": null,
@@ -109,7 +34,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_line_6",
+      "slot_id": "p0_line_2",
       "page": 0,
       "slot_type": "underline",
       "is_dot_blank": false,
@@ -128,7 +53,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_line_7",
+      "slot_id": "p0_line_3",
       "page": 0,
       "slot_type": "underline",
       "is_dot_blank": false,
@@ -147,7 +72,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_line_8",
+      "slot_id": "p0_line_4",
       "page": 0,
       "slot_type": "underline",
       "is_dot_blank": false,
@@ -166,7 +91,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_line_9",
+      "slot_id": "p0_line_5",
       "page": 0,
       "slot_type": "underline",
       "is_dot_blank": false,
@@ -185,7 +110,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_line_10",
+      "slot_id": "p0_line_6",
       "page": 0,
       "slot_type": "underline",
       "is_dot_blank": false,

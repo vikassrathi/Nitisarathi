@@ -1,0 +1,128 @@
+{
+  "form_name": "apy_form.pdf",
+  "sha256_10": "ca36c8452b",
+  "page_count": 1,
+  "pages": [
+    {
+      "page": 0,
+      "width": 268.2,
+      "height": 481.2,
+      "is_scanned": true,
+      "ocr_rotation": 0,
+      "tess_lang": "hin+mar+eng",
+      "word_count": 262
+    }
+  ],
+  "slots": [
+    {
+      "slot_id": "p0_cell_1",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        79.2,
+        406.2,
+        154.8,
+        417.4
+      ],
+      "label": "(जज |] the Bark",
+      "section": "- (Tobe filed by the Bank)",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cell_2",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        79.2,
+        417.4,
+        154.8,
+        428.6
+      ],
+      "label": "Bark ranch",
+      "section": "- (Tobe filed by the Bank)",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cell_3",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        74.4,
+        428.6,
+        154.8,
+        440.0
+      ],
+      "label": "Receiving Otces Name:",
+      "section": "- (Tobe filed by the Bank)",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cell_4",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        74.4,
+        440.0,
+        154.8,
+        452.9
+      ],
+      "label": "of Date of Receipt",
+      "section": "- (Tobe filed by the Bank)",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "today",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_5",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        54.0,
+        65.4,
+        155.2,
+        77.9
+      ],
+      "label": "te The Branch Manage,",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "bank_branch",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_6",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        164.0,
+        65.4,
+        220.8,
+        77.9
+      ],
+      "label": "te The Branch Manage,",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "bank_branch",
+      "skip": false,
+      "match_option": null
+    }
+  ]
+}

@@ -9,6 +9,7 @@
       "height": 792.0,
       "is_scanned": false,
       "ocr_rotation": 0,
+      "tess_lang": "hin+eng",
       "word_count": 495
     },
     {
@@ -17,6 +18,7 @@
       "height": 792.0,
       "is_scanned": false,
       "ocr_rotation": 0,
+      "tess_lang": "hin+eng",
       "word_count": 562
     },
     {
@@ -25,6 +27,7 @@
       "height": 792.0,
       "is_scanned": false,
       "ocr_rotation": 0,
+      "tess_lang": "hin+eng",
       "word_count": 305
     },
     {
@@ -33,6 +36,7 @@
       "height": 792.0,
       "is_scanned": false,
       "ocr_rotation": 0,
+      "tess_lang": "hin+eng",
       "word_count": 237
     },
     {
@@ -41,6 +45,7 @@
       "height": 792.0,
       "is_scanned": false,
       "ocr_rotation": 0,
+      "tess_lang": "hin+eng",
       "word_count": 258
     },
     {
@@ -49,6 +54,7 @@
       "height": 792.0,
       "is_scanned": false,
       "ocr_rotation": 0,
+      "tess_lang": "hin+eng",
       "word_count": 85
     },
     {
@@ -57,6 +63,7 @@
       "height": 792.0,
       "is_scanned": false,
       "ocr_rotation": 0,
+      "tess_lang": "hin+eng",
       "word_count": 371
     },
     {
@@ -65,6 +72,7 @@
       "height": 792.0,
       "is_scanned": false,
       "ocr_rotation": 0,
+      "tess_lang": "hin+eng",
       "word_count": 257
     },
     {
@@ -73,6 +81,7 @@
       "height": 792.0,
       "is_scanned": false,
       "ocr_rotation": 0,
+      "tess_lang": "hin+eng",
       "word_count": 201
     }
   ],
@@ -137,12 +146,12 @@
       "slot_type": "underline",
       "is_dot_blank": false,
       "rect": [
-        75.0,
+        187.8,
         182.6,
-        150.0,
+        262.8,
         195.1
       ],
-      "label": "rejected summarily. 6. Full address with Pin Code:",
+      "label": "6. Full address with Pin Code:",
       "section": "6. Full address with Pin Code:",
       "preprinted": "",
       "rotate": 0,
@@ -156,16 +165,16 @@
       "slot_type": "underline",
       "is_dot_blank": false,
       "rect": [
-        150.2,
+        262.9,
         182.6,
-        187.7,
+        300.5,
         195.1
       ],
-      "label": "Father’s/Mother’s name: with Pin Code:",
+      "label": "6. Full address with Pin Code:",
       "section": "6. Full address with Pin Code:",
       "preprinted": "",
       "rotate": 0,
-      "profile_key": "father_spouse_name",
+      "profile_key": "pincode",
       "skip": false,
       "match_option": null
     },
@@ -175,9 +184,28 @@
       "slot_type": "underline",
       "is_dot_blank": false,
       "rect": [
-        187.8,
+        300.6,
         182.6,
-        262.8,
+        375.6,
+        195.1
+      ],
+      "label": "address with Pin Code:",
+      "section": "6. Full address with Pin Code:",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "pincode",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_line_7",
+      "page": 1,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        375.6,
+        182.6,
+        413.2,
         195.1
       ],
       "label": "Code:",
@@ -189,45 +217,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p1_line_7",
-      "page": 1,
-      "slot_type": "underline",
-      "is_dot_blank": false,
-      "rect": [
-        300.6,
-        182.6,
-        375.6,
-        195.1
-      ],
-      "label": "(ii)",
-      "section": "6. Full address with Pin Code:",
-      "preprinted": "",
-      "rotate": 0,
-      "profile_key": null,
-      "skip": false,
-      "match_option": null
-    },
-    {
       "slot_id": "p1_line_8",
-      "page": 1,
-      "slot_type": "underline",
-      "is_dot_blank": false,
-      "rect": [
-        375.6,
-        182.6,
-        413.2,
-        195.1
-      ],
-      "label": "(ii)",
-      "section": "6. Full address with Pin Code:",
-      "preprinted": "",
-      "rotate": 0,
-      "profile_key": null,
-      "skip": false,
-      "match_option": null
-    },
-    {
-      "slot_id": "p1_line_9",
       "page": 1,
       "slot_type": "underline",
       "is_dot_blank": false,
@@ -246,7 +236,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p1_line_10",
+      "slot_id": "p1_line_9",
       "page": 1,
       "slot_type": "underline",
       "is_dot_blank": false,
@@ -265,7 +255,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p1_line_11",
+      "slot_id": "p1_line_10",
       "page": 1,
       "slot_type": "underline",
       "is_dot_blank": false,
@@ -284,36 +274,17 @@
       "match_option": null
     },
     {
-      "slot_id": "p1_line_12",
+      "slot_id": "p1_line_11",
       "page": 1,
       "slot_type": "underline",
       "is_dot_blank": false,
       "rect": [
-        167.7,
-        116.9,
-        246.1,
-        129.4
-      ],
-      "label": ":",
-      "section": "1. Full name of the applicant :",
-      "preprinted": "",
-      "rotate": 0,
-      "profile_key": null,
-      "skip": false,
-      "match_option": null
-    },
-    {
-      "slot_id": "p1_line_13",
-      "page": 1,
-      "slot_type": "underline",
-      "is_dot_blank": false,
-      "rect": [
-        118.8,
+        121.0,
         134.1,
         413.0,
         146.6
       ],
-      "label": "4. Nationality :",
+      "label": ":",
       "section": "size photograph of the applicant to",
       "preprinted": "",
       "rotate": 0,
@@ -322,7 +293,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p1_line_14",
+      "slot_id": "p1_line_12",
       "page": 1,
       "slot_type": "underline",
       "is_dot_blank": false,
@@ -341,7 +312,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p1_line_15",
+      "slot_id": "p1_line_13",
       "page": 1,
       "slot_type": "underline",
       "is_dot_blank": false,
@@ -360,55 +331,17 @@
       "match_option": null
     },
     {
-      "slot_id": "p1_line_16",
+      "slot_id": "p1_line_14",
       "page": 1,
       "slot_type": "underline",
       "is_dot_blank": false,
       "rect": [
-        168.4,
-        195.4,
-        385.6,
-        207.9
-      ],
-      "label": "7. Contact Details: Phone No.",
-      "section": "6. Full address with Pin Code:",
-      "preprinted": "",
-      "rotate": 0,
-      "profile_key": "mobile",
-      "skip": false,
-      "match_option": null
-    },
-    {
-      "slot_id": "p1_line_17",
-      "page": 1,
-      "slot_type": "underline",
-      "is_dot_blank": false,
-      "rect": [
-        425.9,
+        429.9,
         195.4,
         561.1,
         207.9
       ],
-      "label": "(ii) Email ID:",
-      "section": "6. Full address with Pin Code:",
-      "preprinted": "",
-      "rotate": 0,
-      "profile_key": "email",
-      "skip": false,
-      "match_option": null
-    },
-    {
-      "slot_id": "p1_line_18",
-      "page": 1,
-      "slot_type": "underline",
-      "is_dot_blank": false,
-      "rect": [
-        176.7,
-        214.0,
-        390.5,
-        226.5
-      ],
-      "label": ":",
+      "label": "ID:",
       "section": "6. Full address with Pin Code:",
       "preprinted": "",
       "rotate": 0,
@@ -417,45 +350,26 @@
       "match_option": null
     },
     {
-      "slot_id": "p1_line_19",
+      "slot_id": "p1_line_15",
       "page": 1,
       "slot_type": "underline",
       "is_dot_blank": false,
       "rect": [
-        193.7,
-        237.9,
-        335.5,
-        250.4
-      ],
-      "label": ":",
-      "section": "6. Full address with Pin Code:",
-      "preprinted": "",
-      "rotate": 0,
-      "profile_key": null,
-      "skip": false,
-      "match_option": null
-    },
-    {
-      "slot_id": "p1_line_20",
-      "page": 1,
-      "slot_type": "underline",
-      "is_dot_blank": false,
-      "rect": [
-        460.7,
+        464.6,
         237.9,
         562.7,
         250.4
       ],
-      "label": "(ii) Age as on the date of application:",
+      "label": "application:",
       "section": "6. Full address with Pin Code:",
       "preprinted": "",
       "rotate": 0,
-      "profile_key": "age",
+      "profile_key": null,
       "skip": false,
       "match_option": null
     },
     {
-      "slot_id": "p1_line_21",
+      "slot_id": "p1_line_16",
       "page": 1,
       "slot_type": "underline",
       "is_dot_blank": false,
@@ -474,36 +388,17 @@
       "match_option": null
     },
     {
-      "slot_id": "p1_line_22",
+      "slot_id": "p1_line_17",
       "page": 1,
       "slot_type": "underline",
       "is_dot_blank": false,
       "rect": [
-        405.0,
-        279.5,
-        558.7,
-        292.0
-      ],
-      "label": "the applicant (including income of the spouse) from all sources:",
-      "section": "10. (a) Present occupation of applicant :",
-      "preprinted": "",
-      "rotate": 0,
-      "profile_key": "father_spouse_name",
-      "skip": false,
-      "match_option": null
-    },
-    {
-      "slot_id": "p1_line_23",
-      "page": 1,
-      "slot_type": "underline",
-      "is_dot_blank": false,
-      "rect": [
-        298.3,
+        302.3,
         323.1,
         558.7,
         335.6
       ],
-      "label": "(c) (i) Marital Status: Married/Unmarried* (ii) Name of Spouse:",
+      "label": "Spouse:",
       "section": "(b) Annual personal income of the applicant (including income of the spouse) from all sour",
       "preprinted": "",
       "rotate": 0,
@@ -512,45 +407,26 @@
       "match_option": null
     },
     {
-      "slot_id": "p1_line_24",
+      "slot_id": "p1_line_18",
       "page": 1,
       "slot_type": "underline",
       "is_dot_blank": false,
       "rect": [
-        201.1,
+        302.3,
         338.1,
         395.2,
         350.6
       ],
-      "label": "(iii) Aadhaar No. of the Spouse:",
+      "label": "Spouse:",
       "section": "(b) Annual personal income of the applicant (including income of the spouse) from all sour",
       "preprinted": "",
       "rotate": 0,
-      "profile_key": "aadhaar_spaced",
+      "profile_key": "father_spouse_name",
       "skip": false,
       "match_option": null
     },
     {
-      "slot_id": "p1_line_25",
-      "page": 1,
-      "slot_type": "underline",
-      "is_dot_blank": false,
-      "rect": [
-        250.0,
-        365.6,
-        392.8,
-        378.1
-      ],
-      "label": "(Copy of relevant certificates should be furnished):",
-      "section": "(b) Annual personal income of the applicant (including income of the spouse) from all sour",
-      "preprinted": "",
-      "rotate": 0,
-      "profile_key": null,
-      "skip": false,
-      "match_option": null
-    },
-    {
-      "slot_id": "p1_line_26",
+      "slot_id": "p1_line_19",
       "page": 1,
       "slot_type": "underline",
       "is_dot_blank": false,
@@ -569,31 +445,12 @@
       "match_option": null
     },
     {
-      "slot_id": "p1_line_27",
+      "slot_id": "p1_line_20",
       "page": 1,
       "slot_type": "underline",
       "is_dot_blank": false,
       "rect": [
-        255.8,
-        420.0,
-        561.8,
-        432.5
-      ],
-      "label": "Administration and if so, the details of amount etc.:",
-      "section": "12. Bank Accounts details of the applicant (to be filled in Annexure-III)",
-      "preprinted": "",
-      "rotate": 0,
-      "profile_key": null,
-      "skip": false,
-      "match_option": null
-    },
-    {
-      "slot_id": "p1_line_28",
-      "page": 1,
-      "slot_type": "underline",
-      "is_dot_blank": false,
-      "rect": [
-        81.5,
+        85.6,
         685.6,
         226.2,
         698.1
@@ -607,7 +464,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p1_line_29",
+      "slot_id": "p1_line_21",
       "page": 1,
       "slot_type": "underline",
       "is_dot_blank": false,
@@ -626,7 +483,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p1_line_30",
+      "slot_id": "p1_line_22",
       "page": 1,
       "slot_type": "underline",
       "is_dot_blank": false,
@@ -645,64 +502,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p1_line_31",
-      "page": 1,
-      "slot_type": "underline",
-      "is_dot_blank": false,
-      "rect": [
-        440.0,
-        167.1,
-        567.0,
-        179.6
-      ],
-      "label": "photograph the application shall be rejected summarily.",
-      "section": "5. Father’s/Mother’s name: rejected summarily.",
-      "preprinted": "",
-      "rotate": 0,
-      "profile_key": null,
-      "skip": false,
-      "match_option": null
-    },
-    {
-      "slot_id": "p1_line_32",
-      "page": 1,
-      "slot_type": "underline",
-      "is_dot_blank": false,
-      "rect": [
-        227.4,
-        88.6,
-        405.1,
-        101.1
-      ],
-      "label": "(in capital letters)",
-      "section": "1. Full name of the applicant :",
-      "preprinted": "",
-      "rotate": 0,
-      "profile_key": null,
-      "skip": false,
-      "match_option": null
-    },
-    {
-      "slot_id": "p3_line_33",
-      "page": 3,
-      "slot_type": "underline",
-      "is_dot_blank": false,
-      "rect": [
-        297.3,
-        126.7,
-        500.8,
-        139.2
-      ],
-      "label": "(name of applicant)",
-      "section": "",
-      "preprinted": "",
-      "rotate": 0,
-      "profile_key": "applicant_name",
-      "skip": false,
-      "match_option": null
-    },
-    {
-      "slot_id": "p3_line_34",
+      "slot_id": "p3_line_23",
       "page": 3,
       "slot_type": "underline",
       "is_dot_blank": false,
@@ -712,7 +512,7 @@
         244.2,
         413.1
       ],
-      "label": "application have been duly deficiencies",
+      "label": "If not, mention deficiencies",
       "section": "1. Whether all the entries of application have been duly filled by the applicant : Yes/No",
       "preprinted": "",
       "rotate": 0,
@@ -721,7 +521,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p3_line_35",
+      "slot_id": "p3_line_24",
       "page": 3,
       "slot_type": "underline",
       "is_dot_blank": false,
@@ -731,7 +531,7 @@
         456.1,
         413.1
       ],
-      "label": ": Yes/No",
+      "label": "deficiencies",
       "section": "1. Whether all the entries of application have been duly filled by the applicant : Yes/No",
       "preprinted": "",
       "rotate": 0,
@@ -740,7 +540,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p3_line_36",
+      "slot_id": "p3_line_25",
       "page": 3,
       "slot_type": "underline",
       "is_dot_blank": false,
@@ -759,159 +559,26 @@
       "match_option": null
     },
     {
-      "slot_id": "p3_line_37",
+      "slot_id": "p3_line_26",
       "page": 3,
       "slot_type": "underline",
       "is_dot_blank": false,
       "rect": [
-        112.8,
-        140.1,
-        339.4,
-        152.6
-      ],
-      "label": "artiste of",
-      "section": "1. The applicant Shri/Smt.* (name of applicant) is a prominent",
-      "preprinted": "",
-      "rotate": 0,
-      "profile_key": null,
-      "skip": false,
-      "match_option": null
-    },
-    {
-      "slot_id": "p3_line_38",
-      "page": 3,
-      "slot_type": "underline",
-      "is_dot_blank": false,
-      "rect": [
-        356.2,
-        228.4,
-        561.2,
-        240.9
-      ],
-      "label": "Signature:",
-      "section": "recommended for the financial assistance/pension is not related to me.",
-      "preprinted": "",
-      "rotate": 0,
-      "profile_key": null,
-      "skip": true,
-      "match_option": null
-    },
-    {
-      "slot_id": "p3_line_39",
-      "page": 3,
-      "slot_type": "underline",
-      "is_dot_blank": false,
-      "rect": [
-        414.6,
-        240.2,
-        559.6,
-        252.7
-      ],
-      "label": "Name (in capital letters):",
-      "section": "recommended for the financial assistance/pension is not related to me.",
-      "preprinted": "",
-      "rotate": 0,
-      "profile_key": null,
-      "skip": false,
-      "match_option": null
-    },
-    {
-      "slot_id": "p3_line_40",
-      "page": 3,
-      "slot_type": "underline",
-      "is_dot_blank": false,
-      "rect": [
-        364.4,
-        252.2,
-        565.6,
-        264.7
-      ],
-      "label": "Designation:",
-      "section": "recommended for the financial assistance/pension is not related to me.",
-      "preprinted": "",
-      "rotate": 0,
-      "profile_key": null,
-      "skip": false,
-      "match_option": null
-    },
-    {
-      "slot_id": "p3_line_41",
-      "page": 3,
-      "slot_type": "underline",
-      "is_dot_blank": false,
-      "rect": [
-        404.5,
-        264.0,
-        565.6,
-        276.5
-      ],
-      "label": "Complete office address:",
-      "section": "recommended for the financial assistance/pension is not related to me.",
-      "preprinted": "",
-      "rotate": 0,
-      "profile_key": "address",
-      "skip": false,
-      "match_option": null
-    },
-    {
-      "slot_id": "p3_line_42",
-      "page": 3,
-      "slot_type": "underline",
-      "is_dot_blank": false,
-      "rect": [
-        410.8,
-        275.9,
-        559.6,
-        288.4
-      ],
-      "label": "Office Stamp (mandatory):",
-      "section": "Complete office address:",
-      "preprinted": "",
-      "rotate": 0,
-      "profile_key": null,
-      "skip": false,
-      "match_option": null
-    },
-    {
-      "slot_id": "p3_line_43",
-      "page": 3,
-      "slot_type": "underline",
-      "is_dot_blank": false,
-      "rect": [
-        452.3,
-        287.7,
-        560.6,
-        300.2
-      ],
-      "label": "Contact No.:",
-      "section": "Office Stamp (mandatory): _",
-      "preprinted": "",
-      "rotate": 0,
-      "profile_key": null,
-      "skip": false,
-      "match_option": null
-    },
-    {
-      "slot_id": "p3_line_44",
-      "page": 3,
-      "slot_type": "underline",
-      "is_dot_blank": false,
-      "rect": [
-        191.0,
+        404.1,
         388.8,
         561.2,
         401.3
       ],
-      "label": "If not, mention deficiencies",
+      "label": "been duly filled by the applicant : Yes/No",
       "section": "PART-III (To be filled in the office of ZCC/Ministry of Culture)",
       "preprinted": "",
       "rotate": 0,
-      "profile_key": null,
+      "profile_key": "applicant_name",
       "skip": false,
       "match_option": null
     },
     {
-      "slot_id": "p3_line_45",
+      "slot_id": "p3_line_27",
       "page": 3,
       "slot_type": "underline",
       "is_dot_blank": false,
@@ -930,7 +597,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p3_line_46",
+      "slot_id": "p3_line_28",
       "page": 3,
       "slot_type": "underline",
       "is_dot_blank": false,
@@ -949,30 +616,30 @@
       "match_option": null
     },
     {
-      "slot_id": "p3_line_47",
+      "slot_id": "p3_line_29",
       "page": 3,
       "slot_type": "underline",
       "is_dot_blank": false,
       "rect": [
-        113.9,
+        118.4,
         567.2,
         189.1,
         579.7
       ],
-      "label": "Date:",
+      "label": ":",
       "section": "4. If the application is complete in all respect, whether physical verification/inspection",
       "preprinted": "",
       "rotate": 0,
-      "profile_key": "today",
+      "profile_key": null,
       "skip": false,
       "match_option": null
     },
     {
-      "slot_id": "p4_cell_48",
+      "slot_id": "p4_cell_30",
       "page": 4,
       "slot_type": "table_cell",
       "rect": [
-        420.8,
+        459.0,
         157.6,
         481.4,
         184.3
@@ -986,7 +653,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p4_cell_49",
+      "slot_id": "p4_cell_31",
       "page": 4,
       "slot_type": "table_cell",
       "rect": [
@@ -1004,7 +671,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p4_cell_50",
+      "slot_id": "p4_cell_32",
       "page": 4,
       "slot_type": "table_cell",
       "rect": [
@@ -1017,12 +684,12 @@
       "section": "photograph of the applicant has been affixed on the application form and self-",
       "preprinted": "",
       "rotate": 0,
-      "profile_key": "aadhaar_spaced",
-      "skip": false,
+      "profile_key": null,
+      "skip": true,
       "match_option": null
     },
     {
-      "slot_id": "p4_cell_51",
+      "slot_id": "p4_cell_33",
       "page": 4,
       "slot_type": "table_cell",
       "rect": [
@@ -1035,12 +702,12 @@
       "section": "3. Whether a self-attested copy of Aadhaar Card of applicant has been attached.",
       "preprinted": "",
       "rotate": 0,
-      "profile_key": "state",
-      "skip": false,
+      "profile_key": null,
+      "skip": true,
       "match_option": null
     },
     {
-      "slot_id": "p4_cell_52",
+      "slot_id": "p4_cell_34",
       "page": 4,
       "slot_type": "table_cell",
       "rect": [
@@ -1058,7 +725,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p4_cell_53",
+      "slot_id": "p4_cell_35",
       "page": 4,
       "slot_type": "table_cell",
       "rect": [
@@ -1076,7 +743,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p4_cell_54",
+      "slot_id": "p4_cell_36",
       "page": 4,
       "slot_type": "table_cell",
       "rect": [
@@ -1094,7 +761,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p4_cell_55",
+      "slot_id": "p4_cell_37",
       "page": 4,
       "slot_type": "table_cell",
       "rect": [
@@ -1112,7 +779,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p4_cell_56",
+      "slot_id": "p4_cell_38",
       "page": 4,
       "slot_type": "table_cell",
       "rect": [
@@ -1130,7 +797,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p4_col_57",
+      "slot_id": "p4_col_39",
       "page": 4,
       "slot_type": "table_cell",
       "rect": [
@@ -1148,12 +815,12 @@
       "match_option": null
     },
     {
-      "slot_id": "p4_sub_58",
+      "slot_id": "p4_sub_40",
       "page": 4,
       "slot_type": "table_cell",
       "rect": [
-        104.3,
-        123.8,
+        280.1,
+        124.3,
         420.8,
         157.6
       ],
@@ -1166,17 +833,17 @@
       "match_option": null
     },
     {
-      "slot_id": "p4_line_59",
+      "slot_id": "p4_line_41",
       "page": 4,
       "slot_type": "underline",
       "is_dot_blank": false,
       "rect": [
-        426.5,
+        430.4,
         452.7,
         556.8,
         465.2
       ],
-      "label": "Signature of the applicant_",
+      "label": "applicant_",
       "section": "8. Whether relevant declaration has been furnished in Sl. No. 14 of the application",
       "preprinted": "",
       "rotate": 0,
@@ -1185,12 +852,12 @@
       "match_option": null
     },
     {
-      "slot_id": "p4_line_60",
+      "slot_id": "p4_line_42",
       "page": 4,
       "slot_type": "underline",
       "is_dot_blank": false,
       "rect": [
-        430.6,
+        434.5,
         469.5,
         556.7,
         482.0
@@ -1204,12 +871,12 @@
       "match_option": null
     },
     {
-      "slot_id": "p5_line_61",
+      "slot_id": "p5_line_43",
       "page": 5,
       "slot_type": "underline",
       "is_dot_blank": false,
       "rect": [
-        156.2,
+        160.2,
         141.9,
         217.2,
         155.8
@@ -1223,7 +890,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p5_line_62",
+      "slot_id": "p5_line_44",
       "page": 5,
       "slot_type": "underline",
       "is_dot_blank": false,
@@ -1242,7 +909,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p5_line_63",
+      "slot_id": "p5_line_45",
       "page": 5,
       "slot_type": "underline",
       "is_dot_blank": false,
@@ -1261,12 +928,12 @@
       "match_option": null
     },
     {
-      "slot_id": "p5_line_64",
+      "slot_id": "p5_line_46",
       "page": 5,
       "slot_type": "underline",
       "is_dot_blank": false,
       "rect": [
-        99.8,
+        160.2,
         157.7,
         193.8,
         170.2
@@ -1280,49 +947,11 @@
       "match_option": null
     },
     {
-      "slot_id": "p5_line_65",
-      "page": 5,
-      "slot_type": "underline",
-      "is_dot_blank": false,
-      "rect": [
-        362.2,
-        220.9,
-        533.0,
-        233.4
-      ],
-      "label": ", R/o",
-      "section": "",
-      "preprinted": "",
-      "rotate": 0,
-      "profile_key": null,
-      "skip": false,
-      "match_option": null
-    },
-    {
-      "slot_id": "p5_line_66",
-      "page": 5,
-      "slot_type": "underline",
-      "is_dot_blank": false,
-      "rect": [
-        96.8,
-        269.6,
-        163.7,
-        282.1
-      ],
-      "label": "is Rs.",
-      "section": "",
-      "preprinted": "",
-      "rotate": 0,
-      "profile_key": null,
-      "skip": false,
-      "match_option": null
-    },
-    {
-      "slot_id": "p6_sub_67",
+      "slot_id": "p6_sub_47",
       "page": 6,
       "slot_type": "table_cell",
       "rect": [
-        367.8,
+        366.8,
         188.3,
         537.4,
         210.4
@@ -1336,12 +965,12 @@
       "match_option": null
     },
     {
-      "slot_id": "p7_line_68",
+      "slot_id": "p7_line_48",
       "page": 7,
       "slot_type": "underline",
       "is_dot_blank": false,
       "rect": [
-        243.3,
+        247.3,
         204.1,
         494.9,
         218.0
@@ -1350,12 +979,12 @@
       "section": "Veteran Artists’ erstwhile ‘Scheme of Pension and Medical Aid to Artists’ once a year)",
       "preprinted": "",
       "rotate": 0,
-      "profile_key": null,
+      "profile_key": "applicant_name",
       "skip": false,
       "match_option": null
     },
     {
-      "slot_id": "p7_line_69",
+      "slot_id": "p7_line_49",
       "page": 7,
       "slot_type": "underline",
       "is_dot_blank": false,
@@ -1374,7 +1003,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p8_cell_70",
+      "slot_id": "p8_cell_50",
       "page": 8,
       "slot_type": "table_cell",
       "rect": [
@@ -1387,12 +1016,12 @@
       "section": "disbursed by Ministry of Culture to me electronically into my Bank Account, details of whi",
       "preprinted": "",
       "rotate": 0,
-      "profile_key": null,
+      "profile_key": "applicant_name",
       "skip": false,
       "match_option": null
     },
     {
-      "slot_id": "p8_cell_71",
+      "slot_id": "p8_cell_51",
       "page": 8,
       "slot_type": "table_cell",
       "rect": [
@@ -1410,7 +1039,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p8_cell_72",
+      "slot_id": "p8_cell_52",
       "page": 8,
       "slot_type": "table_cell",
       "rect": [
@@ -1428,7 +1057,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p8_cell_73",
+      "slot_id": "p8_cell_53",
       "page": 8,
       "slot_type": "table_cell",
       "rect": [
@@ -1446,7 +1075,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p8_cell_74",
+      "slot_id": "p8_cell_54",
       "page": 8,
       "slot_type": "table_cell",
       "rect": [
@@ -1464,7 +1093,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p8_cell_75",
+      "slot_id": "p8_cell_55",
       "page": 8,
       "slot_type": "table_cell",
       "rect": [
@@ -1482,7 +1111,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p8_cell_76",
+      "slot_id": "p8_cell_56",
       "page": 8,
       "slot_type": "table_cell",
       "rect": [
@@ -1500,7 +1129,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p8_cell_77",
+      "slot_id": "p8_cell_57",
       "page": 8,
       "slot_type": "table_cell",
       "rect": [
@@ -1518,7 +1147,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p8_cell_78",
+      "slot_id": "p8_cell_58",
       "page": 8,
       "slot_type": "table_cell",
       "rect": [
@@ -1536,11 +1165,11 @@
       "match_option": null
     },
     {
-      "slot_id": "p8_cell_79",
+      "slot_id": "p8_cell_59",
       "page": 8,
       "slot_type": "table_cell",
       "rect": [
-        320.3,
+        463.0,
         333.0,
         544.0,
         351.1
@@ -1554,7 +1183,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p8_cell_80",
+      "slot_id": "p8_cell_60",
       "page": 8,
       "slot_type": "table_cell",
       "rect": [
@@ -1572,7 +1201,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p8_cell_81",
+      "slot_id": "p8_cell_61",
       "page": 8,
       "slot_type": "table_cell",
       "rect": [
@@ -1590,7 +1219,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p8_cell_82",
+      "slot_id": "p8_cell_62",
       "page": 8,
       "slot_type": "table_cell",
       "rect": [
@@ -1608,7 +1237,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p8_cell_83",
+      "slot_id": "p8_cell_63",
       "page": 8,
       "slot_type": "table_cell",
       "rect": [
@@ -1626,7 +1255,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p8_cell_84",
+      "slot_id": "p8_cell_64",
       "page": 8,
       "slot_type": "table_cell",
       "rect": [
@@ -1644,7 +1273,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p8_cell_85",
+      "slot_id": "p8_cell_65",
       "page": 8,
       "slot_type": "table_cell",
       "rect": [
@@ -1662,7 +1291,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p8_cell_86",
+      "slot_id": "p8_cell_66",
       "page": 8,
       "slot_type": "table_cell",
       "rect": [
@@ -1680,116 +1309,21 @@
       "match_option": null
     },
     {
-      "slot_id": "p8_line_87",
+      "slot_id": "p8_line_67",
       "page": 8,
       "slot_type": "underline",
       "is_dot_blank": false,
       "rect": [
-        92.1,
-        115.7,
-        248.0,
-        128.2
-      ],
-      "label": "I (name of the beneficiary)* would",
-      "section": "BANK AUTHORIZATION LETTER",
-      "preprinted": "",
-      "rotate": 0,
-      "profile_key": "applicant_name",
-      "skip": false,
-      "match_option": null
-    },
-    {
-      "slot_id": "p8_line_88",
-      "page": 8,
-      "slot_type": "underline",
-      "is_dot_blank": false,
-      "rect": [
-        452.2,
-        513.8,
-        546.8,
-        526.3
-      ],
-      "label": "Signature of beneficiary (in blue ink)*",
-      "section": "Bank Account Number&(Must be Aadhaar seeded)",
-      "preprinted": "",
-      "rotate": 0,
-      "profile_key": null,
-      "skip": true,
-      "match_option": null
-    },
-    {
-      "slot_id": "p8_line_89",
-      "page": 8,
-      "slot_type": "underline",
-      "is_dot_blank": false,
-      "rect": [
-        436.2,
-        527.8,
-        552.1,
-        540.3
-      ],
-      "label": "Name of beneficiary_",
-      "section": "Bank Account Number&(Must be Aadhaar seeded)",
-      "preprinted": "",
-      "rotate": 0,
-      "profile_key": "applicant_name",
-      "skip": false,
-      "match_option": null
-    },
-    {
-      "slot_id": "p8_line_90",
-      "page": 8,
-      "slot_type": "underline",
-      "is_dot_blank": false,
-      "rect": [
-        440.5,
+        444.4,
         541.8,
         552.0,
         554.3
       ],
-      "label": "Name of Organization to which associated",
+      "label": "associated",
       "section": "Bank Account Number&(Must be Aadhaar seeded)",
       "preprinted": "",
       "rotate": 0,
       "profile_key": null,
-      "skip": false,
-      "match_option": null
-    },
-    {
-      "slot_id": "p8_line_91",
-      "page": 8,
-      "slot_type": "underline",
-      "is_dot_blank": false,
-      "rect": [
-        457.1,
-        555.9,
-        544.4,
-        568.4
-      ],
-      "label": "Date",
-      "section": "Bank Account Number&(Must be Aadhaar seeded)",
-      "preprinted": "",
-      "rotate": 0,
-      "profile_key": "today",
-      "skip": false,
-      "match_option": null
-    },
-    {
-      "slot_id": "p8_line_92",
-      "page": 8,
-      "slot_type": "underline",
-      "is_dot_blank": false,
-      "rect": [
-        98.6,
-        665.2,
-        174.1,
-        677.7
-      ],
-      "label": "Date:",
-      "section": "of Bank branch maintaining the Account (in blue ink)**",
-      "preprinted": "",
-      "rotate": 0,
-      "profile_key": "today",
       "skip": false,
       "match_option": null
     }

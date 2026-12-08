@@ -1,0 +1,2059 @@
+{
+  "form_name": "mudra_pnb.pdf",
+  "sha256_10": "3b00e31f12",
+  "page_count": 9,
+  "pages": [
+    {
+      "page": 0,
+      "width": 595.3,
+      "height": 841.9,
+      "is_scanned": false,
+      "ocr_rotation": 0,
+      "tess_lang": "hin+eng",
+      "word_count": 171
+    },
+    {
+      "page": 1,
+      "width": 595.3,
+      "height": 841.9,
+      "is_scanned": false,
+      "ocr_rotation": 0,
+      "tess_lang": "hin+eng",
+      "word_count": 215
+    },
+    {
+      "page": 2,
+      "width": 595.3,
+      "height": 841.9,
+      "is_scanned": false,
+      "ocr_rotation": 0,
+      "tess_lang": "hin+eng",
+      "word_count": 320
+    },
+    {
+      "page": 3,
+      "width": 595.3,
+      "height": 841.9,
+      "is_scanned": false,
+      "ocr_rotation": 0,
+      "tess_lang": "hin+eng",
+      "word_count": 254
+    },
+    {
+      "page": 4,
+      "width": 595.3,
+      "height": 841.9,
+      "is_scanned": false,
+      "ocr_rotation": 0,
+      "tess_lang": "hin+eng",
+      "word_count": 273
+    },
+    {
+      "page": 5,
+      "width": 595.3,
+      "height": 841.9,
+      "is_scanned": false,
+      "ocr_rotation": 0,
+      "tess_lang": "hin+eng",
+      "word_count": 391
+    },
+    {
+      "page": 6,
+      "width": 595.3,
+      "height": 841.9,
+      "is_scanned": false,
+      "ocr_rotation": 0,
+      "tess_lang": "hin+eng",
+      "word_count": 429
+    },
+    {
+      "page": 7,
+      "width": 595.3,
+      "height": 841.9,
+      "is_scanned": false,
+      "ocr_rotation": 0,
+      "tess_lang": "hin+eng",
+      "word_count": 136
+    },
+    {
+      "page": 8,
+      "width": 595.3,
+      "height": 841.9,
+      "is_scanned": false,
+      "ocr_rotation": 0,
+      "tess_lang": "hin+eng",
+      "word_count": 149
+    }
+  ],
+  "slots": [
+    {
+      "slot_id": "p0_cell_1",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        327.4,
+        409.9,
+        350.5,
+        455.6
+      ],
+      "label": "उद्यम का नाम Name of the Enterprise",
+      "section": "EnterpriseName Application Sl. No. Name of the Branch Category",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cell_2",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        180.9,
+        501.3,
+        362.8,
+        539.3
+      ],
+      "label": "वतिमान व् यवसाय पता Current Business Address",
+      "section": "Enterprise",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "address",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cell_3",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        275.9,
+        539.3,
+        361.0,
+        576.0
+      ],
+      "label": "राज् य State",
+      "section": "Enterprise",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "state",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cell_4",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        150.0,
+        611.4,
+        275.9,
+        648.1
+      ],
+      "label": "टेल फोन नं. Telephone No.",
+      "section": "Address √",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "mobile",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cell_5",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        199.7,
+        648.1,
+        560.2,
+        684.7
+      ],
+      "label": "-मेल E-mail:",
+      "section": "Address √",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "email",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cell_6",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        284.7,
+        684.7,
+        560.2,
+        721.4
+      ],
+      "label": "पवद्यमान Existing",
+      "section": "Address √",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cell_7",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        284.7,
+        721.4,
+        560.2,
+        757.6
+      ],
+      "label": "प्रस् तापवत Proposed",
+      "section": "Address √",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_col_8",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        64.9,
+        322.2,
+        185.4,
+        360.3
+      ],
+      "label": "उद्यम का नाम EnterpriseName",
+      "section": "A. For office Use:",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_col_9",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        185.4,
+        322.2,
+        313.0,
+        360.3
+      ],
+      "label": "आवेदन क्रम संख् या Application Sl. No.",
+      "section": "A. For office Use:",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_col_10",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        313.0,
+        322.2,
+        440.6,
+        360.3
+      ],
+      "label": "शाखा का नाम Name of the Branch",
+      "section": "A. For office Use:",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_box_11",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        383.9,
+        611.4,
+        560.2,
+        648.1
+      ],
+      "label": "Mobile No.",
+      "section": "Address √",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "mobile",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_12",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        138.5,
+        112.2,
+        239.6,
+        132.2
+      ],
+      "label": "शाखा का नाम",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "bank_branch",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_13",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        168.9,
+        133.6,
+        240.9,
+        146.1
+      ],
+      "label": "Name of the Branch:",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "bank_branch",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_cell_14",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        284.7,
+        36.2,
+        312.6,
+        88.8
+      ],
+      "label": "प्रारंभ करने की नतथथ र्दन/मह ना/वर्ि) Date of Commencement(DD/MM/YYYY)",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "dob",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_cell_15",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        348.5,
+        88.8,
+        419.3,
+        141.3
+      ],
+      "label": "ह Yes",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_cell_16",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        454.9,
+        88.8,
+        560.5,
+        141.3
+      ],
+      "label": "नह No",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_cell_17",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        284.7,
+        141.3,
+        560.5,
+        230.5
+      ],
+      "label": "यर्द पंाीकृत है कृपया उल् लेख करं पंाीकरण नं. और वह अथीननयम जासके अंतगित पंाीकृत है) If Registered (Please mention: Registration no. And the Act under which registered )",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_cell_18",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        431.0,
+        230.5,
+        560.5,
+        283.1
+      ],
+      "label": "पंाीकृत कायािलय का पता Registered office Address",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "address",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_cell_19",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        102.7,
+        537.3,
+        199.5,
+        554.0
+      ],
+      "label": "1.",
+      "section": "Address with Experience in",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_cell_20",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        102.7,
+        554.0,
+        199.5,
+        570.6
+      ],
+      "label": "2.",
+      "section": "Address with Experience in",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_cell_21",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        102.7,
+        570.6,
+        199.5,
+        587.3
+      ],
+      "label": "3.",
+      "section": "Address with Experience in",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_cell_22",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        102.7,
+        706.8,
+        157.1,
+        723.3
+      ],
+      "label": "1.",
+      "section": "bank if any",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_cell_23",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        102.7,
+        723.3,
+        157.1,
+        739.9
+      ],
+      "label": "2.",
+      "section": "bank if any",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_cell_24",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        102.7,
+        739.9,
+        157.1,
+        756.6
+      ],
+      "label": "3.",
+      "section": "bank if any",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_col_25",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        199.5,
+        537.3,
+        249.3,
+        554.0
+      ],
+      "label": "ान् मनतथथ Date of Birth",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "dob",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_col_26",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        249.3,
+        537.3,
+        284.7,
+        554.0
+      ],
+      "label": "शलंग Sex",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "gender",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_col_27",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        284.7,
+        537.3,
+        383.1,
+        554.0
+      ],
+      "label": "आवासीय पता और साथ मं मोंाइल नं. Residential Address with Mobile No.",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "mobile",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_col_28",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        383.1,
+        537.3,
+        469.1,
+        554.0
+      ],
+      "label": "शैक्षणणक योग् यता Academic Qualification",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "course",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_col_29",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        469.1,
+        537.3,
+        560.5,
+        554.0
+      ],
+      "label": "कायिकलाप संचाशलत करने का अनुभव वर्ों मं) Experience in the line of activity (Years)",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_col_30",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        157.1,
+        706.8,
+        213.8,
+        723.3
+      ],
+      "label": "पहचान प्रमाण सं. Id proof no.",
+      "section": "Address with Experience in",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_col_31",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        213.8,
+        706.8,
+        277.6,
+        723.3
+      ],
+      "label": "पता प्रमाण Address proof",
+      "section": "Address with Experience in",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "address",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_col_32",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        277.6,
+        706.8,
+        341.5,
+        723.3
+      ],
+      "label": "पता प्रमाण संख् या Address proof no.",
+      "section": "Address with Experience in",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "address",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_col_33",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        341.5,
+        706.8,
+        426.4,
+        723.3
+      ],
+      "label": "पैनकाडि / डीआ एन नम् ंर PAN Card/DIN No.",
+      "section": "Address with Experience in",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "pan",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_col_34",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        426.4,
+        706.8,
+        560.5,
+        723.3
+      ],
+      "label": "क के पदाथीकािरय /ननदेशक के साथ संंंी, यर्द को हो Relationship with the officials/ Director of the bank if any",
+      "section": "Address with Experience in",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_box_35",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        383.1,
+        554.0,
+        469.1,
+        570.6
+      ],
+      "label": "activity",
+      "section": "Address with Experience in",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_box_36",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        469.1,
+        554.0,
+        560.5,
+        570.6
+      ],
+      "label": "activity (Years)",
+      "section": "Address with Experience in",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p2_cell_37",
+      "page": 2,
+      "slot_type": "table_cell",
+      "rect": [
+        161.4,
+        439.4,
+        249.3,
+        471.3
+      ],
+      "label": "चत खाता Savings Account",
+      "section": "Banking with",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p2_cell_38",
+      "page": 2,
+      "slot_type": "table_cell",
+      "rect": [
+        313.0,
+        439.4,
+        398.1,
+        471.3
+      ],
+      "label": "लागू N. नह A.",
+      "section": "Banking with",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p2_cell_39",
+      "page": 2,
+      "slot_type": "table_cell",
+      "rect": [
+        462.0,
+        439.4,
+        561.1,
+        471.3
+      ],
+      "label": "लागू N. नह A.",
+      "section": "Banking with",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p2_cell_40",
+      "page": 2,
+      "slot_type": "table_cell",
+      "rect": [
+        161.4,
+        471.3,
+        249.3,
+        503.3
+      ],
+      "label": "चालू खाता Current Account",
+      "section": "Banking with",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p2_cell_41",
+      "page": 2,
+      "slot_type": "table_cell",
+      "rect": [
+        313.0,
+        471.3,
+        398.1,
+        503.3
+      ],
+      "label": "लागू N. नह A.",
+      "section": "Banking with",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p2_cell_42",
+      "page": 2,
+      "slot_type": "table_cell",
+      "rect": [
+        462.0,
+        471.3,
+        561.1,
+        503.3
+      ],
+      "label": "लागू N. नह A.",
+      "section": "Banking with",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p2_cell_43",
+      "page": 2,
+      "slot_type": "table_cell",
+      "rect": [
+        161.4,
+        503.3,
+        249.3,
+        535.3
+      ],
+      "label": "कैश क्रेडडट Cash Credit",
+      "section": "Banking with",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p2_cell_44",
+      "page": 2,
+      "slot_type": "table_cell",
+      "rect": [
+        161.4,
+        535.3,
+        249.3,
+        567.2
+      ],
+      "label": "सावथी ऋण Term Loan",
+      "section": "Banking with",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p2_col_47",
+      "page": 2,
+      "slot_type": "table_cell",
+      "rect": [
+        66.6,
+        229.6,
+        142.9,
+        248.6
+      ],
+      "label": "सहयोगी फमों के नाम Names of Associate Concern",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "applicant_name",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p2_col_48",
+      "page": 2,
+      "slot_type": "table_cell",
+      "rect": [
+        142.9,
+        229.6,
+        220.8,
+        248.6
+      ],
+      "label": "सहयोगी फमों का पता Address of Associate Concern",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "address",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p2_col_49",
+      "page": 2,
+      "slot_type": "table_cell",
+      "rect": [
+        220.8,
+        229.6,
+        298.8,
+        248.6
+      ],
+      "label": "वतिमान ंैंक जासके साथ ककंग व् यवहार ककया ाा रहा हो Presently Banking with",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p2_col_50",
+      "page": 2,
+      "slot_type": "table_cell",
+      "rect": [
+        298.8,
+        229.6,
+        383.9,
+        248.6
+      ],
+      "label": "सहयोगी फमि के व् यवसाय की प्रकृनत Nature of Association Concern",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p2_col_51",
+      "page": 2,
+      "slot_type": "table_cell",
+      "rect": [
+        383.9,
+        229.6,
+        561.1,
+        248.6
+      ],
+      "label": "सहयोगी फमि मं माशलक/साझेदार/ ननदेशक या शसफि ननवेशक के रूप मं र्हत की सीमा Extent of Interest as a Prop./Partner/ Director or Just Investor in Associate Concern",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p2_box_52",
+      "page": 2,
+      "slot_type": "table_cell",
+      "rect": [
+        249.3,
+        503.3,
+        313.0,
+        535.3
+      ],
+      "label": "लागू N. नह A.",
+      "section": "Banking with",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p2_box_53",
+      "page": 2,
+      "slot_type": "table_cell",
+      "rect": [
+        398.1,
+        503.3,
+        462.0,
+        535.3
+      ],
+      "label": "लागू N. नह A.",
+      "section": "Banking with",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p2_box_54",
+      "page": 2,
+      "slot_type": "table_cell",
+      "rect": [
+        313.0,
+        503.3,
+        398.1,
+        535.3
+      ],
+      "label": "N. लागू N. नह A.",
+      "section": "Banking with",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p2_box_55",
+      "page": 2,
+      "slot_type": "table_cell",
+      "rect": [
+        462.0,
+        503.3,
+        561.1,
+        535.3
+      ],
+      "label": "N.",
+      "section": "Banking with",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p2_line_56",
+      "page": 2,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        349.5,
+        324.2,
+        386.9,
+        342.4
+      ],
+      "label": "प्रकार वतिमान ंैंक प्राप् त की र्दनांक",
+      "section": "E. Banking/Credit Facilities Existing: (In Rs.)",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p3_cell_57",
+      "page": 3,
+      "slot_type": "table_cell",
+      "rect": [
+        164.7,
+        158.7,
+        224.9,
+        190.6
+      ],
+      "label": "कैश क्रेडडट Cash Credit",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p3_cell_58",
+      "page": 3,
+      "slot_type": "table_cell",
+      "rect": [
+        164.7,
+        190.6,
+        224.9,
+        222.5
+      ],
+      "label": "सावथी ऋण Term Loan",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p3_cell_59",
+      "page": 3,
+      "slot_type": "table_cell",
+      "rect": [
+        164.7,
+        222.5,
+        224.9,
+        253.6
+      ],
+      "label": "साख पत्र / ंैंक गारंट LC/BG",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p3_cell_60",
+      "page": 3,
+      "slot_type": "table_cell",
+      "rect": [
+        164.7,
+        253.6,
+        224.9,
+        292.5
+      ],
+      "label": "योग Total",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p3_cell_61",
+      "page": 3,
+      "slot_type": "table_cell",
+      "rect": [
+        277.6,
+        673.1,
+        363.9,
+        705.0
+      ],
+      "label": "योग Total",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p3_cell_62",
+      "page": 3,
+      "slot_type": "table_cell",
+      "rect": [
+        344.9,
+        712.4,
+        562.3,
+        764.9
+      ],
+      "label": "अनुरोी की ग अथीस्थगन अवथी के साथ अदायगी अवथी Repayment period with Moratorium period requested for",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p3_col_63",
+      "page": 3,
+      "slot_type": "table_cell",
+      "rect": [
+        224.9,
+        158.7,
+        331.9,
+        190.6
+      ],
+      "label": "ऋण सुपवीा प्राप् त करने का उद्देश् य Purpose for which Required",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p3_col_64",
+      "page": 3,
+      "slot_type": "table_cell",
+      "rect": [
+        331.9,
+        158.7,
+        562.3,
+        190.6
+      ],
+      "label": "प्रस् तुत की ग प्राथशमक प्रनतभूनत का ब् यौरा अनुमाननत मूल् य/राशश का उल् लेख ककया ााए) Details of Primary Security Offered (with approx. value to be mentioned)",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p3_col_65",
+      "page": 3,
+      "slot_type": "table_cell",
+      "rect": [
+        66.6,
+        477.4,
+        112.8,
+        492.8
+      ],
+      "label": "पव.वर्ि FY-",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p3_col_66",
+      "page": 3,
+      "slot_type": "table_cell",
+      "rect": [
+        112.8,
+        477.4,
+        154.4,
+        492.8
+      ],
+      "label": "पव.वर्ि FY-",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p3_col_67",
+      "page": 3,
+      "slot_type": "table_cell",
+      "rect": [
+        154.4,
+        477.4,
+        194.8,
+        492.8
+      ],
+      "label": "पवक्रय राशश Sales",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p3_col_68",
+      "page": 3,
+      "slot_type": "table_cell",
+      "rect": [
+        194.8,
+        477.4,
+        249.4,
+        492.8
+      ],
+      "label": "मह न मं वककिंग चक्र Working Cycle in Months",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p3_col_69",
+      "page": 3,
+      "slot_type": "table_cell",
+      "rect": [
+        249.4,
+        477.4,
+        310.6,
+        492.8
+      ],
+      "label": "स् ट क का मूल् य‍ Inventory",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p3_col_70",
+      "page": 3,
+      "slot_type": "table_cell",
+      "rect": [
+        310.6,
+        477.4,
+        363.9,
+        492.8
+      ],
+      "label": "देनदार Debtors",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p3_col_71",
+      "page": 3,
+      "slot_type": "table_cell",
+      "rect": [
+        363.9,
+        477.4,
+        422.7,
+        492.8
+      ],
+      "label": "लेनदार Creditors",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p3_col_72",
+      "page": 3,
+      "slot_type": "table_cell",
+      "rect": [
+        422.7,
+        477.4,
+        494.7,
+        492.8
+      ],
+      "label": "प्रवतिक का अंशदान Promoter’s Contributio n",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p3_col_73",
+      "page": 3,
+      "slot_type": "table_cell",
+      "rect": [
+        494.7,
+        477.4,
+        562.3,
+        492.8
+      ],
+      "label": "ऋण-सीमाएं Limits",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p3_col_74",
+      "page": 3,
+      "slot_type": "table_cell",
+      "rect": [
+        66.6,
+        644.4,
+        154.4,
+        658.8
+      ],
+      "label": "मशीन/उपकरण का प्रकार Type of machine / Equipment",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p3_col_75",
+      "page": 3,
+      "slot_type": "table_cell",
+      "rect": [
+        154.4,
+        644.4,
+        220.8,
+        658.8
+      ],
+      "label": "प्राप् त करने का उद्देश् य Purpose for which required",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p3_col_76",
+      "page": 3,
+      "slot_type": "table_cell",
+      "rect": [
+        220.8,
+        644.4,
+        277.6,
+        658.8
+      ],
+      "label": "आपूनतिकताि का नाम Name of Supplier",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "applicant_name",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p3_col_77",
+      "page": 3,
+      "slot_type": "table_cell",
+      "rect": [
+        277.6,
+        644.4,
+        363.9,
+        658.8
+      ],
+      "label": "मशीन की कुल लागत Total Cost of Machine",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p3_col_78",
+      "page": 3,
+      "slot_type": "table_cell",
+      "rect": [
+        363.9,
+        644.4,
+        469.1,
+        658.8
+      ],
+      "label": "प्रवतिक द्वारा ककया ाा रहा अंशदान रू.) Contribution being made by the promoters(Rs.)",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p3_col_79",
+      "page": 3,
+      "slot_type": "table_cell",
+      "rect": [
+        469.1,
+        644.4,
+        562.3,
+        658.8
+      ],
+      "label": "आवश् यक ऋण राशश रू.) Loan Required (Rs.)",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p3_sub_80",
+      "page": 3,
+      "slot_type": "table_cell",
+      "rect": [
+        478.9,
+        331.1,
+        562.3,
+        386.4
+      ],
+      "label": "पूवािनुमाननत Projected",
+      "section": "",
+      "preprinted": "पूवािनुमाननत Projected",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p4_cell_81",
+      "page": 4,
+      "slot_type": "table_cell",
+      "rect": [
+        154.8,
+        263.8,
+        241.0,
+        295.7
+      ],
+      "label": "ननवल पवक्रय Net Sales",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p4_cell_82",
+      "page": 4,
+      "slot_type": "table_cell",
+      "rect": [
+        154.8,
+        295.7,
+        241.0,
+        327.8
+      ],
+      "label": "ननवल लाभ Net Profit",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p4_cell_83",
+      "page": 4,
+      "slot_type": "table_cell",
+      "rect": [
+        154.8,
+        327.8,
+        241.0,
+        422.6
+      ],
+      "label": "पूंाी कम् पननय के मामले मं ननवल माशलयत) Capital (Net Worth in case of Companies)",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p4_cell_84",
+      "page": 4,
+      "slot_type": "table_cell",
+      "rect": [
+        327.3,
+        631.8,
+        426.4,
+        683.0
+      ],
+      "label": "1. श प् स एण् ड इस् टेजब्लस्मंट अथीननयम के अंतगित पंाीकरण 1. Registration under Shops and Establishment Act",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p4_cell_85",
+      "page": 4,
+      "slot_type": "table_cell",
+      "rect": [
+        327.3,
+        683.0,
+        426.4,
+        720.6
+      ],
+      "label": "2.एमएसएम के अंतगित पंाीकरण अनंनतम / अंनतम) 2. Registration under MSME (Provisional /Final)",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p4_cell_86",
+      "page": 4,
+      "slot_type": "table_cell",
+      "rect": [
+        327.3,
+        720.6,
+        426.4,
+        757.3
+      ],
+      "label": "ड्रग लाइसंस 3. 3. Drug License",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p4_col_87",
+      "page": 4,
+      "slot_type": "table_cell",
+      "rect": [
+        241.0,
+        263.8,
+        324.1,
+        295.7
+      ],
+      "label": "पपछला वर्ि-I वास्तपवक) Past Year-I (Actual)",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p4_col_88",
+      "page": 4,
+      "slot_type": "table_cell",
+      "rect": [
+        327.3,
+        263.8,
+        414.1,
+        295.7
+      ],
+      "label": "वतिमान वर्ि अनुमाननत) Present Year (Estimate)",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p4_col_89",
+      "page": 4,
+      "slot_type": "table_cell",
+      "rect": [
+        414.1,
+        263.8,
+        561.9,
+        295.7
+      ],
+      "label": "अगला वर्ि पूवािनुमाननत) Next Year (Projection)",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p4_col_90",
+      "page": 4,
+      "slot_type": "table_cell",
+      "rect": [
+        426.4,
+        631.8,
+        561.9,
+        683.0
+      ],
+      "label": "र्टप् पणणयां प्रस् तुत की ग संंंथीत देयता के संंंी मं अन् य ब् यौरा) Remarks (Any details in connection withthe relevant obligation to be given )",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p4_box_91",
+      "page": 4,
+      "slot_type": "table_cell",
+      "rect": [
+        130.6,
+        200.4,
+        154.8,
+        263.8
+      ],
+      "label": "till the proposed year of repayment of loan)",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p4_sub_92",
+      "page": 4,
+      "slot_type": "table_cell",
+      "rect": [
+        263.0,
+        474.1,
+        324.1,
+        631.8
+      ],
+      "label": "सांपवथीक देयताए Statutory Obligations",
+      "section": "",
+      "preprinted": "सांपवथीक देयताए Statutory Obligations",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p5_cell_93",
+      "page": 5,
+      "slot_type": "table_cell",
+      "rect": [
+        324.1,
+        36.2,
+        426.4,
+        72.8
+      ],
+      "label": "नवीनतम पवक्रय कर पववरणी दायर की ग है 4. 4. Latest Sales Tax Return Filed",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p5_cell_94",
+      "page": 5,
+      "slot_type": "table_cell",
+      "rect": [
+        324.1,
+        72.8,
+        426.4,
+        109.6
+      ],
+      "label": "5.नवीनतम आयकर पववरणी दायर की ग है 5.Latest Income Tax Returns Filed",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "income_or_turnover",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p5_cell_95",
+      "page": 5,
+      "slot_type": "table_cell",
+      "rect": [
+        324.1,
+        109.6,
+        426.4,
+        146.2
+      ],
+      "label": "6.अन्य को सांपवथीक देयताएं ाो ंकाया हो 6.Any other Statutory dues remaining outstanding",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p5_line_96",
+      "page": 5,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        105.4,
+        621.2,
+        213.4,
+        636.0
+      ],
+      "label": "र्दनांक",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p5_line_97",
+      "page": 5,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        105.6,
+        637.0,
+        214.0,
+        651.8
+      ],
+      "label": "Date",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "today",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p5_line_98",
+      "page": 5,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        105.6,
+        657.1,
+        213.3,
+        676.3
+      ],
+      "label": "थान",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p5_line_99",
+      "page": 5,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        110.9,
+        675.3,
+        217.3,
+        690.1
+      ],
+      "label": "Place",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "district",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p8_cell_100",
+      "page": 8,
+      "slot_type": "table_cell",
+      "rect": [
+        213.8,
+        148.0,
+        334.4,
+        211.3
+      ],
+      "label": "आवेदन प्रणाल द्वारा/मैनुअल तैयार ककया गया) नम् ंर Application (system generated/manual) Number",
+      "section": "Office Copy:",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p8_cell_101",
+      "page": 8,
+      "slot_type": "table_cell",
+      "rect": [
+        469.1,
+        148.0,
+        565.4,
+        211.3
+      ],
+      "label": "आवेदन की नतथथ Date of Application",
+      "section": "Office Copy:",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "today",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p8_cell_102",
+      "page": 8,
+      "slot_type": "table_cell",
+      "rect": [
+        213.8,
+        211.3,
+        334.4,
+        243.3
+      ],
+      "label": "आवेदक क ) का/के नाम Name of the Applicant(s)",
+      "section": "Office Copy:",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "applicant_name",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p8_cell_103",
+      "page": 8,
+      "slot_type": "table_cell",
+      "rect": [
+        469.1,
+        211.3,
+        565.4,
+        243.3
+      ],
+      "label": "आवेदन की ग ऋण राशश Loan Amt. Requested for",
+      "section": "Office Copy:",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p8_cell_104",
+      "page": 8,
+      "slot_type": "table_cell",
+      "rect": [
+        213.8,
+        243.3,
+        334.4,
+        306.6
+      ],
+      "label": "आवेदक क ) का/के हस् ताक्षर Signature of Applicant(s)",
+      "section": "Name of the Applicant(s) Loan Amt. Requested for",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p8_cell_105",
+      "page": 8,
+      "slot_type": "table_cell",
+      "rect": [
+        469.1,
+        243.3,
+        565.4,
+        306.6
+      ],
+      "label": "शाखा पदाथीकार के हस् ताक्षर Signature of Branch official",
+      "section": "Name of the Applicant(s) Loan Amt. Requested for",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p8_cell_106",
+      "page": 8,
+      "slot_type": "table_cell",
+      "rect": [
+        213.8,
+        516.2,
+        334.4,
+        579.6
+      ],
+      "label": "आवेदन प्रणाल द्वारा/मैनुअल तैयार ककया गया) नम् ंर Application (system generated/manual) Number",
+      "section": "Applicants Copy:",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p8_cell_107",
+      "page": 8,
+      "slot_type": "table_cell",
+      "rect": [
+        469.1,
+        516.2,
+        565.4,
+        579.6
+      ],
+      "label": "आवेदन की नतथथ Date of Application",
+      "section": "Applicants Copy:",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "today",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p8_cell_108",
+      "page": 8,
+      "slot_type": "table_cell",
+      "rect": [
+        213.8,
+        579.6,
+        334.4,
+        611.5
+      ],
+      "label": "आवेदक क ) का/के नाम Name of the Applicant(s)",
+      "section": "Applicants Copy:",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "applicant_name",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p8_cell_109",
+      "page": 8,
+      "slot_type": "table_cell",
+      "rect": [
+        469.1,
+        579.6,
+        565.4,
+        611.5
+      ],
+      "label": "आवेदन की ग ऋण राशश Loan Amt. Requested for",
+      "section": "Applicants Copy:",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p8_cell_110",
+      "page": 8,
+      "slot_type": "table_cell",
+      "rect": [
+        213.8,
+        611.5,
+        334.4,
+        674.9
+      ],
+      "label": "आवेदक क ) का/के हस् ताक्षर Signature of Applicant(s)",
+      "section": "Name of the Applicant(s) Loan Amt. Requested for",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p8_cell_111",
+      "page": 8,
+      "slot_type": "table_cell",
+      "rect": [
+        469.1,
+        611.5,
+        565.4,
+        674.9
+      ],
+      "label": "शाखा पदाथीकार के हस् ताक्षर Signature of Branch official",
+      "section": "Name of the Applicant(s) Loan Amt. Requested for",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    }
+  ]
+}

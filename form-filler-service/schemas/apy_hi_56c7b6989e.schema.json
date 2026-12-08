@@ -9,6 +9,7 @@
       "height": 792.0,
       "is_scanned": false,
       "ocr_rotation": 0,
+      "tess_lang": "hin+eng",
       "word_count": 1109
     }
   ],
@@ -264,67 +265,6 @@
       "page": 0,
       "slot_type": "comb_grid",
       "rect": [
-        129.4,
-        323.5,
-        264.6,
-        335.3
-      ],
-      "x_edges": [
-        129.4,
-        148.6,
-        164.9,
-        180.6,
-        195.7,
-        209.8,
-        224.9,
-        233.6,
-        243.6,
-        254.6,
-        264.6
-      ],
-      "cell_count": 10,
-      "label": "ज म-ितिथ*",
-      "section": "",
-      "preprinted": "ित िथ मा ह व ष",
-      "rotate": 0,
-      "profile_key": null,
-      "skip": false,
-      "match_option": null
-    },
-    {
-      "slot_id": "p0_comb_9",
-      "page": 0,
-      "slot_type": "comb_grid",
-      "rect": [
-        129.4,
-        502.2,
-        233.6,
-        514.4
-      ],
-      "x_edges": [
-        129.4,
-        148.6,
-        164.9,
-        180.6,
-        195.7,
-        209.8,
-        224.9,
-        233.6
-      ],
-      "cell_count": 7,
-      "label": "त थ ित",
-      "section": "",
-      "preprinted": "िथ मा ह व ष",
-      "rotate": 0,
-      "profile_key": null,
-      "skip": false,
-      "match_option": null
-    },
-    {
-      "slot_id": "p0_comb_10",
-      "page": 0,
-      "slot_type": "comb_grid",
-      "rect": [
         233.6,
         574.1,
         486.1,
@@ -355,47 +295,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_comb_11",
-      "page": 0,
-      "slot_type": "comb_grid",
-      "rect": [
-        233.6,
-        597.6,
-        444.2,
-        609.4
-      ],
-      "x_edges": [
-        233.6,
-        243.6,
-        254.6,
-        264.6,
-        274.0,
-        288.0,
-        298.4,
-        311.9,
-        331.7,
-        341.6,
-        350.4,
-        360.4,
-        369.7,
-        380.2,
-        390.1,
-        404.6,
-        413.4,
-        422.8,
-        444.2
-      ],
-      "cell_count": 18,
-      "label": "क क आविधकता आविधकता आविधकता आविधकता ((√) लगाय लगाय लगाय लगाय )",
-      "section": "पावती पावती पावती पावती - - - - अटल अटल अटल अटल प प प प शन शन शन शन योजना योजना योजना योजन",
-      "preprinted": "मा मािस मा मा िस िसक िस ित ितमा ित ित मा मा मा ही ही ही ही वा वा वा वा ष षक ष ष",
-      "rotate": 0,
-      "profile_key": null,
-      "skip": false,
-      "match_option": null
-    },
-    {
-      "slot_id": "p0_cb_12",
+      "slot_id": "p0_cb_9",
       "page": 0,
       "slot_type": "checkbox",
       "rect": [
@@ -414,7 +314,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_cb_13",
+      "slot_id": "p0_cb_10",
       "page": 0,
       "slot_type": "checkbox",
       "rect": [
@@ -433,7 +333,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_cb_14",
+      "slot_id": "p0_cb_11",
       "page": 0,
       "slot_type": "checkbox",
       "rect": [
@@ -452,7 +352,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_cb_15",
+      "slot_id": "p0_cb_12",
       "page": 0,
       "slot_type": "checkbox",
       "rect": [
@@ -471,7 +371,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_cb_16",
+      "slot_id": "p0_cb_13",
       "page": 0,
       "slot_type": "checkbox",
       "rect": [
@@ -490,7 +390,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_cb_17",
+      "slot_id": "p0_cb_14",
       "page": 0,
       "slot_type": "checkbox",
       "rect": [
@@ -509,7 +409,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_cb_18",
+      "slot_id": "p0_cb_15",
       "page": 0,
       "slot_type": "checkbox",
       "rect": [
@@ -528,7 +428,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_cell_19",
+      "slot_id": "p0_cell_16",
       "page": 0,
       "slot_type": "table_cell",
       "rect": [
@@ -546,7 +446,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_cell_20",
+      "slot_id": "p0_cell_17",
       "page": 0,
       "slot_type": "table_cell",
       "rect": [
@@ -564,7 +464,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_cell_21",
+      "slot_id": "p0_cell_18",
       "page": 0,
       "slot_type": "table_cell",
       "rect": [
@@ -582,11 +482,11 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_cell_22",
+      "slot_id": "p0_cell_19",
       "page": 0,
       "slot_type": "table_cell",
       "rect": [
-        129.4,
+        292.2,
         228.7,
         549.8,
         239.9
@@ -600,7 +500,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_cell_23",
+      "slot_id": "p0_cell_20",
       "page": 0,
       "slot_type": "table_cell",
       "rect": [
@@ -618,11 +518,11 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_cell_24",
+      "slot_id": "p0_cell_21",
       "page": 0,
       "slot_type": "table_cell",
       "rect": [
-        129.4,
+        150.8,
         290.5,
         390.1,
         301.2
@@ -636,7 +536,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_cell_25",
+      "slot_id": "p0_cell_22",
       "page": 0,
       "slot_type": "table_cell",
       "rect": [
@@ -654,7 +554,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_cell_26",
+      "slot_id": "p0_cell_23",
       "page": 0,
       "slot_type": "table_cell",
       "rect": [
@@ -672,7 +572,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_cell_27",
+      "slot_id": "p0_cell_24",
       "page": 0,
       "slot_type": "table_cell",
       "rect": [
@@ -690,7 +590,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_cell_28",
+      "slot_id": "p0_cell_25",
       "page": 0,
       "slot_type": "table_cell",
       "rect": [
@@ -708,7 +608,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_cell_29",
+      "slot_id": "p0_cell_26",
       "page": 0,
       "slot_type": "table_cell",
       "rect": [
@@ -726,13 +626,13 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_cell_30",
+      "slot_id": "p0_cell_27",
       "page": 0,
       "slot_type": "table_cell",
       "rect": [
         380.2,
         378.5,
-        444.2,
+        414.8,
         389.6
       ],
       "label": "ितमाही ितमाही ितमाही ितमाही",
@@ -744,7 +644,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_cell_31",
+      "slot_id": "p0_cell_28",
       "page": 0,
       "slot_type": "table_cell",
       "rect": [
@@ -762,7 +662,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_cell_32",
+      "slot_id": "p0_cell_29",
       "page": 0,
       "slot_type": "table_cell",
       "rect": [
@@ -780,7 +680,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_cell_33",
+      "slot_id": "p0_cell_30",
       "page": 0,
       "slot_type": "table_cell",
       "rect": [
@@ -798,7 +698,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_cell_34",
+      "slot_id": "p0_cell_31",
       "page": 0,
       "slot_type": "table_cell",
       "rect": [
@@ -816,7 +716,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_cell_35",
+      "slot_id": "p0_cell_32",
       "page": 0,
       "slot_type": "table_cell",
       "rect": [
@@ -834,7 +734,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_cell_36",
+      "slot_id": "p0_cell_33",
       "page": 0,
       "slot_type": "table_cell",
       "rect": [
@@ -852,7 +752,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_cell_37",
+      "slot_id": "p0_cell_34",
       "page": 0,
       "slot_type": "table_cell",
       "rect": [
@@ -870,7 +770,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_cell_38",
+      "slot_id": "p0_cell_35",
       "page": 0,
       "slot_type": "table_cell",
       "rect": [
@@ -888,7 +788,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_cell_39",
+      "slot_id": "p0_cell_36",
       "page": 0,
       "slot_type": "table_cell",
       "rect": [
@@ -906,7 +806,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_cell_40",
+      "slot_id": "p0_cell_37",
       "page": 0,
       "slot_type": "table_cell",
       "rect": [
@@ -924,7 +824,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_cell_41",
+      "slot_id": "p0_cell_38",
       "page": 0,
       "slot_type": "table_cell",
       "rect": [
@@ -942,7 +842,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_cell_42",
+      "slot_id": "p0_cell_39",
       "page": 0,
       "slot_type": "table_cell",
       "rect": [
@@ -960,7 +860,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_col_43",
+      "slot_id": "p0_col_40",
       "page": 0,
       "slot_type": "table_cell",
       "rect": [
@@ -978,7 +878,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_box_44",
+      "slot_id": "p0_box_41",
       "page": 0,
       "slot_type": "table_cell",
       "rect": [
@@ -996,7 +896,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_box_45",
+      "slot_id": "p0_box_42",
       "page": 0,
       "slot_type": "table_cell",
       "rect": [
@@ -1014,7 +914,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_box_46",
+      "slot_id": "p0_box_43",
       "page": 0,
       "slot_type": "table_cell",
       "rect": [
@@ -1032,7 +932,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_box_47",
+      "slot_id": "p0_box_44",
       "page": 0,
       "slot_type": "table_cell",
       "rect": [
@@ -1050,7 +950,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_box_48",
+      "slot_id": "p0_box_45",
       "page": 0,
       "slot_type": "table_cell",
       "rect": [
@@ -1068,7 +968,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_box_49",
+      "slot_id": "p0_box_46",
       "page": 0,
       "slot_type": "table_cell",
       "rect": [
@@ -1086,7 +986,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_box_50",
+      "slot_id": "p0_box_47",
       "page": 0,
       "slot_type": "table_cell",
       "rect": [
@@ -1104,7 +1004,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_box_51",
+      "slot_id": "p0_box_48",
       "page": 0,
       "slot_type": "table_cell",
       "rect": [
@@ -1114,6 +1014,44 @@
         335.3
       ],
       "label": "ज म-ितिथ* ित िथ मा ह व ष",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_49",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        84.8,
+        126.2,
+        241.1,
+        137.5
+      ],
+      "label": "बंधक",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_50",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        254.3,
+        126.2,
+        499.7,
+        137.5
+      ],
+      "label": "क",
       "section": "",
       "preprinted": "",
       "rotate": 0,

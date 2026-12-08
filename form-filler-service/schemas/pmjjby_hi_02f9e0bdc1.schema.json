@@ -9,6 +9,7 @@
       "height": 841.9,
       "is_scanned": false,
       "ocr_rotation": 0,
+      "tess_lang": "hin+eng",
       "word_count": 323
     },
     {
@@ -17,6 +18,7 @@
       "height": 841.9,
       "is_scanned": false,
       "ocr_rotation": 0,
+      "tess_lang": "hin+eng",
       "word_count": 219
     },
     {
@@ -25,6 +27,7 @@
       "height": 841.9,
       "is_scanned": false,
       "ocr_rotation": 0,
+      "tess_lang": "hin+eng",
       "word_count": 224
     },
     {
@@ -33,6 +36,7 @@
       "height": 841.9,
       "is_scanned": false,
       "ocr_rotation": 0,
+      "tess_lang": "hin+eng",
       "word_count": 123
     }
   ],
@@ -42,7 +46,7 @@
       "page": 0,
       "slot_type": "table_cell",
       "rect": [
-        216.9,
+        288.0,
         94.0,
         367.1,
         114.6
@@ -80,12 +84,12 @@
       "slot_type": "underline",
       "is_dot_blank": true,
       "rect": [
-        381.6,
-        241.4,
+        470.7,
+        248.2,
         523.2,
         263.0
       ],
-      "label": "डाक घर के द्वारा मास्टर पालिसी सं.",
+      "label": "द्वारा मास्टर पालिसी सं.",
       "section": "बीमाकिाा का नाम बैंक/डाक घर का नाम",
       "preprinted": "",
       "rotate": 0,
@@ -99,8 +103,8 @@
       "slot_type": "underline",
       "is_dot_blank": true,
       "rect": [
-        117.9,
-        328.4,
+        147.9,
+        332.8,
         173.2,
         350.0
       ],
@@ -505,7 +509,7 @@
       "section": "",
       "preprinted": "",
       "rotate": 0,
-      "profile_key": null,
+      "profile_key": "age",
       "skip": false,
       "match_option": null
     },
@@ -678,12 +682,12 @@
       "slot_type": "underline",
       "is_dot_blank": true,
       "rect": [
-        282.1,
+        389.2,
         197.3,
         430.4,
         218.9
       ],
-      "label": "हम इसके द्वारा बैंक / डाक घर खार्ा सं.",
+      "label": "/ डाक घर खार्ा सं.",
       "section": "अलभकर्ाा/बीसी के बैंक अलभकर्ाा/बैंककंर्",
       "preprinted": "",
       "rotate": 0,
@@ -697,8 +701,8 @@
       "slot_type": "underline",
       "is_dot_blank": true,
       "rect": [
-        178.1,
-        219.1,
+        261.8,
+        223.4,
         364.7,
         240.8
       ],
@@ -716,8 +720,8 @@
       "slot_type": "underline",
       "is_dot_blank": true,
       "rect": [
-        90.2,
-        284.3,
+        181.1,
+        288.7,
         262.8,
         306.0
       ],

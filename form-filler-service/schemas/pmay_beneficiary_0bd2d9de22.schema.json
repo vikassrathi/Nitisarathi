@@ -9,6 +9,7 @@
       "height": 792.0,
       "is_scanned": false,
       "ocr_rotation": 0,
+      "tess_lang": "hin+eng",
       "word_count": 174
     },
     {
@@ -17,6 +18,7 @@
       "height": 792.0,
       "is_scanned": false,
       "ocr_rotation": 0,
+      "tess_lang": "hin+eng",
       "word_count": 76
     },
     {
@@ -25,6 +27,7 @@
       "height": 792.0,
       "is_scanned": false,
       "ocr_rotation": 0,
+      "tess_lang": "hin+eng",
       "word_count": 214
     },
     {
@@ -33,6 +36,7 @@
       "height": 792.0,
       "is_scanned": false,
       "ocr_rotation": 0,
+      "tess_lang": "hin+eng",
       "word_count": 258
     }
   ],
@@ -789,7 +793,7 @@
       "section": "14. Bank Details",
       "preprinted": "",
       "rotate": 0,
-      "profile_key": "bank_branch",
+      "profile_key": "bank_name",
       "skip": false,
       "match_option": null
     },

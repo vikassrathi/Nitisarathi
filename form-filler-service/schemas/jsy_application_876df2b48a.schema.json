@@ -9,6 +9,7 @@
       "height": 841.9,
       "is_scanned": false,
       "ocr_rotation": 0,
+      "tess_lang": "hin+eng",
       "word_count": 408
     },
     {
@@ -17,6 +18,7 @@
       "height": 841.9,
       "is_scanned": false,
       "ocr_rotation": 0,
+      "tess_lang": "hin+eng",
       "word_count": 209
     }
   ],
@@ -563,7 +565,7 @@
       "page": 0,
       "slot_type": "table_cell",
       "rect": [
-        213.5,
+        212.5,
         127.6,
         551.6,
         142.8
@@ -581,7 +583,7 @@
       "page": 0,
       "slot_type": "table_cell",
       "rect": [
-        179.0,
+        178.0,
         541.0,
         551.6,
         556.3
@@ -595,13 +597,31 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_line_26",
+      "slot_id": "p0_sub_26",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        339.5,
+        436.6,
+        453.9,
+        464.2
+      ],
+      "label": "Yes / No (To be certified by ANM)",
+      "section": "7. Applicant's place of living: Rural / Urban / Urban Slum (Please tick mark)",
+      "preprinted": "Yes / No (To be certified by ANM)",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_27",
       "page": 0,
       "slot_type": "underline",
       "is_dot_blank": true,
       "rect": [
-        155.1,
-        730.2,
+        208.6,
+        734.4,
         246.8,
         743.9
       ],
@@ -614,7 +634,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p1_line_27",
+      "slot_id": "p1_line_28",
       "page": 1,
       "slot_type": "underline",
       "is_dot_blank": true,

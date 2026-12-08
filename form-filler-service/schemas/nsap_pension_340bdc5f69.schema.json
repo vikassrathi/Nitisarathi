@@ -1,0 +1,483 @@
+{
+  "form_name": "nsap_pension.pdf",
+  "sha256_10": "340bdc5f69",
+  "page_count": 2,
+  "pages": [
+    {
+      "page": 0,
+      "width": 595.3,
+      "height": 841.9,
+      "is_scanned": false,
+      "ocr_rotation": 0,
+      "tess_lang": "hin+eng",
+      "word_count": 103
+    },
+    {
+      "page": 1,
+      "width": 598.0,
+      "height": 857.9,
+      "is_scanned": false,
+      "ocr_rotation": 0,
+      "tess_lang": "hin+eng",
+      "word_count": 84
+    }
+  ],
+  "slots": [
+    {
+      "slot_id": "p0_line_1",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        183.6,
+        144.2,
+        450.3,
+        157.9
+      ],
+      "label": "Name of Pensioner :",
+      "section": "Pension Scheme: IGNOAPS IGNWPS IGNDPS",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "applicant_name",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_2",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        195.3,
+        185.0,
+        446.7,
+        198.3
+      ],
+      "label": "Or",
+      "section": "Name of Pensioner :___________________________________________ :",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_3",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        289.0,
+        215.0,
+        372.9,
+        228.4
+      ],
+      "label": "Gender (Male/Female/Transgender) :",
+      "section": "Name of Pensioner :___________________________________________ :",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "gender",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_4",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        249.0,
+        234.5,
+        297.9,
+        247.9
+      ],
+      "label": "Date of Birth",
+      "section": "Name of Pensioner :___________________________________________ :",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "dob",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_5",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        151.2,
+        261.5,
+        428.6,
+        274.9
+      ],
+      "label": "Birth)",
+      "section": "Name of Pensioner :___________________________________________ :",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_6",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        219.3,
+        281.0,
+        356.7,
+        294.4
+      ],
+      "label": "Category",
+      "section": "Name of Pensioner :___________________________________________ :",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "caste_category",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_7",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        354.8,
+        292.2,
+        426.8,
+        294.3
+      ],
+      "label": ":________________________",
+      "section": "Name of Pensioner :___________________________________________ :",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_8",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        209.0,
+        326.7,
+        459.9,
+        328.8
+      ],
+      "label": "Address :",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "address",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_9",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        166.1,
+        338.0,
+        456.0,
+        351.4
+      ],
+      "label": "Village/locality",
+      "section": "Address : ________________ ______________________________________ ____",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "village_or_district",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_10",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        187.7,
+        369.6,
+        460.8,
+        382.9
+      ],
+      "label": "GramPanchayat:/Ward",
+      "section": "Address : ________________ ______________________________________ ____",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "gram_panchayat",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_11",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        219.4,
+        395.1,
+        464.7,
+        408.4
+      ],
+      "label": "Sub District/Block",
+      "section": "Address : ________________ ______________________________________ ____",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "block",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_12",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        219.4,
+        420.6,
+        416.7,
+        434.0
+      ],
+      "label": "District",
+      "section": "Address : ________________ ______________________________________ ____",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "district",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_13",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        415.0,
+        431.8,
+        462.9,
+        433.8
+      ],
+      "label": ":__________________________________",
+      "section": "Address : ________________ ______________________________________ ____",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_14",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        219.4,
+        446.1,
+        342.6,
+        459.5
+      ],
+      "label": "State",
+      "section": "Address : ________________ ______________________________________ ____",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "state",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_15",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        368.4,
+        457.3,
+        464.4,
+        459.3
+      ],
+      "label": ":______________________PIN",
+      "section": "Address : ________________ ______________________________________ ____",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_16",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        125.5,
+        470.1,
+        299.6,
+        483.5
+      ],
+      "label": "Aadhar no.:",
+      "section": "Address : ________________ ______________________________________ ____",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "aadhaar_spaced",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_17",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        390.6,
+        470.1,
+        466.2,
+        483.5
+      ],
+      "label": "no",
+      "section": "Address : ________________ ______________________________________ ____",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_18",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        265.3,
+        515.1,
+        462.6,
+        528.5
+      ],
+      "label": "no",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_19",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        308.8,
+        531.6,
+        510.9,
+        545.0
+      ],
+      "label": "Disability",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "disability_yes_no",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_20",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        311.8,
+        561.6,
+        509.8,
+        575.0
+      ],
+      "label": "of Bank/ Post Office Account of Pensioner:",
+      "section": "In case of Disability Pension- Type of Disability____________________________________",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "bank_name",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_21",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        404.2,
+        666.7,
+        542.1,
+        680.1
+      ],
+      "label": "of Verification Officer",
+      "section": "Signature of the Applicant/Thumb Impression",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_22",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        449.9,
+        707.2,
+        543.0,
+        720.6
+      ],
+      "label": "Designation",
+      "section": "of Verification Officer _______________________",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_23",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        413.0,
+        735.8,
+        543.5,
+        749.4
+      ],
+      "label": "Name",
+      "section": "of Verification Officer _______________________",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_line_24",
+      "page": 1,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        131.8,
+        189.9,
+        192.6,
+        214.0
+      ],
+      "label": "I",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    }
+  ]
+}

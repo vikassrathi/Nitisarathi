@@ -53,13 +53,22 @@ def validate_filled_pdf(blank_pdf_bytes: bytes, filled_pdf_bytes: bytes) -> Dict
         bpage = blank_doc[pno]
         fpage = filled_doc[pno]
 
-        # Collect pre-existing printed word rects, stripping any trailing/leading dot/underscore blank runs
+        # Collect pre-existing printed word rects, stripping any trailing/leading dot/underscore/dash blank runs
+        raw_bwords = bpage.get_text("words")
+        all_btxt = "".join(w[4] for w in raw_bwords)
+        is_cid_garbled = bool(
+            all_btxt
+            and not any("\u0900" <= ch <= "\u0d7f" for ch in all_btxt)
+            and (
+                sum(1 for ch in all_btxt if ord(ch) < 32 or 160 <= ord(ch) <= 255) / len(all_btxt) > 0.04
+            )
+        )
         orig_words = []
-        for w in bpage.get_text("words"):
+        for w in ([] if is_cid_garbled else raw_bwords):
             wt = w[4].strip()
             if not wt or all(ch in "._\u2026\u00b7-–—" for ch in wt):
                 continue
-            m = re.search(r"([\.\u2026\u00b7]{3,}|_{3,})", wt)
+            m = re.search(r"([\.\u2026\u00b7]{3,}|_{3,}|-{4,}|–{3,}|—{3,})", wt)
             if m:
                 if m.start() == 0:
                     continue

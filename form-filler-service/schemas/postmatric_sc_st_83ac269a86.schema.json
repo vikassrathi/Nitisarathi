@@ -9,6 +9,7 @@
       "height": 1008.0,
       "is_scanned": false,
       "ocr_rotation": 0,
+      "tess_lang": "hin+eng",
       "word_count": 330
     },
     {
@@ -17,6 +18,7 @@
       "height": 1008.0,
       "is_scanned": false,
       "ocr_rotation": 0,
+      "tess_lang": "hin+eng",
       "word_count": 475
     }
   ],
@@ -71,7 +73,7 @@
       "section": "14. Particulars of non-refundable compulsory fees payable by the applicants:",
       "preprinted": "",
       "rotate": 0,
-      "profile_key": null,
+      "profile_key": "institution",
       "skip": false,
       "match_option": null
     },
@@ -179,7 +181,7 @@
       "section": "14. Particulars of non-refundable compulsory fees payable by the applicants:",
       "preprinted": "",
       "rotate": 0,
-      "profile_key": null,
+      "profile_key": "institution",
       "skip": false,
       "match_option": null
     },
@@ -210,7 +212,7 @@
       "rect": [
         173.0,
         143.1,
-        384.4,
+        380.9,
         155.6
       ],
       "label": "2. Name of Father/Husband:",
@@ -379,7 +381,7 @@
       "slot_type": "underline",
       "is_dot_blank": false,
       "rect": [
-        255.7,
+        259.7,
         223.7,
         475.4,
         236.3
@@ -569,7 +571,7 @@
       "slot_type": "underline",
       "is_dot_blank": false,
       "rect": [
-        184.7,
+        188.7,
         404.9,
         346.7,
         417.5
@@ -588,7 +590,7 @@
       "slot_type": "underline",
       "is_dot_blank": false,
       "rect": [
-        400.8,
+        404.8,
         404.9,
         551.0,
         417.5
@@ -711,7 +713,7 @@
       "section": "13. Course Details: a) Name & Address of Institution (mentioning State / UT ):",
       "preprinted": "",
       "rotate": 0,
-      "profile_key": null,
+      "profile_key": "course",
       "skip": false,
       "match_option": null
     },
@@ -730,7 +732,7 @@
       "section": "13. Course Details: a) Name & Address of Institution (mentioning State / UT ):",
       "preprinted": "",
       "rotate": 0,
-      "profile_key": null,
+      "profile_key": "course",
       "skip": false,
       "match_option": null
     },
@@ -806,7 +808,7 @@
       "section": "",
       "preprinted": "",
       "rotate": 0,
-      "profile_key": null,
+      "profile_key": "institution",
       "skip": false,
       "match_option": null
     },
@@ -1080,6 +1082,44 @@
       "slot_id": "p1_line_57",
       "page": 1,
       "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        291.1,
+        356.8,
+        550.3,
+        369.3
+      ],
+      "label": "Designation;",
+      "section": "The statements made by the applicant in Sl. No. 13 to 17 are correct to the best of my kno",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_line_58",
+      "page": 1,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        273.9,
+        376.8,
+        549.8,
+        389.4
+      ],
+      "label": "Address:",
+      "section": "The statements made by the applicant in Sl. No. 13 to 17 are correct to the best of my kno",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_line_59",
+      "page": 1,
+      "slot_type": "underline",
       "is_dot_blank": false,
       "rect": [
         273.6,
@@ -1096,7 +1136,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p1_line_58",
+      "slot_id": "p1_line_60",
       "page": 1,
       "slot_type": "underline",
       "is_dot_blank": false,
@@ -1115,12 +1155,12 @@
       "match_option": null
     },
     {
-      "slot_id": "p1_line_59",
+      "slot_id": "p1_line_61",
       "page": 1,
       "slot_type": "underline",
       "is_dot_blank": false,
       "rect": [
-        85.7,
+        89.7,
         526.2,
         212.3,
         538.8
@@ -1134,7 +1174,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p1_line_60",
+      "slot_id": "p1_line_62",
       "page": 1,
       "slot_type": "underline",
       "is_dot_blank": false,
@@ -1153,7 +1193,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p1_line_61",
+      "slot_id": "p1_line_63",
       "page": 1,
       "slot_type": "underline",
       "is_dot_blank": false,
@@ -1172,7 +1212,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p1_line_62",
+      "slot_id": "p1_line_64",
       "page": 1,
       "slot_type": "underline",
       "is_dot_blank": false,
@@ -1191,7 +1231,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p1_line_63",
+      "slot_id": "p1_line_65",
       "page": 1,
       "slot_type": "underline",
       "is_dot_blank": false,
@@ -1210,7 +1250,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p1_line_64",
+      "slot_id": "p1_line_66",
       "page": 1,
       "slot_type": "underline",
       "is_dot_blank": false,
@@ -1229,12 +1269,12 @@
       "match_option": null
     },
     {
-      "slot_id": "p1_line_65",
+      "slot_id": "p1_line_67",
       "page": 1,
       "slot_type": "underline",
       "is_dot_blank": false,
       "rect": [
-        476.0,
+        480.0,
         702.3,
         539.1,
         714.8
@@ -1248,14 +1288,14 @@
       "match_option": null
     },
     {
-      "slot_id": "p1_line_66",
+      "slot_id": "p1_line_68",
       "page": 1,
       "slot_type": "underline",
       "is_dot_blank": false,
       "rect": [
         54.0,
         722.4,
-        222.0,
+        218.5,
         735.0
       ],
       "label": "in respect of my family is Rs.____________ (Rupees",
@@ -1267,31 +1307,12 @@
       "match_option": null
     },
     {
-      "slot_id": "p1_line_67",
+      "slot_id": "p1_line_69",
       "page": 1,
       "slot_type": "underline",
       "is_dot_blank": false,
       "rect": [
-        378.0,
-        776.1,
-        580.9,
-        788.6
-      ],
-      "label": "Scholarship paid to the said Scholarship holder",
-      "section": "I further undertake that in the event of the particulars given in the declaration being fo",
-      "preprinted": "",
-      "rotate": 0,
-      "profile_key": null,
-      "skip": false,
-      "match_option": null
-    },
-    {
-      "slot_id": "p1_line_68",
-      "page": 1,
-      "slot_type": "underline",
-      "is_dot_blank": false,
-      "rect": [
-        85.5,
+        89.5,
         823.1,
         201.2,
         835.7
@@ -1305,12 +1326,12 @@
       "match_option": null
     },
     {
-      "slot_id": "p1_line_69",
+      "slot_id": "p1_line_70",
       "page": 1,
       "slot_type": "underline",
       "is_dot_blank": false,
       "rect": [
-        381.0,
+        385.0,
         823.1,
         570.5,
         835.7
@@ -1324,12 +1345,12 @@
       "match_option": null
     },
     {
-      "slot_id": "p1_line_70",
+      "slot_id": "p1_line_71",
       "page": 1,
       "slot_type": "underline",
       "is_dot_blank": false,
       "rect": [
-        80.8,
+        84.8,
         843.3,
         193.4,
         855.8

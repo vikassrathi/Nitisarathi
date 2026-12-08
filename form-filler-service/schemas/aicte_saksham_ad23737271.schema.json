@@ -9,6 +9,7 @@
       "height": 792.0,
       "is_scanned": false,
       "ocr_rotation": 0,
+      "tess_lang": "hin+eng",
       "word_count": 149
     }
   ],
@@ -66,7 +67,7 @@
       "section": "Son/ Ward of Shri ___________________ (Name of the Father), Date of Birth _____________ is",
       "preprinted": "",
       "rotate": 0,
-      "profile_key": null,
+      "profile_key": "institution",
       "skip": false,
       "match_option": null
     },
@@ -152,26 +153,7 @@
       "slot_type": "underline",
       "is_dot_blank": false,
       "rect": [
-        215.2,
-        138.5,
-        396.0,
-        151.0
-      ],
-      "label": "This is to certify that Ms/ Mr (Name of the Student), Daughter/",
-      "section": "",
-      "preprinted": "",
-      "rotate": 0,
-      "profile_key": null,
-      "skip": false,
-      "match_option": null
-    },
-    {
-      "slot_id": "p0_line_9",
-      "page": 0,
-      "slot_type": "underline",
-      "is_dot_blank": false,
-      "rect": [
-        106.4,
+        110.1,
         430.7,
         192.1,
         443.2
@@ -185,12 +167,12 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_line_10",
+      "slot_id": "p0_line_9",
       "page": 0,
       "slot_type": "underline",
       "is_dot_blank": false,
       "rect": [
-        103.2,
+        107.0,
         461.4,
         189.0,
         473.9
@@ -204,21 +186,40 @@
       "match_option": null
     },
     {
+      "slot_id": "p0_line_10",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        406.4,
+        494.7,
+        574.3,
+        507.2
+      ],
+      "label": ":",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
       "slot_id": "p0_line_11",
       "page": 0,
       "slot_type": "underline",
       "is_dot_blank": false,
       "rect": [
-        402.5,
-        494.7,
+        406.4,
+        510.6,
         574.3,
-        507.2
+        523.1
       ],
-      "label": "Name :",
+      "label": ":",
       "section": "",
       "preprinted": "",
       "rotate": 0,
-      "profile_key": "applicant_name",
+      "profile_key": null,
       "skip": false,
       "match_option": null
     },
@@ -228,12 +229,12 @@
       "slot_type": "underline",
       "is_dot_blank": false,
       "rect": [
-        402.5,
-        510.6,
+        406.4,
+        532.2,
         574.3,
-        523.1
+        544.7
       ],
-      "label": "Designation :",
+      "label": ":",
       "section": "",
       "preprinted": "",
       "rotate": 0,
@@ -247,12 +248,12 @@
       "slot_type": "underline",
       "is_dot_blank": false,
       "rect": [
-        402.5,
-        532.2,
+        406.4,
+        553.8,
         574.3,
-        544.7
+        566.3
       ],
-      "label": "AICTE PID :",
+      "label": ":",
       "section": "",
       "preprinted": "",
       "rotate": 0,
@@ -266,16 +267,16 @@
       "slot_type": "underline",
       "is_dot_blank": false,
       "rect": [
-        402.5,
-        553.8,
+        406.4,
+        596.9,
         574.3,
-        566.3
+        609.4
       ],
-      "label": "Address :",
-      "section": "",
+      "label": ":",
+      "section": "Address :",
       "preprinted": "",
       "rotate": 0,
-      "profile_key": "address",
+      "profile_key": null,
       "skip": false,
       "match_option": null
     },
@@ -285,16 +286,16 @@
       "slot_type": "underline",
       "is_dot_blank": false,
       "rect": [
-        402.5,
-        596.9,
+        406.4,
+        618.5,
         574.3,
-        609.4
+        631.0
       ],
-      "label": "Office Phone No. :",
-      "section": "Address :",
+      "label": ":",
+      "section": "Office Phone No. :",
       "preprinted": "",
       "rotate": 0,
-      "profile_key": "mobile",
+      "profile_key": null,
       "skip": false,
       "match_option": null
     },
@@ -304,40 +305,21 @@
       "slot_type": "underline",
       "is_dot_blank": false,
       "rect": [
-        402.5,
-        618.5,
+        406.4,
+        641.3,
         574.3,
-        631.0
+        653.8
       ],
-      "label": "MobileNo. :",
+      "label": ":",
       "section": "Office Phone No. :",
       "preprinted": "",
       "rotate": 0,
-      "profile_key": "mobile",
+      "profile_key": null,
       "skip": false,
       "match_option": null
     },
     {
       "slot_id": "p0_line_17",
-      "page": 0,
-      "slot_type": "underline",
-      "is_dot_blank": false,
-      "rect": [
-        402.5,
-        641.3,
-        574.3,
-        653.8
-      ],
-      "label": "EmailID: :",
-      "section": "Office Phone No. :",
-      "preprinted": "",
-      "rotate": 0,
-      "profile_key": "email",
-      "skip": false,
-      "match_option": null
-    },
-    {
-      "slot_id": "p0_line_18",
       "page": 0,
       "slot_type": "underline",
       "is_dot_blank": false,

@@ -1,0 +1,235 @@
+{
+  "form_name": "jws_journalist.pdf",
+  "sha256_10": "fe84c82d2c",
+  "page_count": 4,
+  "pages": [
+    {
+      "page": 0,
+      "width": 612.0,
+      "height": 792.0,
+      "is_scanned": true,
+      "ocr_rotation": 0,
+      "tess_lang": "hin+eng",
+      "word_count": 198
+    },
+    {
+      "page": 1,
+      "width": 612.0,
+      "height": 792.0,
+      "is_scanned": true,
+      "ocr_rotation": 0,
+      "tess_lang": "hin+eng",
+      "word_count": 227
+    },
+    {
+      "page": 2,
+      "width": 612.0,
+      "height": 792.0,
+      "is_scanned": true,
+      "ocr_rotation": 0,
+      "tess_lang": "hin+eng",
+      "word_count": 250
+    },
+    {
+      "page": 3,
+      "width": 612.0,
+      "height": 792.0,
+      "is_scanned": true,
+      "ocr_rotation": 0,
+      "tess_lang": "hin+eng",
+      "word_count": 236
+    }
+  ],
+  "slots": [
+    {
+      "slot_id": "p0_line_1",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        482.0,
+        216.8,
+        529.2,
+        229.3
+      ],
+      "label": "being sought",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_2",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        471.6,
+        276.6,
+        527.2,
+        289.1
+      ],
+      "label": "which",
+      "section": "Name of the applicant in full, along with address and",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_3",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        230.8,
+        540.6,
+        271.2,
+        553.1
+      ],
+      "label": "Organization",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_4",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        184.0,
+        564.4,
+        251.2,
+        576.9
+      ],
+      "label": "From",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_line_5",
+      "page": 1,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        355.6,
+        155.4,
+        383.7,
+        158.9
+      ],
+      "label": "duration of service as journalist (in years & :",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_line_6",
+      "page": 1,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        453.6,
+        126.6,
+        570.0,
+        142.1
+      ],
+      "label": "Duration of Service as J ournalist in the present Organization years :",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p2_line_7",
+      "page": 2,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        106.8,
+        682.2,
+        570.0,
+        690.9
+      ],
+      "label": "Date:",
+      "section": "Signature of the Applicant",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p3_line_8",
+      "page": 3,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        416.0,
+        187.4,
+        480.8,
+        199.9
+      ],
+      "label": "Details:-",
+      "section": "Contact Address",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p3_line_9",
+      "page": 3,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        365.2,
+        426.8,
+        406.0,
+        439.3
+      ],
+      "label": "not.",
+      "section": "Whether the Bank Account is Aadhar",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p3_line_10",
+      "page": 3,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        132.0,
+        620.2,
+        570.0,
+        628.1
+      ],
+      "label": "Date:",
+      "section": "(Bank’s Stamp)",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "today",
+      "skip": false,
+      "match_option": null
+    }
+  ]
+}

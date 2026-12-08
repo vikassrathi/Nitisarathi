@@ -9,6 +9,7 @@
       "height": 842.0,
       "is_scanned": false,
       "ocr_rotation": 0,
+      "tess_lang": "hin+eng",
       "word_count": 255
     },
     {
@@ -17,6 +18,7 @@
       "height": 842.0,
       "is_scanned": false,
       "ocr_rotation": 0,
+      "tess_lang": "hin+eng",
       "word_count": 379
     },
     {
@@ -25,6 +27,7 @@
       "height": 842.0,
       "is_scanned": false,
       "ocr_rotation": 0,
+      "tess_lang": "hin+eng",
       "word_count": 272
     },
     {
@@ -33,6 +36,7 @@
       "height": 842.0,
       "is_scanned": false,
       "ocr_rotation": 0,
+      "tess_lang": "hin+eng",
       "word_count": 274
     },
     {
@@ -41,6 +45,7 @@
       "height": 842.0,
       "is_scanned": false,
       "ocr_rotation": 0,
+      "tess_lang": "hin+eng",
       "word_count": 273
     },
     {
@@ -49,6 +54,7 @@
       "height": 842.0,
       "is_scanned": false,
       "ocr_rotation": 0,
+      "tess_lang": "hin+eng",
       "word_count": 332
     },
     {
@@ -57,6 +63,7 @@
       "height": 842.0,
       "is_scanned": false,
       "ocr_rotation": 0,
+      "tess_lang": "hin+eng",
       "word_count": 795
     },
     {
@@ -65,6 +72,7 @@
       "height": 842.0,
       "is_scanned": false,
       "ocr_rotation": 0,
+      "tess_lang": "hin+eng",
       "word_count": 580
     }
   ],
@@ -75,9 +83,9 @@
       "slot_type": "underline",
       "is_dot_blank": false,
       "rect": [
-        277.7,
+        450.0,
         186.0,
-        398.0,
+        589.1,
         198.5
       ],
       "label": "Mobile ¼eks-½",
@@ -94,12 +102,12 @@
       "slot_type": "underline",
       "is_dot_blank": false,
       "rect": [
-        293.9,
+        464.9,
         218.0,
-        398.0,
+        589.1,
         230.5
       ],
-      "label": "office ¼dk;kZy;½",
+      "label": "office Fax ¼dk;kZy;½",
       "section": "11. Telephone Number (Personal & Residence) Mobile ¼eks-½ Mobile ¼eks-½",
       "preprinted": "",
       "rotate": 0,
@@ -108,37 +116,37 @@
       "match_option": null
     },
     {
-      "slot_id": "p1_line_3",
-      "page": 1,
+      "slot_id": "p6_line_3",
+      "page": 6,
       "slot_type": "underline",
-      "is_dot_blank": false,
+      "is_dot_blank": true,
       "rect": [
-        450.0,
-        186.0,
-        589.1,
-        198.5
+        156.1,
+        354.6,
+        232.6,
+        366.1
       ],
-      "label": "¼eks-½ Mobile",
-      "section": "8. E mail address",
+      "label": "from of the Bank) to the extent",
+      "section": "DECLARATION",
       "preprinted": "",
       "rotate": 0,
-      "profile_key": "mobile",
+      "profile_key": null,
       "skip": false,
       "match_option": null
     },
     {
-      "slot_id": "p1_line_4",
-      "page": 1,
+      "slot_id": "p6_line_4",
+      "page": 6,
       "slot_type": "underline",
-      "is_dot_blank": false,
+      "is_dot_blank": true,
       "rect": [
-        464.9,
-        218.0,
-        589.1,
-        230.5
+        79.6,
+        503.6,
+        153.7,
+        515.1
       ],
-      "label": "office ¼dk;kZy;½",
-      "section": "11. Telephone Number (Personal & Residence) Mobile ¼eks-½ Mobile ¼eks-½",
+      "label": "that of Bank) may at its discretion require----------------------(Name",
+      "section": "Bank) Advance Rate which is subject to change from time to time.",
       "preprinted": "",
       "rotate": 0,
       "profile_key": null,
@@ -151,10 +159,10 @@
       "slot_type": "underline",
       "is_dot_blank": true,
       "rect": [
-        70.0,
-        696.6,
-        144.4,
-        708.1
+        453.5,
+        695.6,
+        549.8,
+        707.1
       ],
       "label": "Place",
       "section": "Signature of the student Signature of the CO-Applicant",
@@ -170,26 +178,7 @@
       "slot_type": "underline",
       "is_dot_blank": true,
       "rect": [
-        449.5,
-        695.6,
-        549.8,
-        707.1
-      ],
-      "label": "Place",
-      "section": "Signature of the student Signature of the CO-Applicant",
-      "preprinted": "",
-      "rotate": 0,
-      "profile_key": null,
-      "skip": true,
-      "match_option": null
-    },
-    {
-      "slot_id": "p6_line_7",
-      "page": 6,
-      "slot_type": "underline",
-      "is_dot_blank": true,
-      "rect": [
-        445.0,
+        453.5,
         706.6,
         553.5,
         718.1
@@ -203,12 +192,12 @@
       "match_option": null
     },
     {
-      "slot_id": "p6_line_8",
+      "slot_id": "p6_line_7",
       "page": 6,
       "slot_type": "underline",
       "is_dot_blank": true,
       "rect": [
-        66.5,
+        70.5,
         710.6,
         133.9,
         722.1
@@ -222,12 +211,50 @@
       "match_option": null
     },
     {
+      "slot_id": "p7_line_8",
+      "page": 7,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        307.2,
+        60.6,
+        390.5,
+        72.1
+      ],
+      "label": "on",
+      "section": "Signature/s of the applicant obtained in our presence Name &Signature",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
       "slot_id": "p7_line_9",
       "page": 7,
       "slot_type": "underline",
       "is_dot_blank": true,
       "rect": [
-        45.7,
+        19.0,
+        73.6,
+        87.3,
+        85.1
+      ],
+      "label": "AT",
+      "section": "Signature/s of the applicant obtained in our presence Name &Signature",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p7_line_10",
+      "page": 7,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        49.7,
         143.6,
         113.1,
         155.1
@@ -237,6 +264,44 @@
       "preprinted": "",
       "rotate": 0,
       "profile_key": "today",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p7_line_11",
+      "page": 7,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        36.1,
+        642.0,
+        191.3,
+        653.5
+      ],
+      "label": "Jh@Jherh@lqJh",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p7_line_12",
+      "page": 7,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        351.2,
+        642.0,
+        428.3,
+        653.5
+      ],
+      "label": "Jh@Jherh@lqJh------------------------------------------------------------------------------ls fcgkj LVqMsUV ØsfMV dkMZ ;kstuk gsrq fnukad",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
       "skip": false,
       "match_option": null
     }

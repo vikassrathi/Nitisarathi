@@ -9,6 +9,7 @@
       "height": 792.0,
       "is_scanned": true,
       "ocr_rotation": 0,
+      "tess_lang": "hin+eng",
       "word_count": 158
     },
     {
@@ -17,6 +18,7 @@
       "height": 792.0,
       "is_scanned": true,
       "ocr_rotation": 0,
+      "tess_lang": "hin+eng",
       "word_count": 132
     }
   ],
@@ -26,7 +28,7 @@
       "page": 0,
       "slot_type": "table_cell",
       "rect": [
-        212.1,
+        329.2,
         725.6,
         554.4,
         774.0
@@ -45,12 +47,12 @@
       "slot_type": "underline",
       "is_dot_blank": true,
       "rect": [
-        216.4,
-        385.8,
-        274.5,
-        389.7
+        89.6,
+        206.6,
+        570.0,
+        218.1
       ],
-      "label": "लालार्थी Gz वर्ष ;",
+      "label": "Fee :-",
       "section": "",
       "preprinted": "",
       "rotate": 0,
@@ -59,51 +61,13 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_line_3",
-      "page": 0,
-      "slot_type": "underline",
-      "is_dot_blank": true,
-      "rect": [
-        159.6,
-        459.4,
-        189.1,
-        463.3
-      ],
-      "label": "Wee WMA",
-      "section": "",
-      "preprinted": "",
-      "rotate": 0,
-      "profile_key": null,
-      "skip": false,
-      "match_option": null
-    },
-    {
-      "slot_id": "p0_line_4",
-      "page": 0,
-      "slot_type": "underline",
-      "is_dot_blank": false,
-      "rect": [
-        236.4,
-        107.6,
-        356.8,
-        120.1
-      ],
-      "label": "“(हाधी fEsA",
-      "section": "",
-      "preprinted": "",
-      "rotate": 0,
-      "profile_key": null,
-      "skip": false,
-      "match_option": null
-    },
-    {
-      "slot_id": "p1_cell_5",
+      "slot_id": "p1_cell_3",
       "page": 1,
       "slot_type": "table_cell",
       "rect": [
-        392.4,
+        430.4,
         79.6,
-        477.6,
+        473.3,
         99.2
       ],
       "label": "¥v",
@@ -115,13 +79,13 @@
       "match_option": null
     },
     {
-      "slot_id": "p1_col_6",
+      "slot_id": "p1_col_4",
       "page": 1,
       "slot_type": "table_cell",
       "rect": [
         72.0,
         99.2,
-        303.1,
+        276.1,
         124.4
       ],
       "label": "pam साथैगुं mi",
@@ -133,7 +97,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p1_col_7",
+      "slot_id": "p1_col_5",
       "page": 1,
       "slot_type": "table_cell",
       "rect": [
@@ -151,7 +115,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p1_col_8",
+      "slot_id": "p1_col_6",
       "page": 1,
       "slot_type": "table_cell",
       "rect": [
@@ -169,16 +133,35 @@
       "match_option": null
     },
     {
-      "slot_id": "p1_col_9",
+      "slot_id": "p1_col_7",
       "page": 1,
       "slot_type": "table_cell",
       "rect": [
-        477.6,
-        99.2,
+        524.8,
+        103.0,
         552.4,
         124.4
       ],
       "label": "जि 2",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_line_8",
+      "page": 1,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        204.4,
+        23.0,
+        570.0,
+        31.7
+      ],
+      "label": "११. -",
       "section": "",
       "preprinted": "",
       "rotate": 0,

@@ -9,6 +9,7 @@
       "height": 792.0,
       "is_scanned": false,
       "ocr_rotation": 0,
+      "tess_lang": "hin+eng",
       "word_count": 140
     }
   ],
@@ -19,16 +20,16 @@
       "slot_type": "underline",
       "is_dot_blank": false,
       "rect": [
-        188.3,
+        483.8,
         96.9,
-        336.9,
+        571.4,
         109.4
       ],
-      "label": "This is to certify that Shri/Smt",
+      "label": "Shri/Smt",
       "section": "",
       "preprinted": "",
       "rotate": 0,
-      "profile_key": null,
+      "profile_key": "applicant_name",
       "skip": false,
       "match_option": null
     },
@@ -38,12 +39,12 @@
       "slot_type": "underline",
       "is_dot_blank": false,
       "rect": [
-        479.6,
-        96.9,
-        571.4,
-        109.4
+        402.2,
+        131.7,
+        571.3,
+        144.2
       ],
-      "label": "Son/Daughter/Ward of Shri/Smt",
+      "label": "of",
       "section": "",
       "preprinted": "",
       "rotate": 0,
@@ -57,102 +58,7 @@
       "slot_type": "underline",
       "is_dot_blank": false,
       "rect": [
-        56.5,
-        131.7,
-        144.1,
-        144.2
-      ],
-      "label": "Date of Birth",
-      "section": "",
-      "preprinted": "",
-      "rotate": 0,
-      "profile_key": "dob",
-      "skip": false,
-      "match_option": null
-    },
-    {
-      "slot_id": "p0_line_4",
-      "page": 0,
-      "slot_type": "underline",
-      "is_dot_blank": false,
-      "rect": [
-        203.7,
-        131.7,
-        293.7,
-        144.2
-      ],
-      "label": "Date of Birth",
-      "section": "",
-      "preprinted": "",
-      "rotate": 0,
-      "profile_key": "dob",
-      "skip": false,
-      "match_option": null
-    },
-    {
-      "slot_id": "p0_line_5",
-      "page": 0,
-      "slot_type": "underline",
-      "is_dot_blank": false,
-      "rect": [
-        397.9,
-        131.7,
-        571.3,
-        144.2
-      ],
-      "label": "Birth is a bonafide student of",
-      "section": "",
-      "preprinted": "",
-      "rotate": 0,
-      "profile_key": null,
-      "skip": false,
-      "match_option": null
-    },
-    {
-      "slot_id": "p0_line_6",
-      "page": 0,
-      "slot_type": "underline",
-      "is_dot_blank": false,
-      "rect": [
-        142.7,
-        193.5,
-        254.4,
-        206.0
-      ],
-      "label": "Permanent ID (PID)",
-      "section": "",
-      "preprinted": "",
-      "rotate": 0,
-      "profile_key": null,
-      "skip": false,
-      "match_option": null
-    },
-    {
-      "slot_id": "p0_line_7",
-      "page": 0,
-      "slot_type": "underline",
-      "is_dot_blank": false,
-      "rect": [
-        178.0,
-        220.4,
-        320.5,
-        232.9
-      ],
-      "label": "registration/enrollment No.",
-      "section": "",
-      "preprinted": "",
-      "rotate": 0,
-      "profile_key": null,
-      "skip": false,
-      "match_option": null
-    },
-    {
-      "slot_id": "p0_line_8",
-      "page": 0,
-      "slot_type": "underline",
-      "is_dot_blank": false,
-      "rect": [
-        79.9,
+        84.1,
         467.0,
         197.9,
         479.5
@@ -166,12 +72,12 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_line_9",
+      "slot_id": "p0_line_4",
       "page": 0,
       "slot_type": "underline",
       "is_dot_blank": false,
       "rect": [
-        77.7,
+        81.8,
         501.9,
         195.5,
         514.4
@@ -185,7 +91,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_line_10",
+      "slot_id": "p0_line_5",
       "page": 0,
       "slot_type": "underline",
       "is_dot_blank": false,
@@ -204,7 +110,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_line_11",
+      "slot_id": "p0_line_6",
       "page": 0,
       "slot_type": "underline",
       "is_dot_blank": false,
@@ -223,7 +129,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_line_12",
+      "slot_id": "p0_line_7",
       "page": 0,
       "slot_type": "underline",
       "is_dot_blank": false,
@@ -242,7 +148,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_line_13",
+      "slot_id": "p0_line_8",
       "page": 0,
       "slot_type": "underline",
       "is_dot_blank": false,
@@ -261,7 +167,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_line_14",
+      "slot_id": "p0_line_9",
       "page": 0,
       "slot_type": "underline",
       "is_dot_blank": false,

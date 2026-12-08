@@ -9,6 +9,7 @@
       "height": 792.0,
       "is_scanned": false,
       "ocr_rotation": 0,
+      "tess_lang": "hin+eng",
       "word_count": 163
     },
     {
@@ -17,6 +18,7 @@
       "height": 792.0,
       "is_scanned": false,
       "ocr_rotation": 0,
+      "tess_lang": "hin+eng",
       "word_count": 167
     }
   ],
@@ -27,9 +29,9 @@
       "slot_type": "underline",
       "is_dot_blank": true,
       "rect": [
-        131.6,
+        135.6,
         176.1,
-        498.9,
+        495.4,
         190.9
       ],
       "label": "Kumari",
@@ -51,11 +53,11 @@
         381.8,
         211.7
       ],
-      "label": "admitted in",
+      "label": "admitted in Course for the academic session (CSC/",
       "section": "Declaration by Parent for Pragati Scheme",
       "preprinted": "",
       "rotate": 0,
-      "profile_key": null,
+      "profile_key": "course",
       "skip": false,
       "match_option": null
     },
@@ -70,11 +72,11 @@
         351.0,
         253.2
       ],
-      "label": "-202 through centralized counseling (CSC/ TBJEE/ TITLEE) in",
+      "label": "-202 through centralized counseling (CSC/ TBJEE/ TITLEE) in college is correct. I further",
       "section": "Declaration by Parent for Pragati Scheme",
       "preprinted": "",
       "rotate": 0,
-      "profile_key": null,
+      "profile_key": "institution",
       "skip": false,
       "match_option": null
     },
@@ -84,9 +86,9 @@
       "slot_type": "underline",
       "is_dot_blank": true,
       "rect": [
-        125.2,
+        129.2,
         259.1,
-        161.0,
+        157.5,
         273.9
       ],
       "label": "have",
@@ -122,7 +124,7 @@
       "slot_type": "underline",
       "is_dot_blank": false,
       "rect": [
-        101.2,
+        105.2,
         444.7,
         217.8,
         459.5
@@ -141,7 +143,7 @@
       "slot_type": "underline",
       "is_dot_blank": false,
       "rect": [
-        106.3,
+        110.3,
         465.5,
         215.0,
         480.2
@@ -160,9 +162,9 @@
       "slot_type": "underline",
       "is_dot_blank": true,
       "rect": [
-        193.7,
+        197.7,
         176.1,
-        512.1,
+        508.6,
         190.9
       ],
       "label": "Kumari",
@@ -184,11 +186,11 @@
         404.3,
         211.7
       ],
-      "label": "is admitted in",
+      "label": "is admitted in Course for the academic (CSC/",
       "section": "Declaration by Parent for Saksham Scheme",
       "preprinted": "",
       "rotate": 0,
-      "profile_key": null,
+      "profile_key": "course",
       "skip": false,
       "match_option": null
     },
@@ -203,11 +205,11 @@
         351.0,
         253.2
       ],
-      "label": "-202 through centralized counseling (CSC/ TBJEE/ TITLEE) in",
+      "label": "-202 through centralized counseling (CSC/ TBJEE/ TITLEE) in college is correct. I further",
       "section": "Declaration by Parent for Saksham Scheme",
       "preprinted": "",
       "rotate": 0,
-      "profile_key": null,
+      "profile_key": "institution",
       "skip": false,
       "match_option": null
     },
@@ -217,7 +219,7 @@
       "slot_type": "underline",
       "is_dot_blank": true,
       "rect": [
-        328.2,
+        332.2,
         259.1,
         540.1,
         273.9
@@ -236,7 +238,7 @@
       "slot_type": "underline",
       "is_dot_blank": false,
       "rect": [
-        101.2,
+        105.2,
         424.0,
         217.8,
         438.7
@@ -255,7 +257,7 @@
       "slot_type": "underline",
       "is_dot_blank": false,
       "rect": [
-        106.3,
+        110.3,
         444.7,
         215.0,
         459.5

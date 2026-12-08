@@ -32,6 +32,36 @@ _OCR_ENGINE = None
 _TESS_PATH = shutil.which("tesseract")
 
 
+def _detect_installed_tess_langs() -> set:
+    if not _TESS_PATH:
+        return set()
+    try:
+        res = subprocess.run([_TESS_PATH, "--list-langs"], capture_output=True, timeout=5)
+        lines = res.stdout.decode("utf-8", "ignore").splitlines()[1:]
+        return {ln.strip() for ln in lines if ln.strip()}
+    except Exception:
+        return {"eng", "hin"}
+
+
+_INSTALLED_TESS_LANGS = _detect_installed_tess_langs()
+
+
+def _select_tess_lang(script_name: str = "") -> str:
+    """Pick optimal installed Tesseract language bundle for the detected script + English."""
+    pref_map = {
+        "Gujarati": ["guj", "eng"],
+        "Kannada": ["kan", "eng"],
+        "Tamil": ["tam", "eng"],
+        "Bengali": ["ben", "eng"],
+        "Devanagari": ["hin", "mar", "eng"],
+    }
+    wanted = pref_map.get(script_name, ["hin", "eng"])
+    avail = [l for l in wanted if l in _INSTALLED_TESS_LANGS]
+    if "eng" in _INSTALLED_TESS_LANGS and "eng" not in avail:
+        avail.append("eng")
+    return "+".join(avail) if avail else "eng"
+
+
 def _get_ocr():
     global _OCR_ENGINE
     if _OCR_ENGINE is None:
@@ -61,10 +91,10 @@ def _cluster_coords(vals: List[float], tol: float = 3.0) -> List[float]:
     return [round(sum(g) / len(g), 1) for g in groups]
 
 
-def _tesseract_detect_rotation(png_bytes: bytes) -> int:
-    """Use Tesseract OSD (--psm 0) to detect sideways scanned pages (0/90/180/270 CW to upright)."""
+def _tesseract_osd(png_bytes: bytes) -> Tuple[int, str]:
+    """Use Tesseract OSD (--psm 0) to detect rotation (0/90/180/270 CW) and dominant script."""
     if not _TESS_PATH:
-        return 0
+        return 0, _select_tess_lang("")
     try:
         res = subprocess.run(
             [_TESS_PATH, "stdin", "stdout", "--psm", "0"],
@@ -75,12 +105,46 @@ def _tesseract_detect_rotation(png_bytes: bytes) -> int:
         txt = res.stdout.decode("utf-8", "ignore")
         m_rot = re.search(r"Rotate:\s*(\d+)", txt)
         m_conf = re.search(r"Orientation confidence:\s*([0-9.]+)", txt)
+        m_script = re.search(r"Script:\s*([A-Za-z]+)", txt)
+        rot = 0
         if m_rot and m_conf and float(m_conf.group(1)) >= 3.0:
-            rot = int(m_rot.group(1)) % 360
-            return rot if rot in (90, 180, 270) else 0
+            r = int(m_rot.group(1)) % 360
+            rot = r if r in (90, 180, 270) else 0
+        script = m_script.group(1) if m_script else ""
+        return rot, _select_tess_lang(script)
     except Exception:
         pass
-    return 0
+    return 0, _select_tess_lang("")
+
+
+def _words_are_garbled(words: List[Dict[str, Any]]) -> bool:
+    """Detect corrupted ToUnicode CID fonts (control bytes / Latin-1 mojibake / non-word symbol noise)."""
+    if not words:
+        return False
+    all_txt = "".join(w["text"] for w in words)
+    if not all_txt:
+        return True
+    ctrl_or_bad = sum(1 for ch in all_txt if ord(ch) < 32 or ord(ch) == 0xFFFD)
+    if ctrl_or_bad / len(all_txt) > 0.03:
+        return True
+    has_indic = any("\u0900" <= ch <= "\u0d7f" for ch in all_txt)
+    if not has_indic:
+        latin1_ext = sum(1 for ch in all_txt if 160 <= ord(ch) <= 255)
+        if latin1_ext / len(all_txt) > 0.04:
+            return True
+        alpha_tokens = [re.sub(r"[^A-Za-z]", "", w["text"]) for w in words]
+        multi = [t for t in alpha_tokens if len(t) >= 3]
+        if len(multi) >= 8:
+            readable = sum(1 for t in multi if re.search(r"[aeiouyAEIOUY]", t))
+            if (readable / len(multi)) < 0.30:
+                return True
+    normal_letters = sum(
+        1 for ch in all_txt
+        if ch.isalnum() or ("\u0900" <= ch <= "\u0d7f") or ch in " .,:;/-()*%&#+@'\"?![]_…·–—="
+    )
+    if (normal_letters / len(all_txt)) < 0.65:
+        return True
+    return False
 
 
 def _clean_ocr_token(txt: str) -> str:
@@ -92,14 +156,14 @@ def _clean_ocr_token(txt: str) -> str:
     return t
 
 
-def _tesseract_tsv_words(png_bytes: bytes, scale: float, conf_thresh: int = 22) -> List[Dict[str, Any]]:
-    """Run bilingual Devanagari + English Tesseract TSV OCR (`-l hin+eng --psm 11`)."""
+def _tesseract_tsv_words(png_bytes: bytes, scale: float, conf_thresh: int = 22, lang: str = "hin+eng") -> List[Dict[str, Any]]:
+    """Run script-aware Tesseract TSV OCR."""
     if not _TESS_PATH:
         return []
     words: List[Dict[str, Any]] = []
     try:
         res = subprocess.run(
-            [_TESS_PATH, "stdin", "stdout", "-l", "hin+eng", "--psm", "11", "tsv"],
+            [_TESS_PATH, "stdin", "stdout", "-l", lang, "--psm", "11", "tsv"],
             input=png_bytes,
             capture_output=True,
             timeout=25,
@@ -134,8 +198,8 @@ def _tesseract_tsv_words(png_bytes: bytes, scale: float, conf_thresh: int = 22) 
     return words
 
 
-def _ocr_scanned_cell(img_pil: Image.Image, cell_rect: Tuple[float, float, float, float], scale: float) -> List[Dict[str, Any]]:
-    """Crop padded interior of a scanned cell and run border-free Devanagari+English OCR (`--psm 6`)."""
+def _ocr_scanned_cell(img_pil: Image.Image, cell_rect: Tuple[float, float, float, float], scale: float, lang: str = "hin+eng") -> List[Dict[str, Any]]:
+    """Crop padded interior of a scanned cell and run border-free script+English OCR (`--psm 6`)."""
     if not _TESS_PATH:
         return []
     x0, y0, x1, y1 = cell_rect
@@ -152,7 +216,7 @@ def _ocr_scanned_cell(img_pil: Image.Image, cell_rect: Tuple[float, float, float
     up.save(buf, format="PNG")
     try:
         res = subprocess.run(
-            [_TESS_PATH, "stdin", "stdout", "-l", "hin+eng", "--psm", "6", "tsv"],
+            [_TESS_PATH, "stdin", "stdout", "-l", lang, "--psm", "6", "tsv"],
             input=buf.getvalue(),
             capture_output=True,
             timeout=6,
@@ -237,9 +301,13 @@ def _extract_page_words_and_lines(page: pymupdf.Page, pno: int) -> Tuple[List[Di
                     vlines.append((round(r.x0, 1), round(r.y0, 1), round(r.y1, 1)))
                     vlines.append((round(r.x1, 1), round(r.y0, 1), round(r.y1, 1)))
 
-    # Scanned page fallback: Tesseract Devanagari+English OCR (with OSD rotation) + RapidOCR fallback + numpy line detector
-    is_scanned = len(words) < 15 and bool(page.get_images())
+    # Scanned OR corrupted-CID-font fallback: script-aware Tesseract OCR + RapidOCR + numpy line detector
+    is_garbled = _words_are_garbled(words)
+    if is_garbled:
+        words = []
+    is_scanned = (len(words) < 15 and bool(page.get_images())) or is_garbled
     ocr_rot = 0
+    tess_lang = _select_tess_lang("")
     upright_pil: Optional[Image.Image] = None
     scale = 72.0 / 180.0
     if is_scanned:
@@ -249,7 +317,7 @@ def _extract_page_words_and_lines(page: pymupdf.Page, pno: int) -> Tuple[List[Di
         png_bytes = pix.tobytes("png")
         img_pil = Image.open(io.BytesIO(png_bytes)).convert("RGB")
 
-        ocr_rot = _tesseract_detect_rotation(png_bytes)
+        ocr_rot, tess_lang = _tesseract_osd(png_bytes)
         if ocr_rot in (90, 180, 270):
             img_pil = img_pil.rotate(-ocr_rot, expand=True)
             buf = io.BytesIO()
@@ -258,7 +326,7 @@ def _extract_page_words_and_lines(page: pymupdf.Page, pno: int) -> Tuple[List[Di
         upright_pil = img_pil
         img_arr = np.asarray(img_pil)
 
-        tess_words = _tesseract_tsv_words(png_bytes, scale=scale)
+        tess_words = _tesseract_tsv_words(png_bytes, scale=scale, lang=tess_lang)
         if tess_words:
             words.extend(tess_words)
         else:
@@ -319,7 +387,7 @@ def _extract_page_words_and_lines(page: pymupdf.Page, pno: int) -> Tuple[List[Di
                         r += 1
             col_idx += 1
 
-    return words, hlines, vlines, rects, is_scanned, ocr_rot, upright_pil, scale
+    return words, hlines, vlines, rects, is_scanned, ocr_rot, upright_pil, scale, tess_lang
 
 
 def _words_in_rect(words: List[Dict[str, Any]], rect: Tuple[float, float, float, float], pad: float = 1.5) -> List[Dict[str, Any]]:
@@ -341,31 +409,75 @@ def _is_dot_or_line_token(txt: str) -> bool:
     return bool(re.match(r"^[.\u2026\u00b7_\-–—\s]{2,}$", txt.strip()))
 
 
-def _subtract_text_obstacles(
+_BLANK_RUN_RE = re.compile(r"([\.\u2026\u00b7]{3,}|_{3,}|-{4,}|–{3,}|—{3,})")
+
+
+def _nonblank_word_boxes(w: Dict[str, Any]) -> List[Dict[str, Any]]:
+    """Split a mixed token like 'Kumari......who' into true printed sub-boxes, excluding the blank run."""
+    t = w["text"].strip()
+    m = _BLANK_RUN_RE.search(t)
+    if not m:
+        return [w]
+    n = max(1, len(t))
+    wx0, wy0, wx1, wy1 = w["x0"], w["y0"], w["x1"], w["y1"]
+    span = wx1 - wx0
+    parts: List[Dict[str, Any]] = []
+    if m.start() > 0 and t[:m.start()].strip():
+        parts.append({"x0": wx0, "y0": wy0, "x1": wx0 + span * (m.start() / n), "y1": wy1, "text": t[:m.start()]})
+    if m.end() < len(t) and t[m.end():].strip():
+        parts.append({"x0": wx0 + span * (m.end() / n), "y0": wy0, "x1": wx1, "y1": wy1, "text": t[m.end():]})
+    return parts
+
+
+def _intersecting_words(
     rect: Tuple[float, float, float, float],
     words: List[Dict[str, Any]],
-) -> Optional[Tuple[float, float, float, float]]:
-    """Shrink a candidate writable rect so it NEVER overlaps any pre-printed word inside it."""
+    pad: float = 1.0,
+) -> List[Dict[str, Any]]:
     x0, y0, x1, y1 = rect
-    inner = [w for w in _words_in_rect(words, rect, pad=0.0) if not _is_dot_or_line_token(w["text"])]
-    if not inner:
-        return (x0, y0, x1, y1)
+    hits: List[Dict[str, Any]] = []
+    for raw_w in words:
+        if _is_dot_or_line_token(raw_w["text"]):
+            continue
+        for w in _nonblank_word_boxes(raw_w):
+            if w["x1"] > (x0 - pad) and w["x0"] < (x1 + pad) and w["y1"] > (y0 - pad) and w["y0"] < (y1 + pad):
+                hits.append(w)
+    return hits
 
-    # Check space to the RIGHT of inner text
-    max_wx1 = max(w["x1"] for w in inner)
-    if (x1 - max_wx1) >= max(55.0, (x1 - x0) * 0.42):
-        cand = (round(max_wx1 + 5.0, 1), y0, x1, y1)
-        if not [w for w in _words_in_rect(words, cand, pad=0.0) if not _is_dot_or_line_token(w["text"])]:
-            return cand
 
-    # Check space BELOW inner text inside tall boxes (only if purely empty below)
-    max_wy1 = max(w["y1"] for w in inner)
-    if (y1 - max_wy1) >= 12.0:
-        cand = (x0, round(max_wy1 + 2.5, 1), x1, y1)
-        if not [w for w in _words_in_rect(words, cand, pad=0.0) if not _is_dot_or_line_token(w["text"])]:
-            return cand
+def _clip_slot_clear_of_words(
+    rect: Sequence[float],
+    words: List[Dict[str, Any]],
+    min_w: float = 24.0,
+) -> Optional[Tuple[float, float, float, float]]:
+    """Trim left/right bounds away from intersecting printed words so rendered text has zero collisions."""
+    x0, y0, x1, y1 = float(rect[0]), float(rect[1]), float(rect[2]), float(rect[3])
+    hits = _intersecting_words((x0, y0, x1, y1), words, pad=0.5)
+    if not hits:
+        return (round(x0, 1), round(y0, 1), round(x1, 1), round(y1, 1))
 
-    return None
+    mid_x = x0 + (x1 - x0) * 0.45
+    left_hits = [w for w in hits if w["x0"] < mid_x and w["x1"] < x1 - min_w]
+    if left_hits:
+        x0 = max(x0, max(w["x1"] for w in left_hits) + 4.0)
+
+    hits_after = _intersecting_words((x0, y0, x1, y1), words, pad=0.5)
+    if hits_after:
+        right_hits = [w for w in hits_after if w["x0"] > x0 + min_w]
+        if len(right_hits) == len(hits_after):
+            x1 = min(x1, min(w["x0"] for w in right_hits) - 3.5)
+
+    if (x1 - x0) < min_w or (y1 - y0) < 7.5:
+        return None
+    if _intersecting_words((x0, y0, x1, y1), words, pad=0.0):
+        # Last resort inside tall boxes: step below blocking words
+        max_wy1 = max(w["y1"] for w in _intersecting_words((x0, y0, x1, y1), words, pad=0.0))
+        if (y1 - max_wy1) >= 12.0:
+            cand = (round(x0, 1), round(max_wy1 + 3.0, 1), round(x1, 1), round(y1, 1))
+            if not _intersecting_words(cand, words, pad=0.0):
+                return cand
+        return None
+    return (round(x0, 1), round(y0, 1), round(x1, 1), round(y1, 1))
 
 
 def _stitch_segments(segs: List[Tuple[float, float, float]], coord_tol: float = 2.0, gap_tol: float = 3.0) -> List[Tuple[float, float, float]]:
@@ -482,7 +594,7 @@ def _detect_comb_grids(
     cells: List[Tuple[float, float, float, float]],
     words: List[Dict[str, Any]],
 ) -> Tuple[List[Dict[str, Any]], set]:
-    """Group contiguous horizontal strips of >= 4 small equal boxes into character comb grids."""
+    """Group contiguous horizontal strips of >= 4 clean empty small boxes into character comb grids."""
     small = [c for c in cells if 7.5 <= (c[2] - c[0]) <= 28.0 and 9.0 <= (c[3] - c[1]) <= 28.0]
     by_row: Dict[Tuple[float, float], List[Tuple[float, float, float, float]]] = {}
     for c in small:
@@ -493,33 +605,33 @@ def _detect_comb_grids(
     for _, row_cells in sorted(by_row.items()):
         row_cells.sort(key=lambda c: c[0])
         run: List[Tuple[float, float, float, float]] = []
+
+        def _flush_run(r: List[Tuple[float, float, float, float]]) -> None:
+            if len(r) < 4:
+                return
+            # Filter out sub-cells already containing pre-printed non-dot glyphs (e.g. 'P O A', 'First', 'ddmmyyyy')
+            clean_r = [rc for rc in r if not _intersecting_words(rc, words, pad=-0.8)]
+            if len(clean_r) < 4 or len(clean_r) < len(r) * 0.75:
+                used_cells.update(r)
+                return
+            x_edges = [clean_r[0][0]] + [rc[2] for rc in clean_r]
+            y0 = min(rc[1] for rc in clean_r)
+            y1 = max(rc[3] for rc in clean_r)
+            combs.append({
+                "rect": (x_edges[0], y0, x_edges[-1], y1),
+                "x_edges": x_edges,
+                "cell_count": len(clean_r),
+                "preprinted": _join_words(_words_in_rect(words, (x_edges[0], y0, x_edges[-1], y1))),
+            })
+            used_cells.update(r)
+
         for c in row_cells:
             if not run or abs(c[0] - run[-1][2]) <= 4.0:
                 run.append(c)
             else:
-                if len(run) >= 4:
-                    x_edges = [run[0][0]] + [rc[2] for rc in run]
-                    y0 = min(rc[1] for rc in run)
-                    y1 = max(rc[3] for rc in run)
-                    combs.append({
-                        "rect": (x_edges[0], y0, x_edges[-1], y1),
-                        "x_edges": x_edges,
-                        "cell_count": len(run),
-                        "preprinted": _join_words(_words_in_rect(words, (x_edges[0], y0, x_edges[-1], y1))),
-                    })
-                    used_cells.update(run)
+                _flush_run(run)
                 run = [c]
-        if len(run) >= 4:
-            x_edges = [run[0][0]] + [rc[2] for rc in run]
-            y0 = min(rc[1] for rc in run)
-            y1 = max(rc[3] for rc in run)
-            combs.append({
-                "rect": (x_edges[0], y0, x_edges[-1], y1),
-                "x_edges": x_edges,
-                "cell_count": len(run),
-                "preprinted": _join_words(_words_in_rect(words, (x_edges[0], y0, x_edges[-1], y1))),
-            })
-            used_cells.update(run)
+        _flush_run(run)
     return combs, used_cells
 
 
@@ -616,9 +728,9 @@ def analyze_pdf(pdf_bytes: bytes, form_name: str = "form.pdf") -> Dict[str, Any]
 
     for pno, page in enumerate(doc):
         pw, ph = page.rect.width, page.rect.height
-        words, hlines, vlines, rects, is_scanned, ocr_rot, upright_pil, scale = _extract_page_words_and_lines(page, pno)
+        words, hlines, vlines, rects, is_scanned, ocr_rot, upright_pil, scale, tess_lang = _extract_page_words_and_lines(page, pno)
         pw_up, ph_up = (ph, pw) if ocr_rot in (90, 270) else (pw, ph)
-        pages_meta.append({"page": pno, "width": round(pw, 1), "height": round(ph, 1), "is_scanned": is_scanned, "ocr_rotation": ocr_rot, "word_count": len(words)})
+        pages_meta.append({"page": pno, "width": round(pw, 1), "height": round(ph, 1), "is_scanned": is_scanned, "ocr_rotation": ocr_rot, "tess_lang": tess_lang, "word_count": len(words)})
         page_slots_upright: List[Dict[str, Any]] = []
 
         # 1. Native AcroForm widgets
@@ -639,7 +751,7 @@ def analyze_pdf(pdf_bytes: bytes, form_name: str = "form.pdf") -> Dict[str, Any]
         # 2. Reconstruct all grid cells & combs in upright coords
         cells = _reconstruct_cells(hlines, vlines, rects, pw_up, ph_up, is_scanned=is_scanned)
 
-        # On scanned pages, crop-OCR table cells with missing/poor Devanagari text so table borders never corrupt labels
+        # On scanned pages, crop-OCR table cells with missing/poor regional/Devanagari text so table borders never corrupt labels
         gray_dark: Optional[np.ndarray] = None
         if is_scanned and upright_pil is not None:
             gray_dark = np.asarray(upright_pil).mean(axis=2) < 175
@@ -650,8 +762,8 @@ def analyze_pdf(pdf_bytes: bytes, form_name: str = "form.pdf") -> Dict[str, Any]
                     continue
                 cur = [w for w in _words_in_rect(words, c, pad=0.0) if not _is_dot_or_line_token(w["text"])]
                 cur_txt = _join_words(cur)
-                if len(cur_txt) <= 2 or not any(ch.isalpha() or ("\u0900" <= ch <= "\u097f") for ch in cur_txt):
-                    boosted = _ocr_scanned_cell(upright_pil, c, scale)
+                if len(cur_txt) <= 2 or not any(ch.isalpha() or ("\u0900" <= ch <= "\u0d7f") for ch in cur_txt):
+                    boosted = _ocr_scanned_cell(upright_pil, c, scale, lang=tess_lang)
                     if boosted:
                         words = [w for w in words if w not in cur] + boosted
 
@@ -721,7 +833,7 @@ def analyze_pdf(pdf_bytes: bytes, form_name: str = "form.pdf") -> Dict[str, Any]
             else:
                 txt = _join_words(inside)
                 labeled_cells.append((c, txt))
-                free_sub = _subtract_text_obstacles(c, words)
+                free_sub = _clip_slot_clear_of_words(c, words, min_w=70.0)
                 if free_sub and not is_scanned and (c[2] - c[0]) >= 220.0 and (free_sub[2] - free_sub[0]) >= 80.0 and (free_sub[3] - free_sub[1]) >= 12.0 and len(txt) <= 38:
                     self_sub_candidates.append((c, free_sub, txt))
 
@@ -827,30 +939,27 @@ def analyze_pdf(pdf_bytes: bytes, form_name: str = "form.pdf") -> Dict[str, Any]
                 "preprinted": emb_lbl,
             })
 
-        # 5. Dotted / underscore / ellipsis inline blanks (`......`, `………`, `_____`) not inside existing table slots
+        # 5. Dotted / underscore / hyphen inline blanks (`......`, `………`, `_____`, `-----`) not inside existing table slots
         dot_runs: List[Tuple[float, float, float, float, str, bool]] = []
         for wd in words:
             t = wd["text"].strip()
-            m = re.search(r"([\.\u2026\u00b7]{3,}|_{3,})", t)
+            m = re.search(r"([\.\u2026\u00b7]{3,}|_{3,}|-{4,}|–{3,}|—{3,})", t)
             if m:
                 frac = m.start() / max(1, len(t))
                 end_frac = m.end() / max(1, len(t))
                 bx0 = wd["x0"] + (wd["x1"] - wd["x0"]) * frac
                 bx1 = wd["x0"] + (wd["x1"] - wd["x0"]) * end_frac
-                prefix = t[:m.start()].strip(":. ")
-                is_dots = "." in m.group(1) or "\u2026" in m.group(1)
+                prefix = t[:m.start()].strip(":. -")
+                is_dots = "." in m.group(1) or "\u2026" in m.group(1) or "-" in m.group(1)
                 dot_runs.append((bx0, wd["y0"], max(bx1, bx0 + 8.0), wd["y1"], prefix, is_dots))
 
-        # Group horizontally adjacent pure dot runs on same baseline (up to 24pt gap when no real word sits in gap)
+        # Group horizontally adjacent pure dot/dash runs on same baseline (up to 36pt gap when no real word sits in gap)
         dot_runs.sort(key=lambda r: (round(r[1] / 5), r[0]))
         merged_dots: List[Tuple[float, float, float, float, str, bool]] = []
         for r in dot_runs:
             can_merge = False
-            if merged_dots and abs(r[1] - merged_dots[-1][1]) <= 5.0 and (r[0] - merged_dots[-1][2]) <= 48.0 and not r[4]:
-                gap_words = [
-                    w for w in _words_in_rect(words, (merged_dots[-1][2], min(r[1], merged_dots[-1][1]), r[0], max(r[3], merged_dots[-1][3])), pad=0.0)
-                    if not _is_dot_or_line_token(w["text"])
-                ]
+            if merged_dots and abs(r[1] - merged_dots[-1][1]) <= 5.0 and (r[0] - merged_dots[-1][2]) <= 36.0 and not r[4]:
+                gap_words = _intersecting_words((merged_dots[-1][2], min(r[1], merged_dots[-1][1]), r[0], max(r[3], merged_dots[-1][3])), words, pad=0.0)
                 can_merge = len(gap_words) == 0
             if can_merge:
                 prev = merged_dots[-1]
@@ -864,10 +973,7 @@ def analyze_pdf(pdf_bytes: bytes, form_name: str = "form.pdf") -> Dict[str, Any]
                 continue
             if any(abs(c[1] - hy) <= 6.5 or abs(c[3] - hy) <= 6.5 for c in cells if c[0] - 8 <= hx0 and c[2] + 8 >= hx1):
                 continue
-            above_words = [
-                w for w in _words_in_rect(words, (hx0 - 2.0, hy - 12.5, hx1 + 2.0, hy + 1.5), pad=0.0)
-                if not _is_dot_or_line_token(w["text"])
-            ]
+            above_words = _intersecting_words((hx0 - 2.0, hy - 14.0, hx1 + 2.0, hy + 1.5), words, pad=0.0)
             if not above_words:
                 merged_dots.append((hx0, hy - 11.0, hx1, hy, "", False))
             else:
@@ -875,24 +981,47 @@ def analyze_pdf(pdf_bytes: bytes, form_name: str = "form.pdf") -> Dict[str, Any]
                 if (hx1 - max_wx1) >= 42.0:
                     merged_dots.append((round(max_wx1 + 4.0, 1), hy - 11.0, hx1, hy, _join_words(above_words[-8:]), False))
 
+        # On scanned forms with dotted lines missed by OCR (e.g. faint dot scans), detect clean blank bands after numbered/colon prompts
+        if is_scanned and gray_dark is not None and len(merged_dots) < 4:
+            row_buckets: Dict[int, List[Dict[str, Any]]] = {}
+            for w in words:
+                if not _is_dot_or_line_token(w["text"]):
+                    row_buckets.setdefault(round(w["y0"] / 7.0), []).append(w)
+            for _, row_ws in sorted(row_buckets.items()):
+                row_ws.sort(key=lambda w: w["x0"])
+                row_txt = _join_words(row_ws)
+                if len(row_txt) < 4 or not (re.match(r"^[\d\u0966-\u096f\u0ae6-\u0aef]+[.)]", row_txt) or row_txt.endswith((":", ":-", ".."))):
+                    continue
+                rx1 = row_ws[-1]["x1"]
+                ry0 = min(w["y0"] for w in row_ws)
+                ry1 = max(w["y1"] for w in row_ws)
+                if (pw_up - 42.0) - (rx1 + 10.0) >= 75.0:
+                    cand_box = (round(rx1 + 8.0, 1), round(ry0, 1), round(pw_up - 42.0, 1), round(ry1, 1))
+                    if not _intersecting_words(cand_box, words, pad=1.0) and not _cell_has_ink(gray_dark, cand_box, scale, thresh=0.025):
+                        merged_dots.append((cand_box[0], cand_box[1], cand_box[2], cand_box[3], row_txt, True))
+
         for dx0, dy0, dx1, dy1, inline_prefix, is_dots in merged_dots:
             if (dx1 - dx0) < 28.0:
                 continue
-            if any(_rect_ioa(tuple(s["rect"]), (dx0, dy0, dx1, dy1)) > 0.25 for s in page_slots_upright):
+            clipped = _clip_slot_clear_of_words((dx0, max(12.0, dy0 - 3.0), dx1, dy1 - 1.5), words, min_w=24.0)
+            if not clipped:
                 continue
-            lbl = inline_prefix or _find_nearest_label((dx0, dy0, dx1, dy1), words, max_dx=210.0, max_dy=18.0)
+            cx0, cy0, cx1, cy1 = clipped
+            if any(_rect_ioa(tuple(s["rect"]), clipped) > 0.25 for s in page_slots_upright):
+                continue
+            lbl = inline_prefix or _find_nearest_label(clipped, words, max_dx=210.0, max_dy=18.0)
             hint_words = [
                 wd for wd in words
                 if not _is_dot_or_line_token(wd["text"])
                 and (
-                    (abs(wd["y0"] - dy0) <= 6.0 and wd["x0"] >= dx1 - 2.0 and (wd["x0"] - dx1) <= 130.0)
-                    or (0.0 <= (wd["y0"] - dy1) <= 12.0 and wd["x1"] >= dx0 - 10.0 and wd["x0"] <= dx1 + 15.0 and ("(" in wd["text"] or ")" in wd["text"]))
+                    (abs(wd["y0"] - dy0) <= 6.0 and wd["x0"] >= cx1 - 2.0 and (wd["x0"] - cx1) <= 130.0)
+                    or (0.0 <= (wd["y0"] - dy1) <= 12.0 and wd["x1"] >= cx0 - 10.0 and wd["x0"] <= cx1 + 15.0 and ("(" in wd["text"] or ")" in wd["text"]))
                 )
             ]
             hint = _join_words(hint_words)
             if not lbl and not hint:
                 continue
-            if hint and any(k in hint.lower() for k in ("insurer", "bank", "branch", "word", "name", "spouse", "nominee", "relation")):
+            if hint and any(k in hint.lower() for k in ("insurer", "bank", "branch", "word", "name", "spouse", "nominee", "relation", "course", "daughter", "college", "institute")):
                 full_label = f"{lbl} {hint}".strip()
             else:
                 full_label = lbl or hint
@@ -902,14 +1031,24 @@ def analyze_pdf(pdf_bytes: bytes, form_name: str = "form.pdf") -> Dict[str, Any]
                 "page": pno,
                 "slot_type": "underline",
                 "is_dot_blank": is_dots,
-                "rect": [round(dx0, 1), round(max(12.0, dy0 - 3.0), 1), round(dx1, 1), round(dy1 - 1.5, 1)],
+                "rect": list(clipped),
                 "label": full_label,
                 "section": _nearest_section(dy0, words),
                 "preprinted": "",
             })
 
-        # Convert all upright slots back to PDF page coordinates + rotation
+        # Final zero-overlap pass on ALL table_cell slots in upright coordinates
+        cleaned_slots: List[Dict[str, Any]] = []
         for ps in page_slots_upright:
+            if ps["slot_type"] == "table_cell":
+                clipped = _clip_slot_clear_of_words(ps["rect"], words, min_w=22.0)
+                if not clipped:
+                    continue
+                ps["rect"] = list(clipped)
+            cleaned_slots.append(ps)
+
+        # Convert all upright slots back to PDF page coordinates + rotation
+        for ps in cleaned_slots:
             conv_rect, trot = _to_page_rect(ps["rect"], ocr_rot, pw, ph)
             ps["rect"] = conv_rect
             ps["rotate"] = trot

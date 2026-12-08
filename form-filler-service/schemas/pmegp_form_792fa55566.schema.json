@@ -1,0 +1,1369 @@
+{
+  "form_name": "pmegp_form.pdf",
+  "sha256_10": "792fa55566",
+  "page_count": 2,
+  "pages": [
+    {
+      "page": 0,
+      "width": 595.4,
+      "height": 841.7,
+      "is_scanned": false,
+      "ocr_rotation": 0,
+      "tess_lang": "hin+eng",
+      "word_count": 231
+    },
+    {
+      "page": 1,
+      "width": 595.4,
+      "height": 841.7,
+      "is_scanned": false,
+      "ocr_rotation": 0,
+      "tess_lang": "hin+eng",
+      "word_count": 220
+    }
+  ],
+  "slots": [
+    {
+      "slot_id": "p0_comb_1",
+      "page": 0,
+      "slot_type": "comb_grid",
+      "rect": [
+        252.0,
+        88.1,
+        504.6,
+        101.9
+      ],
+      "x_edges": [
+        252.0,
+        272.3,
+        295.6,
+        319.1,
+        342.1,
+        361.8,
+        388.9,
+        412.1,
+        435.5,
+        458.7,
+        482.0,
+        504.6
+      ],
+      "cell_count": 11,
+      "label": "1. Aadhaar Card No:",
+      "section": "PMEGP ONLINE APPLICATION FOR INDIVIDUAL APPLICANT",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "aadhaar",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_comb_2",
+      "page": 0,
+      "slot_type": "comb_grid",
+      "rect": [
+        258.0,
+        219.4,
+        458.7,
+        233.2
+      ],
+      "x_edges": [
+        258.0,
+        281.4,
+        304.5,
+        342.1,
+        361.8,
+        397.9,
+        419.4,
+        440.9,
+        458.7
+      ],
+      "cell_count": 8,
+      "label": "yyyy) :*",
+      "section": "6. Sponsoring Office*: A&N Islands Khadi &Village Industries Board",
+      "preprinted": "- -",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cell_3",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        413.7,
+        156.5,
+        540.1,
+        170.3
+      ],
+      "label": "District*:",
+      "section": "2. Name of Applicant:* Shri / Smti. / Kum",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "district",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cell_4",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        504.6,
+        219.4,
+        534.1,
+        233.2
+      ],
+      "label": "Age",
+      "section": "6. Sponsoring Office*: A&N Islands Khadi &Village Industries Board",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "age",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cell_5",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        390.6,
+        266.2,
+        540.1,
+        280.0
+      ],
+      "label": "Qualification:*",
+      "section": "6. Sponsoring Office*: A&N Islands Khadi &Village Industries Board",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "course",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cell_6",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        252.0,
+        280.0,
+        540.1,
+        293.8
+      ],
+      "label": "Communication Address: *",
+      "section": "6. Sponsoring Office*: A&N Islands Khadi &Village Industries Board",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "address",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cell_7",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        252.0,
+        293.8,
+        540.1,
+        307.6
+      ],
+      "label": "Taluk/Block*:",
+      "section": "12. Communication Address: *",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "block",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cell_8",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        252.0,
+        307.6,
+        540.1,
+        321.4
+      ],
+      "label": "District*:",
+      "section": "12. Communication Address: *",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "district",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cell_9",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        252.0,
+        321.4,
+        540.1,
+        335.1
+      ],
+      "label": "Pin*:",
+      "section": "12. Communication Address: *",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "pincode",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cell_10",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        252.0,
+        335.1,
+        540.1,
+        348.9
+      ],
+      "label": "Mobile No:*:",
+      "section": "12. Communication Address: *",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "mobile",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cell_11",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        252.0,
+        348.9,
+        540.1,
+        362.7
+      ],
+      "label": "eMail:",
+      "section": "12. Communication Address: *",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "email",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cell_12",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        286.5,
+        362.7,
+        540.1,
+        376.5
+      ],
+      "label": "PAN NO:",
+      "section": "12. Communication Address: *",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "pan",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cell_13",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        286.5,
+        390.3,
+        540.1,
+        404.0
+      ],
+      "label": "Proposed Unit Address :",
+      "section": "12. Communication Address: *",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "address",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cell_14",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        252.0,
+        404.0,
+        540.1,
+        417.8
+      ],
+      "label": "Taluk/Block*:",
+      "section": "14. Proposed Unit Address :",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "block",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cell_15",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        252.0,
+        417.8,
+        540.1,
+        431.6
+      ],
+      "label": "District*:",
+      "section": "14. Proposed Unit Address :",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "district",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cell_16",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        384.2,
+        431.6,
+        540.1,
+        445.4
+      ],
+      "label": "Pin*:",
+      "section": "14. Proposed Unit Address :",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "pincode",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cell_17",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        384.2,
+        459.2,
+        540.1,
+        472.9
+      ],
+      "label": "Industry / Activity Name :",
+      "section": "14. Proposed Unit Address :",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cell_18",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        302.9,
+        472.9,
+        540.1,
+        486.7
+      ],
+      "label": "Product Description:",
+      "section": "14. Proposed Unit Address :",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cell_19",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        401.8,
+        500.5,
+        540.1,
+        528.0
+      ],
+      "label": "EDP Training Instn. Name [if Yes]",
+      "section": "14. Proposed Unit Address :",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cell_20",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        310.4,
+        541.9,
+        342.1,
+        555.8
+      ],
+      "label": "Project Cost :",
+      "section": "14. Proposed Unit Address :",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cell_21",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        252.0,
+        555.8,
+        540.1,
+        569.8
+      ],
+      "label": "1st Financing Bank*:",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cell_22",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        252.0,
+        569.8,
+        540.1,
+        583.7
+      ],
+      "label": "IFS/Bank Code*:",
+      "section": "20. 1st Financing Bank*:",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "bank_ifsc",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cell_23",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        252.0,
+        583.7,
+        540.1,
+        597.5
+      ],
+      "label": "Branch Name*:",
+      "section": "IFS/Bank Code*:",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "bank_branch",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cell_24",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        252.0,
+        597.5,
+        540.1,
+        611.3
+      ],
+      "label": "Address*:",
+      "section": "IFS/Bank Code*:",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "address",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cell_25",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        252.0,
+        611.3,
+        540.1,
+        625.1
+      ],
+      "label": "District:",
+      "section": "Address*:",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "district",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cell_26",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        252.0,
+        625.1,
+        540.1,
+        652.1
+      ],
+      "label": "Alternate Financing Bank Name",
+      "section": "Address*:",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "bank_name",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cell_27",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        252.0,
+        652.1,
+        540.1,
+        665.9
+      ],
+      "label": "2nd Financing Branch IFS Code",
+      "section": "21. Alternate Financing Bank",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "bank_branch",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cell_28",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        252.0,
+        764.2,
+        528.9,
+        778.0
+      ],
+      "label": "Online Generated Applicant ID",
+      "section": "Signature of the applicant",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_col_29",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        66.6,
+        252.4,
+        92.8,
+        266.2
+      ],
+      "label": "9.",
+      "section": "6. Sponsoring Office*: A&N Islands Khadi &Village Industries Board",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_col_30",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        66.6,
+        293.8,
+        92.8,
+        307.6
+      ],
+      "label": "11.",
+      "section": "6. Sponsoring Office*: A&N Islands Khadi &Village Industries Board",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_col_31",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        66.6,
+        307.6,
+        92.8,
+        321.4
+      ],
+      "label": "12.",
+      "section": "6. Sponsoring Office*: A&N Islands Khadi &Village Industries Board",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_col_32",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        66.6,
+        404.0,
+        92.8,
+        417.8
+      ],
+      "label": "13.",
+      "section": "12. Communication Address: *",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_col_33",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        66.6,
+        417.8,
+        92.8,
+        431.6
+      ],
+      "label": "14.",
+      "section": "12. Communication Address: *",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_col_34",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        66.6,
+        472.9,
+        92.8,
+        486.7
+      ],
+      "label": "15.",
+      "section": "14. Proposed Unit Address :",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_col_35",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        66.6,
+        569.8,
+        92.8,
+        583.7
+      ],
+      "label": "19.",
+      "section": "14. Proposed Unit Address :",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_col_36",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        401.8,
+        541.9,
+        429.5,
+        555.8
+      ],
+      "label": "Working Cap",
+      "section": "14. Proposed Unit Address :",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_col_37",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        499.9,
+        541.9,
+        534.1,
+        555.8
+      ],
+      "label": "Total",
+      "section": "14. Proposed Unit Address :",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_col_38",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        66.6,
+        583.7,
+        92.8,
+        597.5
+      ],
+      "label": "20.",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_col_39",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        66.6,
+        652.1,
+        92.8,
+        665.9
+      ],
+      "label": "21.",
+      "section": "Address*:",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_box_40",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        66.6,
+        321.4,
+        92.8,
+        335.1
+      ],
+      "label": "Taluk/Block*: District*:",
+      "section": "12. Communication Address: *",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "block",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_box_41",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        66.6,
+        335.1,
+        92.8,
+        348.9
+      ],
+      "label": "District*: Pin*:",
+      "section": "12. Communication Address: *",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "pincode",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_box_42",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        66.6,
+        431.6,
+        92.8,
+        445.4
+      ],
+      "label": "Taluk/Block*: District*:",
+      "section": "14. Proposed Unit Address :",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "block",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_box_43",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        66.6,
+        597.5,
+        92.8,
+        611.3
+      ],
+      "label": "IFS/Bank Code*: Branch Name*:",
+      "section": "IFS/Bank Code*:",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "bank_ifsc",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_box_44",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        66.6,
+        348.9,
+        92.8,
+        362.7
+      ],
+      "label": "Pin*: Mobile No:*:",
+      "section": "12. Communication Address: *",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "mobile",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_box_45",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        66.6,
+        362.7,
+        92.8,
+        376.5
+      ],
+      "label": "Mobile No:*: eMail:",
+      "section": "12. Communication Address: *",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "email",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_box_46",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        66.6,
+        611.3,
+        92.8,
+        625.1
+      ],
+      "label": "Branch Name*: Address*:",
+      "section": "Address*:",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "bank_branch",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_box_47",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        504.6,
+        88.1,
+        540.1,
+        101.9
+      ],
+      "label": "Card No:",
+      "section": "PMEGP ONLINE APPLICATION FOR INDIVIDUAL APPLICANT",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_sub_48",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        473.7,
+        184.1,
+        540.1,
+        197.8
+      ],
+      "label": "Individual / SHGs",
+      "section": "6. Sponsoring Office*: A&N Islands Khadi &Village Industries Board",
+      "preprinted": "Individual / SHGs",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_sub_49",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        491.5,
+        238.7,
+        540.1,
+        252.4
+      ],
+      "label": "Gen / OBC / SC / ST / Minority",
+      "section": "6. Sponsoring Office*: A&N Islands Khadi &Village Industries Board",
+      "preprinted": "Gen / OBC / SC / ST / Minority",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_sub_50",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        345.7,
+        197.8,
+        540.1,
+        211.6
+      ],
+      "label": "Male / Female",
+      "section": "6. Sponsoring Office*: A&N Islands Khadi &Village Industries Board",
+      "preprinted": "Male / Female",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_sub_51",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        473.8,
+        142.7,
+        540.1,
+        156.5
+      ],
+      "label": "Andaman & Nicobar",
+      "section": "2. Name of Applicant:* Shri / Smti. / Kum",
+      "preprinted": "Andaman & Nicobar",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_sub_52",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        286.5,
+        376.5,
+        540.1,
+        390.3
+      ],
+      "label": "Rural",
+      "section": "12. Communication Address: *",
+      "preprinted": "Rural",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_sub_53",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        302.9,
+        486.7,
+        540.1,
+        500.5
+      ],
+      "label": "Yes / No",
+      "section": "14. Proposed Unit Address :",
+      "preprinted": "Yes / No",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_line_54",
+      "page": 1,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        273.5,
+        113.4,
+        516.3,
+        128.2
+      ],
+      "label": "I, certify that Shri / Smti. / Kum.",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_line_55",
+      "page": 1,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        168.3,
+        133.3,
+        382.2,
+        148.2
+      ],
+      "label": "S/o / W/o / D/o",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_line_56",
+      "page": 1,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        424.5,
+        133.3,
+        523.5,
+        148.2
+      ],
+      "label": "……………………………………………………………….., R/o",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_line_57",
+      "page": 1,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        72.0,
+        153.3,
+        186.7,
+        168.1
+      ],
+      "label": "S/o / W/o / D/o ……………………………………………………………….., R/o",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_line_58",
+      "page": 1,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        430.0,
+        153.3,
+        523.4,
+        168.1
+      ],
+      "label": "residing in this village / Panchayat since",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "village_or_district",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_line_59",
+      "page": 1,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        270.5,
+        298.1,
+        516.5,
+        313.0
+      ],
+      "label": "I, certify that Shri / Smti. / Kum.",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_line_60",
+      "page": 1,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        162.0,
+        318.0,
+        339.8,
+        332.9
+      ],
+      "label": "S/o / W/o / D/o",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_line_61",
+      "page": 1,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        379.6,
+        318.0,
+        523.4,
+        332.9
+      ],
+      "label": "…………………………………………………….., R/o",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_line_62",
+      "page": 1,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        72.0,
+        338.0,
+        267.6,
+        352.8
+      ],
+      "label": "S/o / W/o / D/o …………………………………………………….., R/o",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_line_63",
+      "page": 1,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        364.5,
+        338.0,
+        470.1,
+        352.8
+      ],
+      "label": "has a land (Size or rented (Name",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "land_acres",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_line_64",
+      "page": 1,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        136.6,
+        357.9,
+        365.5,
+        372.7
+      ],
+      "label": "Building size in this village (Name of Village)",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "village_or_district",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_line_65",
+      "page": 1,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        72.0,
+        377.8,
+        231.6,
+        392.6
+      ],
+      "label": "Building size in this village (Name of Village)",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "village_or_district",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_line_66",
+      "page": 1,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        107.4,
+        397.7,
+        371.5,
+        412.6
+      ],
+      "label": "unit of (Name of the Industry) on",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_line_67",
+      "page": 1,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        306.8,
+        553.8,
+        511.6,
+        568.6
+      ],
+      "label": "This is to certify that Shri / Smti. / Kum.",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_line_68",
+      "page": 1,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        151.8,
+        573.7,
+        392.2,
+        588.5
+      ],
+      "label": "S/o / W/o / D/o",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_line_69",
+      "page": 1,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        72.0,
+        593.6,
+        215.9,
+        608.4
+      ],
+      "label": "W/o / D/o is a permanent resident of",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_line_70",
+      "page": 1,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        379.5,
+        593.6,
+        523.4,
+        608.4
+      ],
+      "label": "area. He / She intend to setup",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_line_71",
+      "page": 1,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        72.0,
+        613.5,
+        341.8,
+        628.4
+      ],
+      "label": "area. He / She intend to setup",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_line_72",
+      "page": 1,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        379.7,
+        613.5,
+        523.6,
+        628.4
+      ],
+      "label": "at",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    }
+  ]
+}

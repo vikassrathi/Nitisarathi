@@ -9,6 +9,7 @@
       "height": 841.9,
       "is_scanned": false,
       "ocr_rotation": 0,
+      "tess_lang": "hin+eng",
       "word_count": 469
     }
   ],
@@ -27,7 +28,7 @@
       "section": "",
       "preprinted": "",
       "rotate": 0,
-      "profile_key": null,
+      "profile_key": "applicant_name",
       "skip": false,
       "match_option": null
     },
@@ -135,7 +136,7 @@
       "section": "Father/ Husband Name:",
       "preprinted": "",
       "rotate": 0,
-      "profile_key": "village_or_district",
+      "profile_key": null,
       "skip": false,
       "match_option": null
     },
@@ -261,7 +262,7 @@
       "section": "Address (Village Name ): Supply Voltage (230V/400V):",
       "preprinted": "",
       "rotate": 0,
-      "profile_key": "qualification",
+      "profile_key": "course",
       "skip": false,
       "match_option": null
     },
@@ -279,7 +280,7 @@
       "section": "Address (Village Name ): Supply Voltage (230V/400V):",
       "preprinted": "",
       "rotate": 0,
-      "profile_key": null,
+      "profile_key": "applicant_name",
       "skip": false,
       "match_option": null
     },
@@ -667,12 +668,12 @@
       "slot_type": "underline",
       "is_dot_blank": false,
       "rect": [
-        461.7,
+        495.4,
         119.7,
         577.7,
         132.2
       ],
-      "label": "MAHABHIYAN Date:",
+      "label": "Date:",
       "section": "",
       "preprinted": "",
       "rotate": 0,

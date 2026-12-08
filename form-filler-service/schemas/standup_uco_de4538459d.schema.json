@@ -9,6 +9,7 @@
       "height": 841.9,
       "is_scanned": false,
       "ocr_rotation": 0,
+      "tess_lang": "hin+eng",
       "word_count": 194
     },
     {
@@ -17,6 +18,7 @@
       "height": 841.9,
       "is_scanned": false,
       "ocr_rotation": 0,
+      "tess_lang": "hin+eng",
       "word_count": 236
     },
     {
@@ -25,6 +27,7 @@
       "height": 841.9,
       "is_scanned": false,
       "ocr_rotation": 0,
+      "tess_lang": "hin+eng",
       "word_count": 279
     },
     {
@@ -33,6 +36,7 @@
       "height": 841.9,
       "is_scanned": false,
       "ocr_rotation": 0,
+      "tess_lang": "hin+eng",
       "word_count": 397
     }
   ],
@@ -88,9 +92,9 @@
       "page": 0,
       "slot_type": "table_cell",
       "rect": [
-        141.9,
+        175.3,
         326.5,
-        552.6,
+        354.6,
         364.6
       ],
       "label": "Current Business Address",
@@ -142,7 +146,7 @@
       "page": 0,
       "slot_type": "table_cell",
       "rect": [
-        141.9,
+        191.3,
         416.6,
         552.6,
         432.9
@@ -268,7 +272,7 @@
       "page": 0,
       "slot_type": "table_cell",
       "rect": [
-        276.5,
+        416.8,
         526.5,
         552.6,
         542.8
@@ -475,7 +479,7 @@
       "section": "Registered office Address",
       "preprinted": "",
       "rotate": 0,
-      "profile_key": "qualification",
+      "profile_key": "course",
       "skip": false,
       "match_option": null
     },
@@ -826,7 +830,7 @@
       "page": 1,
       "slot_type": "table_cell",
       "rect": [
-        153.3,
+        191.4,
         317.7,
         242.2,
         332.0
@@ -844,7 +848,7 @@
       "page": 1,
       "slot_type": "table_cell",
       "rect": [
-        389.9,
+        468.3,
         332.0,
         553.0,
         358.4
@@ -1582,7 +1586,7 @@
       "page": 1,
       "slot_type": "table_cell",
       "rect": [
-        377.2,
+        481.2,
         572.1,
         553.0,
         586.4
@@ -1888,7 +1892,7 @@
       "page": 2,
       "slot_type": "table_cell",
       "rect": [
-        58.5,
+        113.5,
         118.2,
         150.9,
         146.3
@@ -1906,7 +1910,7 @@
       "page": 2,
       "slot_type": "table_cell",
       "rect": [
-        171.8,
+        292.5,
         260.2,
         319.0,
         329.8
@@ -1925,7 +1929,7 @@
       "slot_type": "underline",
       "is_dot_blank": false,
       "rect": [
-        93.4,
+        97.4,
         758.4,
         205.8,
         773.2
@@ -1944,7 +1948,7 @@
       "slot_type": "underline",
       "is_dot_blank": false,
       "rect": [
-        98.7,
+        102.7,
         786.1,
         209.2,
         800.9

@@ -74,6 +74,8 @@ CANONICAL_FIELD_LABELS: Dict[str, str] = {
     "land_acres": "Agricultural Land (Acres)",
     "survey_no": "Survey / Khasra No.",
     "crop_name": "Crop Name",
+    "institution": "School / College / University Name",
+    "course": "Course / Class",
 }
 
 
@@ -206,10 +208,17 @@ def extract_fill_values(profile: Optional[Dict[str, Any]], scheme: Optional[Dict
     loc = p.get("location") or {}
     hh = p.get("household") or {}
     st = p.get("startup") or {}
+    pers = p.get("personal") or {}
+    cont = p.get("contact") or {}
+    econ = p.get("economic") or {}
+    bnk = p.get("bank") or {}
+    ident = p.get("identity") or {}
+    edu = p.get("education") or {}
+    agri = p.get("agriculture") or {}
     docs_data = p.get("extracted_documents") or {}
     members = p.get("family_members") or []
 
-    head = next((m for m in members if m.get("relationship") == "self"), members[0] if members else {})
+    head = next((m for m in members if m.get("relationship") == "self"), members[0] if members else pers)
     spouse = next((m for m in members if m.get("relationship") == "spouse"), None)
     nominee_member = spouse or (members[1] if len(members) > 1 else None)
     girl_child = next(
@@ -217,7 +226,7 @@ def extract_fill_values(profile: Optional[Dict[str, Any]], scheme: Optional[Dict
         None,
     )
 
-    name = clean_val(st.get("founder_name") or head.get("name") or docs_data.get("name"))
+    name = clean_val(st.get("founder_name") or head.get("name") or pers.get("name") or docs_data.get("name"))
     name_parts = [x for x in name.split() if x]
     first_name = name_parts[0] if name_parts else ""
     middle_name = " ".join(name_parts[1:-1]) if len(name_parts) >= 3 else ""
@@ -231,28 +240,28 @@ def extract_fill_values(profile: Optional[Dict[str, Any]], scheme: Optional[Dict
     house_no = clean_val(loc.get("house_no"))
     street = clean_val(loc.get("street"))
     pincode = re.sub(r"\D", "", clean_val(loc.get("pincode") or docs_data.get("pincode")))[:6]
-    address = clean_val(loc.get("full_address")) or ", ".join(x for x in (house_no, street, village, district, state, pincode) if x)
+    address = clean_val(loc.get("full_address") or loc.get("address")) or ", ".join(x for x in (house_no, street, village, district, state, pincode) if x)
     district_state = ", ".join(x for x in (district, state) if x)
     village_or_district = village or district
 
     is_startup = bool(p.get("track") == "startup" or st.get("founder_name"))
-    seed = "|".join(x for x in (name, state, district, str((st.get("founder_age") if is_startup else None) or head.get("age") or "")) if x)
-    age_raw = (st.get("founder_age") or head.get("age")) if is_startup else (head.get("age") or st.get("founder_age"))
+    seed = "|".join(x for x in (name, state, district, str((st.get("founder_age") if is_startup else None) or head.get("age") or pers.get("age") or "")) if x)
+    age_raw = (st.get("founder_age") or head.get("age") or pers.get("age")) if is_startup else (head.get("age") or pers.get("age") or st.get("founder_age"))
     age_str = str(int(age_raw)) if isinstance(age_raw, (int, float)) and age_raw > 0 else ""
     dob_dd, dob_mm, dob_yyyy, dob_full, dob_digits = parse_or_derive_dob(
-        (st.get("founder_dob") or head.get("dob") or docs_data.get("dob")) if is_startup else (head.get("dob") or st.get("founder_dob") or docs_data.get("dob")),
+        (st.get("founder_dob") or head.get("dob") or pers.get("dob") or docs_data.get("dob")) if is_startup else (head.get("dob") or pers.get("dob") or st.get("founder_dob") or docs_data.get("dob")),
         age_raw,
         seed,
     )
 
     aadhaar12 = full_aadhaar12(
-        (st.get("aadhaar") or head.get("aadhaar") or docs_data.get("aadhaar") or p.get("aadhaar")) if is_startup else (head.get("aadhaar") or st.get("aadhaar") or docs_data.get("aadhaar") or p.get("aadhaar")),
+        (st.get("aadhaar") or head.get("aadhaar") or ident.get("aadhaar") or docs_data.get("aadhaar") or p.get("aadhaar")) if is_startup else (head.get("aadhaar") or ident.get("aadhaar") or st.get("aadhaar") or docs_data.get("aadhaar") or p.get("aadhaar")),
         docs_data.get("aadhaar_masked"),
         seed,
     )
     aadhaar_spaced = format_aadhaar_spaced(aadhaar12)
 
-    income = st.get("annual_turnover") if is_startup and st.get("annual_turnover") is not None else hh.get("total_annual_income")
+    income = st.get("annual_turnover") if is_startup and st.get("annual_turnover") is not None else (hh.get("total_annual_income") if hh.get("total_annual_income") is not None else econ.get("annual_income"))
     if isinstance(income, (int, float)):
         income_num = str(int(income))
         income_str = "Rs. 0" if int(income) == 0 else f"Rs. {int(income):,}"
@@ -260,22 +269,22 @@ def extract_fill_values(profile: Optional[Dict[str, Any]], scheme: Optional[Dict
     else:
         income_num = income_str = monthly_income_str = ""
 
-    gender = clean_val((st.get("founder_gender") or head.get("gender")) if is_startup else (head.get("gender") or st.get("founder_gender"))).lower()
+    gender = clean_val((st.get("founder_gender") or head.get("gender") or pers.get("gender")) if is_startup else (head.get("gender") or pers.get("gender") or st.get("founder_gender"))).lower()
     gender_disp = gender.capitalize() if gender in ("male", "female") else ""
     gender_short = "F" if gender == "female" else ("M" if gender == "male" else "")
-    is_widow = bool(head.get("is_widow"))
-    marital_disp = clean_val(head.get("marital_status")) or ("Widow" if is_widow else ("Married" if spouse else "Single" if gender else ""))
+    is_widow = bool(head.get("is_widow") or pers.get("is_widow"))
+    marital_disp = clean_val(head.get("marital_status") or pers.get("marital_status")) or ("Widow" if is_widow else ("Married" if spouse else "Single" if gender else ""))
     title_prefix = "Smt." if (gender == "female" and (is_widow or spouse)) else ("Ms." if gender == "female" else ("Mr." if gender == "male" else ""))
 
-    ration = clean_val(hh.get("ration_card_type"))
+    ration = clean_val(hh.get("ration_card_type") or econ.get("ration_card_type"))
     bpl_yes_no = "Yes" if ration.lower() in ("bpl", "antyodaya") else ("No" if ration else "")
-    is_dis = bool(head.get("is_disabled") or head.get("disability") or (head.get("disability_percentage") or 0) >= 40)
+    is_dis = bool(head.get("is_disabled") or head.get("disability") or pers.get("is_disabled") or (head.get("disability_percentage") or 0) >= 40)
     dis_pct = head.get("disability_percentage")
     disability_yes_no = f"Yes ({dis_pct}%)" if is_dis and dis_pct else ("Yes" if is_dis else "No")
     disability_details = clean_val(head.get("disability_details")) if is_dis else ""
 
-    occ = clean_val(head.get("occupation")).replace("_", " ").title()
-    caste = clean_val(hh.get("caste_category") or st.get("founder_category"))
+    occ = clean_val(head.get("occupation") or pers.get("occupation") or econ.get("occupation")).replace("_", " ").title()
+    caste = clean_val(hh.get("caste_category") or pers.get("category") or st.get("founder_category"))
     if caste.lower() == "unknown":
         caste = ""
 
@@ -283,19 +292,21 @@ def extract_fill_values(profile: Optional[Dict[str, Any]], scheme: Optional[Dict
         head.get("father_or_spouse_name")
         or head.get("husband_name")
         or head.get("father_name")
+        or pers.get("husband_name")
+        or pers.get("father_name")
         or (spouse or {}).get("name")
         or docs_data.get("father_name")
     )
-    mother_name = clean_val(head.get("mother_name"))
-    mobile = re.sub(r"\D", "", clean_val(head.get("mobile") or p.get("mobile") or docs_data.get("mobile")))[-10:]
-    email = clean_val(head.get("email") or p.get("email"))
-    pan = clean_val((st.get("pan") or head.get("pan")) if is_startup else (head.get("pan") or st.get("pan") or docs_data.get("pan") or docs_data.get("pan_masked"))).upper()
-    epic_no = clean_val(head.get("epic_no") or docs_data.get("epic_no"))
+    mother_name = clean_val(head.get("mother_name") or pers.get("mother_name"))
+    mobile = re.sub(r"\D", "", clean_val(head.get("mobile") or cont.get("mobile") or p.get("mobile") or docs_data.get("mobile")))[-10:]
+    email = clean_val(head.get("email") or cont.get("email") or p.get("email"))
+    pan = clean_val((st.get("pan") or head.get("pan") or ident.get("pan")) if is_startup else (head.get("pan") or ident.get("pan") or st.get("pan") or docs_data.get("pan") or docs_data.get("pan_masked"))).upper()
+    epic_no = clean_val(head.get("epic_no") or ident.get("epic_no") or docs_data.get("epic_no"))
 
-    bank_name = clean_val(hh.get("bank_name") or docs_data.get("bank_name"))
-    bank_branch = clean_val(hh.get("bank_branch") or docs_data.get("bank_branch"))
-    bank_account = clean_val(hh.get("bank_account_no") or docs_data.get("bank_account_no"))
-    bank_ifsc = clean_val(hh.get("bank_ifsc") or docs_data.get("ifsc"))
+    bank_name = clean_val(hh.get("bank_name") or bnk.get("bank_name") or docs_data.get("bank_name"))
+    bank_branch = clean_val(hh.get("bank_branch") or bnk.get("branch") or docs_data.get("bank_branch"))
+    bank_account = clean_val(hh.get("bank_account_no") or bnk.get("account_number") or docs_data.get("bank_account_no"))
+    bank_ifsc = clean_val(hh.get("bank_ifsc") or bnk.get("ifsc") or docs_data.get("ifsc"))
     bank_combined = " / ".join(x for x in (bank_name, bank_branch, bank_account, bank_ifsc) if x)
 
     # Proper Nominee fields (fixes PMSBY/PMJJBY nominee DOB vs applicant DOB bug!)
@@ -387,12 +398,14 @@ def extract_fill_values(profile: Optional[Dict[str, Any]], scheme: Optional[Dict
         "nominee_email": nom_email,
         "guardian_name": guardian_name,
         "guardian_relation": guardian_rel,
-        "ration_card": clean_val(hh.get("ration_card_no")) or ration,
+        "ration_card": clean_val(hh.get("ration_card_no") or econ.get("ration_card_no")) or ration,
         "bpl_yes_no": bpl_yes_no,
         "bpl_family_id": clean_val(hh.get("bpl_family_id")),
-        "land_acres": str(hh.get("land_acres")) if hh.get("land_acres") is not None else "",
-        "survey_no": clean_val(hh.get("survey_no")),
-        "crop_name": clean_val(hh.get("crop_name")),
+        "land_acres": str(hh.get("land_acres") if hh.get("land_acres") is not None else (agri.get("land_acres") if agri.get("land_acres") is not None else "")),
+        "survey_no": clean_val(hh.get("survey_no") or agri.get("khasra_no") or agri.get("survey_no")),
+        "crop_name": clean_val(hh.get("crop_name") or agri.get("crop_type") or agri.get("crop_name")),
+        "institution": clean_val(edu.get("institution") or head.get("institution")),
+        "course": clean_val(edu.get("course") or edu.get("class_grade") or head.get("course")),
         "disability_yes_no": disability_yes_no,
         "disability_details": disability_details,
         "unit_activity": clean_val(st.get("unit_activity") or st.get("sector")).replace("_", " ").title(),

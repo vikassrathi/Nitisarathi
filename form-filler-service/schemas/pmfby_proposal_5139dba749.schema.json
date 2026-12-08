@@ -1,0 +1,1853 @@
+{
+  "form_name": "pmfby_proposal.pdf",
+  "sha256_10": "5139dba749",
+  "page_count": 2,
+  "pages": [
+    {
+      "page": 0,
+      "width": 612.0,
+      "height": 792.0,
+      "is_scanned": false,
+      "ocr_rotation": 0,
+      "tess_lang": "hin+eng",
+      "word_count": 397
+    },
+    {
+      "page": 1,
+      "width": 612.0,
+      "height": 792.0,
+      "is_scanned": false,
+      "ocr_rotation": 0,
+      "tess_lang": "hin+eng",
+      "word_count": 1037
+    }
+  ],
+  "slots": [
+    {
+      "slot_id": "p0_comb_1",
+      "page": 0,
+      "slot_type": "comb_grid",
+      "rect": [
+        337.6,
+        354.0,
+        384.2,
+        373.6
+      ],
+      "x_edges": [
+        337.6,
+        350.5,
+        363.6,
+        375.6,
+        384.2
+      ],
+      "cell_count": 4,
+      "label": "ಪ \"ಾ4ಪಕನ (6ೖತ) 1ಸರು: ಆ9ಾರಸಂ.",
+      "section": "Loanee Farmer: Non Loanee Farmer: Saving A/c No.: Bank Name & Branch:",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_comb_2",
+      "page": 0,
+      "slot_type": "comb_grid",
+      "rect": [
+        388.8,
+        354.0,
+        499.0,
+        373.6
+      ],
+      "x_edges": [
+        388.8,
+        397.9,
+        407.9,
+        425.2,
+        439.0,
+        452.2,
+        468.2,
+        484.1,
+        499.0
+      ],
+      "cell_count": 8,
+      "label": "ಪ \"ಾ4ಪಕನ (6ೖತ) 1ಸರು: ಆ9ಾರಸಂ.",
+      "section": "Loanee Farmer: Non Loanee Farmer: Saving A/c No.: Bank Name & Branch:",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_comb_3",
+      "page": 0,
+      "slot_type": "comb_grid",
+      "rect": [
+        499.0,
+        384.9,
+        538.0,
+        398.2
+      ],
+      "x_edges": [
+        499.0,
+        510.8,
+        519.3,
+        530.0,
+        538.0
+      ],
+      "cell_count": 4,
+      "label": "ಇತ6ಗುರು>ನ?ೕ@*: ಇತ6ಗುರು>ನ?ೕ@ಸಂ:",
+      "section": "Proposer (Farmer) Name: Aadhaar No:",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "aadhaar",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_comb_4",
+      "page": 0,
+      "slot_type": "comb_grid",
+      "rect": [
+        108.8,
+        506.8,
+        224.1,
+        524.4
+      ],
+      "x_edges": [
+        108.8,
+        117.8,
+        130.3,
+        142.5,
+        154.5,
+        166.3,
+        177.3,
+        188.4,
+        202.0,
+        211.0,
+        224.1
+      ],
+      "cell_count": 10,
+      "label": "M ೖN ಸಂ. +91-",
+      "section": "Address:",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cb_5",
+      "page": 0,
+      "slot_type": "checkbox",
+      "rect": [
+        492.0,
+        384.9,
+        499.0,
+        398.2
+      ],
+      "label": "ಇತ6ಗುರು>ನ?ೕ@*: ಇತ6ಗುರು>ನ?ೕ@ಸಂ:",
+      "option_text": "",
+      "section": "Proposer (Farmer) Name: Aadhaar No:",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cb_6",
+      "page": 0,
+      "slot_type": "checkbox",
+      "rect": [
+        484.1,
+        384.9,
+        492.0,
+        398.2
+      ],
+      "label": "ಇತ6ಗುರು>ನ?ೕ@*: ಇತ6ಗುರು>ನ?ೕ@ಸಂ:",
+      "option_text": "",
+      "section": "Proposer (Farmer) Name: Aadhaar No:",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cb_7",
+      "page": 0,
+      "slot_type": "checkbox",
+      "rect": [
+        452.2,
+        384.9,
+        461.4,
+        398.2
+      ],
+      "label": "ಇತ6ಗುರು>ನ?ೕ@*: ಇತ6ಗುರು>ನ?ೕ@ಸಂ:",
+      "option_text": "",
+      "section": "Proposer (Farmer) Name: Aadhaar No:",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cb_8",
+      "page": 0,
+      "slot_type": "checkbox",
+      "rect": [
+        108.8,
+        328.6,
+        117.8,
+        342.7
+      ],
+      "label": "\"ಾಲಪ#ಯ%ಾ&':",
+      "option_text": "\"ಾಲ ಪ#(ಲ : Non Loanee Farmer:",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cb_9",
+      "page": 0,
+      "slot_type": "checkbox",
+      "rect": [
+        452.2,
+        492.3,
+        461.4,
+        506.8
+      ],
+      "label": "Pin code:",
+      "option_text": "",
+      "section": "Address:",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cb_10",
+      "page": 0,
+      "slot_type": "checkbox",
+      "rect": [
+        473.8,
+        384.9,
+        484.1,
+        398.2
+      ],
+      "label": "ಇತ6ಗುರು>ನ?ೕ@*: ಇತ6ಗುರು>ನ?ೕ@ಸಂ:",
+      "option_text": "",
+      "section": "Proposer (Farmer) Name: Aadhaar No:",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cb_11",
+      "page": 0,
+      "slot_type": "checkbox",
+      "rect": [
+        98.6,
+        412.8,
+        108.8,
+        426.8
+      ],
+      "label": "Aಂಗ: ಗಂಡು",
+      "option_text": "1ಣುD ಇತ6 Female Other",
+      "section": "Proposer (Farmer) Name: Aadhaar No:",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "gender",
+      "skip": false,
+      "match_option": "Female"
+    },
+    {
+      "slot_id": "p0_cb_12",
+      "page": 0,
+      "slot_type": "checkbox",
+      "rect": [
+        98.6,
+        440.7,
+        108.8,
+        455.9
+      ],
+      "label": "ವಗ : ಪ.Fಾ.",
+      "option_text": "ಪ.ಪಂ. ಇತ6 S.T. Other",
+      "section": "Proposer (Farmer) Name: Aadhaar No:",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cb_13",
+      "page": 0,
+      "slot_type": "checkbox",
+      "rect": [
+        499.0,
+        492.3,
+        510.8,
+        506.8
+      ],
+      "label": "Pin code:",
+      "option_text": "",
+      "section": "Address:",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cb_14",
+      "page": 0,
+      "slot_type": "checkbox",
+      "rect": [
+        439.0,
+        384.9,
+        452.2,
+        398.2
+      ],
+      "label": "ಇತ6ಗುರು>ನ?ೕ@*: ಇತ6ಗುರು>ನ?ೕ@ಸಂ:",
+      "option_text": "",
+      "section": "Proposer (Farmer) Name: Aadhaar No:",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cb_15",
+      "page": 0,
+      "slot_type": "checkbox",
+      "rect": [
+        461.4,
+        492.3,
+        473.8,
+        506.8
+      ],
+      "label": "Pin code:",
+      "option_text": "",
+      "section": "Address:",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cb_16",
+      "page": 0,
+      "slot_type": "checkbox",
+      "rect": [
+        439.0,
+        492.3,
+        452.2,
+        506.8
+      ],
+      "label": "Pin code:",
+      "option_text": "",
+      "section": "Address:",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cb_17",
+      "page": 0,
+      "slot_type": "checkbox",
+      "rect": [
+        188.4,
+        123.2,
+        202.0,
+        137.4
+      ],
+      "label": "INSURANCE SCHEME: P.M.F.B.Y",
+      "option_text": "ಹ.ಆ. . . ೕ W.B.C.I.S",
+      "section": "Address",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cb_18",
+      "page": 0,
+      "slot_type": "checkbox",
+      "rect": [
+        136.2,
+        440.7,
+        150.2,
+        455.9
+      ],
+      "label": "ವಗ : ಪ.Fಾ. ಪ.ಪಂ.",
+      "option_text": "ಇತ6 ಹು@Hದ(Jಾಂಕ: Other Date of",
+      "section": "Proposer (Farmer) Name: Aadhaar No:",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cb_19",
+      "page": 0,
+      "slot_type": "checkbox",
+      "rect": [
+        484.1,
+        492.3,
+        499.0,
+        506.8
+      ],
+      "label": "Pin code:",
+      "option_text": "",
+      "section": "Address:",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cb_20",
+      "page": 0,
+      "slot_type": "checkbox",
+      "rect": [
+        202.0,
+        328.6,
+        217.4,
+        342.7
+      ],
+      "label": "\"ಾಲಪ#ಯ%ಾ&': \"ಾಲ ಪ#(ಲ :",
+      "option_text": "ಉ* ಾಯ +ಾ, ಸಂ: Saving A/c No.:",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cb_21",
+      "page": 0,
+      "slot_type": "checkbox",
+      "rect": [
+        194.9,
+        412.8,
+        211.0,
+        426.8
+      ],
+      "label": "Aಂಗ: ಗಂಡು 1ಣುD ಇತ6",
+      "option_text": "6ೖತರವಗ : ಸಣD Farmer Category: SF",
+      "section": "Proposer (Farmer) Name: Aadhaar No:",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cb_22",
+      "page": 0,
+      "slot_type": "checkbox",
+      "rect": [
+        150.2,
+        412.8,
+        166.3,
+        426.8
+      ],
+      "label": "Aಂಗ: ಗಂಡು 1ಣುD",
+      "option_text": "ಇತ6 6ೖತರವಗ Other Farmer",
+      "section": "Proposer (Farmer) Name: Aadhaar No:",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cb_23",
+      "page": 0,
+      "slot_type": "checkbox",
+      "rect": [
+        262.0,
+        123.2,
+        280.0,
+        137.4
+      ],
+      "label": "INSURANCE SCHEME: P.M.F.B.Y W.B.C.I.S",
+      "option_text": "",
+      "section": "Address",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cb_24",
+      "page": 0,
+      "slot_type": "checkbox",
+      "rect": [
+        177.3,
+        440.7,
+        194.9,
+        455.9
+      ],
+      "label": "ವಗ : ಪ.Fಾ. ಪ.ಪಂ. ಇತ6",
+      "option_text": "ಹು@Hದ(Jಾಂಕ: Date of Birth:",
+      "section": "Proposer (Farmer) Name: Aadhaar No:",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cb_25",
+      "page": 0,
+      "slot_type": "checkbox",
+      "rect": [
+        369.2,
+        412.8,
+        388.8,
+        426.8
+      ],
+      "label": "ಇತ6 6ೖತರವಗ : ಸಣD ಅ>ಸಣD",
+      "option_text": "ಇತ6 other",
+      "section": "Proposer (Farmer) Name: Aadhaar No:",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cb_26",
+      "page": 0,
+      "slot_type": "checkbox",
+      "rect": [
+        461.4,
+        148.7,
+        478.3,
+        165.1
+      ],
+      "label": "ಋತು: ಮುಂ ಾರು ಂ ಾರು",
+      "option_text": "ೕ SUMMER",
+      "section": "Address",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cb_27",
+      "page": 0,
+      "slot_type": "checkbox",
+      "rect": [
+        407.9,
+        148.7,
+        425.2,
+        165.1
+      ],
+      "label": "ಋತು: ಮುಂ ಾರು",
+      "option_text": "ಂ ಾರು ೕ RABI SUMMER",
+      "section": "Address",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cb_28",
+      "page": 0,
+      "slot_type": "checkbox",
+      "rect": [
+        425.2,
+        412.8,
+        445.5,
+        426.8
+      ],
+      "label": "6ೖತರವಗ : ಸಣD ಅ>ಸಣD ಇತ6",
+      "option_text": "",
+      "section": "Proposer (Farmer) Name: Aadhaar No:",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cb_29",
+      "page": 0,
+      "slot_type": "checkbox",
+      "rect": [
+        519.3,
+        148.7,
+        538.0,
+        165.1
+      ],
+      "label": "ಋತು: ಮುಂ ಾರು ಂ ಾರು ೕ",
+      "option_text": "",
+      "section": "Address",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_cb_30",
+      "page": 0,
+      "slot_type": "checkbox",
+      "rect": [
+        295.1,
+        440.7,
+        316.6,
+        455.9
+      ],
+      "label": "ಪ.Fಾ. ಪ.ಪಂ. ಇತ6 ಹು@Hದ(Jಾಂಕ:",
+      "option_text": "ವಯಸುK(ವಷ ): Age in Years:",
+      "section": "Proposer (Farmer) Name: Aadhaar No:",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_col_31",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        49.7,
+        258.8,
+        108.8,
+        271.5
+      ],
+      "label": "ೂೕಬ : Hobli",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_col_32",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        108.8,
+        258.8,
+        166.3,
+        271.5
+      ],
+      "label": "ಾ ಮ ಪಂ ಾ : GramaPanchayath",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "gram_panchayat",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_col_33",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        166.3,
+        258.8,
+        217.4,
+        271.5
+      ],
+      "label": "ಾ ಮ :Village",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "village_or_district",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_col_34",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        217.4,
+        258.8,
+        262.0,
+        271.5
+      ],
+      "label": "ಸ ೕ ಸಂ.: Survey No.",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "survey_no",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_col_35",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        262.0,
+        258.8,
+        320.8,
+        271.5
+      ],
+      "label": "ಯ ಸರು: Name of crop",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "crop_name",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_col_36",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        320.8,
+        258.8,
+        407.9,
+        271.5
+      ],
+      "label": "ಯ ಧ (ಏಕ / ಶ / ಅಂತರ ): Type of Crop (Single / Mixed / Inter Crop):",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "crop_name",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_col_37",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        407.9,
+        258.8,
+        473.8,
+        271.5
+      ],
+      "label": "ೖಜ/ಪ ಾ ತ ತ ಾಂಕ: Actual / Intended date of sowing",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "today",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_col_38",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        473.8,
+        258.8,
+        506.1,
+        271.5
+      ],
+      "label": "ಎಕ Acre",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_col_39",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        506.1,
+        258.8,
+        562.2,
+        271.5
+      ],
+      "label": "ಗುಂ / ಂ # Gunte / Cents #",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_box_40",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        473.8,
+        271.5,
+        506.1,
+        284.2
+      ],
+      "label": "Acre Gunte / Cents",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_box_41",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        418.4,
+        440.7,
+        452.2,
+        455.9
+      ],
+      "label": "ವಯಸುK(ವಷ ):",
+      "section": "Proposer (Farmer) Name: Aadhaar No:",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_box_42",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        217.4,
+        271.5,
+        262.0,
+        284.2
+      ],
+      "label": "Survey No. Name of crop",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "survey_no",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_box_43",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        316.6,
+        440.7,
+        357.6,
+        455.9
+      ],
+      "label": "ವಗ : ಪ.Fಾ. ಪ.ಪಂ. ಇತ6 ಹು@Hದ(Jಾಂಕ:",
+      "section": "Proposer (Farmer) Name: Aadhaar No:",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_box_44",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        166.3,
+        271.5,
+        217.4,
+        284.2
+      ],
+      "label": "Survey No.",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "survey_no",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_box_45",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        506.1,
+        271.5,
+        562.2,
+        284.2
+      ],
+      "label": "Acre Gunte / Cents #",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_box_46",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        262.0,
+        271.5,
+        320.8,
+        284.2
+      ],
+      "label": "Survey No. Name of crop (Single / Mixed",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "survey_no",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_box_47",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        49.7,
+        271.5,
+        108.8,
+        284.2
+      ],
+      "label": "Inter Crop): Acre Gunte / Cents # sowing",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "crop_name",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_box_48",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        407.9,
+        271.5,
+        473.8,
+        284.2
+      ],
+      "label": "Crop): Acre Gunte sowing",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "crop_name",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_box_49",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        302.8,
+        384.9,
+        375.6,
+        398.2
+      ],
+      "label": "ಇತ6ಗುರು>ನ?ೕ@*:",
+      "section": "Proposer (Farmer) Name: Aadhaar No:",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_box_50",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        320.8,
+        271.5,
+        407.9,
+        284.2
+      ],
+      "label": "crop (Single / Mixed / Inter Crop): sowing",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "crop_name",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_box_51",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        468.2,
+        328.6,
+        530.0,
+        347.1
+      ],
+      "label": "Bank Name & Branch:",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "bank_name",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_box_52",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        283.9,
+        328.6,
+        384.2,
+        342.7
+      ],
+      "label": "\"ಾಲಪ#ಯ%ಾ&': \"ಾಲ ಪ#(ಲ : ಉ* ಾಯ +ಾ, ಸಂ:",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_box_53",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        113.9,
+        384.9,
+        229.9,
+        398.2
+      ],
+      "label": ":/;ೂೕಂ:",
+      "section": "Proposer (Farmer) Name: Aadhaar No:",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_box_54",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        108.8,
+        191.3,
+        217.4,
+        211.5
+      ],
+      "label": ":",
+      "section": "Address",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_box_55",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        363.6,
+        191.3,
+        484.1,
+        211.5
+      ],
+      "label": "ಾಲೂ ಕು:",
+      "section": "Address",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_box_56",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        136.2,
+        354.0,
+        272.8,
+        373.6
+      ],
+      "label": "ಪ \"ಾ4ಪಕನ (6ೖತ) 1ಸರು:",
+      "section": "Loanee Farmer: Non Loanee Farmer: Saving A/c No.: Bank Name & Branch:",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_box_57",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        262.0,
+        506.8,
+        484.1,
+        524.4
+      ],
+      "label": "M ೖN ಸಂ. +91- ಇ ೕN:",
+      "section": "Address:",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_box_58",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        77.8,
+        486.8,
+        394.0,
+        506.8
+      ],
+      "label": "Lಾಸ: Address:",
+      "section": "Proposer (Farmer) Name: Aadhaar No:",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "address",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_box_59",
+      "page": 0,
+      "slot_type": "table_cell",
+      "rect": [
+        77.8,
+        467.3,
+        530.0,
+        486.8
+      ],
+      "label": "Address:",
+      "section": "Proposer (Farmer) Name: Aadhaar No:",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "address",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_60",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        59.5,
+        45.6,
+        552.2,
+        55.1
+      ],
+      "label": "Address",
+      "section": "Address",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "address",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_61",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        495.6,
+        99.5,
+        520.6,
+        111.1
+      ],
+      "label": "No",
+      "section": "Address",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_62",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        59.5,
+        601.1,
+        299.8,
+        608.6
+      ],
+      "label": "0ಾ1 ಪ2ಸ ಕದ ಪ : Bank passbook Xerox",
+      "section": "3. -ಾ.ಂ/ 0ಾ1 ಪ2ಸ ಕದ ಪ : Bank passbook Xerox",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_63",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        100.5,
+        629.0,
+        127.5,
+        637.5
+      ],
+      "label": "Date",
+      "section": "ೕಕೃ : ACKNOWLEDGEMENT",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "today",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_64",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        92.3,
+        641.2,
+        149.1,
+        649.7
+      ],
+      "label": "Rs",
+      "section": "ೕಕೃ : ACKNOWLEDGEMENT",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_65",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        182.7,
+        641.2,
+        319.5,
+        649.7
+      ],
+      "label": "Received Rs.__________________(Rupees",
+      "section": "ೕಕೃ : ACKNOWLEDGEMENT",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_66",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        43.2,
+        653.4,
+        141.3,
+        661.9
+      ],
+      "label": "consideration as farmer's share of premium from Mr/Ms Son/ Daughter/ Wife of Mr/Ms",
+      "section": "ೕಕೃ : ACKNOWLEDGEMENT",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_67",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        238.9,
+        653.4,
+        337.1,
+        661.9
+      ],
+      "label": "Son/ Daughter/ Wife of Mr/Ms",
+      "section": "ೕಕೃ : ACKNOWLEDGEMENT",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_68",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        242.8,
+        665.6,
+        311.4,
+        674.1
+      ],
+      "label": "No",
+      "section": "____________________________ Son/ Daughter/ Wife of Mr/Ms ____________________________ for",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_69",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        443.2,
+        370.0,
+        539.0,
+        382.5
+      ],
+      "label": "ಇತ6ಗುರು>ನ?ೕ@ಸಂ:",
+      "section": "Loanee Farmer: Non Loanee Farmer: Saving A/c No.: Bank Name & Branch:",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_col_70",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        156.6,
+        315.3,
+        248.7,
+        326.7
+      ],
+      "label": "Crop",
+      "section": "……………………………….…………………….for use by bank…………………………………….……….…………….",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "crop_name",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_col_71",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        312.5,
+        315.3,
+        369.2,
+        326.7
+      ],
+      "label": "Sum insured (Rs.)",
+      "section": "……………………………….…………………….for use by bank…………………………………….……….…………….",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_col_72",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        369.2,
+        315.3,
+        411.7,
+        326.7
+      ],
+      "label": "Farmers Premium Rate (%)",
+      "section": "……………………………….…………………….for use by bank…………………………………….……….…………….",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_col_73",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        411.7,
+        315.3,
+        468.4,
+        326.7
+      ],
+      "label": "Farmer's Premium (Rs)",
+      "section": "……………………………….…………………….for use by bank…………………………………….……….…………….",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_col_74",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        468.4,
+        326.7,
+        574.2,
+        338.2
+      ],
+      "label": "Details of remittance of premium",
+      "section": "……………………………….…………………….for use by bank…………………………………….……….…………….",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_col_75",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        37.8,
+        315.3,
+        85.7,
+        326.7
+      ],
+      "label": "Hobli",
+      "section": "……………………………….…………………….for use by bank…………………………………….……….…………….",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_col_76",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        85.7,
+        315.3,
+        156.6,
+        326.7
+      ],
+      "label": "Gram Panchayath",
+      "section": "……………………………….…………………….for use by bank…………………………………….……….…………….",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "gram_panchayat",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_col_77",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        248.7,
+        315.3,
+        277.1,
+        326.7
+      ],
+      "label": "Acre",
+      "section": "……………………………….…………………….for use by bank…………………………………….……….…………….",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_col_78",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        277.1,
+        315.3,
+        312.5,
+        326.7
+      ],
+      "label": "Gunte",
+      "section": "……………………………….…………………….for use by bank…………………………………….……….…………….",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_col_79",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        468.4,
+        349.7,
+        574.2,
+        361.2
+      ],
+      "label": "Payment Date:",
+      "section": "……………………………….…………………….for use by bank…………………………………….……….…………….",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "today",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_box_80",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        248.7,
+        326.7,
+        277.1,
+        338.2
+      ],
+      "label": "Acre Gunte",
+      "section": "……………………………….…………………….for use by bank…………………………………….……….…………….",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_box_81",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        277.1,
+        326.7,
+        312.5,
+        338.2
+      ],
+      "label": "(Rs.) Acre Gunte",
+      "section": "……………………………….…………………….for use by bank…………………………………….……….…………….",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_box_82",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        369.2,
+        326.7,
+        411.7,
+        338.2
+      ],
+      "label": "Premium (Rs) Rate (%)",
+      "section": "……………………………….…………………….for use by bank…………………………………….……….…………….",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_box_83",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        37.8,
+        326.7,
+        85.7,
+        338.2
+      ],
+      "label": "Panchayath Acre Gunte Rate (%) Payment Reference Number:",
+      "section": "……………………………….…………………….for use by bank…………………………………….……….…………….",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "gram_panchayat",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_box_84",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        37.8,
+        338.2,
+        85.7,
+        349.7
+      ],
+      "label": "Payment Reference Number:",
+      "section": "……………………………….…………………….for use by bank…………………………………….……….…………….",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_box_85",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        37.8,
+        349.7,
+        85.7,
+        361.2
+      ],
+      "label": "Payment Date:",
+      "section": "……………………………….…………………….for use by bank…………………………………….……….…………….",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "today",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_box_86",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        312.5,
+        326.7,
+        369.2,
+        338.2
+      ],
+      "label": "(Rs.) Gunte Rate (%)",
+      "section": "……………………………….…………………….for use by bank…………………………………….……….…………….",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_box_87",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        411.7,
+        326.7,
+        468.4,
+        338.2
+      ],
+      "label": "Premium (Rs) premium (%) Payment Reference",
+      "section": "……………………………….…………………….for use by bank…………………………………….……….…………….",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_box_88",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        411.7,
+        338.2,
+        468.4,
+        349.7
+      ],
+      "label": "Payment Reference",
+      "section": "……………………………….…………………….for use by bank…………………………………….……….…………….",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_box_89",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        411.7,
+        349.7,
+        468.4,
+        361.2
+      ],
+      "label": "Payment Date:",
+      "section": "……………………………….…………………….for use by bank…………………………………….……….…………….",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "today",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_box_90",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        85.7,
+        326.7,
+        156.6,
+        338.2
+      ],
+      "label": "Panchayath Acre Gunte Rate (%) Payment Reference Number:",
+      "section": "……………………………….…………………….for use by bank…………………………………….……….…………….",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "gram_panchayat",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_box_91",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        85.7,
+        338.2,
+        156.6,
+        349.7
+      ],
+      "label": "Payment Reference Number:",
+      "section": "……………………………….…………………….for use by bank…………………………………….……….…………….",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_box_92",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        85.7,
+        349.7,
+        156.6,
+        361.2
+      ],
+      "label": "Payment Date:",
+      "section": "……………………………….…………………….for use by bank…………………………………….……….…………….",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "today",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_box_93",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        156.6,
+        326.7,
+        248.7,
+        338.2
+      ],
+      "label": "Panchayath Acre Gunte",
+      "section": "……………………………….…………………….for use by bank…………………………………….……….…………….",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "gram_panchayat",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_box_94",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        144.5,
+        390.0,
+        237.1,
+        412.1
+      ],
+      "label": "\"ಾಲದ Mತ4-ರೂ.:",
+      "section": "……………………………….…………………….for use by bank…………………………………….……….…………….",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_box_95",
+      "page": 1,
+      "slot_type": "table_cell",
+      "rect": [
+        387.8,
+        390.0,
+        534.8,
+        412.1
+      ],
+      "label": "\"ಾಲದ +ಾ, ಸಂ:",
+      "section": "……………………………….…………………….for use by bank…………………………………….……….…………….",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_line_96",
+      "page": 1,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        61.6,
+        259.8,
+        247.3,
+        271.4
+      ],
+      "label": ":;ಾಂಕ:Date: use by bank…………………………………….……….…………….",
+      "section": "Signature/Thumb impression of proposer",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_line_97",
+      "page": 1,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        342.5,
+        259.8,
+        550.4,
+        271.4
+      ],
+      "label": "bank",
+      "section": "Signature/Thumb impression of proposer",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    }
+  ]
+}

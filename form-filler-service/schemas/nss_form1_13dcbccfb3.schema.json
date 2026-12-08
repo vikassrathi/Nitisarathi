@@ -1,0 +1,1690 @@
+{
+  "form_name": "nss_form1.pdf",
+  "sha256_10": "13dcbccfb3",
+  "page_count": 5,
+  "pages": [
+    {
+      "page": 0,
+      "width": 595.0,
+      "height": 842.0,
+      "is_scanned": false,
+      "ocr_rotation": 0,
+      "tess_lang": "hin+eng",
+      "word_count": 160
+    },
+    {
+      "page": 1,
+      "width": 595.0,
+      "height": 842.0,
+      "is_scanned": false,
+      "ocr_rotation": 0,
+      "tess_lang": "hin+eng",
+      "word_count": 113
+    },
+    {
+      "page": 2,
+      "width": 595.0,
+      "height": 842.0,
+      "is_scanned": false,
+      "ocr_rotation": 0,
+      "tess_lang": "hin+eng",
+      "word_count": 206
+    },
+    {
+      "page": 3,
+      "width": 595.0,
+      "height": 842.0,
+      "is_scanned": false,
+      "ocr_rotation": 0,
+      "tess_lang": "hin+eng",
+      "word_count": 156
+    },
+    {
+      "page": 4,
+      "width": 595.0,
+      "height": 842.0,
+      "is_scanned": false,
+      "ocr_rotation": 0,
+      "tess_lang": "hin+eng",
+      "word_count": 54
+    }
+  ],
+  "slots": [
+    {
+      "slot_id": "p0_line_1",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        221.3,
+        158.0,
+        281.1,
+        171.8
+      ],
+      "label": "Postmaster/Manager",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_2",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        72.1,
+        170.7,
+        281.1,
+        184.5
+      ],
+      "label": "The Postmaster/Manager",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_3",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        138.5,
+        221.3,
+        207.2,
+        235.1
+      ],
+      "label": "I/We under______________________________________(Name",
+      "section": "………………………………………………… Paste photograph of applicant/s",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_4",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        429.3,
+        259.2,
+        503.4,
+        273.0
+      ],
+      "label": "Rs",
+      "section": "Post Office/Bank.",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_5",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        210.2,
+        271.9,
+        283.4,
+        285.7
+      ],
+      "label": "(Rs",
+      "section": "Post Office/Bank.",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_6",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        106.4,
+        284.5,
+        163.1,
+        298.3
+      ],
+      "label": "No",
+      "section": "Post Office/Bank.",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_7",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        198.9,
+        284.5,
+        223.6,
+        298.3
+      ],
+      "label": "date",
+      "section": "Post Office/Bank.",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "today",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_8",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        231.5,
+        333.6,
+        397.1,
+        347.4
+      ],
+      "label": "Depositor",
+      "section": "Post Office/Bank.",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "applicant_name",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_9",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        324.1,
+        371.6,
+        477.5,
+        385.4
+      ],
+      "label": "Date of Birth",
+      "section": "Husband/Father /mother’s name or Guardian appointed by Court",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "dob",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_10",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        216.1,
+        419.5,
+        403.1,
+        433.3
+      ],
+      "label": "(DD / MM / YYYY )",
+      "section": "Husband/Father /mother’s name or Guardian appointed by Court",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_11",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        247.4,
+        468.6,
+        397.1,
+        482.4
+      ],
+      "label": "Depositor",
+      "section": "Husband/Father /mother’s name or Guardian appointed by Court",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "applicant_name",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_12",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        270.1,
+        493.9,
+        397.1,
+        507.7
+      ],
+      "label": "name",
+      "section": "Husband/Father /mother’s name",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "applicant_name",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_13",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        324.1,
+        506.6,
+        477.5,
+        520.4
+      ],
+      "label": "Date of Birth",
+      "section": "Husband/Father /mother’s name",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "dob",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_14",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        216.1,
+        554.5,
+        403.1,
+        568.3
+      ],
+      "label": "(DD / MM / YYYY )",
+      "section": "Husband/Father /mother’s name",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_15",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        235.0,
+        603.6,
+        397.1,
+        617.4
+      ],
+      "label": "Depositor",
+      "section": "Husband/Father /mother’s name",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "applicant_name",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_16",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        270.1,
+        628.9,
+        397.1,
+        642.7
+      ],
+      "label": "name",
+      "section": "Husband/Father /mother’s name",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "applicant_name",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_17",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        324.1,
+        641.6,
+        477.5,
+        655.4
+      ],
+      "label": "Date of Birth",
+      "section": "Husband/Father /mother’s name",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "dob",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_18",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        216.1,
+        689.5,
+        403.1,
+        703.3
+      ],
+      "label": "(DD / MM / YYYY )",
+      "section": "Husband/Father /mother’s name",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_19",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        241.9,
+        716.0,
+        397.1,
+        729.8
+      ],
+      "label": "Depositor",
+      "section": "Husband/Father /mother’s name",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "applicant_name",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_20",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        270.1,
+        741.3,
+        397.1,
+        755.1
+      ],
+      "label": "name",
+      "section": "Husband/Father /mother’s name",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "applicant_name",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p0_line_21",
+      "page": 0,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        324.1,
+        753.9,
+        477.5,
+        767.7
+      ],
+      "label": "Date of Birth",
+      "section": "Husband/Father /mother’s name",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "dob",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_line_22",
+      "page": 1,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        216.1,
+        94.6,
+        403.1,
+        108.4
+      ],
+      "label": "(DD / MM / YYYY )",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_line_23",
+      "page": 1,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        111.4,
+        152.7,
+        359.4,
+        166.5
+      ],
+      "label": "5. Aadhar Number",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "aadhaar_spaced",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_line_24",
+      "page": 1,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        144.1,
+        185.4,
+        392.1,
+        199.2
+      ],
+      "label": "Permanent Account Number (PAN)",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "pan",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_line_25",
+      "page": 1,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        111.4,
+        218.2,
+        356.4,
+        232.0
+      ],
+      "label": "7. Present Address",
+      "section": "7. Present Address",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "address",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_line_26",
+      "page": 1,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        208.7,
+        291.4,
+        353.1,
+        305.2
+      ],
+      "label": "Address",
+      "section": "Permanent Address",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "address",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_line_27",
+      "page": 1,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        188.1,
+        363.3,
+        277.6,
+        377.1
+      ],
+      "label": "Number",
+      "section": "Permanent Address",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_line_28",
+      "page": 1,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        381.9,
+        388.6,
+        512.3,
+        402.4
+      ],
+      "label": "Number",
+      "section": "Permanent Address",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_line_29",
+      "page": 1,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        355.6,
+        413.9,
+        522.1,
+        427.7
+      ],
+      "label": "ID",
+      "section": "Permanent Address",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_line_30",
+      "page": 1,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        251.0,
+        542.7,
+        378.1,
+        556.5
+      ],
+      "label": "Certificate",
+      "section": "9. Type of Account Single or Joint or through Guardian for",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_line_31",
+      "page": 1,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        253.7,
+        605.9,
+        508.1,
+        619.7
+      ],
+      "label": "No.",
+      "section": "9. Type of Account Single or Joint or through Guardian for",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_line_32",
+      "page": 1,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        248.9,
+        631.2,
+        505.1,
+        645.0
+      ],
+      "label": "Issue",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_line_33",
+      "page": 1,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        264.3,
+        656.5,
+        505.1,
+        670.3
+      ],
+      "label": "authority",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p1_line_34",
+      "page": 1,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        295.6,
+        695.6,
+        386.1,
+        709.4
+      ],
+      "label": "(Natural/Legal)",
+      "section": "11. (*) Name of Guardian (Natural/Legal)",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p2_line_35",
+      "page": 2,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        303.7,
+        83.1,
+        386.1,
+        96.9
+      ],
+      "label": "parent/guardian",
+      "section": "12.(*) Aadhaar number of parent/guardian",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "guardian_name",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p2_line_36",
+      "page": 2,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        443.0,
+        180.2,
+        522.1,
+        194.0
+      ],
+      "label": "identification",
+      "section": "12.(*) Aadhaar number of parent/guardian",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p2_line_37",
+      "page": 2,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        324.1,
+        192.8,
+        368.1,
+        206.6
+      ],
+      "label": "attached 1. Proof of identification",
+      "section": "12.(*) Aadhaar number of parent/guardian",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p2_line_38",
+      "page": 2,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        408.1,
+        218.1,
+        522.1,
+        231.9
+      ],
+      "label": "proof",
+      "section": "2. Address proof",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p2_line_39",
+      "page": 2,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        324.1,
+        230.8,
+        368.1,
+        244.6
+      ],
+      "label": "2. Address proof",
+      "section": "2. Address proof",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "address",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p2_line_40",
+      "page": 2,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        104.7,
+        409.6,
+        206.2,
+        423.4
+      ],
+      "label": "1 2……………………………. (Name)…………………………………………………………",
+      "section": "5. Aadhar card 6. Job card issued by NREGA signed by the State Government officer.)",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p2_line_41",
+      "page": 2,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        269.4,
+        409.6,
+        385.5,
+        423.4
+      ],
+      "label": "2 3.,…………………………… (Name)…………………………………………………………",
+      "section": "5. Aadhar card 6. Job card issued by NREGA signed by the State Government officer.)",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p2_line_42",
+      "page": 2,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        422.2,
+        409.6,
+        522.9,
+        423.4
+      ],
+      "label": "3.,",
+      "section": "5. Aadhar card 6. Job card issued by NREGA signed by the State Government officer.)",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p2_line_43",
+      "page": 2,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        153.8,
+        422.2,
+        251.9,
+        436.0
+      ],
+      "label": "(Name)",
+      "section": "5. Aadhar card 6. Job card issued by NREGA signed by the State Government officer.)",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p2_line_44",
+      "page": 2,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        104.6,
+        444.9,
+        184.2,
+        458.7
+      ],
+      "label": "1",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p2_line_45",
+      "page": 2,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        215.8,
+        444.9,
+        332.0,
+        458.7
+      ],
+      "label": "2",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p2_line_46",
+      "page": 2,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        104.6,
+        457.5,
+        198.8,
+        471.3
+      ],
+      "label": "1…………………… 2……………………………..3……………………………..",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p2_line_47",
+      "page": 2,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        103.4,
+        480.2,
+        201.3,
+        494.0
+      ],
+      "label": "1",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p2_line_48",
+      "page": 2,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        409.9,
+        480.2,
+        522.4,
+        494.0
+      ],
+      "label": "2 (Name)…………………………………………………………",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p2_line_49",
+      "page": 2,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        103.6,
+        492.8,
+        223.3,
+        506.6
+      ],
+      "label": "3 (Name)…………………………………………………………",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p2_line_50",
+      "page": 2,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        290.1,
+        492.8,
+        391.8,
+        506.6
+      ],
+      "label": "(Name)",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p2_line_51",
+      "page": 2,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        103.4,
+        515.5,
+        201.3,
+        529.3
+      ],
+      "label": "1",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p2_line_52",
+      "page": 2,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        409.9,
+        515.5,
+        522.4,
+        529.3
+      ],
+      "label": "2 (Name)…………………………………………………………",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p2_line_53",
+      "page": 2,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        103.6,
+        528.1,
+        223.3,
+        541.9
+      ],
+      "label": "3 (Name)…………………………………………………………",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p2_line_54",
+      "page": 2,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        290.1,
+        528.1,
+        391.8,
+        541.9
+      ],
+      "label": "(Name)",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p2_line_55",
+      "page": 2,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        457.2,
+        666.7,
+        523.5,
+        680.5
+      ],
+      "label": "Date",
+      "section": "Signature or thumb impression of applicant/guardian",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    },
+    {
+      "slot_id": "p3_cell_56",
+      "page": 3,
+      "slot_type": "table_cell",
+      "rect": [
+        199.9,
+        100.2,
+        268.4,
+        142.4
+      ],
+      "label": "Public Provident Fund (PPF)",
+      "section": "Scheme opening of deposited Identification number office/Bank",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p3_cell_57",
+      "page": 3,
+      "slot_type": "table_cell",
+      "rect": [
+        199.9,
+        142.4,
+        268.4,
+        199.1
+      ],
+      "label": "Sukanya Samriddhi Account (SSA)",
+      "section": "Scheme opening of deposited Identification number office/Bank",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p3_cell_58",
+      "page": 3,
+      "slot_type": "table_cell",
+      "rect": [
+        199.9,
+        199.1,
+        268.4,
+        255.6
+      ],
+      "label": "National Savings Monthly Income Account (MIS)",
+      "section": "Scheme opening of deposited Identification number office/Bank",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "income_or_turnover",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p3_cell_59",
+      "page": 3,
+      "slot_type": "table_cell",
+      "rect": [
+        199.9,
+        255.6,
+        268.4,
+        297.9
+      ],
+      "label": "Senior Citizen Savings Scheme (SCSS)",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "scheme_name",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p3_cell_60",
+      "page": 3,
+      "slot_type": "table_cell",
+      "rect": [
+        109.2,
+        462.1,
+        199.9,
+        489.6
+      ],
+      "label": "1",
+      "section": "relationship nominee in case of Trustee or",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "nominee_name",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p3_cell_61",
+      "page": 3,
+      "slot_type": "table_cell",
+      "rect": [
+        109.2,
+        489.6,
+        199.9,
+        517.3
+      ],
+      "label": "2",
+      "section": "relationship nominee in case of Trustee or",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "nominee_name",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p3_cell_62",
+      "page": 3,
+      "slot_type": "table_cell",
+      "rect": [
+        109.2,
+        517.3,
+        199.9,
+        545.0
+      ],
+      "label": "3",
+      "section": "relationship nominee in case of Trustee or",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "nominee_name",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p3_cell_63",
+      "page": 3,
+      "slot_type": "table_cell",
+      "rect": [
+        109.2,
+        545.0,
+        199.9,
+        572.7
+      ],
+      "label": "4",
+      "section": "relationship nominee in case of Trustee or",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "nominee_name",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p3_col_64",
+      "page": 3,
+      "slot_type": "table_cell",
+      "rect": [
+        268.4,
+        100.2,
+        341.4,
+        142.4
+      ],
+      "label": "deposited",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p3_col_65",
+      "page": 3,
+      "slot_type": "table_cell",
+      "rect": [
+        341.4,
+        100.2,
+        423.0,
+        142.4
+      ],
+      "label": "Identification Number",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p3_col_66",
+      "page": 3,
+      "slot_type": "table_cell",
+      "rect": [
+        423.0,
+        100.2,
+        489.4,
+        142.4
+      ],
+      "label": "number",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p3_col_67",
+      "page": 3,
+      "slot_type": "table_cell",
+      "rect": [
+        489.4,
+        100.2,
+        568.0,
+        142.4
+      ],
+      "label": "office/Bank",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p3_col_68",
+      "page": 3,
+      "slot_type": "table_cell",
+      "rect": [
+        199.9,
+        462.1,
+        283.4,
+        489.6
+      ],
+      "label": "Full address (s)",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "address",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p3_col_69",
+      "page": 3,
+      "slot_type": "table_cell",
+      "rect": [
+        283.4,
+        462.1,
+        350.6,
+        489.6
+      ],
+      "label": "Aadhaar number of nominee",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "nominee_name",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p3_col_70",
+      "page": 3,
+      "slot_type": "table_cell",
+      "rect": [
+        350.6,
+        462.1,
+        423.0,
+        489.6
+      ],
+      "label": "Date of birth of nominee in case of minor",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "nominee_dob",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p3_col_71",
+      "page": 3,
+      "slot_type": "table_cell",
+      "rect": [
+        423.0,
+        462.1,
+        495.9,
+        489.6
+      ],
+      "label": "Share of entitlement",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p3_col_72",
+      "page": 3,
+      "slot_type": "table_cell",
+      "rect": [
+        495.9,
+        462.1,
+        568.0,
+        489.6
+      ],
+      "label": "Nature of entitlement Trustee or owner",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p3_line_73",
+      "page": 3,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        139.0,
+        341.5,
+        283.2,
+        355.3
+      ],
+      "label": "I/we",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p3_line_74",
+      "page": 3,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        273.5,
+        592.5,
+        381.2,
+        606.3
+      ],
+      "label": "No.(s)",
+      "section": "relationship nominee in case of Trustee or",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "nominee_name",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p3_line_75",
+      "page": 3,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        196.8,
+        621.5,
+        296.3,
+        635.3
+      ],
+      "label": "Shri/Smt/Kumari",
+      "section": "As the nominee(s) at Serial No.(s)…………………………………….specified above is/are",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "nominee_name",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p3_line_76",
+      "page": 3,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        196.8,
+        636.0,
+        275.1,
+        649.8
+      ],
+      "label": "I Shri/Smt/Kumari………………………………………………..S/o,D/o,W/o………………………",
+      "section": "As the nominee(s) at Serial No.(s)…………………………………….specified above is/are",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "nominee_name",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p3_line_77",
+      "page": 3,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        72.1,
+        650.5,
+        275.1,
+        664.3
+      ],
+      "label": "Shri/Smt/Kumari………………………………………………..S/o,D/o,W/o……………………… …………………………………………………..Address……………………………………………",
+      "section": "…………………………………………………..Address……………………………………………",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "address",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p3_line_78",
+      "page": 3,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        212.3,
+        704.0,
+        340.4,
+        717.8
+      ],
+      "label": "witness",
+      "section": "minority of the nominee(s).",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "nominee_name",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p3_line_79",
+      "page": 3,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        181.3,
+        726.7,
+        347.7,
+        740.5
+      ],
+      "label": "Address",
+      "section": "minority of the nominee(s).",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "nominee_address",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p3_line_80",
+      "page": 3,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        212.3,
+        749.3,
+        340.4,
+        763.1
+      ],
+      "label": "witness",
+      "section": "Name & Address……………………………………………..",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p4_line_81",
+      "page": 4,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        181.3,
+        69.3,
+        347.7,
+        83.1
+      ],
+      "label": "Address",
+      "section": "",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "address",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p4_line_82",
+      "page": 4,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        395.1,
+        209.0,
+        523.0,
+        222.8
+      ],
+      "label": "of",
+      "section": "For use of Post Office/Bank",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p4_line_83",
+      "page": 4,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        91.8,
+        221.7,
+        124.1,
+        235.5
+      ],
+      "label": "on Rs……………………………………….under……………………………………………..(name",
+      "section": "For use of Post Office/Bank",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p4_line_84",
+      "page": 4,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        94.6,
+        234.3,
+        163.0,
+        248.1
+      ],
+      "label": "Rs",
+      "section": "For use of Post Office/Bank",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p4_line_85",
+      "page": 4,
+      "slot_type": "underline",
+      "is_dot_blank": false,
+      "rect": [
+        173.1,
+        259.6,
+        205.2,
+        273.4
+      ],
+      "label": "dated",
+      "section": "For use of Post Office/Bank",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": "today",
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p4_line_86",
+      "page": 4,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        129.3,
+        272.3,
+        249.3,
+        286.1
+      ],
+      "label": "Number",
+      "section": "For use of Post Office/Bank",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": false,
+      "match_option": null
+    },
+    {
+      "slot_id": "p4_line_87",
+      "page": 4,
+      "slot_type": "underline",
+      "is_dot_blank": true,
+      "rect": [
+        131.7,
+        307.6,
+        195.4,
+        321.4
+      ],
+      "label": "No",
+      "section": "For use of Post Office/Bank",
+      "preprinted": "",
+      "rotate": 0,
+      "profile_key": null,
+      "skip": true,
+      "match_option": null
+    }
+  ]
+}

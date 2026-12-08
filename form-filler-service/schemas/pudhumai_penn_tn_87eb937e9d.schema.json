@@ -9,6 +9,7 @@
       "height": 792.0,
       "is_scanned": false,
       "ocr_rotation": 0,
+      "tess_lang": "hin+eng",
       "word_count": 170
     },
     {
@@ -17,38 +18,13 @@
       "height": 792.0,
       "is_scanned": false,
       "ocr_rotation": 0,
+      "tess_lang": "hin+eng",
       "word_count": 169
     }
   ],
   "slots": [
     {
       "slot_id": "p0_comb_1",
-      "page": 0,
-      "slot_type": "comb_grid",
-      "rect": [
-        182.8,
-        188.9,
-        257.2,
-        203.5
-      ],
-      "x_edges": [
-        182.8,
-        201.3,
-        219.9,
-        238.6,
-        257.2
-      ],
-      "cell_count": 4,
-      "label": "4) Year of Joining",
-      "section": "",
-      "preprinted": "2 0 2 5",
-      "rotate": 0,
-      "profile_key": null,
-      "skip": false,
-      "match_option": null
-    },
-    {
-      "slot_id": "p0_comb_2",
       "page": 0,
       "slot_type": "comb_grid",
       "rect": [
@@ -61,16 +37,14 @@
         182.8,
         201.3,
         219.9,
-        238.6,
         257.2,
         275.8,
-        294.4,
         313.0,
         331.6,
         350.2,
         368.8
       ],
-      "cell_count": 10,
+      "cell_count": 8,
       "label": "10) Date of Birth :",
       "section": "",
       "preprinted": "- -",
@@ -80,7 +54,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_comb_3",
+      "slot_id": "p0_comb_2",
       "page": 0,
       "slot_type": "comb_grid",
       "rect": [
@@ -117,7 +91,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_comb_4",
+      "slot_id": "p0_comb_3",
       "page": 0,
       "slot_type": "comb_grid",
       "rect": [
@@ -143,7 +117,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_comb_5",
+      "slot_id": "p0_comb_4",
       "page": 0,
       "slot_type": "comb_grid",
       "rect": [
@@ -169,7 +143,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_comb_6",
+      "slot_id": "p0_comb_5",
       "page": 0,
       "slot_type": "comb_grid",
       "rect": [
@@ -195,7 +169,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_cb_7",
+      "slot_id": "p0_cb_6",
       "page": 0,
       "slot_type": "checkbox",
       "rect": [
@@ -214,7 +188,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_cb_8",
+      "slot_id": "p0_cb_7",
       "page": 0,
       "slot_type": "checkbox",
       "rect": [
@@ -233,7 +207,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_cb_9",
+      "slot_id": "p0_cb_8",
       "page": 0,
       "slot_type": "checkbox",
       "rect": [
@@ -252,7 +226,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_cb_10",
+      "slot_id": "p0_cb_9",
       "page": 0,
       "slot_type": "checkbox",
       "rect": [
@@ -271,7 +245,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_cb_11",
+      "slot_id": "p0_cb_10",
       "page": 0,
       "slot_type": "checkbox",
       "rect": [
@@ -290,7 +264,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_cb_12",
+      "slot_id": "p0_cb_11",
       "page": 0,
       "slot_type": "checkbox",
       "rect": [
@@ -309,7 +283,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_cb_13",
+      "slot_id": "p0_cb_12",
       "page": 0,
       "slot_type": "checkbox",
       "rect": [
@@ -328,7 +302,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_cb_14",
+      "slot_id": "p0_cb_13",
       "page": 0,
       "slot_type": "checkbox",
       "rect": [
@@ -347,7 +321,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_cb_15",
+      "slot_id": "p0_cb_14",
       "page": 0,
       "slot_type": "checkbox",
       "rect": [
@@ -366,7 +340,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_cb_16",
+      "slot_id": "p0_cb_15",
       "page": 0,
       "slot_type": "checkbox",
       "rect": [
@@ -385,7 +359,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_cell_17",
+      "slot_id": "p0_cell_16",
       "page": 0,
       "slot_type": "table_cell",
       "rect": [
@@ -403,7 +377,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_cell_18",
+      "slot_id": "p0_cell_17",
       "page": 0,
       "slot_type": "table_cell",
       "rect": [
@@ -421,7 +395,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_cell_19",
+      "slot_id": "p0_cell_18",
       "page": 0,
       "slot_type": "table_cell",
       "rect": [
@@ -439,7 +413,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_cell_20",
+      "slot_id": "p0_cell_19",
       "page": 0,
       "slot_type": "table_cell",
       "rect": [
@@ -457,7 +431,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_cell_21",
+      "slot_id": "p0_cell_20",
       "page": 0,
       "slot_type": "table_cell",
       "rect": [
@@ -475,7 +449,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_cell_22",
+      "slot_id": "p0_cell_21",
       "page": 0,
       "slot_type": "table_cell",
       "rect": [
@@ -493,7 +467,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_cell_23",
+      "slot_id": "p0_cell_22",
       "page": 0,
       "slot_type": "table_cell",
       "rect": [
@@ -511,7 +485,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_col_24",
+      "slot_id": "p0_col_23",
       "page": 0,
       "slot_type": "table_cell",
       "rect": [
@@ -524,12 +498,12 @@
       "section": "",
       "preprinted": "",
       "rotate": 0,
-      "profile_key": "district",
+      "profile_key": "institution",
       "skip": false,
       "match_option": null
     },
     {
-      "slot_id": "p0_col_25",
+      "slot_id": "p0_col_24",
       "page": 0,
       "slot_type": "table_cell",
       "rect": [
@@ -547,7 +521,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_col_26",
+      "slot_id": "p0_col_25",
       "page": 0,
       "slot_type": "table_cell",
       "rect": [
@@ -565,7 +539,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_col_27",
+      "slot_id": "p0_col_26",
       "page": 0,
       "slot_type": "table_cell",
       "rect": [
@@ -583,7 +557,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_box_28",
+      "slot_id": "p0_box_27",
       "page": 0,
       "slot_type": "table_cell",
       "rect": [
@@ -601,7 +575,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_box_29",
+      "slot_id": "p0_box_28",
       "page": 0,
       "slot_type": "table_cell",
       "rect": [
@@ -619,7 +593,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_box_30",
+      "slot_id": "p0_box_29",
       "page": 0,
       "slot_type": "table_cell",
       "rect": [
@@ -637,7 +611,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_box_31",
+      "slot_id": "p0_box_30",
       "page": 0,
       "slot_type": "table_cell",
       "rect": [
@@ -655,7 +629,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_box_32",
+      "slot_id": "p0_box_31",
       "page": 0,
       "slot_type": "table_cell",
       "rect": [
@@ -668,12 +642,12 @@
       "section": "",
       "preprinted": "",
       "rotate": 0,
-      "profile_key": null,
+      "profile_key": "institution",
       "skip": false,
       "match_option": null
     },
     {
-      "slot_id": "p0_box_33",
+      "slot_id": "p0_box_32",
       "page": 0,
       "slot_type": "table_cell",
       "rect": [
@@ -686,12 +660,12 @@
       "section": "",
       "preprinted": "",
       "rotate": 0,
-      "profile_key": null,
+      "profile_key": "course",
       "skip": false,
       "match_option": null
     },
     {
-      "slot_id": "p0_box_34",
+      "slot_id": "p0_box_33",
       "page": 0,
       "slot_type": "table_cell",
       "rect": [
@@ -709,7 +683,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_box_35",
+      "slot_id": "p0_box_34",
       "page": 0,
       "slot_type": "table_cell",
       "rect": [
@@ -727,7 +701,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_box_36",
+      "slot_id": "p0_box_35",
       "page": 0,
       "slot_type": "table_cell",
       "rect": [
@@ -745,7 +719,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_box_37",
+      "slot_id": "p0_box_36",
       "page": 0,
       "slot_type": "table_cell",
       "rect": [
@@ -763,26 +737,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_line_38",
-      "page": 0,
-      "slot_type": "underline",
-      "is_dot_blank": false,
-      "rect": [
-        182.7,
-        373.2,
-        554.9,
-        385.7
-      ],
-      "label": "/ Yes Yes",
-      "section": "",
-      "preprinted": "",
-      "rotate": 0,
-      "profile_key": null,
-      "skip": false,
-      "match_option": null
-    },
-    {
-      "slot_id": "p0_line_39",
+      "slot_id": "p0_line_37",
       "page": 0,
       "slot_type": "underline",
       "is_dot_blank": false,
@@ -801,7 +756,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_line_40",
+      "slot_id": "p0_line_38",
       "page": 0,
       "slot_type": "underline",
       "is_dot_blank": false,
@@ -820,7 +775,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_line_41",
+      "slot_id": "p0_line_39",
       "page": 0,
       "slot_type": "underline",
       "is_dot_blank": false,
@@ -839,7 +794,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p0_line_42",
+      "slot_id": "p0_line_40",
       "page": 0,
       "slot_type": "underline",
       "is_dot_blank": false,
@@ -858,7 +813,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p1_comb_43",
+      "slot_id": "p1_comb_41",
       "page": 1,
       "slot_type": "comb_grid",
       "rect": [
@@ -890,7 +845,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p1_comb_44",
+      "slot_id": "p1_comb_42",
       "page": 1,
       "slot_type": "comb_grid",
       "rect": [
@@ -931,7 +886,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p1_comb_45",
+      "slot_id": "p1_comb_43",
       "page": 1,
       "slot_type": "comb_grid",
       "rect": [
@@ -963,7 +918,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p1_comb_46",
+      "slot_id": "p1_comb_44",
       "page": 1,
       "slot_type": "comb_grid",
       "rect": [
@@ -995,7 +950,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p1_comb_47",
+      "slot_id": "p1_comb_45",
       "page": 1,
       "slot_type": "comb_grid",
       "rect": [
@@ -1033,7 +988,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p1_comb_48",
+      "slot_id": "p1_comb_46",
       "page": 1,
       "slot_type": "comb_grid",
       "rect": [
@@ -1048,7 +1003,6 @@
         219.9,
         238.6,
         257.2,
-        275.8,
         294.4,
         313.0,
         331.6,
@@ -1056,7 +1010,7 @@
         368.8,
         387.4
       ],
-      "cell_count": 11,
+      "cell_count": 10,
       "label": "IFSC Code :",
       "section": "Name of the Bank :",
       "preprinted": "0",
@@ -1066,7 +1020,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p1_comb_49",
+      "slot_id": "p1_comb_47",
       "page": 1,
       "slot_type": "comb_grid",
       "rect": [
@@ -1097,7 +1051,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p1_cb_50",
+      "slot_id": "p1_cb_48",
       "page": 1,
       "slot_type": "checkbox",
       "rect": [
@@ -1116,7 +1070,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p1_cb_51",
+      "slot_id": "p1_cb_49",
       "page": 1,
       "slot_type": "checkbox",
       "rect": [
@@ -1135,7 +1089,7 @@
       "match_option": "OBC"
     },
     {
-      "slot_id": "p1_cb_52",
+      "slot_id": "p1_cb_50",
       "page": 1,
       "slot_type": "checkbox",
       "rect": [
@@ -1154,7 +1108,7 @@
       "match_option": "OBC"
     },
     {
-      "slot_id": "p1_cb_53",
+      "slot_id": "p1_cb_51",
       "page": 1,
       "slot_type": "checkbox",
       "rect": [
@@ -1173,7 +1127,7 @@
       "match_option": "OBC"
     },
     {
-      "slot_id": "p1_cb_54",
+      "slot_id": "p1_cb_52",
       "page": 1,
       "slot_type": "checkbox",
       "rect": [
@@ -1192,7 +1146,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p1_cb_55",
+      "slot_id": "p1_cb_53",
       "page": 1,
       "slot_type": "checkbox",
       "rect": [
@@ -1211,7 +1165,7 @@
       "match_option": "SC"
     },
     {
-      "slot_id": "p1_box_56",
+      "slot_id": "p1_box_54",
       "page": 1,
       "slot_type": "table_cell",
       "rect": [
@@ -1229,7 +1183,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p1_box_57",
+      "slot_id": "p1_box_55",
       "page": 1,
       "slot_type": "table_cell",
       "rect": [
@@ -1242,12 +1196,12 @@
       "section": "Bank Details",
       "preprinted": "",
       "rotate": 0,
-      "profile_key": null,
+      "profile_key": "bank_name",
       "skip": false,
       "match_option": null
     },
     {
-      "slot_id": "p1_box_58",
+      "slot_id": "p1_box_56",
       "page": 1,
       "slot_type": "table_cell",
       "rect": [
@@ -1265,7 +1219,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p1_box_59",
+      "slot_id": "p1_box_57",
       "page": 1,
       "slot_type": "table_cell",
       "rect": [
@@ -1283,7 +1237,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p1_line_60",
+      "slot_id": "p1_line_58",
       "page": 1,
       "slot_type": "underline",
       "is_dot_blank": false,
@@ -1302,7 +1256,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p1_line_61",
+      "slot_id": "p1_line_59",
       "page": 1,
       "slot_type": "underline",
       "is_dot_blank": false,
@@ -1321,7 +1275,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p1_line_62",
+      "slot_id": "p1_line_60",
       "page": 1,
       "slot_type": "underline",
       "is_dot_blank": false,
@@ -1340,7 +1294,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p1_line_63",
+      "slot_id": "p1_line_61",
       "page": 1,
       "slot_type": "underline",
       "is_dot_blank": false,
@@ -1359,7 +1313,7 @@
       "match_option": null
     },
     {
-      "slot_id": "p1_line_64",
+      "slot_id": "p1_line_62",
       "page": 1,
       "slot_type": "underline",
       "is_dot_blank": false,
@@ -1374,25 +1328,6 @@
       "preprinted": "",
       "rotate": 0,
       "profile_key": "applicant_name",
-      "skip": false,
-      "match_option": null
-    },
-    {
-      "slot_id": "p1_line_65",
-      "page": 1,
-      "slot_type": "underline",
-      "is_dot_blank": false,
-      "rect": [
-        183.2,
-        449.3,
-        387.8,
-        461.8
-      ],
-      "label": ":",
-      "section": "Name of the Bank :",
-      "preprinted": "",
-      "rotate": 0,
-      "profile_key": null,
       "skip": false,
       "match_option": null
     }
