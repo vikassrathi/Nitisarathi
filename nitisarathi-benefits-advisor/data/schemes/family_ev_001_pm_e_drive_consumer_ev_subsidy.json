@@ -32,6 +32,11 @@
         "field": "member.age",
         "operator": ">=",
         "value": 18
+      },
+      {
+        "field": "household.total_annual_income",
+        "operator": ">=",
+        "value": 250000
       }
     ],
     "soft_rules": [],
@@ -57,5 +62,11 @@
   "conflicts_with": [],
   "prerequisites": [],
   "source_url": "https://pmedrive.heavyindustries.gov.in",
-  "last_updated": "2026-12-05"
+  "last_updated": "2026-12-07",
+  "conditions": [
+    "Point-of-sale e-voucher discount valid only when purchasing a new eligible electric 2-wheeler or 3-wheeler with Aadhaar KYC"
+  ],
+  "conditions_hi": [
+    "यह छूट केवल अधिकृत डीलर से नया इलेक्ट्रिक 2-व्हीलर या 3-व्हीलर खरीदते समय ई-वाउचर के रूप में मिलती है (नकद नहीं)"
+  ]
 }

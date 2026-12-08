@@ -316,7 +316,7 @@ def extract_startup_fields(
         st["entity_type"] = "llp"
     elif any(w in low for w in ("partnership", "पार्टनरशिप", "साझेदारी")):
         st["entity_type"] = "partnership"
-    elif any(w in low for w in ("proprietor", "प्रोपराइटर", "sole")):
+    elif any(w in low for w in ("proprietor", "प्रोपराइटर", "प्रोप्राइटर", "sole")):
         st["entity_type"] = "proprietorship"
     elif any(w in low for w in ("section 8", "sec 8", "ngo", "trust", "society", "nonprofit", "non-profit", "सेक्शन 8", "एनजीओ", "ट्रस्ट", "सोसाइटी")):
         st["entity_type"] = "section8"

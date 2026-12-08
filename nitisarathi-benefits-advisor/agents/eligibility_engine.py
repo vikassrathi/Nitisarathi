@@ -100,6 +100,24 @@ def normalize_profile_for_rules(profile: Dict[str, Any]) -> Dict[str, Any]:
     if assets.get("housing_type") is None and household.get("housing_type"):
         assets["housing_type"] = household.get("housing_type")
 
+    if household.get("is_income_tax_payer") is None and (household.get("total_annual_income") or 0) > 1200000:
+        # Pure agricultural income is tax-exempt under Section 10(1), unless a member has taxable non-farm earnings
+        agri_occs = {"farmer", "agricultural_laborer", "tenant_farmer", "sharecropper"}
+        taxable_occs = {"employed", "self_employed", "faculty", "teacher", "journalist"}
+        members = normalized.get("family_members") or []
+        has_agri = any((m.get("occupation") or "").lower() in agri_occs for m in members)
+        has_taxable = any((m.get("occupation") or "").lower() in taxable_occs for m in members)
+        if not has_agri or has_taxable:
+            household["is_income_tax_payer"] = True
+
+    for member in normalized.get("family_members") or []:
+        if isinstance(member, dict):
+            if member.get("is_disabled") and member.get("disability") is None:
+                member["disability"] = True
+            elif (member.get("disability_percentage") or 0) >= 40 and member.get("disability") is None:
+                member["disability"] = True
+                member["is_disabled"] = True
+
     if not location.get("rural_urban"):
         is_rural = location.get("is_rural")
         if is_rural is True:

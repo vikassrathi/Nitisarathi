@@ -98,6 +98,8 @@ def _detect_doc_type(text: str, hint: Optional[str] = None) -> str:
         return "ration_card"
     if "caste certificate" in low or "scheduled caste" in low or "scheduled tribe" in low or "other backward" in low or "जाति प्रमाण" in low:
         return "caste_certificate"
+    if "udid" in low or "unique disability" in low or "disability certificate" in low or "विकलांग" in low:
+        return "disability_certificate"
     if "khata" in low or "khasra" in low or "7/12" in low or "satbara" in low or "jamabandi" in low:
         return "land_records"
     if "ifsc" in low or "passbook" in low or "account no" in low:
@@ -172,6 +174,9 @@ def parse_document_fields(text: str, doc_type_hint: Optional[str] = None) -> Dic
         if state.lower() in low:
             fields["state"] = state
             break
+    m_dist = re.search(r"(?:district|dist\.?|जिला|ज़िला)\s*[:\-]\s*([A-Za-z][A-Za-z .]{1,30})", text, re.I)
+    if m_dist:
+        fields["district"] = re.sub(r"\s+", " ", m_dist.group(1)).strip(" .,-").title()
 
     # Name heuristics
     m_name = re.search(
@@ -261,6 +266,16 @@ def parse_document_fields(text: str, doc_type_hint: Optional[str] = None) -> Dic
     elif re.search(r"\bews\b", low):
         fields["caste_category"] = "EWS"
 
+    # Disability / UDID percentage
+    m_dis = re.search(r"(?:percentage\s+of\s+disability|disability(?:\s*(?:percentage|percent|%))?)\s*[:\-]?\s*(\d{1,3})\s*%?", low)
+    if m_dis:
+        pct = min(100, max(0, int(m_dis.group(1))))
+        if pct > 0:
+            fields["disability_percentage"] = pct
+            fields["is_disabled"] = pct >= 40
+    elif doc_type == "disability_certificate":
+        fields["is_disabled"] = True
+
     return fields
 
 
@@ -300,6 +315,17 @@ def merge_document_into_profile(profile: Dict[str, Any], extracted: Dict[str, An
         if extracted.get("gender") and not head.get("gender"):
             head["gender"] = extracted["gender"]
             prefilled.append("member.gender")
+        if extracted.get("disability_percentage") is not None and head.get("disability_percentage") is None:
+            pct = extracted["disability_percentage"]
+            is_dis = bool(extracted.get("is_disabled", pct >= 40))
+            head["disability_percentage"] = pct
+            head["is_disabled"] = is_dis
+            head["disability"] = is_dis
+            prefilled.append("member.disability")
+        elif extracted.get("is_disabled") and not head.get("is_disabled"):
+            head["is_disabled"] = True
+            head["disability"] = True
+            prefilled.append("member.disability")
         held = list(head.get("documents_held") or [])
         if doc_type and doc_type not in held:
             held.append(doc_type)

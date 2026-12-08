@@ -660,7 +660,15 @@ class IntakeAgent:
         retry_count: int
     ) -> AgentResponse:
         """Handle primary family member information collection."""
-        extracted = self._extract_member(user_message, profile, language, is_primary=True)
+        extra_clauses: List[str] = []
+        primary_text = user_message
+        if len(re.findall(r"\b\d{1,3}\b", user_message)) >= 2:
+            split_clauses = [c.strip() for c in re.split(r"[,;]+|\b(?:and|then|aur)\b|और|तथा", user_message) if c.strip()]
+            if len(split_clauses) > 1 and re.search(r"\b\d{1,3}\b", split_clauses[0]):
+                primary_text = split_clauses[0]
+                extra_clauses = split_clauses[1:]
+
+        extracted = self._extract_member(primary_text, profile, language, is_primary=True)
 
         family_members = profile.get("family_members", [])
 
@@ -721,16 +729,44 @@ class IntakeAgent:
             member["age"] = member.get("age") or 0
             member["occupation"] = member.get("occupation") or "unknown"
 
-            # Update or add primary member
+            # Update or add primary member (preserving OCR-prefilled documents / disability)
             primary_exists = False
             for i, m in enumerate(family_members):
                 if m.get("relationship") == "self":
-                    family_members[i] = member
+                    merged_self = dict(member)
+                    if m.get("documents_held"):
+                        merged_self["documents_held"] = list(m["documents_held"])
+                    if m.get("disability_percentage") is not None and merged_self.get("disability_percentage") is None:
+                        pct = m["disability_percentage"]
+                        is_dis = m.get("is_disabled", pct >= 40)
+                        merged_self["disability_percentage"] = pct
+                        merged_self["is_disabled"] = is_dis
+                        merged_self["disability"] = m.get("disability", is_dis)
+                    elif (m.get("is_disabled") or m.get("disability")) and not merged_self.get("is_disabled"):
+                        merged_self["is_disabled"] = True
+                        merged_self["disability"] = True
+                    family_members[i] = merged_self
                     primary_exists = True
                     break
 
             if not primary_exists:
                 family_members.insert(0, member)
+
+            for clause in extra_clauses:
+                ext_m = self._extract_member(clause, profile, language, is_primary=False)
+                if ext_m.get("name") or ext_m.get("age") or ext_m.get("relationship"):
+                    extra_member = {
+                        "name": ext_m.get("name", f"Member {len(family_members) + 1}"),
+                        "age": ext_m.get("age", 0),
+                        "gender": ext_m.get("gender", "unknown"),
+                        "relationship": ext_m.get("relationship", "other"),
+                        "occupation": self._normalize_occupation(ext_m.get("occupation")),
+                    }
+                    if ext_m.get("is_widow"):
+                        extra_member["is_widow"] = True
+                    if ext_m.get("is_pregnant"):
+                        extra_member["is_pregnant"] = True
+                    family_members.append(extra_member)
 
             profile["family_members"] = family_members
 
@@ -932,7 +968,7 @@ class IntakeAgent:
         # Check if input has multiple lines or multiple age/member clauses separated by comma/semicolon/'and'/'और'
         lines = user_message.strip().split('\n')
         if len(lines) == 1 and len(re.findall(r'\b\d{1,3}\b', user_message)) >= 2:
-            split_clauses = [c.strip() for c in re.split(r"[,;]+|\b(?:and|then)\b|और|तथा", user_message) if c.strip()]
+            split_clauses = [c.strip() for c in re.split(r"[,;]+|\b(?:and|then|aur)\b|और|तथा", user_message) if c.strip()]
             if len(split_clauses) > 1:
                 lines = split_clauses
         if len(lines) > 1:
