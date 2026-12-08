@@ -6,11 +6,13 @@ import { getRecentChecks } from '../../utils/recentChecks'
 
 const L = {
   en: { newCheck: 'New check', recent: 'Recent checks', empty: 'Your completed checks will appear here.', schemes: 'schemes',
-    whatsapp: 'Use on WhatsApp', waOn: 'Send a voice note to start', waOff: 'Try it here · key not set',
+    whatsapp: 'Telegram & WhatsApp', waOn: 'Send a voice note to start', waOff: 'Try it here · key not set',
+    telegramReady: 'Open bot on Telegram',
     offline: 'Backend offline', aiOn: 'Online · AI on · voice', demo: 'Online · offline demo (no AI key)',
     now: 'just now', min: 'min ago', h: 'h ago' },
   hi: { newCheck: 'नई जाँच', recent: 'हाल की जाँचें', empty: 'पूरी की गई जाँचें यहाँ दिखेंगी।', schemes: 'योजनाएँ',
-    whatsapp: 'WhatsApp पर इस्तेमाल करें', waOn: 'शुरू करने के लिए वॉइस नोट भेजें', waOff: 'यहीं आज़माएँ · कुंजी नहीं',
+    whatsapp: 'Telegram और WhatsApp', waOn: 'शुरू करने के लिए वॉइस नोट भेजें', waOff: 'यहीं आज़माएँ · कुंजी नहीं',
+    telegramReady: 'Telegram पर बॉट खोलें',
     offline: 'सर्वर बंद है', aiOn: 'ऑनलाइन · AI चालू · आवाज़', demo: 'ऑनलाइन · ऑफ़लाइन डेमो (AI कुंजी नहीं)',
     now: 'अभी', min: 'मिनट पहले', h: 'घंटे पहले' }
 }
@@ -133,7 +135,7 @@ function Sidebar({ isOpen, onToggle, onClose, onNewChat, onOpenCheck, onWhatsApp
             <span>
               <span className="block text-sm font-medium text-text-dark">{l.whatsapp}</span>
               <span className="block text-[11px] text-text-muted">
-                {appStatus?.whatsapp_enabled ? l.waOn : l.waOff}
+                {appStatus?.telegram_enabled ? l.telegramReady : appStatus?.whatsapp_enabled ? l.waOn : l.waOff}
               </span>
             </span>
           </button>

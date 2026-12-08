@@ -14,7 +14,8 @@ from fastapi.responses import FileResponse, Response
 
 from utils.pdf_filler import (
     OFFICIAL_FORMS_DIR,
-    generate_bundle_pdf,
+    build_session_bundle_pdf,
+    build_session_forms_zip,
     generate_scheme_pdf,
     list_official_pdfs,
 )
@@ -102,17 +103,30 @@ async def download_session_bundle(session_id: str):
     if not final_schemes:
         raise HTTPException(status_code=400, detail="No eligible schemes found in this session yet")
 
-    store = get_scheme_store()
-    enriched = []
-    for item in final_schemes:
-        full = store.get_scheme_by_id(item.get("scheme_id", "")) or item
-        merged_item = {**full, **item}
-        enriched.append(merged_item)
-
-    pdf_bytes = generate_bundle_pdf(enriched, profile=session.get("profile"))
+    pdf_bytes = build_session_bundle_pdf(session, get_scheme_store())
     fname = f"NitiSarathi_{_safe_filename(session_id[:12])}_All_Forms.pdf"
     return Response(
         content=pdf_bytes,
         media_type="application/pdf",
+        headers={"Content-Disposition": f'attachment; filename="{fname}"'},
+    )
+
+
+@router.get("/session/{session_id}/zip")
+async def download_session_forms_zip(session_id: str):
+    """Download a ZIP archive with individual pre-filled PDFs named after each eligible scheme."""
+    session = SessionStore().get_session(session_id)
+    if not session:
+        raise HTTPException(status_code=404, detail="Session not found")
+
+    result = build_session_forms_zip(session, get_scheme_store())
+    if not result:
+        raise HTTPException(status_code=400, detail="No eligible schemes found in this session yet")
+
+    zip_bytes, _ = result
+    fname = f"NitiSarathi_{_safe_filename(session_id[:12])}_Scheme_Forms.zip"
+    return Response(
+        content=zip_bytes,
+        media_type="application/zip",
         headers={"Content-Disposition": f'attachment; filename="{fname}"'},
     )

@@ -14,10 +14,10 @@ from collections import OrderedDict
 from typing import Any, Dict, List, Optional
 
 from fastapi import APIRouter, BackgroundTasks, HTTPException, Query, Request
-from fastapi.responses import PlainTextResponse
+from fastapi.responses import PlainTextResponse, Response
 from pydantic import BaseModel
 
-from utils import speech_to_text, whatsapp_client
+from utils import speech_to_text, twilio_whatsapp_client, whatsapp_client
 
 logger = logging.getLogger(__name__)
 router = APIRouter()
@@ -135,11 +135,108 @@ def simulate(request: SimulateRequest):
     return SimulateResponse(replies=replies, session_id=bot.session_id, complete=bot.completed)
 
 
+@router.get("/media/{media_id}.ogg")
+async def get_temp_audio(media_id: str):
+    """Serve short-lived generated TTS audio clips for Twilio WhatsApp MediaUrl."""
+    audio_bytes = twilio_whatsapp_client.get_temp_audio(media_id)
+    if not audio_bytes:
+        raise HTTPException(status_code=404, detail="Audio clip expired or not found")
+    return Response(content=audio_bytes, media_type="audio/ogg")
+
+
+def _process_twilio_incoming(
+    from_addr: str,
+    body: Optional[str],
+    media_url: Optional[str],
+    media_type: Optional[str],
+    public_base_url: str,
+) -> None:
+    from backend.whatsapp_bot import WhatsAppBot
+
+    phone = from_addr.replace("whatsapp:", "").strip()
+    audio: Optional[bytes] = None
+    unsupported = False
+    text: Optional[str] = (body or "").strip() or None
+
+    if media_url and (media_type or "").startswith("audio/"):
+        audio = twilio_whatsapp_client.download_media(media_url) or b""
+    elif media_url and text is None:
+        unsupported = True
+
+    if text and not unsupported and audio is None:
+        text = twilio_whatsapp_client.resolve_user_choice(phone, text)
+
+    replies = WhatsAppBot().handle_message(
+        f"tw-{phone}", text=text, audio=audio, unsupported=unsupported
+    )
+    payloads = twilio_whatsapp_client.format_replies_for_twilio(
+        phone, replies, public_base_url=public_base_url
+    )
+    twilio_whatsapp_client.send_messages(from_addr, payloads)
+
+
+@router.post("/twilio")
+async def receive_twilio_webhook(request: Request, background_tasks: BackgroundTasks):
+    """Twilio WhatsApp Sandbox / Sender webhook (application/x-www-form-urlencoded)."""
+    form = await request.form()
+    from_addr = str(form.get("From") or "").strip()
+    if not from_addr:
+        raise HTTPException(status_code=400, detail="Missing From")
+
+    message_sid = str(form.get("MessageSid") or "").strip()
+    body = str(form.get("Body") or "")
+    num_media = int(str(form.get("NumMedia") or "0") or 0)
+    media_url = str(form.get("MediaUrl0") or "") if num_media > 0 else None
+    media_type = str(form.get("MediaContentType0") or "") if num_media > 0 else None
+    base_url = str(request.base_url).rstrip("/")
+
+    if not message_sid or _first_time(f"tw-{message_sid}"):
+        background_tasks.add_task(
+            _process_twilio_incoming, from_addr, body, media_url, media_type, base_url
+        )
+
+    return Response(content="<Response></Response>", media_type="application/xml")
+
+
+class TwilioSimulateRequest(BaseModel):
+    phone: str = "919999999999"
+    text: Optional[str] = None
+    audio_base64: Optional[str] = None
+
+
+@router.post("/twilio/simulate")
+def simulate_twilio(request: TwilioSimulateRequest, http_req: Request):
+    """Simulate the exact Twilio WhatsApp numbered-choice + MediaUrl flow without Twilio keys."""
+    from backend.whatsapp_bot import WhatsAppBot
+
+    phone = request.phone.replace("whatsapp:", "").strip()
+    audio = base64.b64decode(request.audio_base64) if request.audio_base64 else None
+    text = twilio_whatsapp_client.resolve_user_choice(phone, request.text) if request.text else None
+    bot = WhatsAppBot()
+    replies = bot.handle_message(f"tw-sim-{phone}", text=text, audio=audio)
+    payloads = twilio_whatsapp_client.format_replies_for_twilio(
+        phone, replies, public_base_url=str(http_req.base_url).rstrip("/")
+    )
+    return {
+        "replies": replies,
+        "twilio_payloads": payloads,
+        "session_id": bot.session_id,
+        "complete": bot.completed,
+    }
+
+
 @router.get("/status")
 async def status():
+    provider = (
+        "twilio"
+        if twilio_whatsapp_client.is_configured()
+        else ("meta" if whatsapp_client.meta_configured() else None)
+    )
     return {
         "configured": whatsapp_client.is_configured(),
+        "provider": provider,
         "display_number": whatsapp_client.display_number(),
+        "sandbox_join": twilio_whatsapp_client.sandbox_join_code(),
         "voice_notes": speech_to_text.is_available(),
         "signature_check": bool(whatsapp_client._config()["app_secret"]),
     }

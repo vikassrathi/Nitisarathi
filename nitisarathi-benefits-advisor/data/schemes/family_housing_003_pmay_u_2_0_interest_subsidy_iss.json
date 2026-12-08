@@ -14,7 +14,7 @@
   "income_tier_tags": [
     "5L"
   ],
-  "official_pdf": null,
+  "official_pdf": "pmay_beneficiary.pdf",
   "benefit": {
     "type": "subsidy",
     "amount": 180000,

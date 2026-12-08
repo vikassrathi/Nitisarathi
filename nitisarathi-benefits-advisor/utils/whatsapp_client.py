@@ -35,15 +35,27 @@ def _config() -> Dict[str, Optional[str]]:
     }
 
 
-def is_configured() -> bool:
+def meta_configured() -> bool:
     cfg = _config()
     return bool(cfg["token"] and cfg["phone_number_id"])
+
+
+def is_configured() -> bool:
+    if meta_configured():
+        return True
+    from utils import twilio_whatsapp_client
+    return twilio_whatsapp_client.is_configured()
 
 
 def display_number() -> Optional[str]:
     """Public number shown in the UI for 'Chat on WhatsApp' (digits only)."""
     number = os.getenv("WHATSAPP_DISPLAY_NUMBER", "")
     digits = "".join(ch for ch in number if ch.isdigit())
+    if digits and meta_configured():
+        return digits
+    from utils import twilio_whatsapp_client
+    if twilio_whatsapp_client.is_configured():
+        return twilio_whatsapp_client.display_number() or digits or None
     return digits or None
 
 
@@ -147,6 +159,32 @@ def send_message(to: str, message: Dict[str, Any]) -> bool:
             return False
         payload = {"messaging_product": "whatsapp", "recipient_type": "individual", "to": to,
                    "type": "audio", "audio": {"id": media_id}}
+    elif message.get("type") == "document":
+        import base64
+
+        pdf_bytes: Optional[bytes] = None
+        if message.get("document_base64"):
+            pdf_bytes = base64.b64decode(message["document_base64"])
+        elif message.get("session_id"):
+            from utils.pdf_filler import build_session_bundle_pdf
+            from utils.scheme_store import get_scheme_store
+            from utils.stores import SessionStore
+
+            pdf_bytes = build_session_bundle_pdf(
+                SessionStore().get_session(message["session_id"]),
+                get_scheme_store(),
+            )
+        if not pdf_bytes:
+            return False
+        filename = message.get("filename", "NitiSarathi_Forms.pdf")
+        media_id = upload_media(pdf_bytes, message.get("mime", "application/pdf"), filename=filename)
+        if not media_id:
+            return False
+        doc_obj: Dict[str, Any] = {"id": media_id, "filename": filename}
+        if message.get("caption"):
+            doc_obj["caption"] = _truncate(message["caption"], MAX_INTERACTIVE_BODY)
+        payload = {"messaging_product": "whatsapp", "recipient_type": "individual", "to": to,
+                   "type": "document", "document": doc_obj}
     else:
         payload = to_graph_payload(to, message)
 

@@ -27,7 +27,9 @@
       {
         "field": "member.occupation",
         "operator": "in",
-        "value": ["artist"]
+        "value": [
+          "artist"
+        ]
       },
       {
         "field": "household.total_annual_income",
@@ -36,7 +38,10 @@
       }
     ],
     "soft_rules": [],
-    "exclusions": ["government_employee", "income_tax_payer"]
+    "exclusions": [
+      "government_employee",
+      "income_tax_payer"
+    ]
   },
   "conditions": [
     "Personal/spouse annual income must not exceed Rs 72,000 (Rs 6,000/month)",
@@ -69,9 +74,17 @@
     "process": "Apply through State Culture Dept / CSMS portal of Ministry of Culture with ZCC or State Pension recommendation and income proof",
     "process_hi": "संस्कृति मंत्रालय के CSMS पोर्टल या राज्य संस्कृति विभाग के माध्यम से आय प्रमाण व ZCC संस्तुति सहित आवेदन करें"
   },
-  "stacks_with": ["HEALTH-001", "HOUSING-001"],
-  "conflicts_with": ["PENSION-001", "PENSION-002", "PENSION-003"],
+  "stacks_with": [
+    "HEALTH-001",
+    "HOUSING-001"
+  ],
+  "conflicts_with": [
+    "PENSION-001",
+    "PENSION-002",
+    "PENSION-003"
+  ],
   "prerequisites": [],
   "source_url": "https://indiaculture.gov.in",
-  "last_updated": "2026-12-06"
+  "last_updated": "2026-12-06",
+  "official_pdf": "veteran_artists.pdf"
 }

@@ -113,5 +113,6 @@
     "35L",
     "1Cr"
   ],
-  "provider_type": "government"
+  "provider_type": "government",
+  "official_pdf": "standup_uco.pdf"
 }

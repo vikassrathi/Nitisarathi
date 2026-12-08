@@ -4,16 +4,17 @@ const SHARE_TEXT =
   'NitiSarathi: find the government schemes your family qualifies for, by voice in Hindi, Marathi or English.'
 
 const steps = [
-  { icon: Smartphone, title: 'Message the NitiSarathi number', text: 'No app to install. Works on any phone with WhatsApp, even on slow data.' },
-  { icon: Mic, title: 'Send a voice note in your language', text: 'Speak in Hindi, Marathi or English. Answer a few questions by voice or tap a button.' },
-  { icon: CheckCircle2, title: 'Get your schemes in the same chat', text: 'Eligible schemes, money you can get, and where to apply. Tap buttons instead of typing. (Spoken replies: coming next.)' },
-  { icon: FileText, title: 'Get your document checklist', text: 'Forward it to family or show it at the CSC / Gram Panchayat office. (Pre-filled PDF forms: coming next.)' }
+  { icon: Smartphone, title: 'Open NitiSarathi on Telegram', text: 'No app login or business approval needed. Works on any phone with Telegram, even on slow data.' },
+  { icon: Mic, title: 'Tap Start, pick English or Hindi & send voice notes', text: 'Answer follow-up questions by speaking a voice note or typing.' },
+  { icon: CheckCircle2, title: 'Get concise results in the same chat', text: 'See how many schemes you qualify for, crisp benefit amounts, official portal links, and voice replies.' },
+  { icon: FileText, title: 'Tap Get Forms Ready for downloadable PDFs', text: 'Download pre-filled application forms directly inside Telegram or share with family / CSC operators.' }
 ]
 
-function WhatsAppModal({ isOpen, onClose, enabled, number }) {
+function WhatsAppModal({ isOpen, onClose, enabled, number, telegramEnabled, telegramBot }) {
   if (!isOpen) return null
 
   const shareUrl = `https://wa.me/?text=${encodeURIComponent(`${SHARE_TEXT} ${window.location.origin}`)}`
+  const tgUrl = telegramBot ? `https://t.me/${telegramBot.replace(/^@/, '')}?start=hi` : null
 
   return (
     <div className="fixed inset-0 z-[60] flex items-end sm:items-center justify-center bg-black/40 p-0 sm:p-4" onClick={onClose}>
@@ -31,14 +32,14 @@ function WhatsAppModal({ isOpen, onClose, enabled, number }) {
               <MessageCircle size={22} className="text-white" />
             </div>
             <div>
-              <h2 id="whatsapp-title" className="text-lg font-semibold text-text-dark">NitiSarathi on WhatsApp</h2>
-              {enabled ? (
+              <h2 id="whatsapp-title" className="text-lg font-semibold text-text-dark">NitiSarathi on Telegram &amp; WhatsApp</h2>
+              {(telegramEnabled || enabled) ? (
                 <span className="inline-flex items-center gap-1 text-xs font-medium text-success">
-                  <CheckCircle2 size={12} /> Connected
+                  <CheckCircle2 size={12} /> {telegramEnabled ? 'Telegram Bot Live' : 'Connected'}
                 </span>
               ) : (
                 <span className="inline-flex items-center gap-1 text-xs font-medium px-2 py-0.5 rounded-full bg-warning/15 text-amber-700">
-                  <KeyRound size={12} /> WhatsApp key not set
+                  <KeyRound size={12} /> Bot key not set
                 </span>
               )}
             </div>
@@ -74,20 +75,29 @@ function WhatsAppModal({ isOpen, onClose, enabled, number }) {
               no typing, and results they can forward to family or a CSC operator.
             </div>
 
-            {enabled && number ? (
+            {tgUrl && (
+              <a
+                href={tgUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="mt-4 w-full inline-flex items-center justify-center gap-2 rounded-xl bg-[#0088cc] hover:bg-[#0077b3] text-white font-medium py-2.5 transition-colors"
+              >
+                <ExternalLink size={16} /> Open NitiSarathi on Telegram (@{telegramBot.replace(/^@/, '')})
+              </a>
+            )}
+            {enabled && number && (
               <a
                 href={`https://wa.me/${number}?text=${encodeURIComponent('Hi')}`}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="mt-4 w-full inline-flex items-center justify-center gap-2 rounded-xl bg-[#25D366] hover:bg-[#1ebe57] text-white font-medium py-2.5 transition-colors"
+                className="mt-3 w-full inline-flex items-center justify-center gap-2 rounded-xl bg-[#25D366] hover:bg-[#1ebe57] text-white font-medium py-2.5 transition-colors"
               >
                 <ExternalLink size={16} /> Open NitiSarathi in WhatsApp
               </a>
-            ) : (
+            )}
+            {!tgUrl && !(enabled && number) && (
               <p className="mt-4 text-xs text-text-light">
-                The live bot needs Meta WhatsApp Cloud API keys (<code>WHATSAPP_ACCESS_TOKEN</code>,{' '}
-                <code>WHATSAPP_PHONE_NUMBER_ID</code>, see <code>.env.example</code>). The home-screen chat runs the
-                same bot without any keys.
+                Configure <code>TELEGRAM_BOT_TOKEN</code> or Meta WhatsApp keys in <code>.env</code> to enable messaging.
               </p>
             )}
           </div>

@@ -10,6 +10,7 @@ endpoint returns them as JSON.
 import base64
 import hashlib
 import logging
+import os
 import re
 from typing import Any, Dict, List, Optional
 
@@ -26,10 +27,10 @@ GREETING_WORDS = {"hi", "hello", "hey", "namaste", "नमस्ते", "नम
 
 TEXT = {
     "welcome": (
-        "🙏 *Welcome to NitiSarathi*\n"
-        "I find the government schemes your family can get — free.\n\n"
-        "You can *type* or send a *voice note* 🎤 in Hindi, Marathi or English.\n\n"
-        "Choose your language:"
+        "🙏 *Namaste! Welcome to NitiSarathi*\n"
+        "I help you discover Central, State & NGO welfare schemes your family qualifies for — free, in 2 minutes, and prepare ready-to-apply forms.\n\n"
+        "You can send a *voice note* 🎤 or *type* your answers.\n\n"
+        "Please select your language:"
     ),
     "heard": {"en": "🎤 I heard: “{text}”", "hi": "🎤 मैंने सुना: “{text}”", "mr": "🎤 मी ऐकले: “{text}”"},
     "not_heard": {
@@ -102,24 +103,70 @@ WEB_WELCOME = {
 }
 
 LANGUAGE_BUTTONS = [
-    {"id": "हिंदी", "title": "हिंदी"},
-    {"id": "मराठी", "title": "मराठी"},
     {"id": "English", "title": "English"},
+    {"id": "हिंदी", "title": "हिंदी"},
 ]
 
+FORMS_TRIGGERS = {"get_forms", "forms", "form", "pdf", "download form", "download forms", "फ़ॉर्म", "फॉर्म", "पीडीएफ"}
+
 RESULT_TEXT = {
-    "en": {"title": "✅ *Your family qualifies for {n} schemes*", "cash": "💰 Direct cash", "cover": "🛡️ Insurance cover",
-           "loans": "🏦 Low-cost loans up to", "schemes": "*Schemes*", "docs": "*Keep these documents ready*",
-           "more": "*You could also qualify for*", "apply": "📍 Apply at your nearest CSC (Common Service Centre) or Gram Panchayat.",
-           "again": "Send *restart* to check another family."},
-    "hi": {"title": "✅ *आपका परिवार {n} योजनाओं के लिए पात्र है*", "cash": "💰 सीधा नकद लाभ", "cover": "🛡️ बीमा कवर",
-           "loans": "🏦 सस्ता ऋण, अधिकतम", "schemes": "*योजनाएँ*", "docs": "*ये दस्तावेज़ तैयार रखें*",
-           "more": "*आप इनके लिए भी पात्र हो सकते हैं*", "apply": "📍 नज़दीकी CSC (जन सेवा केंद्र) या ग्राम पंचायत में आवेदन करें।",
-           "again": "दूसरे परिवार की जाँच के लिए *restart* भेजें।"},
-    "mr": {"title": "✅ *तुमचे कुटुंब {n} योजनांसाठी पात्र आहे*", "cash": "💰 थेट रोख लाभ", "cover": "🛡️ विमा संरक्षण",
-           "loans": "🏦 स्वस्त कर्ज, कमाल", "schemes": "*योजना*", "docs": "*ही कागदपत्रे तयार ठेवा*",
-           "more": "*तुम्ही यासाठीही पात्र ठरू शकता*", "apply": "📍 जवळच्या CSC (सेवा केंद्र) किंवा ग्रामपंचायतीत अर्ज करा.",
-           "again": "दुसऱ्या कुटुंबासाठी *restart* पाठवा."},
+    "en": {
+        "title": "✅ *You may qualify for {n} schemes*",
+        "cash": "💰 Direct cash & grants",
+        "cover": "🛡️ Insurance cover",
+        "loans": "🏦 Loans up to",
+        "schemes": "*Top Eligible Schemes*",
+        "more_in_pdf": "_+ {k} more schemes included in your downloadable forms PDF._",
+        "docs": "*Documents needed*",
+        "more": "*Near-miss schemes*",
+        "apply": "📍 Apply online using the links above or at your nearest CSC / Gram Panchayat.",
+        "disclaimer": "⚠️ _Indicative eligibility only; final approval rests with the concerned department._",
+        "again": "Tap *Get Forms Ready* for downloadable pre-filled application forms.",
+        "forms_btn": "📄 Get Forms Ready",
+        "restart_btn": "🔁 Start Over",
+        "forms_caption": "📄 *Your pre-filled NitiSarathi application packet* (includes scheme summaries, checklist & official portals).",
+        "forms_caption_zip": "📦 *ZIP packet ready ({count} schemes)* — open the ZIP to see each pre-filled form named clearly by scheme name.",
+        "forms_none": "No eligible schemes were found in this session to generate forms yet. Send *restart* to start a new check.",
+        "forms_after": "Download above and submit online or at your nearest CSC. Ask any question or tap *Start Over*.",
+    },
+    "hi": {
+        "title": "✅ *आप {n} योजनाओं के लिए संभावित पात्र हैं*",
+        "cash": "💰 सीधा नकद व अनुदान",
+        "cover": "🛡️ बीमा कवर",
+        "loans": "🏦 ऋण पात्रता (तक)",
+        "schemes": "*प्रमुख पात्र योजनाएँ*",
+        "more_in_pdf": "_+ {k} और योजनाएँ आपके डाउनलोड करने योग्य फ़ॉर्म PDF में शामिल हैं।_",
+        "docs": "*ज़रूरी दस्तावेज़*",
+        "more": "*इन योजनाओं के क़रीब हैं*",
+        "apply": "📍 ऊपर दिए लिंक से ऑनलाइन या नज़दीकी CSC / ग्राम पंचायत में आवेदन करें।",
+        "disclaimer": "⚠️ _यह प्रारंभिक पात्रता है; अंतिम मंज़ूरी संबंधित विभाग की जांच पर निर्भर है।_",
+        "again": "तैयार आवेदन फ़ॉर्म पाने के लिए *फ़ॉर्म तैयार करें* दबाएँ।",
+        "forms_btn": "📄 फ़ॉर्म तैयार करें",
+        "restart_btn": "🔁 नई जाँच",
+        "forms_caption": "📄 *आपका भरा हुआ नीतिसारथी आवेदन फ़ॉर्म पैकेट* (योजना सारांश, दस्तावेज़ सूची और आधिकारिक लिंक सहित)।",
+        "forms_caption_zip": "📦 *फ़ॉर्म ZIP फ़ाइल तैयार ({count} योजनाएँ)* — अंदर हर योजना के नाम से अलग भरा हुआ PDF फ़ॉर्म है।",
+        "forms_none": "फ़ॉर्म बनाने के लिए इस सत्र में अभी कोई पात्र योजना नहीं मिली। नई जाँच के लिए *restart* भेजें।",
+        "forms_after": "ऊपर दी फ़ाइल डाउनलोड करें और ऑनलाइन पोर्टल या नज़दीकी CSC पर जमा करें। कोई सवाल पूछें या *नई जाँच* दबाएँ।",
+    },
+    "mr": {
+        "title": "✅ *तुम्ही {n} योजनांसाठी संभाव्य पात्र आहात*",
+        "cash": "💰 थेट रोख लाभ",
+        "cover": "🛡️ विमा संरक्षण",
+        "loans": "🏦 स्वस्त कर्ज, कमाल",
+        "schemes": "*प्रमुख पात्र योजना*",
+        "more_in_pdf": "_+ {k} अधिक योजना तुमच्या डाउनलोड करण्यायोग्य फॉर्म PDF मध्ये आहेत._",
+        "docs": "*आवश्यक कागदपत्रे*",
+        "more": "*तुम्ही यासाठीही पात्र ठरू शकता*",
+        "apply": "📍 वरील लिंकद्वारे ऑनलाइन किंवा जवळच्या CSC / ग्रामपंचायतीत अर्ज करा.",
+        "disclaimer": "⚠️ _ही प्राथमिक पात्रता आहे; अंतिम मंजुरी संबंधित विभागाच्या पडताळणीवर अवलंबून राहील._",
+        "again": "तयार अर्ज मिळवण्यासाठी *फॉर्म तयार करा* दाबा.",
+        "forms_btn": "📄 फॉर्म तयार करा",
+        "restart_btn": "🔁 नवीन तपासणी",
+        "forms_caption": "📄 *तुमचा भरलेला नीतिसारथी अर्ज पॅकेट* (योजना माहिती, कागदपत्रे व अधिकृत पोर्टलसह).",
+        "forms_caption_zip": "📦 *फॉर्म ZIP फाईल तयार ({count} योजना)* — आत प्रत्येक योजनेच्या नावाने वेगळा भरलेला PDF फॉर्म आहे.",
+        "forms_none": "फॉर्म तयार करण्यासाठी या सत्रात पात्र योजना सापडल्या नाहीत. नवीन तपासणीसाठी *restart* पाठवा.",
+        "forms_after": "वरील फाईल डाउनलोड करा आणि ऑनलाइन किंवा जवळच्या CSC मध्ये सादर करा.",
+    },
 }
 
 
@@ -172,6 +219,7 @@ class WhatsAppBot:
         reply_id: Optional[str] = None,
         unsupported: bool = False,
         language: Optional[str] = None,
+        channel: str = "whatsapp",
     ) -> List[Dict[str, Any]]:
         """
         Process one incoming WhatsApp message and return the replies to send.
@@ -217,12 +265,17 @@ class WhatsAppBot:
             if not message:
                 return replies + [{"type": "text", "text": _t("not_heard", lang)}]
 
-            # After results, the supervisor also answers follow-ups ("which schemes", "more")
+            # After results: tapping "Get Forms Ready" delivers the pre-filled downloadable forms
             was_complete = session.get("stage") == "COMPLETE"
+            if was_complete and (lowered in FORMS_TRIGGERS or "form" in lowered and len(lowered.split()) <= 4):
+                replies.extend(self._forms_messages(session_id, session, lang, channel=channel))
+                return self._with_voice(replies, spoken, lang)
+
+            # After results, the supervisor also answers follow-ups ("which schemes", "more")
             result = self.supervisor.orchestrate(session_id=session_id, user_message=message, language=lang)
             lang = language or (result.get("profile") or {}).get("preferred_language") or lang
             self.completed = result.get("stage") == "COMPLETE"
-            replies.extend(self._render(result, lang, was_complete))
+            replies.extend(self._render(result, lang, was_complete, session_id=session_id))
             just_finished = self.completed and not was_complete
             return self._with_voice(replies, spoken, lang, result if just_finished else None)
 
@@ -293,11 +346,11 @@ class WhatsAppBot:
         replies.append({"type": "text", "text": _t("heard", reply_lang).format(text=heard)})
         return heard
 
-    def _render(self, result: Dict[str, Any], lang: str, was_complete: bool) -> List[Dict[str, Any]]:
+    def _render(self, result: Dict[str, Any], lang: str, was_complete: bool, session_id: str = "") -> List[Dict[str, Any]]:
         # The turn that finishes the pipeline gets the full result card;
         # later follow-up questions get the supervisor's plain answer.
         if result.get("stage") == "COMPLETE" and not was_complete:
-            return self._results_messages(result, lang)
+            return self._results_messages(result, lang, session_id=session_id)
 
         response = result.get("response") or _t("error", lang)
         pending = result.get("pending_fields") or []
@@ -318,7 +371,7 @@ class WhatsAppBot:
             "rows": [{"id": cid, "title": title} for cid, title in choices],
         }]
 
-    def _results_messages(self, result: Dict[str, Any], lang: str) -> List[Dict[str, Any]]:
+    def _results_messages(self, result: Dict[str, Any], lang: str, session_id: str = "") -> List[Dict[str, Any]]:
         t = RESULT_TEXT.get(lang, RESULT_TEXT["en"])
         schemes = result.get("final_schemes") or []
         breakdown = result.get("benefit_breakdown") or {}
@@ -330,26 +383,101 @@ class WhatsAppBot:
         if breakdown.get("loan_access"):
             lines.append(f"{t['loans']} {_rupees(breakdown['loan_access'])}")
         lines += ["", t["schemes"]]
-        for i, s in enumerate(schemes, 1):
+
+        # Keep WhatsApp message crisp & mobile-readable: show top 6 schemes cleanly
+        shown = schemes[:6]
+        for i, s in enumerate(shown, 1):
             amount = float(s.get("benefit_amount") or 0)
             detail = f" — {_rupees(amount)}" if amount > 0 else ""
             name = s.get("scheme_name") or s.get("scheme_id")
-            full = s.get("full_name")
-            lines.append(f"{i}. *{name}*{detail}" + (f"\n    _{full}_" if full and full != name else ""))
+            portal = ((s.get("application") or {}).get("portal") or s.get("source_url") or "").strip()
+            line = f"{i}. *{name}*{detail}"
+            if portal:
+                line += f"\n   🔗 {portal}"
+            lines.append(line)
+        extra = len(schemes) - len(shown)
+        if extra > 0:
+            lines += ["", t["more_in_pdf"].format(k=extra)]
         first = "\n".join(lines)
 
         docs = result.get("documents_required") or []
-        doc_lines = [t["docs"]]
-        for d in docs[:12]:
-            name = d.get("name") or d.get("doc_type") if isinstance(d, dict) else str(d)
-            doc_lines.append(f"• {name}")
+        doc_names = [
+            (d.get("name") or d.get("doc_type") if isinstance(d, dict) else str(d))
+            for d in docs[:6]
+        ]
+        doc_lines = [t["docs"] + ": " + ", ".join(doc_names)] if doc_names else []
         near = [n.get("scheme_name") for n in (result.get("near_miss_schemes") or []) if n.get("scheme_name")]
         if near:
-            doc_lines += ["", t["more"]] + [f"• {n}" for n in near[:3]]
-        doc_lines += ["", t["apply"]]
-        second = "\n".join(doc_lines)
+            doc_lines += ["", f"{t['more']}: " + ", ".join(near[:3])]
+        doc_lines += ["", t["apply"], t["disclaimer"], "", t["again"]]
+        second_body = "\n".join(doc_lines)
+
+        buttons = []
+        if schemes:
+            buttons.append({"id": "get_forms", "title": t["forms_btn"]})
+        buttons.append({"id": "restart", "title": t["restart_btn"]})
 
         return [
             {"type": "text", "text": first},
-            {"type": "buttons", "text": second + "\n\n" + t["again"], "buttons": [{"id": "restart", "title": "🔁 Restart"}]},
+            {"type": "buttons", "text": second_body, "buttons": buttons},
+        ]
+
+    def _forms_messages(self, session_id: str, session: Dict[str, Any], lang: str, channel: str = "whatsapp") -> List[Dict[str, Any]]:
+        t = RESULT_TEXT.get(lang, RESULT_TEXT["en"])
+        schemes = session.get("final_schemes") or []
+        if not schemes:
+            return [{"type": "buttons", "text": t["forms_none"], "buttons": [{"id": "restart", "title": t["restart_btn"]}]}]
+
+        from utils.pdf_filler import _resolve_official_pdf
+
+        profile = session.get("profile")
+        store = get_scheme_store()
+        official_count = 0
+        for item in schemes[:25]:
+            full = store.get_scheme_by_id(item.get("scheme_id", "")) or item
+            if _resolve_official_pdf({**full, **item}, profile):
+                official_count += 1
+
+        if official_count == 0:
+            lines = [
+                ("इन योजनाओं के लिए ऑफ़लाइन PDF फ़ॉर्म जारी नहीं है — नीचे दिए आधिकारिक पोर्टल से सीधे ऑनलाइन आवेदन करें:"
+                 if lang == "hi" else
+                 "These matched schemes are online-only (no offline PDF form). Apply directly at the official portals:"),
+                "",
+            ]
+            for s in schemes[:8]:
+                nm = s.get("scheme_name") or s.get("scheme_id")
+                url = ((s.get("application") or {}).get("portal") or s.get("source_url") or "").strip()
+                lines.append(f"• *{nm}*" + (f": {url}" if url else ""))
+            return [{"type": "buttons", "text": "\n".join(lines), "buttons": [{"id": "restart", "title": t["restart_btn"]}]}]
+
+        short_sid = re.sub(r"[^A-Za-z0-9_-]", "", session_id)[:12] or "session"
+        public_base = os.getenv("PUBLIC_BASE_URL", "").strip().rstrip("/")
+        if channel == "telegram":
+            filename = f"NitiSarathi_{short_sid}_Scheme_Forms.zip"
+            download_path = f"/api/forms/session/{session_id}/zip"
+            mime = "application/zip"
+            caption = t["forms_caption_zip"].format(count=official_count)
+        else:
+            filename = f"NitiSarathi_{short_sid}_Forms.pdf"
+            download_path = f"/api/forms/session/{session_id}/bundle"
+            mime = "application/pdf"
+            caption = t["forms_caption"]
+        if public_base:
+            caption += f"\n🔗 {public_base}{download_path}"
+
+        return [
+            {
+                "type": "document",
+                "session_id": session_id,
+                "filename": filename,
+                "mime": mime,
+                "caption": caption,
+                "download_url": f"{public_base}{download_path}" if public_base else download_path,
+            },
+            {
+                "type": "buttons",
+                "text": t["forms_after"],
+                "buttons": [{"id": "restart", "title": t["restart_btn"]}],
+            },
         ]

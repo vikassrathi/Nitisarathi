@@ -68,5 +68,8 @@
   "ministry_hi": "खाद्य और सार्वजनिक वितरण विभाग",
   "track": "family",
   "provider_type": "government",
-  "sectors": []
+  "sectors": [],
+  "official_pdf_by_state": {
+    "Rajasthan": "ration_rj.pdf"
+  }
 }

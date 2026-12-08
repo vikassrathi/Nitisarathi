@@ -63,6 +63,11 @@ Rules:
   "सरवाड़"), put it in "village" and fill the district and state you KNOW it belongs to (Kekri / Sarwar ->
   Ajmer district, Rajasthan). Only infer when you are confident; otherwise leave them null.
 - Convert numbers in words to digits ("पैंतालीस"=45, "dhai lakh"=250000, "1.5 lakh"=150000). Monthly income x12.
+- Always set location.is_rural=true when user mentions village/rural/gaon/gramin/गाँव/ग्रामीण/देहात,
+  and location.is_rural=false when user mentions city/urban/shehar/town/शहर/नगर.
+- Zero/no income phrases ("koi regular income nahi", "koi aamdani nahi", "no regular income", "कोई आय नहीं")
+  -> household.total_annual_income=0. Widow/spouse death phrases ("pati ki death", "husband died", "विधवा")
+  -> is_widow=true and gender="female" on the speaker.
 - Studying / "पढ़ती है" / class N -> occupation "student" and education by class (1-8 elementary,
   9-10 secondary, 11-12 higher_secondary, college graduate). Wife at home -> homemaker. Daily wage/mazdoor -> laborer.
 - Use the CURRENT QUESTION to interpret short answers. no_more_members=true ONLY when the user clearly says nobody

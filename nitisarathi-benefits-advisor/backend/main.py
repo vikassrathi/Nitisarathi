@@ -20,8 +20,8 @@ logging.basicConfig(
     format="%(asctime)s %(levelname)s %(name)s: %(message)s",
 )
 
-from backend.routers import assistant, auth, chat, documents, forms, news, schemes, whatsapp
-from utils import apisetu_client, azure_ai, speech_to_text, whatsapp_client
+from backend.routers import assistant, auth, chat, documents, forms, news, schemes, telegram, whatsapp
+from utils import apisetu_client, azure_ai, speech_to_text, telegram_client, whatsapp_client
 
 # Lifespan context manager for startup/shutdown
 @asynccontextmanager
@@ -64,6 +64,7 @@ app.include_router(auth.router, prefix="/api/auth", tags=["Authentication"])
 app.include_router(chat.router, prefix="/api/chat", tags=["Chat"])
 app.include_router(schemes.router, prefix="/api/schemes", tags=["Schemes"])
 app.include_router(whatsapp.router, prefix="/api/whatsapp", tags=["WhatsApp"])
+app.include_router(telegram.router, prefix="/api/telegram", tags=["Telegram"])
 app.include_router(assistant.router, prefix="/api", tags=["Voice assistant"])
 app.include_router(documents.router, prefix="/api/documents", tags=["Documents OCR"])
 app.include_router(forms.router, prefix="/api/forms", tags=["Official PDF Forms"])
@@ -83,6 +84,8 @@ async def health_check():
         # WhatsApp bot needs Meta WhatsApp Cloud API credentials
         "whatsapp_enabled": whatsapp_client.is_configured(),
         "whatsapp_number": whatsapp_client.display_number(),
+        "telegram_enabled": telegram_client.is_configured(),
+        "telegram_bot": telegram_client.bot_username(),
         "apisetu_enabled": apisetu_client.is_configured(),
     }
 

@@ -97,6 +97,8 @@ function App() {
           onClose={() => setWhatsAppOpen(false)}
           enabled={Boolean(appStatus?.whatsapp_enabled)}
           number={appStatus?.whatsapp_number}
+          telegramEnabled={Boolean(appStatus?.telegram_enabled)}
+          telegramBot={appStatus?.telegram_bot}
         />
       </div>
     </AuthProvider>

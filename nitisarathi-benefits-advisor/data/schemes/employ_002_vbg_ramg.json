@@ -84,5 +84,6 @@
   "ministry_hi": "ग्रामीण विकास मंत्रालय",
   "track": "family",
   "provider_type": "government",
-  "sectors": []
+  "sectors": [],
+  "official_pdf": "mgnrega_jobcard.pdf"
 }

@@ -27,11 +27,15 @@
       {
         "field": "member.occupation",
         "operator": "in",
-        "value": ["journalist"]
+        "value": [
+          "journalist"
+        ]
       }
     ],
     "soft_rules": [],
-    "exclusions": ["government_employee"]
+    "exclusions": [
+      "government_employee"
+    ]
   },
   "conditions": [
     "Grant is strictly event-based (death, permanent disability, major ailment not covered by insurance, or severe distress) — NOT a regular cash payout",
@@ -64,9 +68,14 @@
     "process": "Apply online through the PIB Journalist Welfare Scheme portal with accreditation and medical/hardship documents",
     "process_hi": "PIB पत्रकार कल्याण योजना पोर्टल पर मान्यता और आवश्यक दस्तावेजों के साथ ऑनलाइन आवेदन करें"
   },
-  "stacks_with": ["HEALTH-001", "SOCIAL-001", "SOCIAL-002"],
+  "stacks_with": [
+    "HEALTH-001",
+    "SOCIAL-001",
+    "SOCIAL-002"
+  ],
   "conflicts_with": [],
   "prerequisites": [],
   "source_url": "https://accreditation.pib.gov.in/jws/index.aspx",
-  "last_updated": "2026-12-06"
+  "last_updated": "2026-12-06",
+  "official_pdf": "jws_journalist.pdf"
 }
