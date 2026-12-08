@@ -306,6 +306,38 @@ def _azure_ai_refine(slots: List[Dict[str, Any]], form_name: str) -> Dict[str, D
     return {}
 
 
+def _schema_cache_path(pdf_bytes: bytes, form_name: str) -> Tuple[Path, str]:
+    digest = hashlib.sha256(pdf_bytes).hexdigest()[:10]
+    safe_stem = re.sub(r"[^A-Za-z0-9_.-]+", "_", Path(form_name).stem).strip("_") or "form"
+    return SCHEMAS_DIR / f"{safe_stem}_{digest}.schema.json", digest
+
+
+def load_cached_schema(pdf_bytes: bytes, form_name: str) -> Optional[Dict[str, Any]]:
+    """Return cached schema JSON from disk if already analyzed for this exact PDF."""
+    schema_path, _ = _schema_cache_path(pdf_bytes, form_name)
+    if schema_path.is_file():
+        try:
+            return json.loads(schema_path.read_text(encoding="utf-8"))
+        except Exception:
+            return None
+    return None
+
+
+def get_or_analyze_schema(
+    pdf_bytes: bytes,
+    form_name: str,
+    analyze_fn: Any,
+    force_refresh: bool = False,
+) -> Dict[str, Any]:
+    """Load cached schema immediately (~5ms) or run analyze_fn once and cache the result."""
+    if not force_refresh:
+        cached = load_cached_schema(pdf_bytes, form_name)
+        if cached is not None:
+            return cached
+    analyzed = analyze_fn(pdf_bytes, form_name=form_name)
+    return build_or_load_schema(pdf_bytes, form_name, analyzed, force_refresh=True)
+
+
 def build_or_load_schema(
     pdf_bytes: bytes,
     form_name: str,
@@ -313,9 +345,7 @@ def build_or_load_schema(
     force_refresh: bool = False,
 ) -> Dict[str, Any]:
     """Build or load cached `<stem>_<hash>.schema.json` with semantic mappings for every slot."""
-    digest = hashlib.sha256(pdf_bytes).hexdigest()[:10]
-    safe_stem = re.sub(r"[^A-Za-z0-9_.-]+", "_", Path(form_name).stem).strip("_") or "form"
-    schema_path = SCHEMAS_DIR / f"{safe_stem}_{digest}.schema.json"
+    schema_path, digest = _schema_cache_path(pdf_bytes, form_name)
 
     if schema_path.is_file() and not force_refresh:
         try:

@@ -67,15 +67,14 @@ def fill_via_form_service(
     if _ensure_local_engine_on_path():
         try:
             from engine.analyzer import analyze_pdf  # type: ignore
-            from engine.mapper import build_or_load_schema  # type: ignore
-            from engine.renderer import render_filled_pdf  # type: ignore
+            from engine.mapper import get_or_analyze_schema  # type: ignore
+            from engine.renderer import render_from_schema  # type: ignore
             from engine.values import extract_fill_values  # type: ignore
 
             pdf_bytes = pdf_path.read_bytes()
-            analyzed = analyze_pdf(pdf_bytes, form_name=pdf_path.name)
-            schema = build_or_load_schema(pdf_bytes, pdf_path.name, analyzed)
+            schema = get_or_analyze_schema(pdf_bytes, pdf_path.name, analyze_pdf)
             values = extract_fill_values(profile, scheme)
-            filled_bytes, _ = render_filled_pdf(pdf_bytes, schema, values, profile=profile)
+            filled_bytes, _ = render_from_schema(pdf_bytes, schema, values)
             if filled_bytes[:4] == b"%PDF":
                 return filled_bytes
         except Exception as exc:
@@ -114,17 +113,16 @@ def missing_fields_via_form_service(
     if _ensure_local_engine_on_path():
         try:
             from engine.analyzer import analyze_pdf  # type: ignore
-            from engine.mapper import build_or_load_schema, compute_missing_fields  # type: ignore
+            from engine.mapper import compute_missing_fields, get_or_analyze_schema  # type: ignore
             from engine.values import extract_fill_values  # type: ignore
 
             pdf_bytes = pdf_path.read_bytes()
-            analyzed = analyze_pdf(pdf_bytes, form_name=pdf_path.name)
-            schema = build_or_load_schema(pdf_bytes, pdf_path.name, analyzed)
+            schema = get_or_analyze_schema(pdf_bytes, pdf_path.name, analyze_pdf)
             values = extract_fill_values(profile, scheme)
             report = compute_missing_fields(schema, values)
             return {
                 "form_name": pdf_path.name,
-                "page_count": analyzed.get("page_count", 0),
+                "page_count": schema.get("page_count", 0),
                 **report,
             }
         except Exception as exc:

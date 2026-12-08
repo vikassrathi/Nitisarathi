@@ -18,7 +18,7 @@ from fastapi.responses import JSONResponse, Response
 from pydantic import BaseModel
 
 from engine.analyzer import analyze_pdf
-from engine.mapper import build_or_load_schema, compute_missing_fields
+from engine.mapper import compute_missing_fields, get_or_analyze_schema
 from engine.renderer import render_from_schema
 from engine.validator import validate_filled_pdf
 from engine.values import extract_fill_values
@@ -102,13 +102,13 @@ async def analyze_endpoint(
 ) -> Dict[str, Any]:
     pdf_bytes, detected_name = await _read_pdf_bytes(pdf_file, pdf_base64, pdf_path)
     name = form_name or detected_name
-    analyzed = analyze_pdf(pdf_bytes, form_name=name)
-    schema = build_or_load_schema(pdf_bytes, name, analyzed, force_refresh=force_refresh)
+    schema = get_or_analyze_schema(pdf_bytes, name, analyze_pdf, force_refresh=force_refresh)
+    slots = schema.get("slots", [])
     return {
         "form_name": name,
-        "page_count": analyzed.get("page_count", 0),
-        "raw_slots": len(analyzed.get("slots", [])),
-        "mapped_slots": len([s for s in schema.get("slots", []) if not s.get("skip")]),
+        "page_count": schema.get("page_count", 0),
+        "raw_slots": len(slots),
+        "mapped_slots": len([s for s in slots if not s.get("skip")]),
         "schema": schema,
     }
 
@@ -127,13 +127,12 @@ async def missing_fields_endpoint(
     name = form_name or detected_name
     profile = _parse_json_field(profile_json)
     scheme = _parse_json_field(scheme_json)
-    analyzed = analyze_pdf(pdf_bytes, form_name=name)
-    schema = build_or_load_schema(pdf_bytes, name, analyzed, force_refresh=force_refresh)
+    schema = get_or_analyze_schema(pdf_bytes, name, analyze_pdf, force_refresh=force_refresh)
     values = extract_fill_values(profile, scheme)
     report = compute_missing_fields(schema, values)
     return {
         "form_name": name,
-        "page_count": analyzed.get("page_count", 0),
+        "page_count": schema.get("page_count", 0),
         **report,
     }
 
@@ -145,8 +144,7 @@ def _run_fill_pipeline(
     scheme: Optional[Dict[str, Any]],
     force_refresh: bool = False,
 ) -> Dict[str, Any]:
-    analyzed = analyze_pdf(pdf_bytes, form_name=form_name)
-    schema = build_or_load_schema(pdf_bytes, form_name, analyzed, force_refresh=force_refresh)
+    schema = get_or_analyze_schema(pdf_bytes, form_name, analyze_pdf, force_refresh=force_refresh)
     values = extract_fill_values(profile, scheme)
     missing_report = compute_missing_fields(schema, values)
     filled_bytes, render_stats = render_from_schema(pdf_bytes, schema, values)
